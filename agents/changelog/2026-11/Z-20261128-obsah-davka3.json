@@ -1,0 +1,195 @@
+{
+ "id": "Z-20261128-obsah-davka3",
+ "datum": "2026-11-28",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+ "zhrnutie": "Dávka 3 (28. 11., 14:10): 15 produktov (Catlink Scooper Luxury ProX, Pure 2 UV, Fresh s novým slovenským dlhým popisom a meta, sušičky ×2, filtre, schodíky, podložka, stelivo, vrecia, UFO Tag, strojček; OneOdio Pro C šampanské). Nové slovenské krátke popisy. Produkty bez načítaného detailu používajú len údaje z názvu.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "06313c42-b6eb-11f1-818c-bc2411e8af0e",
+   "model": "Catlink Scooper Luxury ProX",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "13 l zásuvka, 65 l, 40 dB"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "52ea85f8-bd34-11f1-adb5-bc24110eff41",
+   "model": "Catlink Pure 2 UV",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "2,6 l, UV, 30 dB"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "dca58fea-b6ea-11f1-ac84-bc2411e8af0e",
+   "model": "Catlink Fresh",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "krátky popis, meta a dlhý popis (pôvodne anglický) po slovensky; originál dlhého popisu nie je uložený, dá sa získať z feedu INNPRO"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d7ab239c-b6ea-11f1-8fa7-bc2411e8af0e",
+   "model": "Catlink Luxury sušička",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "65 l, 6 strán prúdenia"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "dc49f95a-b6ea-11f1-b594-bc2411e8af0e",
+   "model": "Catlink Pure 2 filtre",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "z názvu"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d5514aae-b6ea-11f1-99e2-bc2411e8af0e",
+   "model": "Catlink Pure 3 filter",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "výmena cca 60 dní"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "307d04f0-bd34-11f1-b318-bc24110eff41",
+   "model": "Catlink Scooper filtre 2 ks",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "z názvu"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "04d5dc72-b6eb-11f1-84ad-bc2411e8af0e",
+   "model": "Catlink SE Lite schodíky",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "z názvu"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "de050898-b6ea-11f1-9f55-bc2411e8af0e",
+   "model": "Catlink podložka BayMax CL-SL-01",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "z názvu"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "ea7ccea8-b6ea-11f1-a399-bc2411e8af0e",
+   "model": "Catlink Mixed Litter",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "z názvu"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "f065a240-b6ea-11f1-905d-bc2411e8af0e",
+   "model": "Catlink Open X vrecia 2 rolky",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "z názvu"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "04bfc28e-b6eb-11f1-b065-bc2411e8af0e",
+   "model": "Catlink UFO Tag",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "z názvu"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d7a145ac-b6ea-11f1-a723-bc2411e8af0e",
+   "model": "Catlink/PetKit AIRSALON MAX Pro",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "z názvu"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "04da06bc-b6eb-11f1-804e-bc2411e8af0e",
+   "model": "Catlink strojček na srsť",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "z názvu"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "8bfb5a78-92c5-11f1-8021-bc2411833e01",
+   "model": "OneOdio Pro C šampanské",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "110 h (z názvu)"
+    }
+   }
+  }
+ ],
+ "overenie": "updatedFields potvrdené pri každom zápise.",
+ "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+ "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
