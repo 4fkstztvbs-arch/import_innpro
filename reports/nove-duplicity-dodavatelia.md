@@ -1,6 +1,6 @@
 # Nové duplicity medzi dodávateľmi
 
-Kontrola z 2026-11-27 14:28 UTC.
+Kontrola z 2026-11-28 13:44 UTC.
 
 Žiadne nové duplicity — všetky značky dodávané viacerými dodávateľmi sú ošetrené
 v `scripts/cross-supplier-preferences.json`.
