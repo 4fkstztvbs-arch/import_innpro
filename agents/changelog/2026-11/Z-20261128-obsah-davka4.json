@@ -1,0 +1,195 @@
+{
+ "id": "Z-20261128-obsah-davka4",
+ "datum": "2026-11-28",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+ "zhrnutie": "Dávka 4 (28. 11., 16:10): 15 produktov Edifier (reproduktory S2000MKIII, S350DB, S360DB, S1000MKII, R2000DB ×2, R1700BT ×2, R1700BTs, R2850DB, subwoofery T5, T5s ×2, stojany SS02, slúchadlá Comfo Flex biele). Nové slovenské krátke popisy z údajov v popise produktu; pri T5s, SS02 a Comfo Flex len z názvu.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "398eb29e-92c5-11f1-9429-bc2411833e01",
+   "model": "Edifier S2000MKIII hnedé",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "130 W, aptX HD"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "399f7cc8-92c5-11f1-9513-bc2411833e01",
+   "model": "Edifier S350DB",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "2.1, 150 W"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3c3f45f8-92c5-11f1-aad7-bc2411833e01",
+   "model": "Edifier R2000DB čierne",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "96 W, BT 5.1"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "39704872-92c5-11f1-9dae-bc2411833e01",
+   "model": "Edifier R1700BT čierne",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "66 W"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3c336332-92c5-11f1-9f5d-bc2411833e01",
+   "model": "Edifier R2000DB hnedé",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "96 W, BT 5.1"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "39641e26-92c5-11f1-8534-bc2411833e01",
+   "model": "Edifier R1700BT hnedé",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "66 W"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "39ab4530-92c5-11f1-b656-bc2411833e01",
+   "model": "Edifier S360DB",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "2.1, 155 W"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3c274b06-92c5-11f1-a326-bc2411833e01",
+   "model": "Edifier R1700BTs hnedé",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "66 W, aptX HD"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3c59fe66-92c5-11f1-87fe-bc2411833e01",
+   "model": "Edifier R2850DB",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "150 W RMS, BT 5.1"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3c64c21a-92c5-11f1-ba01-bc2411833e01",
+   "model": "Edifier S1000MKII",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "120 W RMS"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3c4de8ba-92c5-11f1-84ec-bc2411833e01",
+   "model": "Edifier T5",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "subwoofer 70 W, 8\""
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3d2c5564-92c5-11f1-a283-bc2411833e01",
+   "model": "Edifier SS02 stojany",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "stojany 2 ks (len z názvu)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "b27ab6da-92ac-11f1-9dd0-bc2411833e01",
+   "model": "Edifier T5s čierny",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "70 W, RCA (len z názvu)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "cd30a4ee-92ac-11f1-b93e-bc2411833e01",
+   "model": "Edifier T5s hnedý",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "70 W, RCA (len z názvu)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "734b1734-92ac-11f1-ac79-bc2411833e01",
+   "model": "Edifier Comfo Flex biele",
+   "polia": {
+    "shortDescription": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "LDAC, 40 h (len z názvu)"
+    }
+   }
+  }
+ ],
+ "overenie": "updatedFields potvrdené pri každom zápise.",
+ "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+ "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
