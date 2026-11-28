@@ -1,0 +1,195 @@
+{
+ "id": "Z-20261128-obsah-davka5",
+ "datum": "2026-11-28",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+ "zhrnutie": "Dávka 5 (28. 11., 18:10): 15 produktov. Dokončený Edifier (T5s, R1280DB, Comfo C), OneOdio (Solocaster, A70 Gen 2, OpenRock E) a QCY (C30 ×2 nový slovenský dlhý popis, C30S, HT16, A30 ×2, N70 ×2). Edifier Comfo C duplicitná karta len z údajov druhej karty.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "aecd8cd8-c8fd-11f1-a3a3-bc24110eff41",
+   "model": "Edifier T5s hnedý",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription+metaDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "b559211c-da4f-11f1-9430-bc2411833e01",
+   "model": "Edifier R1280DB bielo-strieborné",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription+metaDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3cdd69ba-bd34-11f1-8d77-bc24110eff41",
+   "model": "Edifier Comfo C čierne",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný dlhý popis bol anglický; originál neuložený, dá sa získať z feedu INNPRO.",
+     "po": "description (SK)+metaDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "8595125a-92c5-11f1-96bf-bc2411833e01",
+   "model": "QCY Crossky C30 čierne",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný dlhý popis bol anglický; originál neuložený, dá sa získať z feedu INNPRO.",
+     "po": "description (SK)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "98b0084a-92c5-11f1-9833-bc2411833e01",
+   "model": "QCY MeloBuds HT16 biele",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "f3d13a28-92c5-11f1-be6d-bc2411833e01",
+   "model": "OneOdio Solocaster",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3a3295ce-bc6b-11f1-9505-bc2411e8af0e",
+   "model": "OneOdio Fusion A70 Gen 2",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "ce2292b8-92c5-11f1-bc50-bc2411833e01",
+   "model": "OneOdio OpenRock E",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription+metaDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d8f6b3e0-92c5-11f1-92a9-bc2411833e01",
+   "model": "QCY Crossky C30S biele",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3e3e6fb8-92c6-11f1-9ec6-bc2411833e01",
+   "model": "QCY MeloBuds A30 biele",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription+metaDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3e342b8e-92c6-11f1-8520-bc2411833e01",
+   "model": "QCY MeloBuds A30 čierne",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov bieleho variantu)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d90e1c2e-92c5-11f1-888c-bc2411833e01",
+   "model": "QCY MeloBuds N70 fialové",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription+metaDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d918ce58-92c5-11f1-a7fc-bc2411833e01",
+   "model": "QCY MeloBuds N70 čierne",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov fialového variantu)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "73418d68-92ac-11f1-89ee-bc2411833e01",
+   "model": "Edifier Comfo C (duplicitná karta)",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov Comfo C čierne)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "859f93ba-92c5-11f1-8ef9-bc2411833e01",
+   "model": "QCY Crossky C30 biele",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný dlhý popis bol anglický; originál neuložený, dá sa získať z feedu INNPRO.",
+     "po": "description (SK)"
+    }
+   }
+  }
+ ],
+ "overenie": "updatedFields potvrdené pri každom zápise.",
+ "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+ "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
