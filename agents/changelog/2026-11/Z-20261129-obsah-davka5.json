@@ -1,0 +1,195 @@
+{
+  "id": "Z-20261129-obsah-davka5",
+  "datum": "2026-11-29",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+  "zhrnutie": "Dávka 5 (29. 11., 18:10): 15 produktov Kruger&Matz zo strany 2 (XH20, Planet 2.1, KM0831, BT-1, KM1712, Simple 923, KM1302, KM2017, KM1222, KM1224, KM0390, Joy 2, KM0374, KM1249, KM0870), len z údajov v názve. Pôvodné krátke popisy české; dlhé popisy české a nezmenené.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "ed290562-93dc-11f1-a8cf-bc2411833e01",
+      "model": "XH20",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "f7839b30-93dc-11f1-bd92-bc2411833e01",
+      "model": "Planet 2.1",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "f8746862-93dc-11f1-b188-bc2411833e01",
+      "model": "KM0831",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "f89ab97c-93dc-11f1-a2b4-bc2411833e01",
+      "model": "BT-1 KM0352",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "0e879d7c-93dd-11f1-883e-bc2411833e01",
+      "model": "KM1712",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "10f18668-93dd-11f1-8e38-bc2411833e01",
+      "model": "Simple 923",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "161bd35a-93dd-11f1-bf9a-bc2411833e01",
+      "model": "KM1302",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "18f11a22-93dd-11f1-8812-bc2411833e01",
+      "model": "KM2017",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "20b7fe24-93dd-11f1-9cfe-bc2411833e01",
+      "model": "KM1222",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "20c469ac-93dd-11f1-9ad7-bc2411833e01",
+      "model": "KM1224",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "26b70a5e-93dd-11f1-bcf9-bc2411833e01",
+      "model": "KM0390",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "299ba14e-93dd-11f1-8c92-bc2411833e01",
+      "model": "Joy 2 KM0561",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "32170908-93dd-11f1-ba9f-bc2411833e01",
+      "model": "KM0374",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3406adae-93dd-11f1-8981-bc2411833e01",
+      "model": "KM1249",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "34d4f3a8-93dd-11f1-821c-bc2411833e01",
+      "model": "KM0870",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
