@@ -1,0 +1,195 @@
+{
+ "id": "Z-20261129-obsah-davka1",
+ "datum": "2026-11-29",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+ "zhrnutie": "Dávka 1 (29. 11., 10:10): 15 produktov QCY (A30, N65, N70, N70 Lite, C30S, C50, H6 Ultra ×3, SP3 ×4, Heroad VT200). Nové slovenské krátke popisy z údajov v popise produktu; farebné varianty z údajov sesterského variantu.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3e52fb0e-92c6-11f1-8c9b-bc2411833e01",
+   "model": "QCY MeloBuds N65 biele",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription+metaDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "456c4fa8-92c6-11f1-9aa7-bc2411833e01",
+   "model": "QCY MeloBuds A30 zlaté",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "ea91fee0-b6ea-11f1-a5f6-bc2411e8af0e",
+   "model": "QCY Crossky C30S strieborné",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "91f45b58-c37d-11f1-b4ef-bc2411833e01",
+   "model": "QCY H6 Ultra čierne",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "91f52a92-c37d-11f1-836c-bc2411833e01",
+   "model": "QCY H6 Ultra biele",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "91f5f850-c37d-11f1-bf7b-bc2411833e01",
+   "model": "QCY H6 Ultra oranžové",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "13996aba-92c6-11f1-a81c-bc2411833e01",
+   "model": "QCY N70 Lite čierne",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov titánového)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "13b12056-92c6-11f1-872d-bc2411833e01",
+   "model": "QCY N70 Lite fialové",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov titánového)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "6e84eed0-b946-11f1-9ecc-bc24110eff41",
+   "model": "QCY N70 titánovo-zlaté",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov fialového N70)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "912dd9d8-abea-11f1-ada4-bc2411833e01",
+   "model": "QCY Crossky C50 sivé",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "91f6c280-c37d-11f1-b08e-bc2411833e01",
+   "model": "QCY SP3 čierny",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "91f78bfc-c37d-11f1-a2cf-bc2411833e01",
+   "model": "QCY SP3 červený",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "91f85596-c37d-11f1-a5e9-bc2411833e01",
+   "model": "QCY SP3 oranžový",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "91f91ed6-c37d-11f1-b494-bc2411833e01",
+   "model": "QCY SP3 ružový",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d947ba8e-a345-11f1-b861-bc24110eff41",
+   "model": "QCY Heroad VT200 čierne",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  }
+ ],
+ "overenie": "updatedFields potvrdené pri každom zápise.",
+ "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+ "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
