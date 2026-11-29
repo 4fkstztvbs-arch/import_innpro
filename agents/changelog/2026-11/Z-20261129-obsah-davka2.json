@@ -1,0 +1,195 @@
+{
+ "id": "Z-20261129-obsah-davka2",
+ "datum": "2026-11-29",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+ "zhrnutie": "Dávka 2 (29. 11., 12:10): 15 produktov QCY (SP7 ×4, SP300 ×2, C50i ×2, C50 biele, VT200 čierno-červené; T13 ANC2 ×2 a HT08 ×3 s novým slovenským dlhým popisom). Farebné varianty z údajov sesterského variantu.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "a65ede58-92c5-11f1-9230-bc2411833e01",
+   "model": "QCY SP7 čierny",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "a6694e1a-92c5-11f1-a93d-bc2411833e01",
+   "model": "QCY SP7 modrý",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "afa9bcda-92c5-11f1-b390-bc2411833e01",
+   "model": "QCY SP7 zelený",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "afb4c1fc-92c5-11f1-89ce-bc2411833e01",
+   "model": "QCY SP7 červený",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "fc9dd62a-92c5-11f1-b652-bc2411833e01",
+   "model": "QCY SP300 čierny",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "fc9291f2-92c5-11f1-a45b-bc2411833e01",
+   "model": "QCY SP300 biely",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "91f2c2de-c37d-11f1-8680-bc2411833e01",
+   "model": "QCY C50i biele",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "91f389e4-c37d-11f1-b281-bc2411833e01",
+   "model": "QCY C50i sivé",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov bieleho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "b9282c38-92c5-11f1-93b2-bc2411833e01",
+   "model": "QCY Crossky C50 biele",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov sivého)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d9519d7e-a345-11f1-a629-bc24110eff41",
+   "model": "QCY Heroad VT200 čierno-červené",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "shortDescription (z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "63af86de-92c5-11f1-a335-bc2411833e01",
+   "model": "QCY T13 ANC2 čierne",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný dlhý popis bol anglický; originál neuložený, dá sa získať z feedu INNPRO.",
+     "po": "description (SK)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "63b99e26-92c5-11f1-8a66-bc2411833e01",
+   "model": "QCY T13 ANC2 modré",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný dlhý popis bol anglický; originál neuložený, dá sa získať z feedu INNPRO.",
+     "po": "description (SK, z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "8540fce2-92c5-11f1-9d17-bc2411833e01",
+   "model": "QCY MeloBuds Pro HT08 čierne",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný dlhý popis bol anglický; originál neuložený, dá sa získať z feedu INNPRO.",
+     "po": "description (SK)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "854b6ad8-92c5-11f1-956b-bc2411833e01",
+   "model": "QCY MeloBuds Pro HT08 zlaté",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný dlhý popis bol anglický; originál neuložený, dá sa získať z feedu INNPRO.",
+     "po": "description (SK, z údajov čierneho)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "8555fc50-92c5-11f1-8bd6-bc2411833e01",
+   "model": "QCY MeloBuds Pro HT08 biele",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný dlhý popis bol anglický; originál neuložený, dá sa získať z feedu INNPRO.",
+     "po": "description (SK, z údajov čierneho)"
+    }
+   }
+  }
+ ],
+ "overenie": "updatedFields potvrdené pri každom zápise.",
+ "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+ "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
