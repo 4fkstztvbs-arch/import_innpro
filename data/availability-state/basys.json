@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "activeItemCount": 1379,
+  "activeItemCount": 1376,
   "activeProducts": [
     {
       "key": "code:BASYS-109P-1.5",
@@ -515,11 +515,6 @@
     {
       "key": "code:BASYS-B 884369-0010",
       "code": "BASYS-B 884369-0010",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-B 887612-0700",
-      "code": "BASYS-B 887612-0700",
       "ean": ""
     },
     {
@@ -2233,11 +2228,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-PPA2000BT",
-      "code": "BASYS-PPA2000BT",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-PRO-1",
       "code": "BASYS-PRO-1",
       "ean": ""
@@ -3330,11 +3320,6 @@
     {
       "key": "code:BASYS-WING COMPACT",
       "code": "BASYS-WING COMPACT",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-WING RACK",
-      "code": "BASYS-WING RACK",
       "ean": ""
     },
     {
@@ -6935,6 +6920,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-B 887612-0700",
+      "code": "BASYS-B 887612-0700",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-B 893797-0100",
       "code": "BASYS-B 893797-0100",
       "ean": ""
@@ -6995,6 +6985,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-PPA2000BT",
+      "code": "BASYS-PPA2000BT",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-S16",
       "code": "BASYS-S16",
       "ean": ""
@@ -7032,6 +7027,11 @@
     {
       "key": "code:BASYS-VQ1800D",
       "code": "BASYS-VQ1800D",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-WING RACK",
+      "code": "BASYS-WING RACK",
       "ean": ""
     },
     {
