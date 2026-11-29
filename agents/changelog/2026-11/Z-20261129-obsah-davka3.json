@@ -1,0 +1,195 @@
+{
+  "id": "Z-20261129-obsah-davka3",
+  "datum": "2026-11-29",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+  "zhrnutie": "Dávka 3 (29. 11., 14:10): 15 produktov Kruger&Matz (KM0857, KM0834, KMDB40, KM2261 z údajov v popise; HDMI 8K, kábly KM1235/KM1240/KM1211/KM1261/KM1260/KM1268-1P/KM1269-1BL, držiaky KM1372/KM1370 a nabíjačka KM0851 len z údajov v názve). Dlhé popisy sú české a ostali nezmenené, dali by sa neskôr prepísať.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "d15bd392-93db-11f1-bbfb-bc2411833e01",
+      "model": "KM0857",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "c9074a0a-93db-11f1-848a-bc2411833e01",
+      "model": "KM0834",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "ac82e6b4-93db-11f1-9263-bc2411833e01",
+      "model": "KMDB40",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "c06c5372-93db-11f1-9d27-bc2411833e01",
+      "model": "KM2261",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "824bad36-93db-11f1-8910-bc2411833e01",
+      "model": "HDMI 8K 3 m",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "883dde8a-93db-11f1-93f8-bc2411833e01",
+      "model": "KM1235",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "884dcd0e-93db-11f1-8f3b-bc2411833e01",
+      "model": "KM1240",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "90f42b6a-93db-11f1-83c8-bc2411833e01",
+      "model": "KM1211",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "abfc3cd6-93db-11f1-afff-bc2411833e01",
+      "model": "KM1261",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "b40f49ea-93db-11f1-988c-bc2411833e01",
+      "model": "KM1372",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "c8782f00-93db-11f1-b854-bc2411833e01",
+      "model": "KM1370",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "cb55d4a2-93db-11f1-9468-bc2411833e01",
+      "model": "KM0851",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "d1684c9e-93db-11f1-8dd8-bc2411833e01",
+      "model": "KM1260",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "d18f852a-93db-11f1-bec8-bc2411833e01",
+      "model": "KM1268-1P",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "d19bfe04-93db-11f1-97ee-bc2411833e01",
+      "model": "KM1269-1BL",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
