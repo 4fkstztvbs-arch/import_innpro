@@ -10053,6 +10053,7 @@ ABS
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -28809,7 +28810,6 @@ Výškový reproduktor: 6Ω
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>705</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Reproduktory Edifier P12 2.0 (hnedé) - obrázok 1">https://b2b.innpro.sk/hpeciai/5b8dd207a16470c70b6810055548ff5b/21411_1.jpg</IMAGE>
   <IMAGE description="Reproduktory Edifier P12 2.0 (hnedé) - obrázok 2">https://b2b.innpro.sk/hpeciai/cfcfbebc60c36f3ff15d23fc1ee6c22a/21411_2.jpg</IMAGE>
@@ -29886,7 +29886,6 @@ Výškový reproduktor: 6Ω
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Edifier SS02 znamená reproduktory Edifier S1000MKII / S1000W (hnedé) 2ks. - obrázok 1">https://b2b.innpro.sk/hpeciai/7a869903fd518141ee3359b10e3a9f1e/21450_1.jpg</IMAGE>
   <IMAGE description="Edifier SS02 znamená reproduktory Edifier S1000MKII / S1000W (hnedé) 2ks. - obrázok 2">https://b2b.innpro.sk/hpeciai/361700d9f21284d28928b5f0be39d1af/21450_2.jpg</IMAGE>
@@ -40438,7 +40437,6 @@ Tkanina Oxford
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Puluz vodotesný fotografický batoh pre DJI Ronin-SC / Ronin-S PU5015B - obrázok 1">https://b2b.innpro.sk/hpeciai/3b2f8311d3df43bb1cba2fb0bbeddb1e/23462_1.jpg</IMAGE>
   <IMAGE description="Puluz vodotesný fotografický batoh pre DJI Ronin-SC / Ronin-S PU5015B - obrázok 2">https://b2b.innpro.sk/hpeciai/15e0853ea39f7b1c2b81bde233c04db1/23462_2.jpg</IMAGE>
@@ -56265,7 +56263,6 @@ Rozmery
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>3762</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Digitálny univerzálny multimeter Habotest HT124B+ - obrázok 1">https://b2b.innpro.sk/hpeciai/1c1425a3d527e19841135f33cf2f1e71/26271_1.jpg</IMAGE>
   <IMAGE description="Digitálny univerzálny multimeter Habotest HT124B+ - obrázok 2">https://b2b.innpro.sk/hpeciai/9837cd9d608e73dbb31635e60120dd11/26271_2.jpg</IMAGE>
@@ -57096,6 +57093,7 @@ Počet kusov
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.37</WEIGHT></LOGISTIC>
@@ -58787,7 +58785,6 @@ Vymeniteľný zdroj svetla LED
   <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>1663</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Stropné svetlo Yeelight C2201C400 - obrázok 1">https://b2b.innpro.sk/hpeciai/987fc9f5c5e538ba3146b1b1e9630eb6/26497_1.jpg</IMAGE>
   <IMAGE description="Stropné svetlo Yeelight C2201C400 - obrázok 2">https://b2b.innpro.sk/hpeciai/024cfe90848e9e5bdbdb9f7104394f01/26497_2.jpg</IMAGE>
@@ -69927,9 +69924,6 @@ Rozmery
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>038164</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6956362996137</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
@@ -89737,7 +89731,6 @@ Hmotnosť
   <CATEGORY><![CDATA[Auto-moto > Elektronika do auta]]></CATEGORY>
   <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Bezdrôtový adaptér Carlinkit 2AIR - obrázok 1">https://b2b.innpro.sk/hpeciai/5aae033cf829e2cfbed6046d3eb33e17/33254_1.jpg</IMAGE>
   <IMAGE description="Bezdrôtový adaptér Carlinkit 2AIR - obrázok 2">https://b2b.innpro.sk/hpeciai/997379bb3cdce1277ce8f2a327d97fa8/33254_2.jpg</IMAGE>
@@ -93489,7 +93482,6 @@ PetKit Eversweet SOLO SE fontána pre psov a mačky (tmavosivá)
   <CATEGORY><![CDATA[Chovateľské potreby > Starostlivosť o zvieratá]]></CATEGORY>
   <CATEGORY><![CDATA[Chovateľské potreby]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="PetKit 2v1 PRO Pet Trimmer - obrázok 1">https://b2b.innpro.sk/hpeciai/ea60c462f7fca25b9addffbf3a1adf2d/33775_1.webp</IMAGE>
   <IMAGE description="PetKit 2v1 PRO Pet Trimmer - obrázok 2">https://b2b.innpro.sk/hpeciai/97aa5e9780ce52a59615d2106120ca5e/33775_2.webp</IMAGE>
@@ -98508,7 +98500,6 @@ Rozmery
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Disky a pamäťové médiá]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Memory card Samsung EVO Plus microSD 2021 64GB (MB-MC64KA) - obrázok 1">https://b2b.innpro.sk/hpeciai/79749c045db339bef1a65839b544eb48/34747_2.jpg</IMAGE>
   <IMAGE description="Memory card Samsung EVO Plus microSD 2021 64GB (MB-MC64KA) - obrázok 2">https://b2b.innpro.sk/hpeciai/27a54c3a592da6e24c87c5f1a965d50b/34747_1.jpg</IMAGE>
@@ -100229,7 +100220,6 @@ ABS, PC, tkanina
   <CATEGORY><![CDATA[Chovateľské potreby > Mačacie toalety a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Chovateľské potreby]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Schodíky do toalety PetKit - obrázok 1">https://b2b.innpro.sk/hpeciai/fb339381c8b1019867f3371f0dbee249/34841_3.webp</IMAGE>
   <IMAGE description="Schodíky do toalety PetKit - obrázok 2">https://b2b.innpro.sk/hpeciai/04674b4e94a364ea9a4fe5baa3097dac/34841_1.webp</IMAGE>
@@ -100807,10 +100797,12 @@ Hmotnosť
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>48.90</PRICE_VAT>
 <PURCHASE_PRICE>34.58</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -104160,7 +104152,6 @@ Windows, MacOS, PS5/4
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Herní mikrofon Maono DGM20 (černý) - obrázok 1">https://b2b.innpro.sk/hpeciai/644a5438cb486827cfdb2fa3718dd820/35707_1.jpg</IMAGE>
   <IMAGE description="Herní mikrofon Maono DGM20 (černý) - obrázok 2">https://b2b.innpro.sk/hpeciai/c551c380d517cf19fc7df7cb0cd205ce/35707_2.jpg</IMAGE>
@@ -106676,7 +106667,6 @@ Rozmery
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti]]></CATEGORY>
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Pomalý odšťavovač AMZCHEF 1501-GA (Grey)">https://b2b.innpro.sk/hpeciai/bf406fe544749b6a0f076e65779ceb0a/35979_1.jpg</IMAGE>
 </IMAGES>
@@ -109455,9 +109445,6 @@ Rozmery výrobku
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>059067</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6972470560879</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
@@ -111986,9 +111973,6 @@ Rozmery
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>057927</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6920075740936</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart ovládače a panely]]></CATEGORY>
@@ -114803,9 +114787,6 @@ Farba
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>060078</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6974944461927</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY>
@@ -123847,7 +123828,6 @@ Obsah balenia
   <CATEGORY><![CDATA[Auto-moto > Elektronika do auta]]></CATEGORY>
   <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Bezdrôtový adaptér Carlinkit TBOX-Plus 4+64 GB - obrázok 1">https://b2b.innpro.sk/hpeciai/2af9b56e5b0dd477343e42928765a33e/37416_4.jpg</IMAGE>
   <IMAGE description="Bezdrôtový adaptér Carlinkit TBOX-Plus 4+64 GB - obrázok 2">https://b2b.innpro.sk/hpeciai/ebe510c6b6cac0ce72b66adaff5f5a7d/37416_6.jpg</IMAGE>
@@ -124865,6 +124845,7 @@ Niimbot D110/D11
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -126702,7 +126683,6 @@ Rozmery
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Káva a príprava nápojov]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="HiBREW 5-in-1 capsule coffee maker H1B-black (black)">https://b2b.innpro.sk/hpeciai/d1936e77a54cbcea3ed44e92093f26d8/37707_1.jpg</IMAGE>
 </IMAGES>
@@ -136221,10 +136201,12 @@ Dancing Circle
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.60</PRICE_VAT>
 <PURCHASE_PRICE>2.52</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -141508,7 +141490,6 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Batérie pre drony a RC modely]]></CATEGORY>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Gens ace G-Tech Soaring 2200mAh 11.1V 30C 3S1P Lipo Batte - obrázok 1">https://b2b.innpro.sk/hpeciai/4f9c276c76f16384b42eccaf694f2933/42322_1.jpg</IMAGE>
   <IMAGE description="Gens ace G-Tech Soaring 2200mAh 11.1V 30C 3S1P Lipo Batte - obrázok 2">https://b2b.innpro.sk/hpeciai/290002fe99cf9aee9d907d753d835cae/42322_2.jpg</IMAGE>
@@ -142587,6 +142568,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -142682,6 +142664,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
@@ -147574,6 +147557,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.19</WEIGHT></LOGISTIC>
@@ -153743,7 +153727,6 @@ Inteligentná fontána pre zvieratá Eversweet Max Petkit
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Motorcycle Intercom EJEAS MS8-SE - obrázok 1">https://b2b.innpro.sk/hpeciai/b66f44fe0b759ff167a95860efe52e65/43643_4.jpg</IMAGE>
   <IMAGE description="Motorcycle Intercom EJEAS MS8-SE - obrázok 2">https://b2b.innpro.sk/hpeciai/cbac8152966ac52586aa2a36d4e5bdb8/43643_3.jpg</IMAGE>
@@ -157067,9 +157050,6 @@ Obsah balenia
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>068199</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6972237681120</EAN>
 <CATEGORIES><CATEGORY><![CDATA[Profesionálna audio technika > Káble, konektory a redukcie]]></CATEGORY><CATEGORY><![CDATA[Profesionálna audio technika]]></CATEGORY></CATEGORIES>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
@@ -158863,7 +158843,6 @@ Obsah balenia
 <CODE>065953</CODE>
 <EAN>6923520247875</EAN>
 <CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá > Náhlavné bezdrôtové slúchadlá]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Slúchadlá]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá]]></CATEGORY></CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Bezdrôtové slúchadlá Edifier W800BT Pro, ANC (béžové) - obrázok 1">https://b2b.innpro.sk/hpeciai/76912679785d392a62e519b2a7885da1/45401_8.jpg</IMAGE>
   <IMAGE description="Bezdrôtové slúchadlá Edifier W800BT Pro, ANC (béžové) - obrázok 2">https://b2b.innpro.sk/hpeciai/e74fd93ee936afd076903a876b76794b/45401_9.jpg</IMAGE>
@@ -162029,7 +162008,6 @@ Obsah balenia
   <CATEGORY><![CDATA[Auto-moto > Garáž, dielňa, servis]]></CATEGORY>
   <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Battery Tester Ancel BA101 8-30V DC - obrázok 1">https://b2b.innpro.sk/hpeciai/05708a345af00851020f65f6673f0387/45588_1.jpg</IMAGE>
   <IMAGE description="Battery Tester Ancel BA101 8-30V DC - obrázok 2">https://b2b.innpro.sk/hpeciai/9387b8e904f6b3251f4ecec4c7b5c9cc/45588_2.jpg</IMAGE>
@@ -162757,7 +162735,6 @@ Obsah balenia
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie > Monitory]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Uperfect Ubegin B5 15.6&quot; 1920x1080 60Hz Portable Monitor - obrázok 1">https://b2b.innpro.sk/hpeciai/459a8008338b51deeabb500118cc9224/45609_5.jpg</IMAGE>
   <IMAGE description="Uperfect Ubegin B5 15.6&quot; 1920x1080 60Hz Portable Monitor - obrázok 2">https://b2b.innpro.sk/hpeciai/65b109d71b3541a679d5251f7288b4e3/45609_1.jpg</IMAGE>
@@ -163328,7 +163305,6 @@ Obsah balenia
   <CATEGORY><![CDATA[Auto-moto > Garáž, dielňa, servis]]></CATEGORY>
   <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Diagnostic Scanner OBD2 Ancel AD530 - obrázok 1">https://b2b.innpro.sk/hpeciai/594d16de438cfe081e4042cabd3bcaeb/45615_1.jpg</IMAGE>
   <IMAGE description="Diagnostic Scanner OBD2 Ancel AD530 - obrázok 2">https://b2b.innpro.sk/hpeciai/000b5ef705baa1c9568061898bb4bad6/45615_2.jpg</IMAGE>
@@ -164108,7 +164084,6 @@ Obsah balenia
   <CATEGORY><![CDATA[Chovateľské potreby > Inteligentné toalety pre zvieratá]]></CATEGORY>
   <CATEGORY><![CDATA[Chovateľské potreby]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Intelligent self-cleaning cat litterbox UBPet C20 - obrázok 1">https://b2b.innpro.sk/hpeciai/4cc9e2ad7d3a90985136e81df9e2b779/45712_4.jpg</IMAGE>
   <IMAGE description="Intelligent self-cleaning cat litterbox UBPet C20 - obrázok 2">https://b2b.innpro.sk/hpeciai/e870c9610d08f0e9810de0037bcea4ec/45712_1.jpg</IMAGE>
@@ -164897,7 +164872,6 @@ Obsah balenia
   <CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>5689</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Creality CR-Scan Raptor 3D Scanner - obrázok 1">https://b2b.innpro.sk/hpeciai/37762bf64177f6024f747730a4c0d1a3/45837_1.png</IMAGE>
   <IMAGE description="Creality CR-Scan Raptor 3D Scanner - obrázok 2">https://b2b.innpro.sk/hpeciai/8e2d792d88f8b739b8c957023e4a8588/45837_10.webp</IMAGE>
@@ -165062,7 +165036,6 @@ Obsah balenia
   <CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>5689</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Creality CR-Scan Ferret SE 3D Scanner - obrázok 1">https://b2b.innpro.sk/hpeciai/4aa0090ad4d439c798cc868162472046/45839_14.webp</IMAGE>
   <IMAGE description="Creality CR-Scan Ferret SE 3D Scanner - obrázok 2">https://b2b.innpro.sk/hpeciai/6d0ff48a2ed63c6c1998bc76d3fb39c0/45839_10.webp</IMAGE>
@@ -172008,7 +171981,6 @@ Obsah balenia:
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="GameSir G7 HE wired controller (white) - obrázok 1">https://b2b.innpro.sk/hpeciai/f8986848c4611cdbf0148de1eb81f436/46455_1.jpg</IMAGE>
   <IMAGE description="GameSir G7 HE wired controller (white) - obrázok 2">https://b2b.innpro.sk/hpeciai/80bd3e228ab00bb24fca134bd5704882/46455_2.jpg</IMAGE>
@@ -173318,14 +173290,14 @@ Obsah balenia:
 </tbody>
 </table>
 </div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace/">Kuchynské roboty a krájače</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace-mixery-a-slahace/">Mixéry a šľahače</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[amzchef]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>069813</CODE>
 <EAN>0798038994353</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Mixéry a šľahače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
 <IMAGES>
   <IMAGE description="Šálkový mixér AMZCHEF ZM5003-GA (sivý)">https://b2b.innpro.sk/hpeciai/237d60397f393b52a57322fa10c3cce4/46534_1.jpg</IMAGE>
 </IMAGES>
@@ -176498,7 +176470,6 @@ Obsah balenia:
   <CATEGORY><![CDATA[Chovateľské potreby > Inteligentné toalety pre zvieratá]]></CATEGORY>
   <CATEGORY><![CDATA[Chovateľské potreby]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="PetKit Pura MAX 2 PREMIUM inteligentný samočistiaci box pre mačky">https://b2b.innpro.sk/hpeciai/e69e20d04efddf1c277d6b448622f38f/46850_2.webp</IMAGE>
 </IMAGES>
@@ -177825,7 +177796,6 @@ Obsah balenia:
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Colmi V69 Smartwatch (Silver) - obrázok 1">https://b2b.innpro.sk/hpeciai/a1ceffcc129d9da369ea4e4acea4c1ca/46906_3.jpg</IMAGE>
   <IMAGE description="Colmi V69 Smartwatch (Silver) - obrázok 2">https://b2b.innpro.sk/hpeciai/205ad9fb579bdfe3d1cf17ce241fffa3/46906_1.jpg</IMAGE>
@@ -184169,6 +184139,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -186140,7 +186111,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Latarka Superfire L22 - obrázok 1">https://b2b.innpro.sk/hpeciai/b19009bc78242affe6d2dda68338f0ae/48134_2.jpg</IMAGE>
   <IMAGE description="Latarka Superfire L22 - obrázok 2">https://b2b.innpro.sk/hpeciai/57c98460d0e3ea8ed1492e3cf8c4a40e/48134_1.jpg</IMAGE>
@@ -190450,7 +190420,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Inteligentné hodinky Colmi V75 (čierne) - obrázok 1">https://b2b.innpro.sk/hpeciai/b5f990bf144cfcd760f5eb265dc5ca24/48250_1.jpg</IMAGE>
   <IMAGE description="Inteligentné hodinky Colmi V75 (čierne) - obrázok 2">https://b2b.innpro.sk/hpeciai/cb864d013f27a615a57c5894b924abb4/48250_2.jpg</IMAGE>
@@ -193408,7 +193377,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Baterka Superfire M12 – 8000 lm, 6 režimov, vodotesná - obrázok 1">https://b2b.innpro.sk/hpeciai/8b4b386ca650bb135e04a3d0a8efb31b/48686_1.jpg</IMAGE>
   <IMAGE description="Baterka Superfire M12 – 8000 lm, 6 režimov, vodotesná - obrázok 2">https://b2b.innpro.sk/hpeciai/d67a3f2aaf5acaec2c04617521fbb3da/48686_2.jpg</IMAGE>
@@ -194678,6 +194646,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -195247,14 +195216,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73561_48996_pol_6132b894596c1c6844bb93bfeadf6feb" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/tasky-a-kufre-pre-drony/">Tašky a kufre pre drony</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ochranne-skla-a-folie-pre-kamery/">Ochranné sklá a fólie pre kamery</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>073522</CODE>
 <EAN>5907085523224</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Skladovacie vrecko Sunnylife DJI NEO">https://b2b.innpro.sk/hpeciai/6b6d25ced5585c70114bf3eee2764d0d/48996_1.jpg</IMAGE>
@@ -195531,7 +195500,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Slúchadlá]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Káblové slúchadlá do uší TRUTHEAR Nova (modré) - obrázok 1">https://b2b.innpro.sk/hpeciai/363fea1a1d4d71dfc1c9624d35e0b706/49001_1.jpg</IMAGE>
   <IMAGE description="Káblové slúchadlá do uší TRUTHEAR Nova (modré) - obrázok 2">https://b2b.innpro.sk/hpeciai/adb7cd8469342b94a783dac8a254f141/49001_2.jpg</IMAGE>
@@ -206404,9 +206372,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>072361</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>4711527001444</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty > Chladenie počítača]]></CATEGORY>
@@ -211446,7 +211411,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie > Monitory]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Prenosný monitor Arzopa A3C Pro 13,3&quot; - obrázok 1">https://b2b.innpro.sk/hpeciai/355a682a6a09ab81b03ba1e448bcc82f/50685_1.jpg</IMAGE>
   <IMAGE description="Prenosný monitor Arzopa A3C Pro 13,3&quot; - obrázok 2">https://b2b.innpro.sk/hpeciai/198f80b24b1ad6e098da0cf9245faee9/50685_2.jpg</IMAGE>
@@ -216737,9 +216701,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>075666</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6977031215748</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola]]></CATEGORY>
@@ -222171,7 +222132,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Káva a príprava nápojov]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Elektrický mlynček na kávu HiBREW G7 - obrázok 1">https://b2b.innpro.sk/hpeciai/4357ef56b83b6e5b11a836dbb9dced83/51522_1.jpg</IMAGE>
   <IMAGE description="Elektrický mlynček na kávu HiBREW G7 - obrázok 2">https://b2b.innpro.sk/hpeciai/61910c49684df73bb9a0fbe23717eda9/51522_2.jpg</IMAGE>
@@ -230049,6 +230009,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.01</WEIGHT></LOGISTIC>
@@ -234559,9 +234520,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>077572</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>5907085526089</EAN>
 <CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
@@ -235068,6 +235026,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -237685,9 +237644,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>077821</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6978061957646</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola]]></CATEGORY>
@@ -241105,7 +241061,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Auto-moto > Elektronika do auta]]></CATEGORY>
   <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Bezdrôtový adaptér Ottocast PCS50 a AI asistent OTTOAIBOX NANO - obrázok 1">https://b2b.innpro.sk/hpeciai/f675b4b58bc721f1e2b30265f859bc9e/53260_1.jpg</IMAGE>
   <IMAGE description="Bezdrôtový adaptér Ottocast PCS50 a AI asistent OTTOAIBOX NANO - obrázok 2">https://b2b.innpro.sk/hpeciai/b37743514f0f2714ca675a64b9adc9ea/53260_2.jpg</IMAGE>
@@ -241272,7 +241227,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Auto-moto > Elektronika do auta]]></CATEGORY>
   <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Bezdrôtový adaptér Ottocast CA505-T MINI 2 v 1 - obrázok 1">https://b2b.innpro.sk/hpeciai/4f8538808d0ed771942f3fc9bdaf1e84/53262_1.jpg</IMAGE>
   <IMAGE description="Bezdrôtový adaptér Ottocast CA505-T MINI 2 v 1 - obrázok 2">https://b2b.innpro.sk/hpeciai/760eebb1517fa70be6bacd74a33dd902/53262_2.jpg</IMAGE>
@@ -242075,7 +242029,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Počítačová skriňa Darkflash DB460M (čierna) - obrázok 1">https://b2b.innpro.sk/hpeciai/9dbd87b296c90d2a2e1624a06d93ae32/53515_8.jpg</IMAGE>
   <IMAGE description="Počítačová skriňa Darkflash DB460M (čierna) - obrázok 2">https://b2b.innpro.sk/hpeciai/a87ba4d2e4f289b60b79fd66df35178f/53515_1.jpg</IMAGE>
@@ -246475,7 +246428,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>738</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Blitzwolf BW-i113 GaN, USB-A, 3xUSB-C, 105W sieťová nabíjačka - obrázok 1">https://b2b.innpro.sk/hpeciai/e6c9831bef8007042d3821af9c41bc2e/53778_1.jpg</IMAGE>
   <IMAGE description="Blitzwolf BW-i113 GaN, USB-A, 3xUSB-C, 105W sieťová nabíjačka - obrázok 2">https://b2b.innpro.sk/hpeciai/59040464ae3b7a6986c35379ab65cba3/53778_2.jpg</IMAGE>
@@ -251332,7 +251284,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Digitálne nočné videnie FNIRSI NVS-20 so záznamom v rozlíšení 4K HD - obrázok 1">https://b2b.innpro.sk/hpeciai/69b0eac9006e84989985d4833d3a4305/53923_1.jpg</IMAGE>
   <IMAGE description="Digitálne nočné videnie FNIRSI NVS-20 so záznamom v rozlíšení 4K HD - obrázok 2">https://b2b.innpro.sk/hpeciai/8a3055f0091feb6f2cd688791bab75ce/53923_2.jpg</IMAGE>
@@ -253389,9 +253340,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>079255</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6976037362326</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart ovládače a panely]]></CATEGORY>
@@ -254402,6 +254350,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.26</WEIGHT></LOGISTIC>
@@ -256945,7 +256894,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <CODE>078275</CODE>
 <EAN>6923520249787</EAN>
 <CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá > Náhlavné bezdrôtové slúchadlá]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Slúchadlá]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá]]></CATEGORY></CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Slúchadlá Edifier WH950NB V25 (béžové) - nové 2025 - obrázok 1">https://b2b.innpro.sk/hpeciai/a9d4be50ce66d7ee0e61dd14f5e9cbbf/54124_1.jpg</IMAGE>
   <IMAGE description="Slúchadlá Edifier WH950NB V25 (béžové) - nové 2025 - obrázok 2">https://b2b.innpro.sk/hpeciai/142cf6439c0640bb74769336027f2d5a/54124_2.jpg</IMAGE>
@@ -261694,7 +261642,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Herný ovládač GameSir T3 GY Tegenaria Lite Wired Controller Gray - obrázok 1">https://b2b.innpro.sk/hpeciai/fdadc4f42629b32fb1cae759ebdc71ea/54341_1.jpg</IMAGE>
   <IMAGE description="Herný ovládač GameSir T3 GY Tegenaria Lite Wired Controller Gray - obrázok 2">https://b2b.innpro.sk/hpeciai/f84dc5f3bca55495cac0b54e9edbd557/54341_2.jpg</IMAGE>
@@ -261776,7 +261723,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Mobilný ovládač GameSir X5 Lite GN Bright Green - obrázok 1">https://b2b.innpro.sk/hpeciai/fc541ecf936f085f254e991f3ccb1e9b/54342_1.jpg</IMAGE>
   <IMAGE description="Mobilný ovládač GameSir X5 Lite GN Bright Green - obrázok 2">https://b2b.innpro.sk/hpeciai/bba54e2aaaf51f2f0b2ea033656c3602/54342_2.jpg</IMAGE>
@@ -266939,7 +266885,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Počítačová skriňa Darkflash M305 Mesh bez ventilátorov (čierna) - obrázok 1">https://b2b.innpro.sk/hpeciai/2e56241f4d93e0b99cf7a32d224cfe55/54673_6.jpg</IMAGE>
   <IMAGE description="Počítačová skriňa Darkflash M305 Mesh bez ventilátorov (čierna) - obrázok 2">https://b2b.innpro.sk/hpeciai/2ae989799c0548cf5f84933cfd2c97eb/54673_1.jpg</IMAGE>
@@ -267663,7 +267608,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Počítačová skriňa Darkflash DS900W bez ventilátorov (čierna) - obrázok 1">https://b2b.innpro.sk/hpeciai/69f861c569ef442af3ec06656df7d76e/54682_2.jpg</IMAGE>
   <IMAGE description="Počítačová skriňa Darkflash DS900W bez ventilátorov (čierna) - obrázok 2">https://b2b.innpro.sk/hpeciai/609d4f5db0f067da6186b4a674717752/54682_1.jpg</IMAGE>
@@ -272930,7 +272874,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Okuliare VITURE XR Beast - obrázok 1">https://b2b.innpro.sk/hpeciai/ed9eabe2db295ea10324b142e561e685/54899_3.jpg</IMAGE>
   <IMAGE description="Okuliare VITURE XR Beast - obrázok 2">https://b2b.innpro.sk/hpeciai/42218bd2460f50c0a67607535e1c4db7/54899_1.jpg</IMAGE>
@@ -279781,7 +279724,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Flytec V802 12000mah návnada loď (čierna) - obrázok 1">https://b2b.innpro.sk/hpeciai/0ebea31c029ecfc070212713fa7d8c65/55061_1.jpg</IMAGE>
   <IMAGE description="Flytec V802 12000mah návnada loď (čierna) - obrázok 2">https://b2b.innpro.sk/hpeciai/fa405ca5ecbfe1390648b6cb0675de7f/55061_2.jpg</IMAGE>
@@ -281892,10 +281834,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>75.50</PRICE_VAT>
 <PURCHASE_PRICE>53.35</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -294131,6 +294075,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
@@ -294207,6 +294152,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -301210,7 +301156,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Auto-moto > Elektronika do auta]]></CATEGORY>
   <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Bezdrôtový adaptér do auta Ottocast OttoAibox E2 CarPlay/Android - obrázok 1">https://b2b.innpro.sk/hpeciai/ab219f0089ba9e9abb58cb3e344704ce/56071_6.webp</IMAGE>
   <IMAGE description="Bezdrôtový adaptér do auta Ottocast OttoAibox E2 CarPlay/Android - obrázok 2">https://b2b.innpro.sk/hpeciai/6435715b7286cc749d41e109f5e8118d/56071_1.webp</IMAGE>
@@ -303144,7 +303089,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>3067</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Detektor kovov Garret ACE 250 - obrázok 1">https://b2b.innpro.sk/hpeciai/894caf5ae5959559a8803b2a4901a121/56261_1.jpg</IMAGE>
   <IMAGE description="Detektor kovov Garret ACE 250 - obrázok 2">https://b2b.innpro.sk/hpeciai/a3e6d7d4bc8c00f944f89896bffe4537/56261_2.jpg</IMAGE>
@@ -303595,7 +303539,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>3067</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Detektor kovov Garrett ACE Apex - obrázok 1">https://b2b.innpro.sk/hpeciai/9ec8338924f5c878b39e235ee0573e87/56264_2.jpg</IMAGE>
   <IMAGE description="Detektor kovov Garrett ACE Apex - obrázok 2">https://b2b.innpro.sk/hpeciai/ea18474d554138070620fde213ebb3a1/56264_3.jpg</IMAGE>
@@ -309636,10 +309579,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>1</FREE_SHIPPING>
 <PRICE_VAT>182.90</PRICE_VAT>
 <PURCHASE_PRICE>129.18</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -312942,7 +312887,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="3D tlačiareň Creality K1C 2025 - obrázok 1">https://b2b.innpro.sk/hpeciai/1e213adf5ad302d076eba828a848e1c4/56412_1.jpg</IMAGE>
   <IMAGE description="3D tlačiareň Creality K1C 2025 - obrázok 2">https://b2b.innpro.sk/hpeciai/0ac074adcc56d883f72b6bb91900621c/56412_2.jpg</IMAGE>
@@ -314892,9 +314836,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>082251</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6975515774323</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
@@ -318248,7 +318189,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Ultimea Aura A50 Pro Soundbar - obrázok 1">https://b2b.innpro.sk/hpeciai/4de62018730cd698a4ed0f06cac027c5/56622_1.jpg</IMAGE>
   <IMAGE description="Ultimea Aura A50 Pro Soundbar - obrázok 2">https://b2b.innpro.sk/hpeciai/0f16724bafb88d3ba4a0381a9c67729c/56622_2.jpg</IMAGE>
@@ -318756,7 +318696,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Ultimea Poseidon D80 BOOM Soundbar - obrázok 1">https://b2b.innpro.sk/hpeciai/0b22521b6f4e0a4d50c448bf563b77bb/56626_1.jpg</IMAGE>
   <IMAGE description="Ultimea Poseidon D80 BOOM Soundbar - obrázok 2">https://b2b.innpro.sk/hpeciai/df7364ff00dfe2cb813db3b97f9a10a3/56626_2.jpg</IMAGE>
@@ -319821,7 +319760,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Ultimea Skywave X70 Soundbar - obrázok 1">https://b2b.innpro.sk/hpeciai/021de01b37eaba4fdefacefe65605277/56639_1.jpg</IMAGE>
   <IMAGE description="Ultimea Skywave X70 Soundbar - obrázok 2">https://b2b.innpro.sk/hpeciai/c43284bf6837d2dbd4d0adcfaa716e07/56639_2.jpg</IMAGE>
@@ -324250,7 +324188,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Okuliare RayNeo X3 Pro AR - obrázok 1">https://b2b.innpro.sk/hpeciai/f615c6e66b69d55d6b81d3c043b0d77f/56758_1.webp</IMAGE>
   <IMAGE description="Okuliare RayNeo X3 Pro AR - obrázok 2">https://b2b.innpro.sk/hpeciai/691eab933f6bf65f6de6c85ddf2aa427/56758_2.webp</IMAGE>
@@ -329099,7 +329036,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="MINI-PC Minis Fórum UM790 Pro Ryzen 9 7940HS barebone - obrázok 1">https://b2b.innpro.sk/hpeciai/f8b898b483134a2b01d6e1bbbfb46e8a/56838_3.jpg</IMAGE>
   <IMAGE description="MINI-PC Minis Fórum UM790 Pro Ryzen 9 7940HS barebone - obrázok 2">https://b2b.innpro.sk/hpeciai/350283b84eefb3335fc74a7b2ded5a57/56838_2.jpg</IMAGE>
@@ -329310,7 +329246,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>5689</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="3D skener Revopoint MetroX Pro Standard - obrázok 1">https://b2b.innpro.sk/hpeciai/3005faa31ec0478d788e164b32a9f1c8/56840_1.jpg</IMAGE>
   <IMAGE description="3D skener Revopoint MetroX Pro Standard - obrázok 2">https://b2b.innpro.sk/hpeciai/fa1d39408f29dab61d0edb1cd379ba99/56840_2.jpg</IMAGE>
@@ -329679,7 +329614,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Okuliare VITURE XR Luma Pro (veľkosť L) - obrázok 1">https://b2b.innpro.sk/hpeciai/10245f6b325318eee444da379bfebc6c/56847_1.jpg</IMAGE>
   <IMAGE description="Okuliare VITURE XR Luma Pro (veľkosť L) - obrázok 2">https://b2b.innpro.sk/hpeciai/6047215594f9d8fed4a303f420c87f6f/56847_2.jpg</IMAGE>
@@ -333032,7 +332966,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>699</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Projektor Ultima Poseidon E40 - obrázok 1">https://b2b.innpro.sk/hpeciai/59c3a425d16e8de9a207b2c41f34a1ca/56915_1.jpg</IMAGE>
   <IMAGE description="Projektor Ultima Poseidon E40 - obrázok 2">https://b2b.innpro.sk/hpeciai/12972da3e8cd7e227b0e643245ef19d5/56915_2.jpg</IMAGE>
@@ -334953,7 +334886,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>8450</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Laserový gravír Creality Falcon A1 Pro 20 W - obrázok 1">https://b2b.innpro.sk/hpeciai/08d5913dcda331098c0063b1fea59df7/56951_2.jpg</IMAGE>
   <IMAGE description="Laserový gravír Creality Falcon A1 Pro 20 W - obrázok 2">https://b2b.innpro.sk/hpeciai/aad8e615bc79a4404ed508479424556f/56951_4.jpg</IMAGE>
@@ -338262,7 +338194,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>705</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Reproduktory Edifier S355DB 2.1 (hnedé) - obrázok 1">https://b2b.innpro.sk/hpeciai/1ea1eb13142025ed204b40421993e474/57075_1.jpg</IMAGE>
   <IMAGE description="Reproduktory Edifier S355DB 2.1 (hnedé) - obrázok 2">https://b2b.innpro.sk/hpeciai/22ef6b3f3b75f552537ac816c74b44d5/57075_2.jpg</IMAGE>
@@ -339429,7 +339360,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Počítačová skriňa DarkFlash C280 (čierna) + 7 ventilátorov - obrázok 1">https://b2b.innpro.sk/hpeciai/9d27c136fb197f28a5a94f83183d6413/57086_1.jpg</IMAGE>
   <IMAGE description="Počítačová skriňa DarkFlash C280 (čierna) + 7 ventilátorov - obrázok 2">https://b2b.innpro.sk/hpeciai/9e458e0e918a2ffa2f53c56c9c262d3d/57086_2.jpg</IMAGE>
@@ -339740,7 +339670,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Počítačová skriňa DarkFlash C365 (čierna) + 5 ventilátorov - obrázok 1">https://b2b.innpro.sk/hpeciai/7a90fc27967c86ede78fdf1028661453/57090_1.jpg</IMAGE>
   <IMAGE description="Počítačová skriňa DarkFlash C365 (čierna) + 5 ventilátorov - obrázok 2">https://b2b.innpro.sk/hpeciai/313d31daa3444a2013a63fbdd3d041cc/57090_2.jpg</IMAGE>
@@ -344461,7 +344390,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti]]></CATEGORY>
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Výrobník ľadu Euhomy IM001 1,2 l 12 kg (čierny) - obrázok 1">https://b2b.innpro.sk/hpeciai/48b19121cb8a694fc4a93bc5f943e176/57210_1.webp</IMAGE>
   <IMAGE description="Výrobník ľadu Euhomy IM001 1,2 l 12 kg (čierny) - obrázok 2">https://b2b.innpro.sk/hpeciai/38a58c68344bbced65bcb030e87cd5f0/57210_2.webp</IMAGE>
@@ -347399,7 +347327,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="FNIRSI USB tester FNB58 čierny - obrázok 1">https://b2b.innpro.sk/hpeciai/d0bacb02d7434489620275ad0f786802/57380_1.webp</IMAGE>
   <IMAGE description="FNIRSI USB tester FNB58 čierny - obrázok 2">https://b2b.innpro.sk/hpeciai/567a2da9da86d1a1291906809ad751fc/57380_2.webp</IMAGE>
@@ -347811,7 +347738,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Ručné a elektrické náradie]]></CATEGORY>
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Inteligentná teplovzdušná pištoľ FNIRSI SAG-55 - obrázok 1">https://b2b.innpro.sk/hpeciai/e542fdeb2125fee3a4196321d6401b93/57384_1.webp</IMAGE>
   <IMAGE description="Inteligentná teplovzdušná pištoľ FNIRSI SAG-55 - obrázok 2">https://b2b.innpro.sk/hpeciai/b26d8345626d129bb0a70c830c2eebeb/57384_2.webp</IMAGE>
@@ -348688,7 +348614,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Spájkovacia technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>4141</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Inteligentná spájkovačka FNIRSI 100 W s kufríkom na náradie HS-02A MAX - obrázok 1">https://b2b.innpro.sk/hpeciai/bedf8821d51a02f568f3cf95cde1321c/57393_3.webp</IMAGE>
   <IMAGE description="Inteligentná spájkovačka FNIRSI 100 W s kufríkom na náradie HS-02A MAX - obrázok 2">https://b2b.innpro.sk/hpeciai/12f51e6481c4ea1ad09186b6e365258a/57393_1.webp</IMAGE>
@@ -350679,7 +350604,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Flytec V803 5200mAh loď na návnadu - obrázok 1">https://b2b.innpro.sk/hpeciai/767d5f35b51c1c0a7dc9bfbc9c56610b/57411_1.jpg</IMAGE>
   <IMAGE description="Flytec V803 5200mAh loď na návnadu - obrázok 2">https://b2b.innpro.sk/hpeciai/0ad73001e64322bbd39cfa5af0e2f9fa/57411_2.jpg</IMAGE>
@@ -353708,7 +353632,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Smartphone HOTWAV Hyper 8 Pro (sivý) - obrázok 1">https://b2b.innpro.sk/hpeciai/8503684394dc6547e6edf14275cfceed/57505_1.jpg</IMAGE>
   <IMAGE description="Smartphone HOTWAV Hyper 8 Pro (sivý) - obrázok 2">https://b2b.innpro.sk/hpeciai/1723e280f6eb2ab0901bc3196105b7a4/57505_2.jpg</IMAGE>
@@ -355922,7 +355845,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>705</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Bezdrôtový reproduktor QCY SP300 (biely) - obrázok 1">https://b2b.innpro.sk/hpeciai/bd6e5dad5d516fd80ee90aac7b031c36/57548_1.webp</IMAGE>
   <IMAGE description="Bezdrôtový reproduktor QCY SP300 (biely) - obrázok 2">https://b2b.innpro.sk/hpeciai/115878bfd160a9dac7e96f3a193c952f/57548_2.webp</IMAGE>
@@ -356871,6 +356793,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.76</WEIGHT></LOGISTIC>
@@ -358813,7 +358736,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Okuliare RayNeo Air 4 Pro AR - obrázok 1">https://b2b.innpro.sk/hpeciai/f7b4eaeebfbb82a3ea4fcd8ee00c095d/57599_2.webp</IMAGE>
   <IMAGE description="Okuliare RayNeo Air 4 Pro AR - obrázok 2">https://b2b.innpro.sk/hpeciai/35186f8e61fc6d8211717bb0251ecb82/57599_1.webp</IMAGE>
@@ -359599,7 +359521,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="MOVA S70 Ultra Roller – čierna - obrázok 1">https://b2b.innpro.sk/hpeciai/c619290b57c348a2afd4c5de8a209459/57685_4.jpg</IMAGE>
   <IMAGE description="MOVA S70 Ultra Roller – čierna - obrázok 2">https://b2b.innpro.sk/hpeciai/8561ac4839281a9195d90979bf90cfa5/57685_1.jpg</IMAGE>
@@ -371345,6 +371266,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.30</WEIGHT></LOGISTIC>
@@ -378588,7 +378510,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>3053</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Laserový diaľkomer Uni-T LM600 - obrázok 1">https://b2b.innpro.sk/hpeciai/cae812254857f02965af6f93210d8c9c/58144_1.jpg</IMAGE>
   <IMAGE description="Laserový diaľkomer Uni-T LM600 - obrázok 2">https://b2b.innpro.sk/hpeciai/be208129ecb24d16e8e2a64619d24994/58144_3.jpg</IMAGE>
@@ -380981,7 +380902,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Varenie a pečenie]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Plynová varná doska ISEASY MGBG-312A, 2 horáky (biela) - obrázok 1">https://b2b.innpro.sk/hpeciai/ce7906780fc378aebb0eef67a2ee30a9/58189_1.jpg</IMAGE>
   <IMAGE description="Plynová varná doska ISEASY MGBG-312A, 2 horáky (biela) - obrázok 2">https://b2b.innpro.sk/hpeciai/74db31d5cfe10f7723c4c3fec60e9439/58189_2.jpg</IMAGE>
@@ -382785,6 +382705,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.59</WEIGHT></LOGISTIC>
@@ -382875,6 +382796,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.62</WEIGHT></LOGISTIC>
@@ -389436,6 +389358,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.33</WEIGHT></LOGISTIC>
@@ -393028,7 +392951,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Stacionárne bicykle]]></CATEGORY>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="MERACH spinningové kolo MR-S26B2-EU (čierne)">https://b2b.innpro.sk/hpeciai/420cb1785381354c77cb4d87f1001731/58502_1.jpg</IMAGE>
 </IMAGES>
@@ -393219,6 +393141,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>29.72</WEIGHT></LOGISTIC>
@@ -393698,7 +393621,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Posilňovanie a fitness]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="MERACH MR-E32B1 mini eliptický trenažér (čierny) - obrázok 1">https://b2b.innpro.sk/hpeciai/e751da7d9f74693f7e079099f69025bb/58507_1.jpg</IMAGE>
   <IMAGE description="MERACH MR-E32B1 mini eliptický trenažér (čierny) - obrázok 2">https://b2b.innpro.sk/hpeciai/6ca43d5d1b92fc20be72e8dda2214f0a/58507_2.jpg</IMAGE>
@@ -395107,9 +395029,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>081351</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>5907085529011</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Osciloskopy, generátory a laboratórne zdroje]]></CATEGORY>
@@ -400195,7 +400114,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>699</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Projektor Magcubic X7 - obrázok 1">https://b2b.innpro.sk/hpeciai/5477198dd670cb7bcbe45289c92c97e7/58891_1.jpg</IMAGE>
   <IMAGE description="Projektor Magcubic X7 - obrázok 2">https://b2b.innpro.sk/hpeciai/d172339f11cb8262ae68a02539ac10b0/58891_2.jpg</IMAGE>
@@ -400454,7 +400372,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>699</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Projektor Magcubic HY310 - obrázok 1">https://b2b.innpro.sk/hpeciai/c6009c9ad4d666d9e4ff0a177ccb22a3/58896_1.jpg</IMAGE>
   <IMAGE description="Projektor Magcubic HY310 - obrázok 2">https://b2b.innpro.sk/hpeciai/fe69fae094ca68466180ac1e88a1af3f/58896_2.jpg</IMAGE>
@@ -403211,7 +403128,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>1230</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Cycplus AS1 POCKET AIRBANK – mini pumpa na bicykel - obrázok 1">https://b2b.innpro.sk/hpeciai/c40c252a7193e253cdc861fd858dfa61/59171_1.jpg</IMAGE>
   <IMAGE description="Cycplus AS1 POCKET AIRBANK – mini pumpa na bicykel - obrázok 2">https://b2b.innpro.sk/hpeciai/21e7e5629c861a2bef136a77db6258df/59171_2.jpg</IMAGE>
@@ -403308,7 +403224,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>1230</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Cycplus AS1 PRO POCKET PRO AIRBANK – mini pumpa na bicykel">https://b2b.innpro.sk/hpeciai/13e26be6ac733c53200444ec7d49b276/59172_1.jpg</IMAGE>
 </IMAGES>
@@ -403869,6 +403784,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
@@ -404975,7 +404891,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Športové slnečné okuliare Colmi V06 AI v oranžovej farbe - obrázok 1">https://b2b.innpro.sk/hpeciai/cc772f95830052921d703098b53676a2/59195_1.jpg</IMAGE>
   <IMAGE description="Športové slnečné okuliare Colmi V06 AI v oranžovej farbe - obrázok 2">https://b2b.innpro.sk/hpeciai/e1ee30c46504f88e5712e803679be340/59195_2.jpg</IMAGE>
@@ -409316,7 +409231,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Okuliare XREAL 1S pre rozšírenú realitu - obrázok 1">https://b2b.innpro.sk/hpeciai/5ad04ab0257cedcb1f51f3ba4ac94bb9/59319_1.jpg</IMAGE>
   <IMAGE description="Okuliare XREAL 1S pre rozšírenú realitu - obrázok 2">https://b2b.innpro.sk/hpeciai/0b420846dc8e7cce42e21981327f11ae/59319_2.jpg</IMAGE>
@@ -415753,7 +415667,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Flytec V066 GPS Bait Boat, 18 000 mAh - obrázok 1">https://b2b.innpro.sk/hpeciai/dd619b44a4839bcdb6aee40b0d1c6f07/59569_1.jpg</IMAGE>
   <IMAGE description="Flytec V066 GPS Bait Boat, 18 000 mAh - obrázok 2">https://b2b.innpro.sk/hpeciai/bb0a78b521caf2a17ec8174dab0b7e1c/59569_2.jpg</IMAGE>
@@ -422720,7 +422633,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>5689</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="3D skener Revopoint Inspire 2 – štandardná verzia - obrázok 1">https://b2b.innpro.sk/hpeciai/3c76b3378dca02d70237a15cb2bdc852/59680_5.jpg</IMAGE>
   <IMAGE description="3D skener Revopoint Inspire 2 – štandardná verzia - obrázok 2">https://b2b.innpro.sk/hpeciai/c3df671c6b99dd03461dced6cfe3c8fd/59680_1.jpg</IMAGE>
@@ -426529,6 +426441,9 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>087500</CODE>
+<STOCK>
+  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
+</STOCK>
 <EAN>6974246473505</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart ovládače a panely]]></CATEGORY>
@@ -429764,7 +429679,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>3936</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Termostatická hlavica MOES TRV 801 ZigBee - obrázok 1">https://b2b.innpro.sk/hpeciai/1417d8259dfa0a05c48a05ecdc84de67/59878_1.jpg</IMAGE>
   <IMAGE description="Termostatická hlavica MOES TRV 801 ZigBee - obrázok 2">https://b2b.innpro.sk/hpeciai/62d1fb37020c28330ad497d98389d438/59878_2.jpg</IMAGE>
@@ -432249,6 +432163,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
@@ -433824,7 +433739,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Slnečné okuliare COLMI M01Pro AI - obrázok 1">https://b2b.innpro.sk/hpeciai/0ba62f83779343381161e28609ee18fa/59951_1.jpg</IMAGE>
   <IMAGE description="Slnečné okuliare COLMI M01Pro AI - obrázok 2">https://b2b.innpro.sk/hpeciai/f49f7d0fc9becf356fb81734698da63d/59951_2.jpg</IMAGE>
@@ -434355,7 +434269,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Slnečné okuliare COLMI M02S s fotochromatickými sklami - obrázok 1">https://b2b.innpro.sk/hpeciai/b43b7def726d857f618ca6b2ab6585ba/59955_1.jpg</IMAGE>
   <IMAGE description="Slnečné okuliare COLMI M02S s fotochromatickými sklami - obrázok 2">https://b2b.innpro.sk/hpeciai/1fbcb8966c9d18e3b4e5a556292e35bf/59955_2.jpg</IMAGE>
@@ -441267,7 +441180,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <UNIT>ks</UNIT>
 <CODE>086522</CODE>
 <EAN>6955974968006</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="UV-C lampa SUNSUN CUV-224">https://b2b.innpro.sk/hpeciai/9fecc4d824e46ae871a5539b64c058f3/60029_1_1.webp</IMAGE>
 </IMAGES>
@@ -447441,14 +447357,18 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=77808_60111_pol_540c4826c7850b2412dcfeb601c3956f" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zvonceky-2/">Domové a video zvončeky</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ip-kamery-3/">Wi-Fi kamery pre domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088131</CODE>
 <EAN>0810150546163</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Domové a video zvončeky]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>1899</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Inteligentný videozvonček SwitchBot - obrázok 1">https://b2b.innpro.sk/hpeciai/b4ed1d459b3cd207b30411aa53005ad8/60111_1.webp</IMAGE>
@@ -453464,7 +453384,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Ručné a elektrické náradie]]></CATEGORY>
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Detektor kovov GARRETT Ace Apex 8,5x11+MS-3">https://b2b.innpro.sk/hpeciai/3114bfda5f563e697b41048b7793cdbc/60291_1.jpg</IMAGE>
 </IMAGES>
@@ -459848,7 +459767,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Elektrický skúter NAVEE GT5 Max - obrázok 1">https://b2b.innpro.sk/hpeciai/94f95ea84a47f8668ef5220d87da8fe5/60534_3.webp</IMAGE>
   <IMAGE description="Elektrický skúter NAVEE GT5 Max - obrázok 2">https://b2b.innpro.sk/hpeciai/2099d90c0818cb260c5463999ec75ecf/60534_1.webp</IMAGE>
@@ -459977,7 +459895,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Elektrický skúter NAVEE GT5 Pro - obrázok 1">https://b2b.innpro.sk/hpeciai/e94b795fd62ef255a603db16d0e311ab/60535_3.webp</IMAGE>
   <IMAGE description="Elektrický skúter NAVEE GT5 Pro - obrázok 2">https://b2b.innpro.sk/hpeciai/852db0745336668c314158c9220241a5/60535_1.webp</IMAGE>
@@ -463647,7 +463564,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>5689</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="3D skener Revopoint MetroY Ultra – edícia CCM - obrázok 1">https://b2b.innpro.sk/hpeciai/1ad9729694b84b61e00deab3680a0862/60727_1.jpg</IMAGE>
   <IMAGE description="3D skener Revopoint MetroY Ultra – edícia CCM - obrázok 2">https://b2b.innpro.sk/hpeciai/b0e0653b228151b0cb7d7a8f82a13823/60727_2.jpg</IMAGE>
@@ -465327,7 +465243,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Ručné a elektrické náradie]]></CATEGORY>
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Termovízna kamera THERMAL MASTER T2Max - obrázok 1">https://b2b.innpro.sk/hpeciai/598b19992159baebac7569897b7d406b/60780_1.jpg</IMAGE>
   <IMAGE description="Termovízna kamera THERMAL MASTER T2Max - obrázok 2">https://b2b.innpro.sk/hpeciai/e41dafe374ba587f6336c7ee092c9411/60780_2.jpg</IMAGE>
@@ -467686,7 +467601,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Energia a napájanie]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>4835</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Nabíjacia stanica FOSSIBOT FBP1200 1200 W (zelená) - obrázok 1">https://b2b.innpro.sk/hpeciai/a2d8f5df09fa355ad648efb3d354b382/60912_3.webp</IMAGE>
   <IMAGE description="Nabíjacia stanica FOSSIBOT FBP1200 1200 W (zelená) - obrázok 2">https://b2b.innpro.sk/hpeciai/5fb705c1906718cf3fb2386e0cb5ced2/60912_1.webp</IMAGE>
@@ -470768,6 +470682,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -471318,9 +471233,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088941</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6976230000964</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[3D tlač a digitálna výroba > Tlačiarne a lisy na potlač textilu]]></CATEGORY>
@@ -471487,9 +471399,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088943</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6976230000988</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[3D tlač a digitálna výroba > Tlačiarne a lisy na potlač textilu]]></CATEGORY>
@@ -471831,9 +471740,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088947</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6976230001022</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[3D tlač a digitálna výroba > Tlačiarne a lisy na potlač textilu]]></CATEGORY>
@@ -472513,9 +472419,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088956</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6976230001251</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[3D tlač a digitálna výroba > Tlačiarne a lisy na potlač textilu]]></CATEGORY>
@@ -472587,9 +472490,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088957</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6976230001268</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[3D tlač a digitálna výroba > Tlačiarne a lisy na potlač textilu]]></CATEGORY>
@@ -472797,6 +472697,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.16</WEIGHT></LOGISTIC>
@@ -474170,6 +474071,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -474487,6 +474389,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -477422,7 +477325,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Herný mikrofón Fifine A6V (modrý) - obrázok 1">https://b2b.innpro.sk/hpeciai/da51874bb25491543c10535f425f31ba/61124_1_1.webp</IMAGE>
   <IMAGE description="Herný mikrofón Fifine A6V (modrý) - obrázok 2">https://b2b.innpro.sk/hpeciai/5ba2419260654d0944108ba2afe7796c/61124_2_1.webp</IMAGE>
@@ -477777,7 +477679,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Herný mikrofón Fifine AM8T (ružový) - obrázok 1">https://b2b.innpro.sk/hpeciai/50765704442e294f74ef129b9f45bce2/61128_1_1.webp</IMAGE>
   <IMAGE description="Herný mikrofón Fifine AM8T (ružový) - obrázok 2">https://b2b.innpro.sk/hpeciai/f304367476676a40cebce9451bd54020/61128_2_1.webp</IMAGE>
@@ -480301,7 +480202,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="3D tlačiareň ELEGOO Jupiter 2 - obrázok 1">https://b2b.innpro.sk/hpeciai/3435f8ea3ccc221c28571891387f78ff/61199_1_1.webp</IMAGE>
   <IMAGE description="3D tlačiareň ELEGOO Jupiter 2 - obrázok 2">https://b2b.innpro.sk/hpeciai/1b6af7cef65369c70354fc440fc10ca9/61199_2_1.webp</IMAGE>
@@ -482110,9 +482010,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>089077</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6975116295692</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Chovateľské potreby > Venčenie a transport]]></CATEGORY>
@@ -498502,10 +498399,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.04</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>5.30</PRICE_VAT>
 <PURCHASE_PRICE>3.75</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -509870,10 +509769,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>27.50</PRICE_VAT>
 <PURCHASE_PRICE>19.53</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -512058,10 +511959,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>42.50</PRICE_VAT>
 <PURCHASE_PRICE>30.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -514012,14 +513915,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=79594_62168_pol_4431672652bc61f25e5e158fab7298c2" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/smart-ovladace-a-panely/">Smart ovládače a panely</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/smart-domacnost/">Smart domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>090614</CODE>
 <EAN>0810150549775</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart ovládače a panely]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Klávesnica pre SwitchBot Keypad Vision Pro - obrázok 1">https://b2b.innpro.sk/hpeciai/32260ba839aa5437fcd4febd6ba6a63f/62168_1.jpg</IMAGE>
   <IMAGE description="Klávesnica pre SwitchBot Keypad Vision Pro - obrázok 2">https://b2b.innpro.sk/hpeciai/7cd60eba0c33efe8632733b843cd806d/62168_2.jpg</IMAGE>
@@ -518058,7 +517964,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>2882</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Súprava nástrojov FNIRSI pre model HS-02A">https://b2b.innpro.sk/hpeciai/629677050b5d6a02e5a18e112cbce449/62344_1_1.webp</IMAGE>
 </IMAGES>
@@ -520694,7 +520599,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <CODE>091171</CODE>
 <EAN>6973137271497</EAN>
 <CATEGORIES><CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC > Herné simulátory > Volanty a pretekárske ovládače]]></CATEGORY><CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY><CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY><CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC > Herné simulátory]]></CATEGORY></CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Herný volant Moza Racing R5 Pro - obrázok 1">https://b2b.innpro.sk/hpeciai/e4838eb0f5aa586838d56a438b007360/62427_1.webp</IMAGE>
   <IMAGE description="Herný volant Moza Racing R5 Pro - obrázok 2">https://b2b.innpro.sk/hpeciai/b9263f535ae698e9461d7eb3ffde5f62/62427_2.webp</IMAGE>
@@ -524924,7 +524828,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>1230</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Elektrická pumpa Cycplus AS280PRO">https://b2b.innpro.sk/hpeciai/859550b6d330d4c32b1f3be4b32fa6d0/62676_1_1.webp</IMAGE>
 </IMAGES>
@@ -567513,7 +567416,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="3D tlačiareň ELEGOO Centauri 2 Combo - obrázok 1">https://b2b.innpro.sk/hpeciai/deb40b668a0583f47b5312d3e01b1f56/63822_1_5.webp</IMAGE>
   <IMAGE description="3D tlačiareň ELEGOO Centauri 2 Combo - obrázok 2">https://b2b.innpro.sk/hpeciai/981e8bc1f10bbbfb1e5e39e7dbe4522f/63822_2_5.webp</IMAGE>
@@ -571807,7 +571709,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Akumulátorový vertikálny vysávač ULTENIC U20 - obrázok 1">https://b2b.innpro.sk/hpeciai/a3c53c962a555ac2f82ca9eba60284c5/63925_1_1.webp</IMAGE>
   <IMAGE description="Akumulátorový vertikálny vysávač ULTENIC U20 - obrázok 2">https://b2b.innpro.sk/hpeciai/3285fa94da75b3fc6268e0968a2d6f34/63925_2_1.webp</IMAGE>
@@ -595566,6 +595467,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.12</WEIGHT></LOGISTIC>
@@ -601367,7 +601269,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Akčná kamera SJCAM C100PRO (čierny) - obrázok 1">https://b2b.innpro.sk/hpeciai/2eebe715ca451c61a0f587553f3551ab/64542_1_1.webp</IMAGE>
   <IMAGE description="Akčná kamera SJCAM C100PRO (čierny) - obrázok 2">https://b2b.innpro.sk/hpeciai/b866df4c6749210373505ee2fa2b259d/64542_2_1.webp</IMAGE>
@@ -630242,7 +630143,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Slúchadlá]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Káblové slúchadlá TRUTHEAR Gate (biele) - obrázok 1">https://b2b.innpro.sk/hpeciai/09529aadc0debcaab3dfdacc50c8c242/65328_1_1.webp</IMAGE>
   <IMAGE description="Káblové slúchadlá TRUTHEAR Gate (biele) - obrázok 2">https://b2b.innpro.sk/hpeciai/57ba5d8bc0a4d0119782580e4e26dd7c/65328_2_1.webp</IMAGE>
@@ -630582,7 +630482,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY>
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Slúchadlá]]></CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Káblové slúchadlá TRUTHEAR Pure (čierne) - obrázok 1">https://b2b.innpro.sk/hpeciai/7ca69592f9f6d5419adc188dd4830c2f/65331_1_1.webp</IMAGE>
   <IMAGE description="Káblové slúchadlá TRUTHEAR Pure (čierne) - obrázok 2">https://b2b.innpro.sk/hpeciai/6131454277fa610048690121f0d2267c/65331_2_1.webp</IMAGE>
@@ -638056,9 +637955,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>095292</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6952344248829</EAN>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
@@ -667093,10 +666989,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>34.00</PRICE_VAT>
 <PURCHASE_PRICE>24.17</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -673378,7 +673276,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>Meross MRS200MA-EU – Wi-Fi navíjací mechanizmus na rolety</SEO_TITLE><META_DESCRIPTION>Inteligentný navíjací mechanizmus Meross MRS200MA-EU na rolety s Wi-Fi. Overte si kompatibilitu, napájanie a podmienky montáže.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>087768</CODE>
     <EAN>6975114120798</EAN>
@@ -673525,7 +673423,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>MINIS FORUM X1 Pro-370 – mini PC s Ryzen AI 9 HX370</SEO_TITLE><META_DESCRIPTION>MINIS FORUM X1 Pro-370 s Ryzen AI 9 HX370 v základnej zostave. Overte si presnú konfiguráciu, možnosti rozšírenia a dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>088386</CODE>
     <EAN>5905156105379</EAN>
@@ -673721,7 +673619,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>GMKtec EVO-X2: Ryzen AI Max+ 395, 64 GB RAM, 1 TB SSD</SEO_TITLE><META_DESCRIPTION>Mini PC GMKtec EVO-X2 s Ryzen AI Max+ 395, 64 GB RAM, 1 TB SSD a Windows 11 Pro. Pozrite si parametre, cenu a aktuálnu dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>088869</CODE>
     <EAN>6942580504919</EAN>
@@ -673875,7 +673773,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>FNIRSI FNB-C2 – USB tester | PremiumStore.sk</SEO_TITLE><META_DESCRIPTION>USB tester FNIRSI FNB-C2. Pozrite si merané veličiny, podporované konektory a technické parametre na PremiumStore.sk.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>089331</CODE>
     <EAN>5905156108165</EAN>
