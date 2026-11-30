@@ -69,3 +69,7 @@ Tvar: `{Typ produktu} {Značka} {Model} {1 až 2 rozlišovacie parametre}`
 - Import dodávateľov názov, popis ani meta údaje neprepisuje (prepis je vypnutý, potvrdil Martin 12. 11. 2026), preto stačí zápis priamo do Shoptetu a override vrstva netreba.
 
 Príklady: „Bezdrôtový adaptér CarPlay Ottocast OTTOAIBOX P3 Pro“, „Herný volant Moza Racing R5 Pro“, „Záväzacia loď Flytec V803 12 000 mAh“.
+
+## Doba doručenia sa nikde nesľubuje
+
+Martin 30. 11. 2026: v eshope sa nesmie uvádzať doba doručenia („do 2 dní“, „od 2 dní“, „do druhého dňa“, „do 48 hodín“ a podobne) v texte, meta údajoch, šablónach ani skriptoch. Smie sa uvádzať cena dopravy („Doprava od 4,90 €“), vrátenie do 14 dní a počet výdajných miest. Natívny údaj Shoptetu „Môžeme doručiť do“ s konkrétnym dátumom sa nemení. Dostupnosti produktov (napr. „Externý sklad 1-2 dni“) sa nemenia, patria dodávateľom.
