@@ -38,3 +38,7 @@ rola: hlavny-agent
 ## Kde pokračovať
 
 - 1. 12.: kredit a beh kampaní, spustenie testu dopravy v ux-cro. 7. 12. týždenné zhodnotenie. 11. 12. vyhodnotenie SEO pilotu.
+
+## Doplnenie (Martin 30. 11. večer)
+
+- Kredit Shoptet Kampaní sa nerieši. Upozorniť Martina len vtedy, keď je kredit 0 € alebo menej (kampane stoja). Platí pre reklamu, meranie aj ranný report: kredit inak nespomínať a nepripomínať dobíjanie.
