@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600884,
+    "nextCardNumber": 202600905,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5300,6 +5300,132 @@
         "nazov": "Phone Holder SMALLRIG",
         "dodavatel": "innpro",
         "code": "093601"
+      },
+      "4891199001130": {
+        "kod": "202600884",
+        "nazov": "Baterie knoflíková GP lithium CR2025, ks prodej",
+        "dodavatel": "atos",
+        "code": "GP2025"
+      },
+      "4891199001147": {
+        "kod": "202600885",
+        "nazov": "Baterie knoflíková GP lithium CR2032, ks prodej",
+        "dodavatel": "atos",
+        "code": "EMO1042203215"
+      },
+      "5904100452859": {
+        "kod": "202600886",
+        "nazov": "Solární regulátor MPPT VOLT GREEN BOOST PRO 5000 SINUS 5kW (pro FV oh",
+        "dodavatel": "atos",
+        "code": "SPR-FVE5000LED"
+      },
+      "4823016260420": {
+        "kod": "202600887",
+        "nazov": "Ventilátor VENTS 100 CF TURBO radiální 1009402",
+        "dodavatel": "atos",
+        "code": "ELE-1009402"
+      },
+      "8596425191505": {
+        "kod": "202600888",
+        "nazov": "Přepínač automatický sítí - napájení 4P 400V 32A - NLQ4-125/4P pro FVE T549B",
+        "dodavatel": "atos",
+        "code": "ATO-T549B"
+      },
+      "7777777777444": {
+        "kod": "202600889",
+        "nazov": "pcs Sat držák LNB Mascom plastový držák OP80 (TE)",
+        "dodavatel": "atos",
+        "code": ""
+      },
+      "8595128207834": {
+        "kod": "202600890",
+        "nazov": "Spínač dálkově ovládaný 12V / 1 x 10A",
+        "dodavatel": "atos",
+        "code": "TIP-08840252"
+      },
+      "5901890078481": {
+        "kod": "202600891",
+        "nazov": "Termokamera UNI-T UTi730E | MIE0475",
+        "dodavatel": "atos",
+        "code": "TIP-07760279"
+      },
+      "5900779961357": {
+        "kod": "202600892",
+        "nazov": "Kolečka pro kancelářskou židli Ruhhy 25280 5 ks",
+        "dodavatel": "atos",
+        "code": "ITR-00018684"
+      },
+      "8595563705407": {
+        "kod": "202600893",
+        "nazov": "Otočný držák na plošné spoje P124",
+        "dodavatel": "atos",
+        "code": "TIP-06650530"
+      },
+      "8595563723197": {
+        "kod": "202600894",
+        "nazov": "Lupa stolní Geti GDM 15",
+        "dodavatel": "atos",
+        "code": "TIP-06650786"
+      },
+      "5904665712269": {
+        "kod": "202600895",
+        "nazov": "Horkovzdušná vyfoukávačka Bigstren 21708",
+        "dodavatel": "atos",
+        "code": "ITR-00016751"
+      },
+      "8595563731895": {
+        "kod": "202600896",
+        "nazov": "Třetí ruka TIPA ZD-11P-1",
+        "dodavatel": "atos",
+        "code": "TIP-06540282"
+      },
+      "8595118874275": {
+        "kod": "202600897",
+        "nazov": "DIN lišta 35x7,5mmx1m děrovaná",
+        "dodavatel": "atos",
+        "code": "HAD-L590"
+      },
+      "5908254816161": {
+        "kod": "202600898",
+        "nazov": "ORNO OR-GM-9017 Zásuvka výsuvný blok 3x230V, USB-A, USB-C",
+        "dodavatel": "atos",
+        "code": "ATO-OR-GM-9017"
+      },
+      "8594016909676": {
+        "kod": "202600899",
+        "nazov": "DVBT2 MASCOM MC820T2 HD TWIN (2x tuner, 2x USB, HDMI, SCART, displej, H.265",
+        "dodavatel": "atos",
+        "code": "MC820T2"
+      },
+      "8054242080582": {
+        "kod": "202600900",
+        "nazov": "Vysílač DO univerzální SUPERIOR STICK",
+        "dodavatel": "atos",
+        "code": "SUPSTICK"
+      },
+      "8596425100569": {
+        "kod": "202600901",
+        "nazov": "Silikonová pájecí podložka S-120 340x230x4mm P394",
+        "dodavatel": "atos",
+        "code": "ATO-P394"
+      },
+      "8596425210053": {
+        "kod": "202600902",
+        "nazov": "Oko kabelové 5,3mm červené (RV 1,25-5), balení 100ks",
+        "dodavatel": "atos",
+        "code": "ATO-L880-100"
+      },
+      "8596425210633": {
+        "kod": "202600903",
+        "nazov": "Oko kabelové 4,3mm červené (RVS 1,25-4), balení 100ks",
+        "dodavatel": "atos",
+        "code": "ATO-L876-100"
+      },
+      "8596425141630": {
+        "kod": "202600904",
+        "nazov": "Zdroj napájecí 24V/0,5A - G697B",
+        "dodavatel": "atos",
+        "code": "TIP-04210124"
       }
     }
   },
