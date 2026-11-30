@@ -2,7 +2,7 @@
 id: T-20261110-ux-cro-skryt-hodnotenie-nula
 nazov: Skryť hodnotenie 0,0 pri produktoch bez recenzií
 rola: ux-cro
-stav: navrh
+stav: hotovo
 priorita: 2
 vytvoril: ux-cro
 vytvorene: 2026-11-10
@@ -25,3 +25,5 @@ Modul sa pri nule nezobrazuje a rozšírené výsledky nie sú poškodené.
 ## Priebeh
 
 - 2026-11-10: Založené z prieskumu prvého dňa.
+
+- 2026-11-30 (ux-cro): Na živej produktovej stránke je prázdne hodnotenie už skryté (trieda ps-no-rating). Úloha hotová, nič ďalšie netreba. Pripojenie odznaku Heureka na domovskú stránku je odložené (Heureka sa dočasne nerieši).

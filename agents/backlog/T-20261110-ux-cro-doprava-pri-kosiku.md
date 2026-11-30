@@ -25,3 +25,4 @@ Test beží alebo je vyhodnotený.
 ## Priebeh
 
 - 2026-11-10: Založené z prieskumu prvého dňa.
+- 2026-11-30 (ux-cro): Kontrola živého webu: riadok „Doprava od 4,90 €, doručenie od 2 dní“ je už pri cene (balík premiumstore-bundle-20261009.js), v košíku je poznámka o doprave. Pôvodný test „blok vs bez bloku“ by znamenal skryť existujúcu informáciu polovici zákazníkov, preto ho nespúšťam. Zostáva chýbať spôsoby platby a čas expedície pri tlačidle. Úloha sa zužuje na test B = doplnený riadok s platbami a časom expedície (údaje len z existujúcich podmienok na stránke Doprava a platba, nič sa nevymýšľa). Cieľ podľa RULES časť 9: objednávky zo Shoptetu. Čaká na meranie variantov v GA4 (A/A bez verdiktu, nerozhodne), preto zatiaľ nespúšťať; návrh poslať hlavnému agentovi.
