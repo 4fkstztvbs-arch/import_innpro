@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-11-29 00:37 UTC.
+Kontrola z 2026-11-30 01:20 UTC.
 
-Solight pri **482** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **481** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -405,7 +405,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PO54` | Solight prepäťová ochrana, 150J, 5 zásuviek, 1,5m, biela | 2 | 40 |
 | `TE9S` | Solight bezdrôtový senzor k meteostanici TE90 | 2 | 1 |
 | `WM-20W-Q` | Solight LED reflektor Quick, 20W, 1700lm, 4000K, IP65, čiern | 2 | 40 |
-| `1V47` | Solight LED vonkajšie cencúle, 50LED, časovač, 8 funkcií, IP | 2 | 10 |
 | `WW004` | Solight vodeodolná prepojovací krabička IP68, 1x vstup, 2x v | 2 | 125 |
 | `PF33` | Solight flexo šnúra, 2x 1,5mm2, gumová, čierna, 5m | 2 | 10 |
 | `WM701` | Solight sieťový adaptér pre LED pásiky, 230V - 12V, 2A, 24W, | 2 | 100 |

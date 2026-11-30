@@ -1,8 +1,8 @@
 # Produkty pod nákupnou cenou (skryté)
 
-Kontrola z 2026-11-30 01:18 UTC.
+Kontrola z 2026-11-30 01:20 UTC.
 
-Týchto **18** produktov má predajnú cenu bez DPH nižšiu než nákupnú, takže by sme
+Týchto **20** produktov má predajnú cenu bez DPH nižšiu než nákupnú, takže by sme
 na každom predanom kuse prerobili. Sú preto nastavené ako **skryté** a v e-shope sa
 nepredávajú. Keď dodávateľ cenu opraví, skript ich prestane skrývať sám od seba.
 
@@ -33,9 +33,11 @@ nepredávajú. Keď dodávateľ cenu opraví, skript ich prestane skrývať sám
 | `5494117` | Príslušenstvo BOYA BY-B01 protivětrný kryt 70x62mm | 12.50 € | 10.16 € | 10.23 € | -0.7 % |
 | `5494114` | Príslušenstvo BOYA BY-P160 protivětrný kryt 160x23mm | 12.50 € | 10.16 € | 10.23 € | -0.7 % |
 
-## solight — 1 ks
+## solight — 3 ks
 
 | Kód | Produkt | Predaj s DPH | Predaj bez DPH | Nákup | Marža |
 |---|---|---:|---:|---:|---:|
+| `KP13` | Solight teplovzdušný ventilátor stĺpový 2000W | 49.90 € | 40.57 € | 47.30 € | -14.2 % |
+| `KP10` | Solight teplovzdušný ventilátor stĺpový 2000W | 63.00 € | 51.22 € | 53.76 € | -4.7 % |
 | `DSP-DYHD08FQZ` | Solight tryska na vyhladzovanie vlasov pre Dyson Supersonic | 2.80 € | 2.28 € | 2.35 € | -3.1 % |
 
