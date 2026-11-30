@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600861,
+    "nextCardNumber": 202600877,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5162,6 +5162,102 @@
         "nazov": "Fanttik E2 Ultra Mini Electric",
         "dodavatel": "innpro",
         "code": "083579"
+      },
+      "6974944463334": {
+        "kod": "202600861",
+        "nazov": "Magnetic Phone floor stand",
+        "dodavatel": "innpro",
+        "code": "070621"
+      },
+      "5907085520339": {
+        "kod": "202600862",
+        "nazov": "Sunnylife Case COMBO for",
+        "dodavatel": "innpro",
+        "code": "071850"
+      },
+      "6937267000402": {
+        "kod": "202600863",
+        "nazov": "B100 BATTERY PACK",
+        "dodavatel": "innpro",
+        "code": "075326"
+      },
+      "6976021764280": {
+        "kod": "202600864",
+        "nazov": "ELEGOO Rapid PLA+",
+        "dodavatel": "innpro",
+        "code": "075364"
+      },
+      "6923520216925": {
+        "kod": "202600865",
+        "nazov": "Edifier T5s Subwoofer Brown",
+        "dodavatel": "innpro",
+        "code": "078279"
+      },
+      "6932704908495": {
+        "kod": "202600866",
+        "nazov": "ELEGOO PLA-CF Filament",
+        "dodavatel": "innpro",
+        "code": "077389"
+      },
+      "6976021762606": {
+        "kod": "202600867",
+        "nazov": "ELEGOO PLA Filament",
+        "dodavatel": "innpro",
+        "code": "079518"
+      },
+      "6978515258206": {
+        "kod": "202600868",
+        "nazov": "Fabric cleaner 1l for N20",
+        "dodavatel": "innpro",
+        "code": "083432"
+      },
+      "6976021769261": {
+        "kod": "202600869",
+        "nazov": "ELEGOO PLA+ Filament",
+        "dodavatel": "innpro",
+        "code": "082843"
+      },
+      "6933582313807": {
+        "kod": "202600870",
+        "nazov": "Sunlu Filament Connector",
+        "dodavatel": "innpro",
+        "code": "085252"
+      },
+      "0717331405816": {
+        "kod": "202600871",
+        "nazov": "Fanttik Slim V10 APEX",
+        "dodavatel": "innpro",
+        "code": "090591"
+      },
+      "6922572219229": {
+        "kod": "202600872",
+        "nazov": "PLA+ filament, 1.75mm, cold",
+        "dodavatel": "innpro",
+        "code": "092279"
+      },
+      "6922572210929": {
+        "kod": "202600873",
+        "nazov": "PLA-Basic filament, 1.75mm,",
+        "dodavatel": "innpro",
+        "code": "092322"
+      },
+      "6922572211445": {
+        "kod": "202600874",
+        "nazov": "PLA-Basic filament, 1.75mm,",
+        "dodavatel": "innpro",
+        "code": "092330"
+      },
+      "6922572224735": {
+        "kod": "202600875",
+        "nazov": "PLA-Basic filament, 1.75mm,",
+        "dodavatel": "innpro",
+        "code": "092346"
+      },
+      "6922572204287": {
+        "kod": "202600876",
+        "nazov": "PLA-Silk filament, 1.75mm,",
+        "dodavatel": "innpro",
+        "code": "092355"
       }
     }
   },
