@@ -41,3 +41,7 @@ Cieľ: aby systém vedel, čo naozaj funguje. Rola meria nezávisle od tých, kt
 ## Hranice
 
 Do e-shopu zapisuje len pri návrate zmeny z poistky alebo po verdikte `vratit`, a to výlučne pôvodné hodnoty z `changelog/`. Nové zmeny nenavrhuje do e-shopu sama, píše ich ako úlohy.
+
+## Odhad zdroja objednávok (od 30. 11. 2026)
+
+Martin potvrdil, že iný platený zdroj než Google reklamu cez Shoptet kampane nepoužívajú. Objednávka je preto z reklamy, alebo z organiky a priameho návštevníka. Zdroj sa odhaduje takto: počet objednávok z reklamy podľa tabuľky reklamy (Shoptet kampane a Google Ads) delený počtom objednávok zo Shoptetu bez storna, zvyšok je organika a ostatné. Odhad sa píše do súkromného súboru, do repozitára len percentá. Presné priradenie po objednávke čaká na obnovenie prihlásenia Shoptet MCP.
