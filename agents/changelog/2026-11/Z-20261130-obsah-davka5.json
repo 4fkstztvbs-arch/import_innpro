@@ -1,0 +1,195 @@
+{
+  "id": "Z-20261130-obsah-davka5",
+  "datum": "2026-11-30",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+  "zhrnutie": "Dávka 5 (30. 11., večer po opätovnom prihlásení Shoptetu): 15 produktov Kruger&Matz zo strany 1 (KM0372, KM0018, KM0348, GX-150 čierno-zelené, KM0334, KM0572, KM1300-1, KM1304-1, Simple 924, KM0232-V3, KM0828, KMDB50, HDMI 15 m, GH-10, GH-50), len z údajov v názve. Pôvodné krátke popisy české; dlhé popisy české a nezmenené.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "c4eeb372-93db-11f1-9ea4-bc2411833e01",
+      "model": "KM0372",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "d775730a-93db-11f1-88cf-bc2411833e01",
+      "model": "KM0018",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "d781a4ea-93db-11f1-a263-bc2411833e01",
+      "model": "KM0348",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "db2d33d4-93db-11f1-9dd9-bc2411833e01",
+      "model": "GX-150 čierno-zelené",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "e10c3728-93db-11f1-af68-bc2411833e01",
+      "model": "KM0334",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "eecc092e-93db-11f1-9d6f-bc2411833e01",
+      "model": "KM0572",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "f8219ffc-93db-11f1-b03d-bc2411833e01",
+      "model": "KM1300-1",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "f82de06e-93db-11f1-b0e0-bc2411833e01",
+      "model": "KM1304-1",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "ff8ec3a0-93db-11f1-9b2d-bc2411833e01",
+      "model": "Simple 924",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "138ad7ae-93dc-11f1-bfca-bc2411833e01",
+      "model": "KM0232-V3",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "1db6c378-93dc-11f1-ab12-bc2411833e01",
+      "model": "KM0828",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "1df4d32a-93dc-11f1-8b2f-bc2411833e01",
+      "model": "KMDB50",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "21f3d746-93dc-11f1-a6b1-bc2411833e01",
+      "model": "HDMI 4K 15 m",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "27f86a30-93dc-11f1-b733-bc2411833e01",
+      "model": "GH-10",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "2804a732-93dc-11f1-83de-bc2411833e01",
+      "model": "GH-50",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
