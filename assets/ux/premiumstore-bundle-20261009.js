@@ -1477,7 +1477,7 @@ try {
  *    (predtým ho lišta s vyšším z-indexom úplne zakrývala).
  * 2) Detail produktu: kompaktnejší blok nad zhybom (miniatúry, dostupnosť), prázdne hviezdičky
  *    "Neohodnotené" sa skryjú, hviezdy sa ukážu hneď ako produkt hodnotenie má.
- * 3) Riadok "Doprava od 4,90 €, doručenie od 2 dní" je hneď pod dostupnosťou (nad cenou a tlačidlom
+ * 3) Riadok "Doprava od 4,90 €" je hneď pod dostupnosťou (nad cenou a tlačidlom
  *    "Do košíka") a nahrádza natívny odkaz "Možnosti doručenia". Je klikateľný (zvýraznený rámik,
  *    šípka) a po kliknutí otvorí natívne okno s možnosťami doručenia. Pod tlačidlom ostáva
  *    presunutý natívny blok istôt (Rýchle doručenie, Garancia, Vrátenie).
@@ -1499,7 +1499,6 @@ try {
   // Najnižšia cena dopravy (potvrdil Martin 4. 10. 2026). Doprava zadarmo od sumy zatiaľ nie je.
   var SHIP_FROM = '4,90 €';
   var SHIP_FROM_TV = '9,90 €';
-  var DELIVERY_FROM = 'od 2 dní';
 
   var CSS = [
     /* --- 1) Cookie lišta (mobil): text na celú šírku, Nastavenie + dve tlačidlá v jednom riadku --- */
@@ -1662,13 +1661,13 @@ try {
     ship.className = 'ps-ship' + (isFree ? ' ps-ship--free' : '');
     ship.setAttribute('href', nativeLink ? nativeLink.getAttribute('href') : '#');
     ship.setAttribute('aria-haspopup', 'dialog');
-    var shipLabel = isFree ? 'Doprava zadarmo cez Packetu na výdajné miesto, doručenie ' + DELIVERY_FROM : 'Doprava od ' + shipFrom + ', doručenie ' + DELIVERY_FROM;
+    var shipLabel = isFree ? 'Doprava zadarmo cez Packetu na výdajné miesto' : 'Doprava od ' + shipFrom + '';
     ship.setAttribute('aria-label', shipLabel + '. Zobraziť možnosti doručenia');
     ship.innerHTML =
       '<svg class="ps-ship__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></svg>' +
       '<span class="ps-ship__text">' + (isFree
-        ? '<strong>Doprava zadarmo</strong> na výdajné miesto Packety, doručenie ' + DELIVERY_FROM
-        : '<strong>Doprava od ' + shipFrom + '</strong>, doručenie ' + DELIVERY_FROM) + '</span>' +
+        ? '<strong>Doprava zadarmo</strong> na výdajné miesto Packety'
+        : '<strong>Doprava od ' + shipFrom + '</strong>') + '</span>' +
       '<span class="ps-ship__more"><span>Možnosti</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>';
 
     // Klik otvorí natívne okno Shoptetu; ak by odkaz chýbal, ostáva obyčajný odkaz.

@@ -42,16 +42,16 @@
     main.querySelectorAll('.benefitBanner__item').forEach(function(item) {
       var title = item.querySelector('.benefitBanner__title');
       if (title && title.textContent.trim() === 'Doručenie do 2 dní') {
-        title.textContent = 'Doručenie od 2 dní';
+        title.textContent = 'Doručenie na výdajné miesta';
         var detail = item.querySelector('.benefitBanner__data');
-        if (detail) detail.textContent = 'Platí pre tovar skladom na predajni';
+        if (detail) detail.textContent = 'Alebo kuriérom podľa výberu';
         var icon = item.querySelector('img');
-        if (icon) icon.alt = 'Doručenie od 2 dní – platí pre tovar skladom na predajni';
+        if (icon) icon.alt = 'Doručenie na výdajné miesta';
       }
     });
     // Keep the reviewed trust message present even when the template omits native benefits on mobile.
     var oldBenefits = main.querySelector('.benefitBanner');
-    var trust = make("<section class=\"pshp pshp-trust\" aria-label=\"Informácie o nákupe\"><div><strong>Doručenie od 2 dní</strong><p>Platí pre tovar skladom na predajni</p></div><div><strong>Viac ako 3 000 výdajných miest</strong><p>Vyberte si doručenie, ktoré vám vyhovuje</p></div><div><strong>Vrátenie tovaru do 14 dní</strong><p>Podmienky nájdete v informáciách o nákupe</p></div></section>");
+    var trust = make("<section class=\"pshp pshp-trust\" aria-label=\"Informácie o nákupe\"><div><strong>Doručenie na výdajné miesta</strong><p>Alebo kuriérom podľa výberu</p></div><div><strong>Viac ako 3 000 výdajných miest</strong><p>Vyberte si doručenie, ktoré vám vyhovuje</p></div><div><strong>Vrátenie tovaru do 14 dní</strong><p>Podmienky nájdete v informáciách o nákupe</p></div></section>");
     if (oldBenefits) oldBenefits.replaceWith(trust);
     else if (hero) hero.before(trust);
     var welcomeText = main.querySelector('.welcome-wrapper');
@@ -59,7 +59,7 @@
       var walker = document.createTreeWalker(welcomeText, NodeFilter.SHOW_TEXT);
       var textNode;
       while ((textNode = walker.nextNode())) {
-        textNode.nodeValue = textNode.nodeValue.replace('rýchle doručenie do druhého dňa', 'doručenie od 2 dní pri tovare skladom na predajni');
+        textNode.nodeValue = textNode.nodeValue.replace('rýchle doručenie do druhého dňa', 'doručenie na výdajné miesta po celom Slovensku');
       }
     }
     var campaignImage = main.querySelector('.pshp-beam img');
