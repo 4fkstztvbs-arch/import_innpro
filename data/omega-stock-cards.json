@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600877,
+    "nextCardNumber": 202600884,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5258,6 +5258,48 @@
         "nazov": "PLA-Silk filament, 1.75mm,",
         "dodavatel": "innpro",
         "code": "092355"
+      },
+      "6977254872001": {
+        "kod": "202600877",
+        "nazov": "ANLAN face lifting mask",
+        "dodavatel": "innpro",
+        "code": "078169"
+      },
+      "6942349202100": {
+        "kod": "202600878",
+        "nazov": "Smart Wi-Fi Electric",
+        "dodavatel": "innpro",
+        "code": "081796"
+      },
+      "6937452751058": {
+        "kod": "202600879",
+        "nazov": "\"PGYTECH MagCam 2",
+        "dodavatel": "innpro",
+        "code": "083671"
+      },
+      "6971337720289": {
+        "kod": "202600880",
+        "nazov": "Professional Speakerphone",
+        "dodavatel": "innpro",
+        "code": "085715"
+      },
+      "6972436987061": {
+        "kod": "202600881",
+        "nazov": "COLMI M02S Smart Glasses",
+        "dodavatel": "innpro",
+        "code": "087251"
+      },
+      "5905156107939": {
+        "kod": "202600882",
+        "nazov": "Sunnylife Magnetic",
+        "dodavatel": "innpro",
+        "code": "089925"
+      },
+      "6941590014593": {
+        "kod": "202600883",
+        "nazov": "Phone Holder SMALLRIG",
+        "dodavatel": "innpro",
+        "code": "093601"
       }
     }
   },
