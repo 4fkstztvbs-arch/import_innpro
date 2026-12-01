@@ -1,0 +1,183 @@
+{
+  "id": "Z-20261201-obsah-davka3",
+  "datum": "2026-12-01",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+  "zhrnutie": "Dávka 3 (1. 12., 14:10): 14 produktov Kruger&Matz v režime detail-only (13) a hidden (1): KM0838, KM0914, KM0243FHD-V3, KM2020, KM692T11, Hi-Fi veža KM1995, KM0837, Street 3 Wireless, KM0391 HUB, prenoska TT-501, V-LED20, KM0224-V3, V-LED10, Vision P400. Len z údajov v názve; viditeľnosť sa nemenila. Dávka má 14, lebo značka Kruger&Matz je týmto hotová a ďalšia (Purobot) nemá v Shoptete značku.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3a8cf2f4-9460-11f1-b9d9-bc2411e8af0e",
+      "model": "KM0838",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "43dd3c10-9460-11f1-80ad-bc2411e8af0e",
+      "model": "KM0914",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "89526432-9460-11f1-95ae-bc2411e8af0e",
+      "model": "KM0243FHD-V3",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "591c2b20-95f2-11f1-9cb2-bc2411833e01",
+      "model": "KM2020",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "378905d6-b173-11f1-97ce-bc2411833e01",
+      "model": "KM692T11",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "83cac6fa-bbaa-11f1-96c9-bc2411e8af0e",
+      "model": "Hi-Fi veža KM1995",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "c2b13e94-bbaa-11f1-99bf-bc2411e8af0e",
+      "model": "KM0837",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3d09f562-ce86-11f1-a68e-bc24110eff41",
+      "model": "Street 3 Wireless",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "71b6a6bc-d27c-11f1-abaa-bc2411e8af0e",
+      "model": "KM0391 HUB",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "ed8b0314-d98e-11f1-a781-bc2411e8af0e",
+      "model": "prenoska TT-501",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "de91c2fa-93dc-11f1-9f51-bc2411833e01",
+      "model": "V-LED20",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "ea0a661a-de45-11f1-8a0c-bc2411e8af0e",
+      "model": "KM0224-V3",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "ee2eb796-de45-11f1-bbf5-bc2411e8af0e",
+      "model": "V-LED10",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3a1fe85e-b9cb-11f1-aed0-bc2411afdf74",
+      "model": "Vision P400 (hidden)",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
