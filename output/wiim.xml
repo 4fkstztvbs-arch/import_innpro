@@ -368,12 +368,11 @@
 <PRICE_VAT>355.00</PRICE_VAT>
 <SEO_TITLE><![CDATA[WiiM Sound Black | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[WiiM Sound Black – na objednávku. Kúpte na premiumstore.sk.]]></META_DESCRIPTION>
-<PURCHASE_PRICE>192.46</PURCHASE_PRICE>
+<ACTION_PRICE>355.00</ACTION_PRICE>
+<PURCHASE_PRICE>230.89</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<STANDARD_PRICE>355.00</STANDARD_PRICE>
-<ACTION_PRICE>295.90</ACTION_PRICE>
-<FLAGS><FLAG><CODE>action</CODE><ACTIVE>1</ACTIVE></FLAG></FLAGS>
+<FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[WiiM Sound White]]></NAME>
@@ -398,12 +397,11 @@
 <PRICE_VAT>355.00</PRICE_VAT>
 <SEO_TITLE><![CDATA[WiiM Sound White | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[WiiM Sound White – na objednávku. Kúpte na premiumstore.sk.]]></META_DESCRIPTION>
-<PURCHASE_PRICE>192.46</PURCHASE_PRICE>
+<ACTION_PRICE>355.00</ACTION_PRICE>
+<PURCHASE_PRICE>230.89</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<STANDARD_PRICE>355.00</STANDARD_PRICE>
-<ACTION_PRICE>295.90</ACTION_PRICE>
-<FLAGS><FLAG><CODE>action</CODE><ACTIVE>1</ACTIVE></FLAG></FLAGS>
+<FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[WiiM Sound Lite Black]]></NAME>
@@ -428,12 +426,11 @@
 <PRICE_VAT>279.00</PRICE_VAT>
 <SEO_TITLE><![CDATA[WiiM Sound Lite Black | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[WiiM Sound Lite Black – na objednávku. Kúpte na premiumstore.sk.]]></META_DESCRIPTION>
-<PURCHASE_PRICE>147.58</PURCHASE_PRICE>
+<ACTION_PRICE>279.00</ACTION_PRICE>
+<PURCHASE_PRICE>181.46</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<STANDARD_PRICE>279.00</STANDARD_PRICE>
-<ACTION_PRICE>226.90</ACTION_PRICE>
-<FLAGS><FLAG><CODE>action</CODE><ACTIVE>1</ACTIVE></FLAG></FLAGS>
+<FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[WiiM Sound Lite White]]></NAME>
@@ -458,12 +455,11 @@
 <PRICE_VAT>279.00</PRICE_VAT>
 <SEO_TITLE><![CDATA[WiiM Sound Lite White | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[WiiM Sound Lite White – na objednávku. Kúpte na premiumstore.sk.]]></META_DESCRIPTION>
-<PURCHASE_PRICE>147.58</PURCHASE_PRICE>
+<ACTION_PRICE>279.00</ACTION_PRICE>
+<PURCHASE_PRICE>181.46</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<STANDARD_PRICE>279.00</STANDARD_PRICE>
-<ACTION_PRICE>226.90</ACTION_PRICE>
-<FLAGS><FLAG><CODE>action</CODE><ACTIVE>1</ACTIVE></FLAG></FLAGS>
+<FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[WiiM Sound Lite Twin Pack Black]]></NAME>
@@ -534,12 +530,11 @@
 <PRICE_VAT>510.00</PRICE_VAT>
 <SEO_TITLE><![CDATA[WiiM Sub Pro Black | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[WiiM Sub Pro Black – na objednávku. Kúpte na premiumstore.sk.]]></META_DESCRIPTION>
-<PURCHASE_PRICE>292.62</PURCHASE_PRICE>
+<ACTION_PRICE>510.00</ACTION_PRICE>
+<PURCHASE_PRICE>331.71</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<STANDARD_PRICE>510.00</STANDARD_PRICE>
-<ACTION_PRICE>449.90</ACTION_PRICE>
-<FLAGS><FLAG><CODE>action</CODE><ACTIVE>1</ACTIVE></FLAG></FLAGS>
+<FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[WiiM Sub Pro White]]></NAME>
@@ -564,12 +559,11 @@
 <PRICE_VAT>510.00</PRICE_VAT>
 <SEO_TITLE><![CDATA[WiiM Sub Pro White | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[WiiM Sub Pro White – na objednávku. Kúpte na premiumstore.sk.]]></META_DESCRIPTION>
-<PURCHASE_PRICE>292.62</PURCHASE_PRICE>
+<ACTION_PRICE>510.00</ACTION_PRICE>
+<PURCHASE_PRICE>331.71</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<STANDARD_PRICE>510.00</STANDARD_PRICE>
-<ACTION_PRICE>449.90</ACTION_PRICE>
-<FLAGS><FLAG><CODE>action</CODE><ACTIVE>1</ACTIVE></FLAG></FLAGS>
+<FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[WiiM Sound Wall Mount Black]]></NAME>
@@ -581,7 +575,9 @@
 <UNIT>ks</UNIT>
 <CODE>NORWIISOUWALBK</CODE>
 <EAN>3700795186916</EAN>
-<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Stojany a držiaky na reproduktory]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Stojany a držiaky na reproduktory]]></CATEGORY>
+</CATEGORIES>
 <AVAILABILITY><![CDATA[Na objednávku]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Na objednávku]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
@@ -601,7 +597,9 @@
 <UNIT>ks</UNIT>
 <CODE>NORWIISOUWALWT</CODE>
 <EAN>3700795186923</EAN>
-<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Stojany a držiaky na reproduktory]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Stojany a držiaky na reproduktory]]></CATEGORY>
+</CATEGORIES>
 <AVAILABILITY><![CDATA[Na objednávku]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Na objednávku]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
@@ -621,7 +619,9 @@
 <UNIT>ks</UNIT>
 <CODE>NORWIISOUBK</CODE>
 <EAN>3700795186893</EAN>
-<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Stojany a držiaky na reproduktory]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Stojany a držiaky na reproduktory]]></CATEGORY>
+</CATEGORIES>
 <AVAILABILITY><![CDATA[Na objednávku]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Na objednávku]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
@@ -641,7 +641,9 @@
 <UNIT>ks</UNIT>
 <CODE>NORWIISOUWT</CODE>
 <EAN>3700795186909</EAN>
-<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Stojany a držiaky na reproduktory]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Stojany a držiaky na reproduktory]]></CATEGORY>
+</CATEGORIES>
 <AVAILABILITY><![CDATA[Na objednávku]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Na objednávku]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
@@ -655,13 +657,13 @@
 <NAME><![CDATA[WiiM Remote Black]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Dálkový ovladač pro Hi-Res audio streamery WiiM. Podpora funkcí: zap/vyp, ovládání hlasitosti, play /stop, posunutí skladby, přepnutí vstupu, mute, hlasový asistent, předvolby 1-4.]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[Dálkový ovladač pro Hi-Res audio streamery WiiM. Podpora funkcí: zap/vyp, ovládání hlasitosti, play /stop, posunutí skladby, přepnutí vstupu, mute, hlasový asistent, předvolby 1-4.
-<p>Ďalšie produkty nájdete v kategórii <a href="/audio-technika/">Audio technika</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/audio-technika-prislusenstvo-k-audio-technike/">Príslušenstvo k audio technike</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[WiiM]]></MANUFACTURER>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>WiiM_VR_001</CODE>
 <EAN>0795847057279</EAN>
-<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Príslušenstvo k audio technike]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY></CATEGORIES>
 <AVAILABILITY><![CDATA[Na objednávku]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Na objednávku]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
@@ -675,13 +677,13 @@
 <NAME><![CDATA[WiiM Voice Remote 2 Silver]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Elegantní hliníkový dálkový ovladač pro Hi-Res audio streamery WiiM s Bluetooth 5.0, dobíjecí baterií přes USB-C a 4 programovatelnými tlačítky pro rychlý přístup k oblíbenému obsahu. Nabízí…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[Elegantní hliníkový dálkový ovladač pro Hi-Res audio streamery WiiM s Bluetooth 5.0, dobíjecí baterií přes USB-C a 4 programovatelnými tlačítky pro rychlý přístup k oblíbenému obsahu. Nabízí intuitivní ovládání zvuku a hlasové příkazy přes tlačítko Push-to-Talk bez nutnosti dalšího zařízení s Alexou. Podpora funkcí: zap/vyp, ovládání hlasitosti, play /stop, posunutí skladby, přepnutí vstupu, mute, hlasový asistent, předvolby 1-4.
-<p>Ďalšie produkty nájdete v kategórii <a href="/audio-technika/">Audio technika</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/audio-technika-prislusenstvo-k-audio-technike/">Príslušenstvo k audio technike</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[WiiM]]></MANUFACTURER>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>WiiM_WVR_002</CODE>
 <EAN>0602581806288</EAN>
-<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika > Príslušenstvo k audio technike]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Audio technika]]></CATEGORY></CATEGORIES>
 <AVAILABILITY><![CDATA[Na objednávku]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Na objednávku]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
