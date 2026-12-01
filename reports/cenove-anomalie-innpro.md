@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-11-30
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-01
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -15,8 +15,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 084217 | 6971670130851 | Flextail Portable Hookah Pump (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 084223 | 6975755962559 | Flextail Portable Evo Lantern 2in1 (orange) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 084220 | 6975755965949 | Flextail Tiny Repeller S 2in1 (sand) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 086661 | 6936685220683 | Mobilný ovládač GameSir X4 Aileron | nulová/neplatná cena |  | 0.00 € |  |  |
-| 089414 | 5905156108714 | Autokamera WOLFBOX X5 Wi-Fi 3CH + 128GB | nulová/neplatná cena |  | 0.00 € |  |  |
 | 090813 | 6937224164406 | DJI Osmo Pocket 4P – doplnkové osvetlenie | nulová/neplatná cena |  | 0.00 € |  |  |
 | 090815 | 6937224165205 | Kožené puzdro pre DJI Osmo Pocket 4P | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091062 | 6952344219331 | Lítium-iónová batéria GODOX WB300P AD300PRO | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -302,7 +300,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 093465 | 6975274260402 | Solárny panel ALLPOWERS SF200 200 W, ohybný | nulová/neplatná cena |  | 0.00 € |  |  |
 | 093470 | 6975274260457 | Solárny panel Allpowers SP039 600 W, monokryštalický, prenosný | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094052 | 6975828005206 | Nabíjacia stanica Wallbox dé  11 kW s 5 m káblom | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094334 | 6972792470351 | Mechanical keyboard ATTACK SHARK K75 (Translucent White) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094334 | 6972792470351 | Mechanická klávesnica ATTACK SHARK K75 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094335 | 6979033730144 | Slúchadlá ATTACK SHARK L30PRO (biele) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094336 | 6979033730205 | Slúchadlá ATTACK SHARK L30PRO (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094337 | 6979033730137 | Slúchadlá ATTACK SHARK L30PRO (čierne a červené) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -313,11 +311,11 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 094342 | 6979033730359 | Klávesnica ATTACK SHARK M36HE (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094343 | 6979033730342 | Klávesnica ATTACK SHARK M36HE (biely obrys) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094344 | 6972792470474 | Klávesnica ATTACK SHARK M86 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094345 | 6972792471525 | Keyboard ATTACK SHARK M86 (black and white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094346 | 6972792471648 | Wireless Keyboard ATTACK SHARK M87PROV2RGB (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094347 | 6972792470191 | Computer mouse ATTACK SHARK R1 3-Mode (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094348 | 6972792472409 | Computer mouse ATTACK SHARK R11 ULTRA 3-Mode (phantom shark) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094349 | 6972792472393 | Computer mouse ATTACK SHARK R11 ULTRA (ink shade) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094345 | 6972792471525 | Klávesnica ATTACK SHARK M86 (Moonlit Night) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094346 | 6972792471648 | Herná klávesnica ATTACK SHARK M87PROV2RGB (biely obrys) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094347 | 6972792470191 | Myš ATTACK SHARK R1 s 3 režimami (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094348 | 6972792472409 | Myš ATTACK SHARK R11 ULTRA s 3 režimami (fantomový žralok) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094349 | 6972792472393 | Myš ATTACK SHARK R11 ULTRA (odtieň atramentu) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094350 | 6972792470573 | Myš ATTACK SHARK R5 Ultra (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094351 | 6972792470924 | Myš ATTACK SHARK R5 Ultra s 3 režimami (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094352 | 6972792470412 | Myš ATTACK SHARK R6 s 3 režimami (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -337,22 +335,22 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 094366 | 6979033730656 | Klávesnica ATTACK SHARK R98HE (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094367 | 6972792472607 | Myš ATTACK SHARK V3 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094368 | 6972792472614 | Myš ATTACK SHARK V3 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094372 | 6972792472584 | Computer mouse ATTACK SHARK V3PRO (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094373 | 6972792472577 | Computer mouse ATTACK SHARK V3PRO 3-Mode (black) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094372 | 6972792472584 | Myš ATTACK SHARK V3PRO (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094373 | 6972792472577 | Myš ATTACK SHARK V3PRO s 3 režimami (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094374 | 6972792471716 | Myš ATTACK SHARK V5 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094375 | 6972792471709 | Myš ATTACK SHARK V5 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094376 | 6972792472652 | Computer mouse ATTACK SHARK V6 (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094377 | 6972792472638 | Computer mouse ATTACK SHARK V6 (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094378 | 6972792472621 | Computer mouse ATTACK SHARK V6 (red) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094379 | 6979033730014 | Wireless mouse ATTACK SHARK V8 3-Mode (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094380 | 6979033730007 | Wireless mouse ATTACK SHARK V8 3-Mode (white) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094376 | 6972792472652 | Myš ATTACK SHARK V6 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094377 | 6972792472638 | Myš ATTACK SHARK V6 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094378 | 6972792472621 | Myš ATTACK SHARK V6 (červená) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094379 | 6979033730014 | Bezdrôtová myš ATTACK SHARK V8 3-Mode (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094380 | 6979033730007 | Bezdrôtová myš ATTACK SHARK V8 3-Mode (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094381 | 6972792470771 | Myš ATTACK SHARK X11 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094382 | 6972792470344 | Computer mouse ATTACK SHARK X11 (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094383 | 6972792471174 | Computer mouse ATTACK SHARK X11SE 3-Mode (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094384 | 6972792471167 | Computer mouse ATTACK SHARK X11SE 3-Mode (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094385 | 6979033730250 | Computer mouse ATTACK SHARK X11Ultra (black) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094382 | 6972792470344 | Myš ATTACK SHARK X11 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094383 | 6972792471174 | Myš ATTACK SHARK X11SE s 3 režimami (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094384 | 6972792471167 | Myš ATTACK SHARK X11SE s 3 režimami (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094385 | 6979033730250 | Myš ATTACK SHARK X11Ultra (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094386 | 6979033730267 | Computer mouse ATTACK SHARK X11Ultra (red) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094387 | 6972792470061 | Computer mouse ATTACK SHARK X2 PRO (black) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094387 | 6972792470061 | Myš ATTACK SHARK X2 PRO (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094390 | 6972792470238 | Bezdrôtová myš ATTACK SHARK X3 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094391 | 6972792470801 | Bezdrôtová myš ATTACK SHARK X3 (červená) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094392 | 6972792470825 | Bezdrôtová myš ATTACK SHARK X3 (oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -362,8 +360,8 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 094397 | 6972792471013 | Bezdrôtová myš ATTACK SHARK X5 (čierno-biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094398 | 6972792470993 | Bezdrôtová myš ATTACK SHARK X5 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094399 | 6972792471006 | Bezdrôtová myš ATTACK SHARK X5 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094400 | 6972792470832 | Computer mouse ATTACK SHARK X6 (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094401 | 6972792470177 | Computer mouse ATTACK SHARK X6 (white) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094400 | 6972792470832 | Myš ATTACK SHARK X6 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094401 | 6972792470177 | Myš ATTACK SHARK X6 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094402 | 6972792471341 | Klávesnica ATTACK SHARK X65 HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094403 | 6972792471334 | Klávesnica ATTACK SHARK X65 HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094404 | 6972792470535 | Klávesnica ATTACK SHARK X65 HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -378,9 +376,9 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 094415 | 6972792471051 | Klávesnica ATTACK SHARK X68 HE (ružovočervená) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094416 | 6972792470740 | Klávesnica ATTACK SHARK X68MAX (čierny rám) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094417 | 6972792470733 | Klávesnica ATTACK SHARK X68MAX (biele obrysy) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094418 | 6972792471068 | Wireless Keyboard ATTACK SHARK X68PRO HE (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094419 | 6972792471075 | Wireless Keyboard ATTACK SHARK X68PRO HE (white and black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094420 | 6972792470627 | Wireless Keyboard ATTACK SHARK X68PRO HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094418 | 6972792471068 | Klávesnica ATTACK SHARK X68PRO HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094419 | 6972792471075 | Klávesnica ATTACK SHARK X68PRO HE (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094420 | 6972792470627 | Klávesnica ATTACK SHARK X68PRO HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094421 | 6972792471785 | Myš ATTACK SHARK X8 SE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094422 | 6972792471792 | Myš ATTACK SHARK X8 SE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094423 | 6972792470719 | Klávesnica ATTACK SHARK X82 PRO HE (manga) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -390,15 +388,15 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 094428 | 6972792471297 | Bezdrôtová klávesnica ATTACK SHARK X820 ULTRA Tri-mode (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094429 | 6972792471280 | Bezdrôtová klávesnica ATTACK SHARK X820 ULTRA 2.4G+BT (sivo-žltá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094430 | 6972792471242 | Klávesnica ATTACK SHARK X820 ULTRA (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094431 | 6972792471570 | Wireless Keyboard ATTACK SHARK X85 (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094432 | 6972792471594 | Wireless Keyboard ATTACK SHARK X85 (purple) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094433 | 6972792470320 | Wireless Keyboard ATTACK SHARK X85 (white and purple) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094434 | 6972792471129 | Wireless Keyboard ATTACK SHARK X85PRO (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094435 | 6972792471112 | Wireless Keyboard ATTACK SHARK X85PRO (black and grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094436 | 6972792470368 | Wireless Keyboard ATTACK SHARK X85PRO (black and grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094437 | 6972792470429 | Wireless Keyboard ATTACK SHARK X87 (black and grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094438 | 6972792471471 | Wireless Keyboard ATTACK SHARK X87 (white and black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094439 | 6979033730106 | Wireless mouse ATTACK SHARK X8Ultimate Tri-mode (black) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094431 | 6972792471570 | Bezdrôtová klávesnica ATTACK SHARK X85 Tri-mode (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094432 | 6972792471594 | Bezdrôtová klávesnica ATTACK SHARK X85 Tri-mode (fialová) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094433 | 6972792470320 | Bezdrôtová klávesnica ATTACK SHARK X85 Tri-mode (čisto biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094434 | 6972792471129 | Klávesnica ATTACK SHARK X85PRO (biely rám) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094435 | 6972792471112 | Bezdrôtová klávesnica ATTACK SHARK X85PRO s 3 režimami (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094436 | 6972792470368 | Bezdrôtová klávesnica ATTACK SHARK X85PRO s 3 režimami (čierna s hviezdami) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094437 | 6972792470429 | Mechanická klávesnica ATTACK SHARK X87 (čierna s hviezdami) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094438 | 6972792471471 | Mechanická klávesnica ATTACK SHARK X87 (syrovo biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 094439 | 6979033730106 | Bezdrôtová myš ATTACK SHARK X8 Ultimate Tri-mode (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094440 | 6972792470641 | Klávesnica ATTACK SHARK X98 (mesačná noc) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094441 | 6972792471976 | Klávesnica ATTACK SHARK X98 (čierna s hviezdami) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094442 | 6972792470603 | Klávesnica ATTACK SHARK X98 (biela farba „starlight“) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -622,7 +620,5 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097133 | 6976654463260 | Thermal Label Printer XPRINTER MP2, USB+BT (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097134 | 6974657415361 | Portable printer A4 XPRINTER P83 thermal, USB+BT (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097219 | 5905156115392 | Inspection camera 3in1 INSKAM Y101 3.9mm | nulová/neplatná cena |  | 0.00 € |  |  |
-| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
-| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |
