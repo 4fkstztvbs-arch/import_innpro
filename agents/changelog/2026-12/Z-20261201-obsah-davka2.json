@@ -1,0 +1,195 @@
+{
+  "id": "Z-20261201-obsah-davka2",
+  "datum": "2026-12-01",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+  "zhrnutie": "Dávka 2 (1. 12., 12:10): 15 produktov Kruger&Matz (zvyšok viditeľných: KM0906, detektor CO Connect S10, KM1995-S, Jack kábel, KM2018, C60, KM0903; a 8 produktov v režime detail-only: KM1300, AKM2015, KM2021, KM0906.1, KM0576, KM2016, KM0835, KM0836), len z údajov v názve; viditeľnosť sa nemenila. Pôvodné krátke popisy české; dlhé popisy české a nezmenené.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "42febedc-d1b3-11f1-a435-bc2411833e01",
+      "model": "KM0906",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "6180c1c4-ea0f-11f1-9648-bc24110eff41",
+      "model": "Connect S10 CO",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3f51fa2a-93dc-11f1-9eb4-bc2411833e01",
+      "model": "KM1995-S",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3bcca88c-93dc-11f1-a40c-bc2411833e01",
+      "model": "Jack 1,8 m",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "8740d464-93dc-11f1-b1df-bc2411833e01",
+      "model": "KM2018",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "89015eea-93dc-11f1-93fa-bc2411833e01",
+      "model": "Connect C60",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "9d6e384e-93dc-11f1-9083-bc2411833e01",
+      "model": "KM0903",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "9c4fa462-93db-11f1-9b35-bc2411833e01",
+      "model": "KM1300 (detail-only)",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "b8508802-93db-11f1-abc4-bc2411833e01",
+      "model": "AKM2015 (detail-only)",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "80f9fcd4-93dc-11f1-b2cd-bc2411833e01",
+      "model": "KM2021 (detail-only)",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "05792688-93dd-11f1-9215-bc2411833e01",
+      "model": "KM0906.1 (detail-only)",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "10e37f00-93dd-11f1-b3d6-bc2411833e01",
+      "model": "KM0576 (detail-only)",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "18fda6a2-93dd-11f1-8ba2-bc2411833e01",
+      "model": "KM2016 (detail-only)",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "77eb04b6-93dd-11f1-95b8-bc2411833e01",
+      "model": "KM0835 (detail-only)",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3a80ef04-9460-11f1-86a7-bc2411e8af0e",
+      "model": "KM0836 (detail-only)",
+      "polia": {
+        "zmena": {
+          "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+          "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
