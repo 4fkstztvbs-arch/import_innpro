@@ -1,0 +1,227 @@
+{
+ "id": "Z-20261201-obsah-davka4",
+ "datum": "2026-12-01",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-11-16: ľahší postup (možnosť A)",
+ "zhrnutie": "Dávka 4 (1. 12., 16:10): 15 produktov Guzzanti (GZ 325, 409BT, 8201, 24G, 8501 A, 85, 44, 109A, 05A1, 49G, 44W, 103RB, 210A, 09B2, 110G). U GZ 325, 409BT, 24G, 8501 A, 85 a 49G aj nový krátky slovenský dlhý popis (pôvodný šablónový); u GZ 8501 A a GZ 85 opravený meta popis; u 5 produktov (44W, 103RB, 210A, 09B2, 110G) len krátky popis z názvu, dlhý popis neoverený.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "2c7de4a8-92ac-11f1-8028-bc2411833e01",
+   "model": "GZ 325",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    },
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol šablónový/placeholder; originál neuložený, dá sa získať z feedu K-B Progres.",
+     "po": "Nový krátky slovenský dlhý popis s tabuľkou parametrov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "36826b86-92ac-11f1-b92d-bc2411833e01",
+   "model": "GZ 409BT",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    },
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol šablónový/placeholder; originál neuložený, dá sa získať z feedu K-B Progres.",
+     "po": "Nový krátky slovenský dlhý popis s tabuľkou parametrov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "261f8602-92ac-11f1-97cd-bc2411833e01",
+   "model": "GZ 8201",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "2d139e76-92ac-11f1-9157-bc2411833e01",
+   "model": "GZ 24G",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    },
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol šablónový/placeholder; originál neuložený, dá sa získať z feedu K-B Progres.",
+     "po": "Nový krátky slovenský dlhý popis s tabuľkou parametrov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3c77c05e-92ac-11f1-9cef-bc2411833e01",
+   "model": "GZ 8501 A",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    },
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol šablónový/placeholder; originál neuložený, dá sa získať z feedu K-B Progres.",
+     "po": "Nový krátky slovenský dlhý popis s tabuľkou parametrov"
+    },
+    "meta_popis": {
+     "pred": "Pôvodný meta popis slabý/anglický; originál neuložený.",
+     "po": "Nový slovenský meta popis"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "2e9b28d6-92ac-11f1-a3d2-bc2411833e01",
+   "model": "GZ 85",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    },
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol šablónový/placeholder; originál neuložený, dá sa získať z feedu K-B Progres.",
+     "po": "Nový krátky slovenský dlhý popis s tabuľkou parametrov"
+    },
+    "meta_popis": {
+     "pred": "Pôvodný meta popis slabý/anglický; originál neuložený.",
+     "po": "Nový slovenský meta popis"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "24b442e4-92ac-11f1-875e-bc2411833e01",
+   "model": "GZ 44",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "57893828-92ac-11f1-b034-bc2411833e01",
+   "model": "GZ 109A",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "619cb6aa-92ac-11f1-af29-bc2411833e01",
+   "model": "GZ 05A1",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "5fa90fec-92ac-11f1-a5eb-bc2411833e01",
+   "model": "GZ 49G",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    },
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol šablónový/placeholder; originál neuložený, dá sa získať z feedu K-B Progres.",
+     "po": "Nový krátky slovenský dlhý popis s tabuľkou parametrov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3c1d3ad0-92ac-11f1-b401-bc2411833e01",
+   "model": "GZ 44W",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "77c5d1be-92ac-11f1-a98a-bc2411833e01",
+   "model": "GZ 103RB",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "77fc25de-92ac-11f1-ba49-bc2411833e01",
+   "model": "GZ 210A",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "874cc53e-92ac-11f1-8209-bc2411833e01",
+   "model": "GZ 09B2",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "9d618012-92ac-11f1-bdaf-bc2411833e01",
+   "model": "GZ 110G",
+   "polia": {
+    "zmena": {
+     "pred": "Pôvodný krátky popis (skrátená kopia dlhého popisu výrobcu), anglický, prázdny alebo chýba; originál neuložený.",
+     "po": "Nový slovenský krátky popis (<p>, 150–250 znakov)"
+    }
+   }
+  }
+ ],
+ "overenie": "updatedFields potvrdené pri každom zápise.",
+ "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+ "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
