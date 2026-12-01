@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-11-30 01:20 UTC.
+Kontrola z 2026-12-01 08:58 UTC.
 
-Solight pri **481** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **474** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -69,7 +69,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `P81` | Solight rozbočka, 3x 2,5A, biela | 10 | 100 |
 | `PX05` | Solight prenosný držiak na predlžovacie káble | 10 | 100 |
 | `UR02` | Solight anténny rozbočovač hybridný priamy | 10 | 500 |
-| `DSP-DYVRTL` | Solight zámok spúšte pre Dyson V6, V7, V8, V10, V11 (červený | 10 | 1 |
 | `P90` | Solight rozbočka, 2,5A + 2x 10A, biela | 10 | 100 |
 | `AP08` | Solight izolačná páska, 50mm x 0,13mm x 10m, čierna | 10 | 150 |
 | `P91` | Solight rozbočka, 3x 10A, biela | 10 | 100 |
@@ -193,12 +192,10 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `SSC1401` | Solight USB kábel, USB 2.0 A konektor - USB B micro konektor | 4 | 120 |
 | `P99` | Solight rozbočovač, 3 x 10A, biely, vypínač | 4 | 100 |
 | `PO20` | Solight prepäťová ochrana do zásuvky, 236J, 1 zásuvka, kontr | 4 | 100 |
-| `1V54-W` | Solight vianočná reťaz strieborná, 100x mini LED, 10m, 3 x A | 4 | 40 |
 | `P79` | Solight zásuvka gumová do vlhka a prachu, priama, IP65, čier | 4 | 50 |
 | `WZ328` | Solight LED žiarovka G9, 6,0W, 3000K, 600lm | 4 | 100 |
 | `RNP150-L` | Solight lišta pre akumulátorovú pílu RNP150 | 4 | 100 |
 | `WW002` | Solight káblová vodotesná spojka uni, IP68,4-11mm, max 2,5mm | 4 | 400 |
-| `WZ535` | Solight LED žiarovka, klasický tvar, 22W, E27, 3000K, 270°,  | 4 | 100 |
 | `RNP100-R` | Solight reťaz pre akumulátorovú pílu RNP100/A/A1 | 4 | 50 |
 | `WZ536` | Solight LED žiarovka, klasický tvar, 22W, E27, 4000K, 270°,  | 4 | 100 |
 | `PZ16` | Solight viacnásobná zásuvka, 5 zásuviek, vypínač | 4 | 50 |
@@ -320,7 +317,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PS04` | Solight predlžovací prívod - spojka, 1 zásuvka, 5m, 3 x 1mm2 | 3 | 40 |
 | `SSC1902-S` | Solight USB-C/Lightning kábel, USB-C konektor - Lightning ko | 3 | 100 |
 | `PP12` | Solight predlžovací prívod, 3 zásuvky, biely, vypínač, 3m | 3 | 40 |
-| `1V57-WW` | Solight LED vonkajšia vianočná reťaz, 100LED, 10m, 3m prívod | 3 | 24 |
 | `P69` | Solight dvojzásuvka do vlhka, IP44, čierna | 3 | 50 |
 | `PP71` | Solight predlžovací prívod, 6 zásuviek, biely, vypínač, 2m | 3 | 50 |
 | `1V57-W` | Solight LED vonkajšia vianočná reťaz, 100LED, 10m, 3m prívod | 3 | 24 |
@@ -338,7 +334,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WN31` | Solight LED nabíjacie vreckové svietidlo, 200lm, 3W, zoom, L | 2 | 40 |
 | `WM504` | Solight LED RGB pásik pre TV, 2 x 50cm, USB, vypínač, diaľko | 2 | 58 |
 | `PP34` | Solight predlžovací prívod, 4 zásuvky, biely, vypínač, 7m | 2 | 20 |
-| `WPIR01` | Solight PIR interiérový senzor, do krabičky od vypínačov, fu | 2 | 100 |
 | `DY08S` | Solight prídavná zásuvka pre DY08, learning code | 2 | 12 |
 | `WZ532` | Solight LED SMART WIFI žiarovka, klasický tvar, 15W, E27, RG | 2 | 100 |
 | `WD146` | Solight LED mini panel CCT, podhľadový, 6W, 450lm, 3000K, 40 | 2 | 40 |
@@ -361,8 +356,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `1V219` | Solight LED anjeli, drevo, biela farba, 2x AA | 2 | 40 |
 | `1D33` | Solight detektor dymu + alarm, 85dB, biely + 9V batéria | 2 | 100 |
 | `WO744` | Solight LED vonkajšie osvetlenie oválne, 13W, 910lm, 4000K,  | 2 | 32 |
-| `1V110-W` | Solight LED vonkajšia vánočná reťaz, 50 LED, 5m, prívod 3m,  | 2 | 12 |
-| `1V110-WW` | Solight LED vonkajšia vánočná reťaz, 50 LED, 5m, prívod 3m,  | 2 | 12 |
 | `1MK01` | Solight malý konzolový držiak pre ploché TV, 26cm - 69cm (10 | 2 | 10 |
 | `PA21` | Solight cestovný adaptér, univerzálny, neuzemnený | 2 | 40 |
 | `V15` | Solight multimeter, max. AC 600V, max. DC 600V / 10A, test d | 2 | 60 |
