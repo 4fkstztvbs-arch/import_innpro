@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600910,
+    "nextCardNumber": 202600915,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5456,6 +5456,36 @@
         "nazov": "Powerton SMART IONAI růžový",
         "dodavatel": "kb",
         "code": "100002202274"
+      },
+      "7319599031450": {
+        "kod": "202600910",
+        "nazov": "Electrolux E203S",
+        "dodavatel": "kb",
+        "code": "100000039321"
+      },
+      "023942440857": {
+        "kod": "202600911",
+        "nazov": "VERBATIM 44085 microSD 128GB",
+        "dodavatel": "kb",
+        "code": "100000207951"
+      },
+      "4007486630482": {
+        "kod": "202600912",
+        "nazov": "Carrera autodráha FIRST DC",
+        "dodavatel": "kb",
+        "code": "100002096253"
+      },
+      "8594182429664": {
+        "kod": "202600913",
+        "nazov": "Niceboy Aura 5 ANC",
+        "dodavatel": "kb",
+        "code": "100002160455"
+      },
+      "8595658401726": {
+        "kod": "202600914",
+        "nazov": "GLOX Dávkovač mýdla Pěna bílý",
+        "dodavatel": "kb",
+        "code": "100002204125"
       }
     }
   },
