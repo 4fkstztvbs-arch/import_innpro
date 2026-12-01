@@ -1,0 +1,207 @@
+{
+ "id": "Z-20261201-obsah-davka6",
+ "datum": "2026-12-01",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+ "zhrnutie": "Dávka 6 (1. 12., večer): preklad českých dlhých popisov do slovenčiny u 15 produktov Kruger&Matz z dávky 30. 11. č. 1 (KM0856, KM1245, KM0872, KM0127, KM1450-65, HDMI 8K 0,9 m, KM0850, KM0904, Connect C300, KM0886, KM0832, KM0833, KM1218, F3A, KM0913-BL). U Connect C300 aj názov a meta, u KM1245 meta titulok. Ceny, viditeľnosť a dostupnosť sa nemenili.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "352f25f8-93dd-11f1-9b27-bc2411833e01",
+   "model": "KM0856",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "35484d58-93dd-11f1-b189-bc2411833e01",
+   "model": "KM1245",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Meta titulok orezaný a česko-anglický",
+     "po": "Adaptér USB-C na 3,5 mm jack Kruger&Matz KM1245"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "35626f08-93dd-11f1-97ee-bc2411833e01",
+   "model": "KM0872",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3b6472ca-93dd-11f1-8cfe-bc2411833e01",
+   "model": "KM0127",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "3ef480a6-93dd-11f1-9f0b-bc2411833e01",
+   "model": "KM1450-65",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "4854acb6-93dd-11f1-a753-bc2411833e01",
+   "model": "HDMI 8K 0,9 m",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "56f82e8c-93dd-11f1-8497-bc2411833e01",
+   "model": "KM0850",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "62f79128-93dd-11f1-a303-bc2411833e01",
+   "model": "KM0904",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "632b8fb4-93dd-11f1-a720-bc2411833e01",
+   "model": "Connect C300",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "nazov": {
+     "pred": "Kamera Kruger&Matz Kamerová súprava Kruger&Matz Connect C300 IP PoE s Tuya",
+     "po": "Kamerová súprava Kruger&Matz Connect C300, 4× IP kamera, PoE, Tuya"
+    },
+    "meta": {
+     "pred": "Pôvodný meta titulok/popis nepresný (chybný názov, dĺžka 30 m)",
+     "po": "Nový meta titulok a popis"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "645e51a0-93dd-11f1-b3c4-bc2411833e01",
+   "model": "KM0886",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "685313cc-93dd-11f1-8969-bc2411833e01",
+   "model": "KM0832",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "68601bbc-93dd-11f1-b555-bc2411833e01",
+   "model": "KM0833",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "6d512562-93dd-11f1-bf7b-bc2411833e01",
+   "model": "KM1218",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "6d98888a-93dd-11f1-8272-bc2411833e01",
+   "model": "F3A",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "71fec920-93dd-11f1-8a20-bc2411833e01",
+   "model": "KM0913-BL",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  }
+ ],
+ "overenie": "updatedFields potvrdené pri každom zápise.",
+ "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+ "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
