@@ -47,3 +47,7 @@ Cieľ každého behu je zapísať presne 15 produktov (Martin 13. 11.). Beh „b
 3. Farebné varianty tej istej rady (napr. filament v rôznych farbách) spracovať ako jednu rodinu: jeden výskum a rovnaký text pre každý GUID. Tak sa dá lacno splniť 15 produktov na beh.
 4. Pri 10 a viac produktoch v dávke založiť experiment s kontrolnou polovicou (polovica rodín sa nemení).
 5. Ak sa 15 nedá dosiahnuť (nástroj nedostupný, zlyhal zápis, účet na limite), do handoffu napísať presný počet a dôvod. Pri limite spotreby je lepšie menej behov než prázdny beh.
+
+## Žiadna čeština v eshope (Martin 1. 12. 2026, nadradené ľahkému postupu)
+
+Čeština v akomkoľvek texte produktu je neprípustná: krátky popis, dlhý popis, parametre, FAQ, meta titulok a meta popis musia byť po slovensky. Ľahší postup z 16. 11. sa v tomto bode ruší: pri každom produkte, ktorý má v ktoromkoľvek poli češtinu, sa preloží alebo prepíše do slovenčiny aj dlhý popis (fakty len z existujúceho textu a overených zdrojov). Zápis len textov, nikdy ceny, viditeľnosť, dostupnosť. Poradie: najprv Kruger&Matz z behov 29. 11. až 1. 12. (dlhé popisy zostali české), potom ostatné značky. Pri novom produkte pozrieť aj dlhý popis, nielen krátky.
