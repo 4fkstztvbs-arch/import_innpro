@@ -1,0 +1,219 @@
+{
+ "id": "Z-20261202-obsah-davka1",
+ "datum": "2026-12-02",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+ "zhrnutie": "Dávka 1 (2. 12., 10:10): preklad českých dlhých popisov do slovenčiny u 15 produktov Kruger&Matz z dávky 30. 11. č. 2 (KM0760, KM520T11, KM0391.2, KM1718, GX-150 masážne, KM1219, KM1221, Explorer, KM2240-C, HL-CP03, KM1246, XT50, TT-501, TT-602, KM1244). U KM0760 opravený názov a meta; u KM1246, TT-501, TT-602, KM1244 opravený meta titulok. Ceny, viditeľnosť a dostupnosť sa nemenili.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "78c535fa-93dd-11f1-b729-bc2411833e01",
+   "model": "KM0760",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Meta titulok orezaný alebo česko-anglický",
+     "po": "Opravený slovenský meta titulok"
+    },
+    "nazov": {
+     "pred": "Herné podložka ... klávesnici (nesprávne tvary)",
+     "po": "Herná podložka Kruger&Matz Warrior KM0760 pod myš a klávesnicu, 800 × 300 mm"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "7b53c156-93dd-11f1-968e-bc2411833e01",
+   "model": "KM520T11",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "7dd09968-93dd-11f1-a5e0-bc2411833e01",
+   "model": "KM0391.2",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "7dfabb3a-93dd-11f1-9dc5-bc2411833e01",
+   "model": "KM1718",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "7e51f846-93dd-11f1-9c5a-bc2411833e01",
+   "model": "GX-150 KM0790-BLED+",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "9284607e-93dd-11f1-9cc0-bc2411833e01",
+   "model": "KM1219",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "92945434-93dd-11f1-aa96-bc2411833e01",
+   "model": "KM1221",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "ff95c1da-945f-11f1-b615-bc2411e8af0e",
+   "model": "Explorer",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "0e7806ae-9460-11f1-b490-bc2411e8af0e",
+   "model": "KM2240-C",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "18fdf070-9460-11f1-a0ae-bc2411e8af0e",
+   "model": "HL-CP03",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "19685c1c-9460-11f1-b8f2-bc2411e8af0e",
+   "model": "KM1246",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Meta titulok orezaný alebo česko-anglický",
+     "po": "Opravený slovenský meta titulok"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "1fc48752-9460-11f1-8ea7-bc2411e8af0e",
+   "model": "XT50",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "2042ffba-9460-11f1-a6dd-bc2411e8af0e",
+   "model": "TT-501",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Meta titulok orezaný alebo česko-anglický",
+     "po": "Opravený slovenský meta titulok"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "204f6c64-9460-11f1-ab73-bc2411e8af0e",
+   "model": "TT-602",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Meta titulok orezaný alebo česko-anglický",
+     "po": "Opravený slovenský meta titulok"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "26b7ce02-9460-11f1-a806-bc2411e8af0e",
+   "model": "KM1244",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Meta titulok orezaný alebo česko-anglický",
+     "po": "Opravený slovenský meta titulok"
+    }
+   }
+  }
+ ],
+ "overenie": "updatedFields potvrdené pri každom zápise.",
+ "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+ "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
