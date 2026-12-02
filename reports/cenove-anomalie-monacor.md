@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — monacor — 2026-12-01
+# Cenové anomálie vynechané z feedu — monacor — 2026-12-02
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -56,59 +56,22 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | REPO-MIC | 8051706393721 | Univerzálna mikrofónna základňa s elektretovým husím krkom, tlačidlom hlásenia a | nulová/neplatná cena |  | 0.00 € |  |  |
 | STM-720-BK | 8051706393165 | Kondenzátorový hraničný mikrofón, čierny | nulová/neplatná cena |  | 0.00 € |  |  |
 | STM-720-WH | 8051706393172 | Kondenzátorový hraničný mikrofón, biely | nulová/neplatná cena |  | 0.00 € |  |  |
-| ALTARE/B | 5903181690310 | Mikrofón s husím krkom, teleskopický 53 – 76 cm, XLR, čierny | nulová/neplatná cena |  | 0.00 € |  |  |
-| ALTARE/S | 5903181690327 | Mikrofón s husím krkom, teleskopický 53 – 76 cm, XLR, strieborný | nulová/neplatná cena |  | 0.00 € |  |  |
-| ALTARE/B-BASE |  | Mikrofón s husím krkom, teleskopický 53 – 76 cm, so stolovým podstavcom s výstup | nulová/neplatná cena |  | 0.00 € |  |  |
-| ALTARE/S-BASE |  | Mikrofón s husím krkom, teleskopický 53 – 76 cm, so stolovým podstavcom s výstup | nulová/neplatná cena |  | 0.00 € |  |  |
-| ALTARE/B-CZOP |  | Mikrofón s husím krkom, teleskopický 53 – 76 cm, XLR, s podstavcom na čap, čiern | nulová/neplatná cena |  | 0.00 € |  |  |
-| ALTARE/S-CZOP |  | Mikrofón s husím krkom, teleskopický 53 – 76 cm, XLR, s podstavcom na čap, strie | nulová/neplatná cena |  | 0.00 € |  |  |
-| ALTARE-TABLE/B |  | Mikrofón s husím krkom, teleskopický 53 – 76 cm, XLR, na priskrutkovanie k stolu | nulová/neplatná cena |  | 0.00 € |  |  |
-| ALTARE-TABLE/S |  | Mikrofón s husím krkom, teleskopický 53 – 76 cm, XLR, na priskrutkovanie k stolu | nulová/neplatná cena |  | 0.00 € |  |  |
-| AURA-5/W | 5903181690525 | Nástenný reproduktor 100 V / 8 Ω, 60 W, IP65, biely | nulová/neplatná cena |  | 0.00 € |  |  |
-| AURA-5/B | 5903181690532 | Nástenný reproduktor 100 V / 8 Ω, 60 W, IP65, čierny | nulová/neplatná cena |  | 0.00 € |  |  |
-| BOA-2250/W | 5903181690266 | Reproduktorový kábel 2 × 2,5 mm², OFC meď, biely, metráž | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-800 |  | 8-kanálový UHF prijímač bezdrôtových mikrofónov, rack 19″ | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-400 |  | 4-kanálový UHF prijímač bezdrôtových mikrofónov, rack 19″ | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-810 |  | Set 8 bezdrôtových ručných mikrofónov s 8-kanálovým UHF prijímačom | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-820 |  | Set 8 bezdrôtových náhlavných a klopových mikrofónov s 8-kanálovým UHF prijímačo | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-830 |  | Set 8 bezdrôtových mikrofónov s husím krkom a 8-kanálovým UHF prijímačom | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-410 |  | Set 4 bezdrôtových ručných mikrofónov s 4-kanálovým UHF prijímačom | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-420 |  | Set 4 bezdrôtových náhlavných a klopových mikrofónov s 4-kanálovým UHF prijímačo | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-430 |  | Set 4 bezdrôtových mikrofónov s husím krkom a 4-kanálovým UHF prijímačom | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-10 | 5903181690433 | Bezdrôtový ručný UHF mikrofón pre systémy SONIC 400 / 800 | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-20 | 5903181690419 | Bezdrôtový vysielač bodypack s náhlavným alebo klopovým mikrofónom pre SONIC 400 | nulová/neplatná cena |  | 0.00 € |  |  |
-| SONIC-30 | 5903181690440 | Bezdrôtový konferenčný UHF mikrofón s husím krkom 57,5 cm a podstavcom pre SONIC | nulová/neplatná cena |  | 0.00 € |  |  |
-| MULTIZONE-350 | 5903181690235 | Zónový zosilňovač 100 V, 350 W, 6 zón, USB / Bluetooth / FM | nulová/neplatná cena |  | 0.00 € |  |  |
-| PROAMP-1000 | 5903181690464 | Mixážny PA zosilňovač 1000 W, 100 V / 70 V / 4 – 8 Ω, rack | nulová/neplatná cena |  | 0.00 € |  |  |
-| SPARK-210 | 5903181690334 | Bezdrôtový UHF set, 2 ručné mikrofóny | nulová/neplatná cena |  | 0.00 € |  |  |
-| SPARK-220 | 5903181690341 | Bezdrôtový UHF set, 2 náhlavné mikrofóny | nulová/neplatná cena |  | 0.00 € |  |  |
-| SPARK-230 | 5903181690358 | Bezdrôtový UHF set, ručný a náhlavný mikrofón | nulová/neplatná cena |  | 0.00 € |  |  |
-| AMBIENT-8SUB/W | 5903181690273 | Stropný subwoofer 8″, 200 W, 4 Ω, biely | nulová/neplatná cena |  | 0.00 € |  |  |
-| AMBIENT-8SUB/B | 5903181690280 | Stropný subwoofer 8″, 200 W, 4 Ω, čierny | nulová/neplatná cena |  | 0.00 € |  |  |
-| SMARTY-4X40BT | 5903181690297 | Kompaktný Bluetooth zosilňovač 4 × 40 W pre 4 reproduktory | nulová/neplatná cena |  | 0.00 € |  |  |
-| LINK-2150 | 5903181690143 | Inštalačný reproduktorový kábel 100 V, 2 × 1,5 mm², samozhášavý, metráž | nulová/neplatná cena |  | 0.00 € |  |  |
-| MULTIZONE-60 | 5903181690204 | Zónový zosilňovač 100 V, 60 W, 6 zón, USB / Bluetooth / FM | nulová/neplatná cena |  | 0.00 € |  |  |
-| MULTIZONE-120 | 5903181690211 | Zónový zosilňovač 100 V, 120 W, 6 zón, USB / Bluetooth / FM | nulová/neplatná cena |  | 0.00 € |  |  |
-| MULTIZONE-240 | 5903181690228 | Zónový zosilňovač 100 V, 240 W, 6 zón, USB / Bluetooth / FM | nulová/neplatná cena |  | 0.00 € |  |  |
-| BASE/B | 5903181690365 | Stolový podstavec pre mikrofón s husím krkom, výstup XLR, čierny | nulová/neplatná cena |  | 0.00 € |  |  |
-| BASE/S | 5903181690372 | Stolový podstavec pre mikrofón s husím krkom, výstup XLR, strieborný | nulová/neplatná cena |  | 0.00 € |  |  |
-| T-208A | 4007754026047 | Monacor T-208A 6.3 mm mono zástrčka | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 0.60 € | 1/8.3x | 31 |
-| AIRMT-130 | 4007754250268 | Monacor AIRMT-130 Špičkový výškový reproduktor AIR MOTION TRANSFORMER, 60 W, 8 Ω | cena mimo 8x rozsah mediánu kategórie | 35.95 € | 305.00 € | 8.5x | 26 |
+| T-208A | 4007754026047 | Monacor T-208A 6.3 mm mono zástrčka | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 0.60 € | 1/8.3x | 32 |
+| AIRMT-130 | 4007754250268 | Monacor AIRMT-130 Špičkový výškový reproduktor AIR MOTION TRANSFORMER, 60 W, 8 Ω | cena mimo 8x rozsah mediánu kategórie | 34.90 € | 305.00 € | 8.7x | 27 |
 | CAT-1TEST | 4007754232011 | Monacor CAT-1TEST Tester liniek | cena mimo 8x rozsah mediánu kategórie | 247.25 € | 12.00 € | 1/20.6x | 6 |
-| CC-142 | 4050821808435 | ORG CC-142 2-vodičová pripojovacia svorka od WAGO | cena mimo 8x rozsah mediánu kategórie | 10.50 € | 0.80 € | 1/13.1x | 7 |
-| CDMX-3 | 4007754210811 | Monacor CDMX-3 Ovládací kábel, 100 m | cena mimo 8x rozsah mediánu kategórie | 11.70 € | 185.00 € | 15.8x | 12 |
-| CR-2016 |  | Panasonic CR-2016 Lítiové batérie CR2016 | cena mimo 8x rozsah mediánu kategórie | 23.20 € | 1.90 € | 1/12.2x | 12 |
-| CR-2032 | 5025232060689 | Panasonic CR-2032 Lítiové batérie CR2032 | cena mimo 8x rozsah mediánu kategórie | 23.20 € | 2.70 € | 1/8.6x | 12 |
+| CDMX-3 | 4007754210811 | Monacor CDMX-3 Ovládací kábel, 100 m | cena mimo 8x rozsah mediánu kategórie | 12.50 € | 185.00 € | 14.8x | 13 |
+| CR-2016 |  | Panasonic CR-2016 Lítiové batérie CR2016 | cena mimo 8x rozsah mediánu kategórie | 35.95 € | 1.90 € | 1/18.9x | 10 |
 | DM-70/SW | 4007754094039 | Monacor DM-70/SW Dynamický mikrofón | cena mimo 8x rozsah mediánu kategórie | 63.75 € | 7.90 € | 1/8.1x | 24 |
+| HF-155 | 4007754115031 | Monacor HF-155 Gumená nožička | cena mimo 8x rozsah mediánu kategórie | 11.90 € | 1.10 € | 1/10.8x | 9 |
 | LST-6 | 4007754176872 | Monacor LST-6 Pár univerzálnych držiakov | cena mimo 8x rozsah mediánu kategórie | 4.40 € | 45.50 € | 10.3x | 8 |
-| MCS-180 | 4007754166415 | Monacor MCS-180 Zásuvková lišta pre montáž do racku | cena mimo 8x rozsah mediánu kategórie | 4.30 € | 165.00 € | 38.4x | 7 |
-| MKTA-10 | 4007754221978 | Monacor MKTA-10 Fóliový kondenzátor MKT, 250 V | cena mimo 8x rozsah mediánu kategórie | 5.70 € | 0.70 € | 1/8.1x | 18 |
+| MCS-180 | 4007754166415 | Monacor MCS-180 Zásuvková lišta pre montáž do racku | cena mimo 8x rozsah mediánu kategórie | 3.50 € | 165.00 € | 47.1x | 8 |
 | MZF-8645 | 4007754072433 | Monacor MZF-8645 Sada montážnych skrutiek | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 5.30 € | 1/8.3x | 21 |
-| NA-2MJTX | 4007754192490 | Neutrik NA-2MJTX NEUTRIK XLR/6.3 mm vyrovnávací adaptér/uzemňovací izolátor | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 56.00 € | 11.2x | 31 |
+| NA-2MJTX | 4007754192490 | Neutrik NA-2MJTX NEUTRIK XLR/6.3 mm vyrovnávací adaptér/uzemňovací izolátor | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 56.00 € | 11.2x | 32 |
+| OLA-35JT | 4051366119246 | ORG OLA-35JT Toslink adaptér | cena mimo 8x rozsah mediánu kategórie | 19.90 € | 1.40 € | 1/14.2x | 7 |
+| OLA-35T | 4051366119222 | ORG OLA-35T Toslink adaptér | cena mimo 8x rozsah mediánu kategórie | 19.90 € | 1.60 € | 1/12.4x | 7 |
 | PA-1120DMT | 4007754242935 | Monacor PA-1120DMT Digitálny modul pre ukladanie správ a časov | cena mimo 8x rozsah mediánu kategórie | 74.25 € | 625.00 € | 8.4x | 10 |
-| RBT-35SR | 4007754239737 | Monacor RBT-35SR Vysokokvalitné stuhové výškové reproduktory, v páre, 12 W, 7 Ω | cena mimo 8x rozsah mediánu kategórie | 35.95 € | 340.00 € | 9.5x | 26 |
+| RBT-35SR | 4007754239737 | Monacor RBT-35SR Vysokokvalitné stuhové výškové reproduktory, v páre, 12 W, 7 Ω | cena mimo 8x rozsah mediánu kategórie | 34.90 € | 340.00 € | 9.7x | 27 |
 | SP-39 | 4007754226379 | Monacor SP-39 Slúchadlový reproduktor, 32 Ω | cena mimo 8x rozsah mediánu kategórie | 34.50 € | 3.60 € | 1/9.6x | 10 |
-| SPS-30/SC | 4007754179392 | Monacor SPS-30/SC Sada reproduktorových hrotov (4 ks) | cena mimo 8x rozsah mediánu kategórie | 5.10 € | 66.00 € | 12.9x | 9 |
 | TXA-1000BAG | 4007754208948 | Monacor TXA-1000BAG Ochranné puzdro | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 49.00 € | 1/8.4x | 21 |
 | TXA-1015ACCU | 4007754217254 | ORG TXA-1015ACCU Nabíjateľná olovená batéria, 12 V | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 34.50 € | 1/11.9x | 21 |
 | TXA-815ACCU | 4007754210262 | ORG TXA-815ACCU Nabíjateľná olovená batéria, 12 V | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 42.00 € | 1/9.8x | 21 |
@@ -127,18 +90,18 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | ATS-80EM | 4007754273793 | Monacor ATS-80EM Earphone microphone for ATS 80T | cena mimo 8x rozsah mediánu kategórie | 429.50 € | 26.50 € | 1/16.2x | 7 |
 | RM/MXR-60 | 4007754275841 | IMG Stage Line RM/MXR-60 482 mm (19") sada montážnych konzol pre MXR-60 | cena mimo 8x rozsah mediánu kategórie | 195.00 € | 22.50 € | 1/8.7x | 26 |
 | RM/MXR-80 | 4007754275858 | IMG Stage Line RM/MXR-80 482 mm sada montážnych konzol pre MXR-80 | cena mimo 8x rozsah mediánu kategórie | 195.00 € | 22.50 € | 1/8.7x | 26 |
-| NPA-12/24I | 4007754031423 | Yuasa NPA-12/24I Rechargeable lead-acid battery, 12 V, 24 Ah, VRLA | cena mimo 8x rozsah mediánu kategórie | 23.20 € | 225.00 € | 9.7x | 12 |
 | R-H6200T/SW | 8588008802427 | ARVOX R-H6200T/SW Štadiónový reproduktor | cena mimo 8x rozsah mediánu kategórie | 62.25 € | 712.50 € | 11.4x | 14 |
 | RM-4125DX | 4007754428261 | Monacor RM-4125DX 482 mm (19") mounting bracket kit for PA-4125DX and PA-4125DX/ | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 41.90 € | 1/19.9x | 9 |
 | WM-4125DX | 4007754428278 | Monacor WM-4125DX Wall mounting bracket for PA-4125DX and PA-4125DX/DT | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 22.00 € | 1/37.9x | 9 |
-| MZZX300 | 8051361591432 | ZZIPP MZZX300 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 149.00 € | 15.00 € | 1/9.9x | 13 |
-| MZZX500 | 8051361591449 | ZZIPP MZZX500 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 149.00 € | 17.90 € | 1/8.3x | 13 |
-| SPZZ515 | 8051361591890 | ZZIPP SPZZ515 Reproduktorový kábel | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 2.00 € | 1/111.5x | 23 |
+| MZZX300 | 8051361591432 | ZZIPP MZZX300 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 148.50 € | 15.00 € | 1/9.9x | 12 |
+| MZZX500 | 8051361591449 | ZZIPP MZZX500 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 148.50 € | 17.90 € | 1/8.3x | 12 |
+| SPZZ515 | 8051361591890 | ZZIPP SPZZ515 Reproduktorový kábel | cena mimo 8x rozsah mediánu kategórie | 209.00 € | 2.00 € | 1/104.5x | 24 |
 | FOGFLUIDPRO20L | 3700752712431 | Evoli FOGFLUIDPRO20L Fluids | cena mimo 8x rozsah mediánu kategórie | 11.00 € | 112.00 € | 10.2x | 19 |
 | FOGJETCO2IP | 3700752719973 | Evoli FOGJETCO2IP Smoke Machine | cena mimo 8x rozsah mediánu kategórie | 97.00 € | 3074.00 € | 31.7x | 14 |
 | LUMINAH200SET | 3700752717894 | Evoli LUMINAH200SET Moving Heads Spot | cena mimo 8x rozsah mediánu kategórie | 513.00 € | 5617.00 € | 10.9x | 10 |
 | THUNDERKOLORSET | 3700752717726 | Evoli THUNDERKOLORSET Moving Heads Wash | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 3578.00 € | 8.7x | 9 |
 | SC2288BAT | 3700752715692 | HPA SC2288BAT Conferencing System | cena mimo 8x rozsah mediánu kategórie | 318.00 € | 27.50 € | 1/11.6x | 5 |
-| BOBHP15MM10M0 | 3700752706904 | Plugg BOBHP15MM10M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 13.90 € | 1/16.0x | 23 |
-| BOBHP15MM20M0 | 3700752706911 | Plugg BOBHP15MM20M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 25.50 € | 1/8.7x | 23 |
-| BOBHP25MM10M0 | 3700752706942 | Plugg BOBHP25MM10M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 21.00 € | 1/10.6x | 23 |
+| BOBHP15MM10M0 | 3700752706904 | Plugg BOBHP15MM10M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 209.00 € | 13.90 € | 1/15.0x | 24 |
+| BOBHP15MM20M0 | 3700752706911 | Plugg BOBHP15MM20M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 209.00 € | 25.50 € | 1/8.2x | 24 |
+| BOBHP25MM10M0 | 3700752706942 | Plugg BOBHP25MM10M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 209.00 € | 21.00 € | 1/10.0x | 24 |
+| LINK-2150 | 5903181690143 | LAUD LINK-2150 Inštalačný reproduktorový kábel 100 V, 2 × 1,5 mm², samozhášavý,  | cena mimo 8x rozsah mediánu kategórie | 209.00 € | 1.80 € | 1/116.1x | 24 |
