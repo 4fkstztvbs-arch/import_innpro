@@ -1,15 +1,14 @@
 # Minimálny odber — InnPro
 
-Kontrola z 2026-12-01 09:02 UTC.
+Kontrola z 2026-12-02 07:23 UTC.
 
-InnPro pri **372** produktoch uvádza minimálny odber väčší než 1 kus.
+InnPro pri **368** produktoch uvádza minimálny odber väčší než 1 kus.
 Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 
 | Kód | Produkt | Maloobchodné | Veľkoobchodné |
 |---|---|---:|---:|
 | `016534` | Baseus Grain nabíjačka do auta 2x USB 5V 3,1A (čierna) | — | 5 |
 | `016562` | Baseus Yiven Lightning kábel 180 cm 2A (červený) | — | 5 |
-| `018164` | Baseus Cafule USB Lightning kábel 2,4 A 0,5 m (červený) | — | 5 |
 | `018159` | Baseus Cafule USB Lightning kábel 1,5 A 2 m (sivý+čierny) | — | 5 |
 | `018671` | Čiapka Puluz s držiakom pre športovú kameru (DJI, GoPro, Ins | — | 5 |
 | `018672` | Náramok Puluz s nástavcom na športovú kameru (vrátane Ace Pr | — | 5 |
@@ -125,9 +124,8 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `061862` | Joyroom PN-14F4 Starry Case pre iPhone 14 Pro (zelené) | — | 5 |
 | `063754` | Rozširujúci ochranný adaptér PULUZ pre OSMO Pocket 3 | — | 5 |
 | `063492` | Adaptér OTG USB-C na Lightning Puluz PU649B | — | 5 |
-| `064473` | Rolax InnovaGoods self-massaging roller V0103075 | — | 5 |
+| `064473` | Rolax InnovaGoods self-massaging roller V0103075 | — | 3 |
 | `065622` | Storage Bag Sunnylife for Insta360 X4 / X5 | — | 5 |
-| `065401` | 2 sets Tempered Glass Film Sunnylife for Insta360 X4 / X5 | — | 5 |
 | `065855` | Phone case Joyroom Dancing Circle PN-15L2 Iphone 15 Pro (pur | — | 5 |
 | `065860` | Phone case Joyroom Dancing Circle PN-15L2 Iphone 15 Pro (blu | — | 2 |
 | `063741` | NFC Tag Sonoff | — | 5 |
@@ -227,6 +225,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `080663` | Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý) | — | 5 |
 | `080664` | PULUZ silikónový kryt objektívu DJI Osmo 360 (čierny) | — | 5 |
 | `080679` | Telesin DJI Osmo 360 sada ochranných skiel | — | 5 |
+| `080743` | Sunnylife BK03 rýchloupínač pre OP 3 (ružový) | — | 5 |
 | `080742` | Sunnylife BK03 rýchloupínač pre OP 3 (čierny) | — | 5 |
 | `080737` | Základňa Sunnylife / základňa pre kameru OSMO 360 (oranžová) | — | 5 |
 | `080739` | Ochranné puzdro Sunnylife s popruhom a šnúrkou pre Osmo Pock | — | 5 |
@@ -315,7 +314,6 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `088952` | Holografická samolepiaca fólia HTVRONT, 30,5 cm x 90 cm (ruž | — | 5 |
 | `088953` | Holografická samolepiaca fólia HTVRONT, 30,5 cm × 90 cm (tyr | — | 5 |
 | `088954` | Holografická samolepiaca fólia HTVRONT, 30,5 cm x 90 cm (ruž | — | 5 |
-| `088955` | Holografická samolepiaca fólia HTVRONT, 30,5 cm × 90 cm (str | — | 4 |
 | `088958` | Samolepiaca fólia HTVRONT Chrome, 30,5 cm x 90 cm (ružové zl | — | 5 |
 | `088959` | Samolepiaca matná fólia HTVRONT, 30,5 cm x 180 cm (čierna) | — | 5 |
 | `088961` | Samolepiaca matná fólia HTVRONT, 30,5 cm x 180 cm (červená) | — | 5 |
@@ -324,7 +322,6 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `088964` | Samolepiaca matná fólia HTVRONT, 30,5 cm x 180 cm (citrónovo | — | 5 |
 | `088965` | Samolepiaca matná fólia HTVRONT, 30,5 cm x 180 cm (modrá) | — | 5 |
 | `088966` | Samolepiaca matná fólia HTVRONT, 30,5 cm x 180 cm (fialová) | — | 5 |
-| `088968` | Lesklá samolepiaca fólia HTVRONT, 30,5 cm × 180 cm (biela) | — | 5 |
 | `088969` | Lesklá samolepiaca fólia HTVRONT, 30,5 cm × 180 cm (zlatá) | — | 5 |
 | `088970` | Lesklá samolepiaca fólia HTVRONT, 30,5 cm × 180 cm (striebor | — | 5 |
 | `088971` | Samolepiaca fólia HTVRONT Glow, 30,5 cm x 180 cm (modrá) | — | 5 |
@@ -333,11 +330,10 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `088983` | HTVRONT škrabka na vinyl | — | 5 |
 | `087006` | Filter MOVA pre zberný box na prach Z60 Ultra Roller | — | 5 |
 | `087007` | Filter MOVA pre modely V50, P50 a MOBIUS | — | 5 |
-| `087022` | Filter MOVA pre S4 Detect | — | 5 |
 | `087023` | Filter MOVA pre modely M10/M10Pro/M10Station/K20/K20Pro/M50 | — | 5 |
 | `087027` | Filter MOVA pre stanicu G70 | — | 5 |
 | `087997` | Hlavná kefa pre modely MOVA P10 Ultra/E30 Ultra/S10/S10 Plus | — | 5 |
-| `089623` | Ochranná fólia z tvrdeného skla Puluz 9H pre GoPro HERO 12/1 | — | 5 |
+| `089623` | Ochranná fólia z tvrdeného skla Puluz 9H pre GoPro HERO 12/1 | — | 3 |
 | `089627` | Silikónové puzdro Puluz pre GoPro HERO 4K 2024 | — | 5 |
 | `089630` | Držiak Puluz na riadidlá pre akčné kamery so závitom na stat | — | 4 |
 | `089633` | Tvrdené sklo Puluz pre GoPro Hero11 Black Mini (číre) | — | 5 |
@@ -359,7 +355,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `089671` | Skladací statív Puluz pre mobilné telefóny | — | 5 |
 | `089585` | Bočná kefa MOVA pre model E40 Ultra | — | 5 |
 | `089895` | Sunnylife Insta360 GO Ultra silikónový náramok (čierny) | — | 5 |
-| `089897` | Univerzálny držiak na telefón Sunnylife s klipom | — | 5 |
+| `089897` | Univerzálny držiak na telefón Sunnylife s klipom | — | 3 |
 | `087714` | Držiak Cycplus Z4 pre cyklopočítač | — | 5 |
 | `089382` | Tepelná etiketa NIIMBOT EW50*30-225 | — | 5 |
 | `091927` | Sunnylife Pocket 4P – ochranné sklo na displej a diaľkový ov | — | 5 |

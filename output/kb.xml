@@ -105640,7 +105640,6 @@
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <CURRENCY>EUR</CURRENCY>
@@ -140129,7 +140128,6 @@
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <CURRENCY>EUR</CURRENCY>
@@ -148297,45 +148295,7 @@
 <RECYCLING_FEE_CURRENCY>EUR</RECYCLING_FEE_CURRENCY>
 <RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
 </SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[GameSir Nova Lite Multipla.controller SB]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[GameSir Nova Lite je vybaven Hall Effect páčkami, které zajišťují dlouhou životnost ovladače. Rozlučte se s driftováním páček. Díky analogovým triggerům, funkci 20Hz Turbo a 2 motorům v rukojetích se Nova Lite zavazuje uspokojit požadavky hráčů super dost]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[GameSir Nova Lite je vybaven Hall Effect páčkami, které zajišťují dlouhou životnost ovladače. Rozlučte se s driftováním páček. Díky analogovým triggerům, funkci 20Hz Turbo a 2 motorům v rukojetích se Nova Lite zavazuje uspokojit požadavky hráčů super dostupnou cenou.
-<p>Ďalšie produkty nájdete v kategórii <a href="/herne-zariadenia-2/">Herné konzoly</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[GameSir]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>100002103453</CODE>
-<EAN>6936685221710</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné konzoly]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="GameSir Nova Lite Multipla.controller SB">https://img.b2b.k-b.cz/fotocache/mid/images/orig/GameSir/100002103453-202.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[GameSir]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[1-2 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[1-2 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>24.90</PRICE_VAT>
-<PURCHASE_PRICE>18.19</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-</SHOPITEM>
+
 <SHOPITEM>
 <NAME><![CDATA[Ariete Breakfast Toaster 157/04, bílý]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Elektrický topinkovač – bílý • na 2 topinky • moderní design • výkon 760 W • 7 nastavení intenzity opékání • 3 funkce: opékání, rozmrazování, ohřev]]></SHORT_DESCRIPTION>

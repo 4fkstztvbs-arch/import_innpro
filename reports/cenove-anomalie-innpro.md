@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-01
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-02
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -422,6 +422,9 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 095378 | 6952344241752 | Flexibilné plnofarebné LED svietidlo Godox FL100R K1 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096061 | 6934915213405 | Autokamera DDPAI Z60 Pro 2026 4G Wi-Fi 2CH | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096143 | 6976037363446 | AVATTO GW40-W Brána pre inteligentnú domácnosť ZigBee, Wi-Fi (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096328 | 6975116296736 | Dávkovač vody ROJECO RYSJLMZO-02/PWC-106 2,5 l | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096329 | 6975116296712 | Sklenený dávkovač vody ROJECO RYSJJTO-04/DR-368-A 3 l | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096330 | 6975116296552 | Nerezová fontánka ROJECO RYSJ-10 4 l | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096506 | 6942580510460 | Smartfón FOSSIBOT F117 s operačným systémom Android 16 a 8 GB RAM (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096511 | 6942580510514 | Tablet FOSSIBOT Tab 12 Android 14 10.95" 6GB (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096335 | 5905156114005 | Paint sprayer HILDA SP500I 500W | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -620,5 +623,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097133 | 6976654463260 | Thermal Label Printer XPRINTER MP2, USB+BT (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097134 | 6974657415361 | Portable printer A4 XPRINTER P83 thermal, USB+BT (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097219 | 5905156115392 | Inspection camera 3in1 INSKAM Y101 3.9mm | nulová/neplatná cena |  | 0.00 € |  |  |
+| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
+| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |

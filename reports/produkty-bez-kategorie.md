@@ -1,6 +1,6 @@
 # Produkty bez kategórie (skryté)
 
-Kontrola z 2026-12-02 06:03 UTC.
+Kontrola z 2026-12-02 07:24 UTC.
 
 Týmto produktom dodávateľ neposiela vo feede kategóriu, takže by v e-shope
 zostali mimo navigácie. Sú preto nastavené ako **skryté**. Keď sa pre ne nájde správna
@@ -13,11 +13,20 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 |---|---|
 | `MS-GARNI 1NG3` | Integrované čidlo Garni 1NG pre meteostanice Garni (AT_MS-GARNI 1NG3) |
 
-## innpro — 18 ks
+## basys — 1 ks
+
+| Kód | Produkt |
+|---|---|
+| `BASYS-B112D2` | Aktívny PA reproduktor Behringer EUROLIVE B112D, 12″ |
+
+## innpro — 21 ks
 
 | Kód | Produkt |
 |---|---|
 | `081314` | Elektrický gril MOVA IG20 Pro |
+| `087489` | Program ochrany DJI Care Refresh pre Osmo Mobile 8P (2-ročný program) – digitáln |
+| `087490` | Program ochrany DJI Care Refresh pre Osmo Mobile 8P (1-ročný program) |
+| `087491` | Program ochrany DJI Care Refresh pre Osmo Mobile 8P (2-ročný program) |
 | `087241` | GPS lokátor MOVA SureTrack Pro pre domáce zvieratá |
 | `091848` | Parkovacie kúrenie Hcalory HBS-3 |
 | `091849` | Parkovacie kúrenie Hcalory HBH-3 |
