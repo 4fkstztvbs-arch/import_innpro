@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-01 08:58 UTC.
+Kontrola z 2026-12-02 15:37 UTC.
 
-Solight pri **474** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **475** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -196,6 +196,7 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WZ328` | Solight LED žiarovka G9, 6,0W, 3000K, 600lm | 4 | 100 |
 | `RNP150-L` | Solight lišta pre akumulátorovú pílu RNP150 | 4 | 100 |
 | `WW002` | Solight káblová vodotesná spojka uni, IP68,4-11mm, max 2,5mm | 4 | 400 |
+| `WZ535` | Solight LED žiarovka, klasický tvar, 22W, E27, 3000K, 270°,  | 4 | 100 |
 | `RNP100-R` | Solight reťaz pre akumulátorovú pílu RNP100/A/A1 | 4 | 50 |
 | `WZ536` | Solight LED žiarovka, klasický tvar, 22W, E27, 4000K, 270°,  | 4 | 100 |
 | `PZ16` | Solight viacnásobná zásuvka, 5 zásuviek, vypínač | 4 | 50 |

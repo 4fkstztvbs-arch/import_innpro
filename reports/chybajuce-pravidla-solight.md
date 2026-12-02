@@ -1,6 +1,6 @@
 # Chýbajúce pravidlá zaradenia — solight
 
-Kontrola z 2026-12-01 08:58 UTC.
+Kontrola z 2026-12-02 15:37 UTC.
 
 **2 ciest bez pravidla, 3 produktov bez kategórie.**
 
