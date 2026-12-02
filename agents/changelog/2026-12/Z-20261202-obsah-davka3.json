@@ -1,0 +1,207 @@
+{
+ "id": "Z-20261202-obsah-davka3",
+ "datum": "2026-12-02",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+ "zhrnutie": "Dávka 3 (2. 12., 14:10): preklad českých dlhých popisov do slovenčiny u 15 produktov Kruger&Matz z dávky 30. 11. č. 4 (KMDP-135-BK, KM1310, KM1236, KM2022, KM-PPA100, KMDP-45-BK, KM2010, KM0335-5M, KM0335 3 m, KM0859, KM0916, Vision P400, KM1303, KMDP-155-WH, KMDP-155-BK). U KM1310, KM1236 a KM0859 opravený meta titulok. Ceny, viditeľnosť a dostupnosť sa nemenili.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "a769c1ae-9b72-11f1-b8df-bc2411833e01",
+   "model": "KMDP-135-BK",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "6ee00d76-9dce-11f1-96ae-bc2411e8af0e",
+   "model": "KM1310",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Meta titulok orezaný alebo nesprávny",
+     "po": "Opravený slovenský meta titulok"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "f2806878-a284-11f1-9036-bc24110eff41",
+   "model": "KM1236",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Meta titulok orezaný alebo nesprávny",
+     "po": "Opravený slovenský meta titulok"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "1484b8a2-a285-11f1-8dfc-bc24110eff41",
+   "model": "KM2022",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "35113e60-a285-11f1-a06b-bc24110eff41",
+   "model": "KM-PPA100",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "27dbfa5e-a673-11f1-8de2-bc24110eff41",
+   "model": "KMDP-45-BK",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "a9a0ee46-ad85-11f1-9870-bc2411833e01",
+   "model": "KM2010",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e7c49ff8-afe0-11f1-a637-bc2411833e01",
+   "model": "KM0335-5M",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "0cbff5f0-afe1-11f1-b9c4-bc2411833e01",
+   "model": "KM0335 3 m",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "413df930-b6f3-11f1-b965-bc2411833e01",
+   "model": "KM0859",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Meta titulok orezaný alebo nesprávny",
+     "po": "Opravený slovenský meta titulok"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "a2a2d11e-b6f3-11f1-95f3-bc2411833e01",
+   "model": "KM0916",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "766ce2a8-bc73-11f1-bcf1-bc2411e8af0e",
+   "model": "Vision P400",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "eff874e6-be05-11f1-a021-bc2411833e01",
+   "model": "KM1303",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "a25573e6-c1f3-11f1-90aa-bc24110eff41",
+   "model": "KMDP-155-WH",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e0135cca-c1f3-11f1-85e9-bc24110eff41",
+   "model": "KMDP-155-BK",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  }
+ ],
+ "overenie": "updatedFields potvrdené pri každom zápise.",
+ "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+ "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
