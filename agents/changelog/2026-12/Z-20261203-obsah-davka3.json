@@ -1,0 +1,203 @@
+{
+  "id": "Z-20261203-obsah-davka3",
+  "datum": "2026-12-03",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+  "zhrnutie": "13:10: preklad českých dlhých popisov 15 produktov Kruger&Matz (GX-150 ×5, KM0564, KM0907, KM0566, KM1715, IRON 4 4G, KM0554, prenoska TT-602, KM1262, KM1223, KM1225) do slovenčiny; opravené 2 metaTitle.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3a1c89bc-93dc-11f1-91af-bc2411833e01",
+      "model": "GX-150 čierno-biele",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3a2b1536-93dc-11f1-b72a-bc2411833e01",
+      "model": "GX-150 čierno-červené",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3a37d988-93dc-11f1-803b-bc2411833e01",
+      "model": "GX-150 čierno-modré",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3a447cba-93dc-11f1-898f-bc2411833e01",
+      "model": "GX-150 čierne",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "874fab06-93dc-11f1-832b-bc2411833e01",
+      "model": "GX-150 bielo-ružové",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "28110964-93dc-11f1-902a-bc2411833e01",
+      "model": "KM0564",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3921e19c-93dc-11f1-b9c2-bc2411833e01",
+      "model": "KM0907",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        },
+        "meta": {
+          "pred": "Krüger&Matz KM0907, 30 000 mAh",
+          "po": "Powerbanka Krüger&Matz KM0907, 30 000 mAh"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "4ea23260-93dc-11f1-bbfc-bc2411833e01",
+      "model": "KM0566",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "4f3cfe6c-93dc-11f1-af78-bc2411833e01",
+      "model": "KM1715",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "54eff5a8-93dc-11f1-914c-bc2411833e01",
+      "model": "IRON 4 4G",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "6a48d71c-93dc-11f1-b3cc-bc2411833e01",
+      "model": "KM0554",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "7206bea6-93dc-11f1-afa0-bc2411833e01",
+      "model": "prenoska TT-602",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "7c0c709e-93dc-11f1-844a-bc2411833e01",
+      "model": "KM1262",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        },
+        "meta": {
+          "pred": "Kruger & Matz Kábel KRUGER & MATZ KM1262 USB-C - USB-A 0",
+          "po": "Kábel USB-C – USB-A Kruger&Matz KM1262, 0,5 m"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "83c222fc-93dc-11f1-ad8f-bc2411833e01",
+      "model": "KM1223",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "83ce5568-93dc-11f1-a1ae-bc2411833e01",
+      "model": "KM1225",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
