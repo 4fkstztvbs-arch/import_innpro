@@ -1,0 +1,135 @@
+{
+  "id": "Z-20261203-obsah-davka4",
+  "datum": "2026-12-03",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+  "zhrnutie": "15:10: preklad českých dlhých popisov 7 produktov K&M z 1. 12. davka2 (KM0906, Connect S10, KM1995-S, Jack 1,8 m, KM2018, Connect C60, KM0903), oprava českého názvu S10 a českých slov v KM2017. Dávka nedokončená (limit spotreby), ostáva 8 položiek detail-only.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "18f11a22-93dd-11f1-8812-bc2411833e01",
+      "model": "KM2017",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Slovenský popis obsahoval české slová „změť“ a „nezkreslený“.",
+          "po": "Opravené na „zmätok“ a „neskreslený“."
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "42febedc-d1b3-11f1-a435-bc2411833e01",
+      "model": "KM0906",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        },
+        "nazov": {
+          "pred": "KRUGER & MATZ KM0906 Powerbanka 20000 mAh Li-pol",
+          "po": "Powerbanka Kruger&Matz KM0906, 20 000 mAh"
+        },
+        "meta": {
+          "pred": "KRUGER & MATZ KM0906 Powerbanka 20000 mAh Li-pol | premiumstore.sk",
+          "po": "Powerbanka Kruger&Matz KM0906, 20 000 mAh (+ nový meta popis)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "6180c1c4-ea0f-11f1-9648-bc24110eff41",
+      "model": "Connect S10 CO",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        },
+        "nazov": {
+          "pred": "Detektor oxidu uhelnatého Kruger&Matz Connect S10 WiFi Tuya Smart (česky)",
+          "po": "Detektor oxidu uhoľnatého Kruger&Matz Connect S10, Wi-Fi, Tuya Smart"
+        },
+        "meta": {
+          "pred": "Český meta titul a popis",
+          "po": "Detektor CO Kruger&Matz Connect S10, Wi-Fi, Tuya Smart (+ nový meta popis)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3f51fa2a-93dc-11f1-9eb4-bc2411833e01",
+      "model": "KM1995-S",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3bcca88c-93dc-11f1-a40c-bc2411833e01",
+      "model": "Jack 1,8 m",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "8740d464-93dc-11f1-b1df-bc2411833e01",
+      "model": "KM2018",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "89015eea-93dc-11f1-93fa-bc2411833e01",
+      "model": "Connect C60",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        },
+        "meta": {
+          "pred": "Meta popis s nepresným „LED indikácia“",
+          "po": "Nový meta popis (Wi-Fi, Tuya, 5 Mpx, IP66, nočné videnie)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "9d6e384e-93dc-11f1-9083-bc2411833e01",
+      "model": "KM0903",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        },
+        "meta": {
+          "pred": "Krüger&Matz KM0903, 10 000 mAh",
+          "po": "Powerbanka Krüger&Matz KM0903, 10 000 mAh"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
