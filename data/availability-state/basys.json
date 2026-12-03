@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "activeItemCount": 1380,
+  "activeItemCount": 1381,
   "activeProducts": [
     {
       "key": "code:BASYS-109P-1.5",
@@ -598,11 +598,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-B A01684-0100",
-      "code": "BASYS-B A01684-0100",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-B A02195-0100",
       "code": "BASYS-B A02195-0100",
       "ean": ""
@@ -845,11 +840,6 @@
     {
       "key": "code:BASYS-BD 728101",
       "code": "BASYS-BD 728101",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-BD 730076",
-      "code": "BASYS-BD 730076",
       "ean": ""
     },
     {
@@ -1480,6 +1470,11 @@
     {
       "key": "code:BASYS-EN 500345",
       "code": "BASYS-EN 500345",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-EN 500475",
+      "code": "BASYS-EN 500475",
       "ean": ""
     },
     {
@@ -2323,8 +2318,38 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-SE-C7BT-R",
+      "code": "BASYS-SE-C7BT-R",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-SE-C7BT-W",
+      "code": "BASYS-SE-C7BT-W",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-SE-CH3T-S",
+      "code": "BASYS-SE-CH3T-S",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-SE-D10E-S",
       "code": "BASYS-SE-D10E-S",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-SE-E8TW-H",
+      "code": "BASYS-SE-E8TW-H",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-SE-E8TW-Y",
+      "code": "BASYS-SE-E8TW-Y",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-SE-LTC5R-T",
+      "code": "BASYS-SE-LTC5R-T",
       "ean": ""
     },
     {
@@ -3228,11 +3253,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-ULM302MIC",
-      "code": "BASYS-ULM302MIC",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-UMC202HD",
       "code": "BASYS-UMC202HD",
       "ean": ""
@@ -3758,11 +3778,6 @@
       "ean": "0017817803731"
     },
     {
-      "key": "ean:0017817803755",
-      "code": "BASYS-B 829708-0110",
-      "ean": "0017817803755"
-    },
-    {
       "key": "ean:0017817803854",
       "code": "BASYS-B 829679-0110",
       "ean": "0017817803854"
@@ -3781,11 +3796,6 @@
       "key": "ean:0017817803960",
       "code": "BASYS-B 829683-0210",
       "ean": "0017817803960"
-    },
-    {
-      "key": "ean:0017817804882",
-      "code": "BASYS-B 831246-0060",
-      "ean": "0017817804882"
     },
     {
       "key": "ean:0017817804912",
@@ -4381,11 +4391,6 @@
       "key": "ean:0698596028807",
       "code": "BASYS-MEM-II-6.3C",
       "ean": "0698596028807"
-    },
-    {
-      "key": "ean:0698596028814",
-      "code": "BASYS-MEM-ELTG",
-      "ean": "0698596028814"
     },
     {
       "key": "ean:0698596028876",
@@ -6945,6 +6950,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-B A01684-0100",
+      "code": "BASYS-B A01684-0100",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-B112MP3",
       "code": "BASYS-B112MP3",
       "ean": ""
@@ -6962,6 +6972,11 @@
     {
       "key": "code:BASYS-BD 717657",
       "code": "BASYS-BD 717657",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-BD 730076",
+      "code": "BASYS-BD 730076",
       "ean": ""
     },
     {
@@ -7005,11 +7020,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-SE-LTC5R-T",
-      "code": "BASYS-SE-LTC5R-T",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-SU9920",
       "code": "BASYS-SU9920",
       "ean": ""
@@ -7027,6 +7037,11 @@
     {
       "key": "code:BASYS-UFO202",
       "code": "BASYS-UFO202",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-ULM302MIC",
+      "code": "BASYS-ULM302MIC",
       "ean": ""
     },
     {
@@ -7050,6 +7065,16 @@
       "ean": "0017817783521"
     },
     {
+      "key": "ean:0017817803755",
+      "code": "BASYS-B 829708-0110",
+      "ean": "0017817803755"
+    },
+    {
+      "key": "ean:0017817804882",
+      "code": "BASYS-B 831246-0060",
+      "ean": "0017817804882"
+    },
+    {
       "key": "ean:0017817813679",
       "code": "BASYS-B 834167-0100",
       "ean": "0017817813679"
@@ -7063,6 +7088,11 @@
       "key": "ean:0017817819503",
       "code": "BASYS-B 841166-0220",
       "ean": "0017817819503"
+    },
+    {
+      "key": "ean:0698596028814",
+      "code": "BASYS-MEM-ELTG",
+      "ean": "0698596028814"
     },
     {
       "key": "ean:0713757159715",
