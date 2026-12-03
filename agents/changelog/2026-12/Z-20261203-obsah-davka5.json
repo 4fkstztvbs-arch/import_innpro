@@ -1,0 +1,63 @@
+{
+  "id": "Z-20261203-obsah-davka5",
+  "datum": "2026-12-03",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+  "zhrnutie": "17:10: preklad českých dlhých popisov K&M z 1. 12. davka2 (KM1300, KM2021, KM0906.1); AKM2015 už slovenský. KM2021: menu nepodporuje slovenčinu ani češtinu (jazyky podľa dodávateľa).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "9c4fa462-93db-11f1-9b35-bc2411833e01",
+      "model": "KM1300",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "80f9fcd4-93dc-11f1-b2cd-bc2411833e01",
+      "model": "KM2021",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "05792688-93dd-11f1-9215-bc2411833e01",
+      "model": "KM0906.1",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "b8508802-93db-11f1-abc4-bc2411833e01",
+      "model": "AKM2015",
+      "polia": {
+        "poznamka": {
+          "pred": "Overené",
+          "po": "Popis už je v slovenčine, bez zmeny"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
