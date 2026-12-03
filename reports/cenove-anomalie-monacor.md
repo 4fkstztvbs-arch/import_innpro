@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — monacor — 2026-12-02
+# Cenové anomálie vynechané z feedu — monacor — 2026-12-03
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -58,6 +58,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | STM-720-WH | 8051706393172 | Kondenzátorový hraničný mikrofón, biely | nulová/neplatná cena |  | 0.00 € |  |  |
 | T-208A | 4007754026047 | Monacor T-208A 6.3 mm mono zástrčka | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 0.60 € | 1/8.3x | 32 |
 | AIRMT-130 | 4007754250268 | Monacor AIRMT-130 Špičkový výškový reproduktor AIR MOTION TRANSFORMER, 60 W, 8 Ω | cena mimo 8x rozsah mediánu kategórie | 34.90 € | 305.00 € | 8.7x | 27 |
+| ATT-19100 | 4007754205626 | Monacor ATT-19100 6-pásmový ovládač hlasitosti PA pre 482 mm (19") inštaláciu do | cena mimo 8x rozsah mediánu kategórie | 42.00 € | 378.00 € | 9.0x | 34 |
 | CAT-1TEST | 4007754232011 | Monacor CAT-1TEST Tester liniek | cena mimo 8x rozsah mediánu kategórie | 247.25 € | 12.00 € | 1/20.6x | 6 |
 | CDMX-3 | 4007754210811 | Monacor CDMX-3 Ovládací kábel, 100 m | cena mimo 8x rozsah mediánu kategórie | 12.50 € | 185.00 € | 14.8x | 13 |
 | CR-2016 |  | Panasonic CR-2016 Lítiové batérie CR2016 | cena mimo 8x rozsah mediánu kategórie | 35.95 € | 1.90 € | 1/18.9x | 10 |
@@ -67,9 +68,10 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | MCS-180 | 4007754166415 | Monacor MCS-180 Zásuvková lišta pre montáž do racku | cena mimo 8x rozsah mediánu kategórie | 3.50 € | 165.00 € | 47.1x | 8 |
 | MZF-8645 | 4007754072433 | Monacor MZF-8645 Sada montážnych skrutiek | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 5.30 € | 1/8.3x | 21 |
 | NA-2MJTX | 4007754192490 | Neutrik NA-2MJTX NEUTRIK XLR/6.3 mm vyrovnávací adaptér/uzemňovací izolátor | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 56.00 € | 11.2x | 32 |
-| OLA-35JT | 4051366119246 | ORG OLA-35JT Toslink adaptér | cena mimo 8x rozsah mediánu kategórie | 19.90 € | 1.40 € | 1/14.2x | 7 |
-| OLA-35T | 4051366119222 | ORG OLA-35T Toslink adaptér | cena mimo 8x rozsah mediánu kategórie | 19.90 € | 1.60 € | 1/12.4x | 7 |
-| PA-1120DMT | 4007754242935 | Monacor PA-1120DMT Digitálny modul pre ukladanie správ a časov | cena mimo 8x rozsah mediánu kategórie | 74.25 € | 625.00 € | 8.4x | 10 |
+| OLA-35JT | 4051366119246 | ORG OLA-35JT Toslink adaptér | cena mimo 8x rozsah mediánu kategórie | 14.00 € | 1.40 € | 1/10.0x | 11 |
+| OLA-35T | 4051366119222 | ORG OLA-35T Toslink adaptér | cena mimo 8x rozsah mediánu kategórie | 14.00 € | 1.60 € | 1/8.8x | 11 |
+| PA-1120DMT | 4007754242935 | Monacor PA-1120DMT Digitálny modul pre ukladanie správ a časov | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 625.00 € | 11.8x | 11 |
+| PA-1140RCD | 4007754226812 | Monacor PA-1140RCD RDS tuner/CD prehrávač s USB rozhraním | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 545.00 € | 10.3x | 11 |
 | RBT-35SR | 4007754239737 | Monacor RBT-35SR Vysokokvalitné stuhové výškové reproduktory, v páre, 12 W, 7 Ω | cena mimo 8x rozsah mediánu kategórie | 34.90 € | 340.00 € | 9.7x | 27 |
 | SP-39 | 4007754226379 | Monacor SP-39 Slúchadlový reproduktor, 32 Ω | cena mimo 8x rozsah mediánu kategórie | 34.50 € | 3.60 € | 1/9.6x | 10 |
 | TXA-1000BAG | 4007754208948 | Monacor TXA-1000BAG Ochranné puzdro | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 49.00 € | 1/8.4x | 21 |
@@ -85,23 +87,26 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | DPVEN-04 | 4007754262926 | ORG DPVEN-04 482 mm (19") ventilačný modul, 1 U, so 4 ventilátormi | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 570.00 € | 13.0x | 21 |
 | CH-8 | 4007754261134 | JTS CH-8 Transportný kufrík s funkciou nabíjania | cena mimo 8x rozsah mediánu kategórie | 27.45 € | 1263.00 € | 46.0x | 14 |
 | G3CH-2 | 4007754268591 | JTS G3CH-2 Nabíjacia stanica | cena mimo 8x rozsah mediánu kategórie | 27.45 € | 234.00 € | 8.5x | 14 |
-| FLAT-M200BAG | 4007754272543 | IMG Stage Line FLAT-M200BAG Transportná a ochranná taška pre FLAT-M200 | cena mimo 8x rozsah mediánu kategórie | 523.00 € | 65.00 € | 1/8.0x | 27 |
-| DRM-882LAN | 4007754272468 | Monacor DRM-882LAN Digitálny 8x8 matrix router | cena mimo 8x rozsah mediánu kategórie | 212.00 € | 2452.00 € | 11.6x | 5 |
 | ATS-80EM | 4007754273793 | Monacor ATS-80EM Earphone microphone for ATS 80T | cena mimo 8x rozsah mediánu kategórie | 429.50 € | 26.50 € | 1/16.2x | 7 |
 | RM/MXR-60 | 4007754275841 | IMG Stage Line RM/MXR-60 482 mm (19") sada montážnych konzol pre MXR-60 | cena mimo 8x rozsah mediánu kategórie | 195.00 € | 22.50 € | 1/8.7x | 26 |
 | RM/MXR-80 | 4007754275858 | IMG Stage Line RM/MXR-80 482 mm sada montážnych konzol pre MXR-80 | cena mimo 8x rozsah mediánu kategórie | 195.00 € | 22.50 € | 1/8.7x | 26 |
-| R-H6200T/SW | 8588008802427 | ARVOX R-H6200T/SW Štadiónový reproduktor | cena mimo 8x rozsah mediánu kategórie | 62.25 € | 712.50 € | 11.4x | 14 |
-| RM-4125DX | 4007754428261 | Monacor RM-4125DX 482 mm (19") mounting bracket kit for PA-4125DX and PA-4125DX/ | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 41.90 € | 1/19.9x | 9 |
-| WM-4125DX | 4007754428278 | Monacor WM-4125DX Wall mounting bracket for PA-4125DX and PA-4125DX/DT | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 22.00 € | 1/37.9x | 9 |
-| MZZX300 | 8051361591432 | ZZIPP MZZX300 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 148.50 € | 15.00 € | 1/9.9x | 12 |
-| MZZX500 | 8051361591449 | ZZIPP MZZX500 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 148.50 € | 17.90 € | 1/8.3x | 12 |
-| SPZZ515 | 8051361591890 | ZZIPP SPZZ515 Reproduktorový kábel | cena mimo 8x rozsah mediánu kategórie | 209.00 € | 2.00 € | 1/104.5x | 24 |
+| PA-1200IRD | 4007754418002 | Monacor PA-1200IRD Internet radio DAB+/FM RDS tuner insertion with BT and USB in | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 439.00 € | 8.3x | 11 |
+| R-H6200T/SW | 8588008802427 | ARVOX R-H6200T/SW Štadiónový reproduktor | cena mimo 8x rozsah mediánu kategórie | 71.00 € | 712.50 € | 10.0x | 19 |
+| RM-4125DX | 4007754428261 | Monacor RM-4125DX 482 mm (19") mounting bracket kit for PA-4125DX and PA-4125DX/ | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 41.90 € | 1/19.9x | 10 |
+| WM-4125DX | 4007754428278 | Monacor WM-4125DX Wall mounting bracket for PA-4125DX and PA-4125DX/DT | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 22.00 € | 1/37.9x | 10 |
+| MZZX300 | 8051361591432 | ZZIPP MZZX300 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 149.00 € | 15.00 € | 1/9.9x | 13 |
+| MZZX500 | 8051361591449 | ZZIPP MZZX500 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 149.00 € | 17.90 € | 1/8.3x | 13 |
+| SPZZ515 | 8051361591890 | ZZIPP SPZZ515 Reproduktorový kábel | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 2.00 € | 1/111.5x | 26 |
+| EVOCAHP300B | 8051706393875 | Helvia EVOCAHP300B High-Power 2-Way 12” Projector Speaker for Outdoor (Black) | cena mimo 8x rozsah mediánu kategórie | 71.00 € | 822.00 € | 11.6x | 19 |
+| SM-FRC5-100BL | 8054301335769 | Helvia SM-FRC5-100BL Flame Retardant CAT5e cable reel (100 mt) | cena mimo 8x rozsah mediánu kategórie | 39.50 € | 370.00 € | 9.4x | 9 |
+| SM-FRC6-300B | 8054301335776 | Helvia SM-FRC6-300B Flame Retardant CAT6e cable reel (300 mt) | cena mimo 8x rozsah mediánu kategórie | 39.50 € | 1429.00 € | 36.2x | 9 |
 | FOGFLUIDPRO20L | 3700752712431 | Evoli FOGFLUIDPRO20L Fluids | cena mimo 8x rozsah mediánu kategórie | 11.00 € | 112.00 € | 10.2x | 19 |
 | FOGJETCO2IP | 3700752719973 | Evoli FOGJETCO2IP Smoke Machine | cena mimo 8x rozsah mediánu kategórie | 97.00 € | 3074.00 € | 31.7x | 14 |
 | LUMINAH200SET | 3700752717894 | Evoli LUMINAH200SET Moving Heads Spot | cena mimo 8x rozsah mediánu kategórie | 513.00 € | 5617.00 € | 10.9x | 10 |
 | THUNDERKOLORSET | 3700752717726 | Evoli THUNDERKOLORSET Moving Heads Wash | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 3578.00 € | 8.7x | 9 |
 | SC2288BAT | 3700752715692 | HPA SC2288BAT Conferencing System | cena mimo 8x rozsah mediánu kategórie | 318.00 € | 27.50 € | 1/11.6x | 5 |
-| BOBHP15MM10M0 | 3700752706904 | Plugg BOBHP15MM10M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 209.00 € | 13.90 € | 1/15.0x | 24 |
-| BOBHP15MM20M0 | 3700752706911 | Plugg BOBHP15MM20M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 209.00 € | 25.50 € | 1/8.2x | 24 |
-| BOBHP25MM10M0 | 3700752706942 | Plugg BOBHP25MM10M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 209.00 € | 21.00 € | 1/10.0x | 24 |
-| LINK-2150 | 5903181690143 | LAUD LINK-2150 Inštalačný reproduktorový kábel 100 V, 2 × 1,5 mm², samozhášavý,  | cena mimo 8x rozsah mediánu kategórie | 209.00 € | 1.80 € | 1/116.1x | 24 |
+| BOBHP15MM10M0 | 3700752706904 | Plugg BOBHP15MM10M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 13.90 € | 1/16.0x | 26 |
+| BOBHP15MM20M0 | 3700752706911 | Plugg BOBHP15MM20M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 25.50 € | 1/8.7x | 26 |
+| BOBHP25MM10M0 | 3700752706942 | Plugg BOBHP25MM10M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 21.00 € | 1/10.6x | 26 |
+| HPMA-RACKKIT1 | 8054301339828 | Helvia HPMA-RACKKIT1 Rack-Mount Kit for HELVIA HPMA Series Mixer Amplifiers | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 6.00 € | 1/8.8x | 11 |
+| LINK-2150 | 5903181690143 | LAUD LINK-2150 Inštalačný reproduktorový kábel 100 V, 2 × 1,5 mm², samozhášavý,  | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 1.80 € | 1/123.9x | 26 |
