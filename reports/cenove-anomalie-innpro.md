@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-02
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-03
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -405,12 +405,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 094445 | 6972792471440 | Klávesnica ATTACK SHARK X98PRO (fialová) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094446 | 6972792471433 | Klávesnica ATTACK SHARK X98PRO (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 089264 | 6937452751379 | Rukoväť s batériou PGY | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094928 | 6924922272373 | Inteligentná LED žiarovka Yeelight D1 – balenie po 4 kusoch | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094929 | 6924922271253 | Inteligentné stropné svietidlo Yeelight S1 320 mm | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094930 | 6924922271260 | Inteligentné stropné svietidlo Yeelight S1 450 mm | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094931 | 6924922272137 | Inteligentné stropné svietidlo Yeelight E1 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094932 | 6924922272144 | Inteligentné stropné svietidlo Yeelight E1 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094933 | 6924922272151 | Inteligentné stropné svietidlo Yeelight E1 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095344 | 6952344227503 | LED panel RGBWW GODOX LDX50R | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095353 | 6952344221334 | LED trubicové svietidlo GODOX TL30 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095355 | 6952344243183 | Dvojfarebné LED svietidlo GODOX Litemons LA300Bi | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -422,9 +416,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 095378 | 6952344241752 | Flexibilné plnofarebné LED svietidlo Godox FL100R K1 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096061 | 6934915213405 | Autokamera DDPAI Z60 Pro 2026 4G Wi-Fi 2CH | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096143 | 6976037363446 | AVATTO GW40-W Brána pre inteligentnú domácnosť ZigBee, Wi-Fi (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096328 | 6975116296736 | Dávkovač vody ROJECO RYSJLMZO-02/PWC-106 2,5 l | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096329 | 6975116296712 | Sklenený dávkovač vody ROJECO RYSJJTO-04/DR-368-A 3 l | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096330 | 6975116296552 | Nerezová fontánka ROJECO RYSJ-10 4 l | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096506 | 6942580510460 | Smartfón FOSSIBOT F117 s operačným systémom Android 16 a 8 GB RAM (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096511 | 6942580510514 | Tablet FOSSIBOT Tab 12 Android 14 10.95" 6GB (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096335 | 5905156114005 | Paint sprayer HILDA SP500I 500W | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -531,18 +522,18 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096745 | 6978414651207 | Wireless Keyboard AKKO Air 01 Cloud Switch (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096746 | 6978414653058 | Wireless Keyboard AKKO Air 01 drift switch (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096747 | 6978414653065 | Wireless Keyboard AKKO Air 01 Summer switch (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096748 | 6978414653072 | Wireless Keyboard AKKO Air 01 Winter Switch (white) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096748 | 6978414653072 | Bezdrôtová klávesnica AKKO Air 01 Winter Switch (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096749 | 6978414653027 | Wireless Keyboard AKKO Air 01 Cloud Switch (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096750 | 6978414652976 | Wireless Keyboard AKKO Air 01 drift switch (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096751 | 6978414654369 | Wireless keyboard AKKO Air 01 2.4G+BT (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096752 | 6978414653041 | Wireless Keyboard AKKO Air 01 Winter Switch (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096753 | 6925758630979 | Wireless keyboard AKKO MU02 Mountain Seclusion 2.4G+BT (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096753 | 6925758630979 | Bezdrôtová klávesnica AKKO MU02 Mountain Seclusion 2.4G+BT (hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096754 | 6978414653591 | Mechanical Keyboard AKKO 3108 V3 (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096755 | 6978414653607 | Mechanical keyboard AKKO 3108 V3 Glacier (white-blue) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096756 | 6978414653584 | Mechanical keyboard AKKO 3108 V3 Prunus Lannesiana (white-pink) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096757 | 6975351385943 | Magnetic keyboard AKKO MonsGeek FUN60 Pro-ST (black) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096757 | 6975351385943 | Magnetická klávesnica AKKO MonsGeek FUN60 Pro-ST (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096758 | 6975351385950 | Wireless keyboard AKKO MonsGeek FUN60 Pro-ST 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096759 | 6975351385936 | Magnetic keyboard AKKO MonsGeek FUN60 Pro-ST (white) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096759 | 6975351385936 | Magnetická klávesnica AKKO MonsGeek FUN60 Pro-ST (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096760 | 6975351385967 | Wireless keyboard AKKO MonsGeek FUN60 Pro-ST 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096762 | 6975351386049 | Wireless keyboard AKKO MonsGeek FUN60 Ultra-ST (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096763 | 6975351386742 | Magnetic keyboard AKKO MonsGeek FUN68 HE-ST (white) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -563,13 +554,13 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096778 | 6927388500523 | Wireless keyboard AKKO 5098 V5 screen (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096779 | 6927388500998 | Wireless keyboard AKKO 5098 V5 screen Prunus (white-pink) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096780 | 6927388501216 | Wireless keyboard AKKO 5098 V5 screen Glacier (white-blue) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096781 | 6925758630405 | Wireless mouse AKKO Fortune Cat 2.4G+BT (white-orange) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096781 | 6925758630405 | Bezdrôtová myš AKKO Fortune Cat 2,4 G+BT (bielo-oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096782 | 6925758630146 | Wireless mouse AKKO Calico Cat 2.4G+BT (white-brown) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096783 | 6925758630153 | Wireless mouse AKKO Ragdoll Cat 2.4G+BT (white-brown) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096784 | 6925758627252 | Wireless Mouse AKKO Cat Angie 2.4G+BT (pink) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096785 | 6925758627276 | Wireless Mouse AKKO Cat Kate 2.4G+BT (orange) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096786 | 6925758627269 | Wireless mouse AKKO Cat Mimo 2.4G+BT (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096787 | 6925758629362 | Wireless mouse AKKO Capybara 2.4G+BT (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096783 | 6925758630153 | Bezdrôtová myš AKKO Ragdoll Cat 2,4 G+BT (bielo-hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096784 | 6925758627252 | Bezdrôtová myš AKKO Cat Angie 2,4 G+BT (ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096785 | 6925758627276 | Bezdrôtová myš AKKO Cat Kate 2,4 G+BT (oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096786 | 6925758627269 | Bezdrôtová myš AKKO Cat Mimo 2,4 G+BT (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096787 | 6925758629362 | Bezdrôtová myš AKKO Capybara 2,4 G+BT (hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096788 | 6925758630399 | Wireless Mouse AKKO Capybara 2.4G (pink) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096789 | 6978414652761 | Mouse pad AKKO Lord of Mysteries frosted glass 400x300mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096790 | 6978414651535 | Mouse pad AKKO Spy Family | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -623,5 +614,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097133 | 6976654463260 | Thermal Label Printer XPRINTER MP2, USB+BT (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097134 | 6974657415361 | Portable printer A4 XPRINTER P83 thermal, USB+BT (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097219 | 5905156115392 | Inspection camera 3in1 INSKAM Y101 3.9mm | nulová/neplatná cena |  | 0.00 € |  |  |
+| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
+| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |

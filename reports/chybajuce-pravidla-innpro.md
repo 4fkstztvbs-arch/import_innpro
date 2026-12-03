@@ -1,8 +1,8 @@
 # Chýbajúce pravidlá zaradenia — innpro
 
-Kontrola z 2026-12-02 15:43 UTC.
+Kontrola z 2026-12-03 12:09 UTC.
 
-**10 ciest bez pravidla, 29 produktov bez kategórie.**
+**9 ciest bez pravidla, 28 produktov bez kategórie.**
 
 Doplň ich do `data/kategorie/innpro.json` — kľúč je cesta z feedu, hodnota uzol
 stromu. Stačí pravidlo na spoločnom prefixe, platí pre celú vetvu pod ním.
@@ -15,7 +15,6 @@ stromu. Stačí pravidlo na spoločnom prefixe, platí pre celú vetvu pod ním.
 | `IT príslušenstvo > Monitory` | 3 | Monitor DarkFlash 9,2" IPS V92 (čierny); Monitor Darkflash 9,2" IPS V92 (biely); Monitor Uperfect UGame C2 Pro 16" |
 | `Kreatívne technológie > Príslušenstvo pre 3D skenery` | 3 | Softvér Revo Design Pro (trvalá licencia) – elektronický kód; Softvér Revo Measure, samostatná verzia (trvalá licencia) – elektronický kód; Revo Measure Software Professional Edition (3-ročná licencia) – elektronický kód |
 | `Malé domáce spotrebiče > Grily > Toastovače` | 2 | Elektrický gril MOVA IG20 Pro; Elektrický gril AMZCHEF CE-LS-GC02C-H-WP |
-| `Náradie > Stavebné náradie` | 1 | Deli Tools sponky typu T EDL238010, 2000 kusov |
 | `DJI Care Refresh > DJI Care Refresh - elektroniczne` | 1 | Program ochrany DJI Care Refresh pre Osmo Mobile 8P (2-ročný program) – digitálny kód |
 | `Príslušenstvo GSM > Lokátory Bluetooth` | 1 | GPS lokátor MOVA SureTrack Pro pre domáce zvieratá |
 | `Príslušenstvo GSM > Obaly na telefóny > Puzdrá na príslušenstvo` | 1 | Samostatné nabíjacie puzdro pre VR RayNeo iO |
