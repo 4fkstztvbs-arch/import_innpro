@@ -1,0 +1,203 @@
+{
+ "id": "Z-20261203-obsah-davka1",
+ "datum": "2026-12-03",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+ "zhrnutie": "Dávka 6 (3. 12., 09:10): preklad českých dlhých popisov do slovenčiny u 15 produktov Kruger&Matz z dávky 29. 11. č. 4 (KMPB2-W, Simple 923 4G, KM0816.1, GX-150, HDMI 8K 1,8 m, KM1213, KM00035, KM1301, KM1450-45, KM1450-90, KM0559, KM0911, KM0912, KM0913-B, KM2241-C). Opravený meta popis u Simple 923 4G a KM1301 (vrátane krátkeho popisu). Ceny, viditeľnosť a dostupnosť sa nemenili.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "9efa2b28-93dc-11f1-8587-bc2411833e01",
+   "model": "KMPB2-W",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "9f96972e-93dc-11f1-bfae-bc2411833e01",
+   "model": "Simple 923 4G",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Gramaticky chybný meta popis",
+     "po": "Opravený slovenský meta popis"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "a67b890a-93dc-11f1-ad1a-bc2411833e01",
+   "model": "KM0816.1",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "bee04ef4-93dc-11f1-bf55-bc2411833e01",
+   "model": "GX-150",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "a440aaf8-93dc-11f1-9d0d-bc2411833e01",
+   "model": "HDMI 8K 1,8 m",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "ba29b88c-93dc-11f1-99e2-bc2411833e01",
+   "model": "KM1213",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "bec50d1a-93dc-11f1-99e5-bc2411833e01",
+   "model": "KM00035",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "ccadb576-93dc-11f1-b411-bc2411833e01",
+   "model": "KM1301",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    },
+    "meta": {
+     "pred": "Meta popis s nesprávnym údajom (140 cm, stolík) a krátky popis nepresný",
+     "po": "Opravený meta popis a krátky popis: nástenný polohovateľný držiak TV 32\"–55\", 40 kg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "cf30fd8a-93dc-11f1-bf38-bc2411833e01",
+   "model": "KM1450-45",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "cf3d063e-93dc-11f1-9658-bc2411833e01",
+   "model": "KM1450-90",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d16e8f22-93dc-11f1-8acf-bc2411833e01",
+   "model": "KM0559",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d3c9ac2a-93dc-11f1-8c4a-bc2411833e01",
+   "model": "KM0911",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d3da5bf6-93dc-11f1-92d7-bc2411833e01",
+   "model": "KM0912",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "d3e75d10-93dc-11f1-9b30-bc2411833e01",
+   "model": "KM0913-B",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "dd9edea0-93dc-11f1-a625-bc2411833e01",
+   "model": "KM2241-C",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+     "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+    }
+   }
+  }
+ ],
+ "overenie": "updatedFields potvrdené pri každom zápise.",
+ "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+ "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
