@@ -143,6 +143,42 @@
           "po": "Hi-Fi veža Kruger&Matz KM1995, CD, DAB+/FM"
         }
       }
+    },
+    {
+      "typ": "produkt",
+      "kod": "TT-501",
+      "guid": "ed8b0314-d98e-11f1-a781-bc2411e8af0e",
+      "model": "TT-501",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český dlhý popis",
+          "po": "slovenský preklad"
+        },
+        "meta": {
+          "pred": "český meta popis",
+          "po": "slovenský meta popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "KM0224-V3",
+      "guid": "ea0a661a-de45-11f1-8a0c-bc2411e8af0e",
+      "model": "KM0224-V3",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český dlhý popis",
+          "po": "slovenský preklad"
+        },
+        "nazov": {
+          "pred": "Kruger&Matz KM0224-V3  24\" ( 61 cm ) Smart televizor VIDAA",
+          "po": "Smart televízor Kruger&Matz KM0224-V3 24\" (61 cm) VIDAA"
+        },
+        "meta": {
+          "pred": "skrátený český meta titul (…)",
+          "po": "Smart televízor Kruger&Matz KM0224-V3, 24\", VIDAA + nový meta popis"
+        }
+      }
     }
   ],
   "overenie": "updatedFields potvrdené pri každom zápise.",
