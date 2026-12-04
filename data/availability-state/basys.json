@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "activeItemCount": 1381,
+  "activeItemCount": 1380,
   "activeProducts": [
     {
       "key": "code:BASYS-109P-1.5",
@@ -515,11 +515,6 @@
     {
       "key": "code:BASYS-B 884369-0010",
       "code": "BASYS-B 884369-0010",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-B 887612-0700",
-      "code": "BASYS-B 887612-0700",
       "ean": ""
     },
     {
@@ -3253,6 +3248,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-ULM302MIC",
+      "code": "BASYS-ULM302MIC",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-UMC202HD",
       "code": "BASYS-UMC202HD",
       "ean": ""
@@ -5288,11 +5288,6 @@
       "ean": "4010118727719"
     },
     {
-      "key": "ean:4010118728488",
-      "code": "BASYS-BD 728489",
-      "ean": "4010118728488"
-    },
-    {
       "key": "ean:4010118729904",
       "code": "BASYS-BD 729906",
       "ean": "4010118729904"
@@ -6945,6 +6940,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-B 887612-0700",
+      "code": "BASYS-B 887612-0700",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-B 893797-0100",
       "code": "BASYS-B 893797-0100",
       "ean": ""
@@ -7040,11 +7040,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-ULM302MIC",
-      "code": "BASYS-ULM302MIC",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-VQ1800D",
       "code": "BASYS-VQ1800D",
       "ean": ""
@@ -7103,6 +7098,11 @@
       "key": "ean:4010118445316",
       "code": "BASYS-BD 445312",
       "ean": "4010118445316"
+    },
+    {
+      "key": "ean:4010118728488",
+      "code": "BASYS-BD 728489",
+      "ean": "4010118728488"
     },
     {
       "key": "ean:4033653013123",
