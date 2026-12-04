@@ -1,6 +1,6 @@
 # Produkty bez kategórie (skryté)
 
-Kontrola z 2026-12-04 17:19 UTC.
+Kontrola z 2026-12-04 18:32 UTC.
 
 Týmto produktom dodávateľ neposiela vo feede kategóriu, takže by v e-shope
 zostali mimo navigácie. Sú preto nastavené ako **skryté**. Keď sa pre ne nájde správna
@@ -13,7 +13,13 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 |---|---|
 | `MS-GARNI 1NG3` | Integrované čidlo Garni 1NG pre meteostanice Garni (AT_MS-GARNI 1NG3) |
 
-## innpro — 21 ks
+## basys — 1 ks
+
+| Kód | Produkt |
+|---|---|
+| `BASYS-B112D2` | Aktívny PA reproduktor Behringer EUROLIVE B112D, 12″ |
+
+## innpro — 20 ks
 
 | Kód | Produkt |
 |---|---|
@@ -37,7 +43,6 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 | `095731` | Softvér Revo Measure, samostatná verzia (trvalá licencia) – elektronický kód |
 | `095733` | Revo Measure Software Professional Edition (3-ročná licencia) – elektronický kód |
 | `096162` | Pamäťová karta DDPAI 64GB microSD U3 |
-| `096164` | Pamäťová karta DDPAI microSD 256GB U3 |
 
 ## kb — 8 ks
 
