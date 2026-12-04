@@ -111,6 +111,38 @@
           "po": "Opravené na „cúvacou kamerou“"
         }
       }
+    },
+    {
+      "typ": "produkt",
+      "kod": "KM0391",
+      "guid": "71b6a6bc-d27c-11f1-abaa-bc2411e8af0e",
+      "model": "KM0391",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český dlhý popis",
+          "po": "slovenský preklad"
+        },
+        "meta": {
+          "pred": "Český/skrátený meta titul (so znakom …)",
+          "po": "USB-C hub Kruger&Matz KM0391, HDMI, USB, RJ45 + nový meta popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "KM1995",
+      "guid": "83cac6fa-bbaa-11f1-96c9-bc2411e8af0e",
+      "model": "KM1995",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český dlhý popis",
+          "po": "slovenský preklad"
+        },
+        "meta": {
+          "pred": "Český/skrátený meta titul (so znakom …)",
+          "po": "Hi-Fi veža Kruger&Matz KM1995, CD, DAB+/FM"
+        }
+      }
     }
   ],
   "overenie": "updatedFields potvrdené pri každom zápise.",
