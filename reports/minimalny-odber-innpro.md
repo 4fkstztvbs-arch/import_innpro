@@ -1,8 +1,8 @@
 # Minimálny odber — InnPro
 
-Kontrola z 2026-12-03 20:16 UTC.
+Kontrola z 2026-12-04 08:49 UTC.
 
-InnPro pri **360** produktoch uvádza minimálny odber väčší než 1 kus.
+InnPro pri **363** produktoch uvádza minimálny odber väčší než 1 kus.
 Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 
 | Kód | Produkt | Maloobchodné | Veľkoobchodné |
@@ -62,6 +62,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `043032` | Stojanová základňa vypínača Sonoff NSPanel (čierny) | — | 5 |
 | `043228` | Sáčky na psie exkrementy PetKit - 8 roliek | — | 5 |
 | `044828` | Joyroom JR-14S1 čierne puzdro pre iPhone 14 | — | 5 |
+| `044830` | Joyroom JR-14S3 čierne puzdro pre iPhone 14 Plus | — | 5 |
 | `044806` | Joyroom JR-G04 Glass iPhone 14 Pro Max 6.7 (ochrana očí) | — | 5 |
 | `044441` | Baseus Crystal Tvrdené sklo 0,3 mm pre tablet Huawei MatePad | — | 4 |
 | `046683` | Vodotesné puzdro pre relé Sonoff IP66 | — | 5 |
@@ -100,7 +101,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `057603` | TELESIN Sada tvrdeného skla pre DJI ACTION 3/4/5pro | — | 5 |
 | `060076` | Ochranná taška / puzdro Telesin pre GoPro Hero 9 / Hero 10 / | — | 5 |
 | `058012` | Puzdro na telefón Baseus Magnetic Crystal Clear pre iPhone 1 | — | 5 |
-| `058013` | Puzdro na telefón Baseus Magnetic Crystal Clear pre iPhone 1 | — | 4 |
+| `058013` | Puzdro na telefón Baseus Magnetic Crystal Clear pre iPhone 1 | — | 3 |
 | `058014` | Puzdro na telefón Baseus Magnetic Crystal Clear pre iPhone 1 | — | 5 |
 | `060080` | Ochranná taška / puzdro Telesin for action cameras (GP-CPB-9 | — | 5 |
 | `058032` | Phone case Baseus Magnetic Crystal Clear for iPhone 11 Pro M | — | 5 |
@@ -136,8 +137,10 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `066874` | Multifunctional Adapter Mount SUNNYLIFE for DJI Avata 2 | — | 5 |
 | `067464` | Silicone Protective Case PULUZ for DJI RC 2 (grey) | — | 5 |
 | `067463` | Silicone protective case PULUZ for DJI RC 2 (black) | — | 5 |
+| `066276` | Lens Protector Nillkin for Samsung Galaxy S24+ (3 Pieces) | — | 5 |
 | `067767` | Anti-glare lens and gimbal cover Sunnylife for DJI Avata 2 | — | 5 |
 | `067770` | Protective case Sunnylife for Insta360 X4 | — | 5 |
+| `066322` | Case Nillkin Super Frosted Shield Pro for Samsung Galaxy A15 | — | 5 |
 | `068234` | Silicone Cover Case Set with Strap PULUZ For DJI OSMO Pocket | — | 5 |
 | `068805` | Mini Bag PULUZ for DJI Osmo Pocket 3 (Black) | — | 5 |
 | `068803` | Mini Body Bag PULUZ For DJI Osmo Action 5 Pro / 4 / 3 (Black | — | 5 |
@@ -163,9 +166,8 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `070827` | Superfire HL96 headlamp flashlight | — | 5 |
 | `071368` | Filter HEPA vysávača Deerma DEM-T20W/T30W | — | 5 |
 | `071040` | WAUDOG natural leather dog leash 20 mm wide, 122 cm long pin | — | 5 |
-| `071017` | Počítačový ventilátor Darkflash DM20 (čierny) | — | 5 |
+| `071017` | Počítačový ventilátor Darkflash DM20 (čierny) | — | 3 |
 | `071018` | Počítačový ventilátor Darkflash DM20 (biely) | — | 5 |
-| `071868` | SUNNYLIFE propeller guard for DJI Neo (black) | — | 4 |
 | `071869` | SUNNYLIFE propeller guard for DJI Neo (gray) | — | 5 |
 | `071871` | SUNNYLIFE propeller guard for DJI Neo (orange) | — | 5 |
 | `071859` | Sunnylife landing gear upgrade for DJI Neo (gray) | — | 5 |
@@ -175,7 +177,9 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `071867` | Sunnylife protective case for 3 batteries for DJI Neo | — | 5 |
 | `071892` | Sunnylife overlay for DJI Neo | — | 5 |
 | `071893` | Sunnylife tempered glass for DJI Action 5 Pro | — | 5 |
+| `072565` | Etui Vention KUHM0-40 pre iPhone 16 Pro Max MagSafe (Záložný | — | 5 |
 | `072586` | Vention KUHV0-40 Puzdro pre iPhone 16 ProMax MagSafe (fialov | — | 5 |
+| `072588` | Puzdro Vention KUHG0-20 pre iPhone 16 Plus MagSafe (zelené) | — | 5 |
 | `069349` | Decorative cover / cap for T5 SONOFF Cartoon 2C touch switch | — | 5 |
 | `069350` | Decorative cover / cap for T5 SONOFF Cartoon 3C touch switch | — | 5 |
 | `069351` | Decorative cover / cap for T5 SONOFF Star 1C touch switch | — | 5 |
@@ -232,7 +236,6 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `081526` | Puzdro na batérie Sunnylife pre Mini 5 Pro (pre 1 batériu) | — | 5 |
 | `081527` | Etui na batérii Sunnylife Mini 5 Pro (na 2 batérie) | — | 5 |
 | `081528` | Etui na batérii Sunnylife Mini 5 Pro (na 3 batérie) | — | 5 |
-| `081549` | Sunnylife G031 plastový kryt objektívu pre OSMO 360 | — | 5 |
 | `081550` | Silikónový kryt šošoviek Sunnylife SG034 pre OSMO 360 | — | 5 |
 | `081553` | Sunnylife SN027 polootvorené plastové ochranné puzdro (čiern | — | 5 |
 | `081555` | Silikónový ochranný kryt kompatibilný so Sunnylife SG034 | — | 5 |
@@ -342,7 +345,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `089658` | Silikónové puzdro Puluz pre GoPro HERO12, HERO11, HERO10 a H | — | 5 |
 | `089659` | Odolný kryt objektívu Puluz pre GoPro HERO13 Black (čierny) | — | 5 |
 | `089660` | Dokovacia stanica Puluz pre DJI Osmo Pocket 3 (čierna) | — | 5 |
-| `089661` | Ochranná fólia na objektív Puluz pre GoPro HERO12, HERO11, H | — | 4 |
+| `089661` | Ochranná fólia na objektív Puluz pre GoPro HERO12, HERO11, H | — | 3 |
 | `089663` | Tvrdené sklo Puluz pre DJI Osmo Action 4 (číre) | — | 5 |
 | `089666` | Penový ochranný kryt Puluz pre Insta360 X5, X4 a X3 (balenie | — | 5 |
 | `089671` | Skladací statív Puluz pre mobilné telefóny | — | 5 |

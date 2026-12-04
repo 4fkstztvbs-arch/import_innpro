@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-03
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-04
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -300,110 +300,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 093465 | 6975274260402 | Solárny panel ALLPOWERS SF200 200 W, ohybný | nulová/neplatná cena |  | 0.00 € |  |  |
 | 093470 | 6975274260457 | Solárny panel Allpowers SP039 600 W, monokryštalický, prenosný | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094052 | 6975828005206 | Nabíjacia stanica Wallbox dé  11 kW s 5 m káblom | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094334 | 6972792470351 | Mechanická klávesnica ATTACK SHARK K75 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094335 | 6979033730144 | Slúchadlá ATTACK SHARK L30PRO (biele) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094336 | 6979033730205 | Slúchadlá ATTACK SHARK L30PRO (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094337 | 6979033730137 | Slúchadlá ATTACK SHARK L30PRO (čierne a červené) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094338 | 6979033730519 | Slúchadlá ATTACK SHARK L50PRO (biele) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094339 | 6979033730502 | Slúchadlá ATTACK SHARK L50PRO (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094340 | 6972792471983 | Slúchadlá ATTACK SHARK L80 PRO (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094341 | 6972792470610 | Slúchadlá ATTACK SHARK L80 PRO (biele) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094342 | 6979033730359 | Klávesnica ATTACK SHARK M36HE (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094343 | 6979033730342 | Klávesnica ATTACK SHARK M36HE (biely obrys) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094344 | 6972792470474 | Klávesnica ATTACK SHARK M86 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094345 | 6972792471525 | Klávesnica ATTACK SHARK M86 (Moonlit Night) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094346 | 6972792471648 | Herná klávesnica ATTACK SHARK M87PROV2RGB (biely obrys) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094347 | 6972792470191 | Myš ATTACK SHARK R1 s 3 režimami (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094348 | 6972792472409 | Myš ATTACK SHARK R11 ULTRA s 3 režimami (fantomový žralok) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094349 | 6972792472393 | Myš ATTACK SHARK R11 ULTRA (odtieň atramentu) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094350 | 6972792470573 | Myš ATTACK SHARK R5 Ultra (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094351 | 6972792470924 | Myš ATTACK SHARK R5 Ultra s 3 režimami (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094352 | 6972792470412 | Myš ATTACK SHARK R6 s 3 režimami (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094353 | 6972792471204 | Myš ATTACK SHARK R6 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094354 | 6979033730304 | Klávesnica ATTACK SHARK R68HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094355 | 6979033730298 | Klávesnica ATTACK SHARK R68HE (odtieň atramentu) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094356 | 6979033730212 | Klávesnica ATTACK SHARK R82HE (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094357 | 6972792471990 | Klávesnica ATTACK SHARK R82HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094358 | 6972792472003 | Klávesnica ATTACK SHARK R82HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094359 | 6972792472546 | Klávesnica ATTACK SHARK R85HE (fialová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094360 | 6972792472539 | Klávesnica ATTACK SHARK R85HE (zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094361 | 6972792472553 | Klávesnica ATTACK SHARK R85HE (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094362 | 6972792472522 | Klávesnica ATTACK SHARK R85HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094363 | 6979033730663 | Klávesnica ATTACK SHARK R98HE (ink) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094364 | 6979033730670 | Klávesnica ATTACK SHARK R98HE (ice) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094365 | 6979033730649 | Klávesnica ATTACK SHARK R98HE (zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094366 | 6979033730656 | Klávesnica ATTACK SHARK R98HE (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094367 | 6972792472607 | Myš ATTACK SHARK V3 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094368 | 6972792472614 | Myš ATTACK SHARK V3 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094372 | 6972792472584 | Myš ATTACK SHARK V3PRO (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094373 | 6972792472577 | Myš ATTACK SHARK V3PRO s 3 režimami (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094374 | 6972792471716 | Myš ATTACK SHARK V5 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094375 | 6972792471709 | Myš ATTACK SHARK V5 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094376 | 6972792472652 | Myš ATTACK SHARK V6 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094377 | 6972792472638 | Myš ATTACK SHARK V6 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094378 | 6972792472621 | Myš ATTACK SHARK V6 (červená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094379 | 6979033730014 | Bezdrôtová myš ATTACK SHARK V8 3-Mode (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094380 | 6979033730007 | Bezdrôtová myš ATTACK SHARK V8 3-Mode (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094381 | 6972792470771 | Myš ATTACK SHARK X11 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094382 | 6972792470344 | Myš ATTACK SHARK X11 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094383 | 6972792471174 | Myš ATTACK SHARK X11SE s 3 režimami (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094384 | 6972792471167 | Myš ATTACK SHARK X11SE s 3 režimami (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094385 | 6979033730250 | Myš ATTACK SHARK X11Ultra (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094386 | 6979033730267 | Computer mouse ATTACK SHARK X11Ultra (red) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094387 | 6972792470061 | Myš ATTACK SHARK X2 PRO (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094390 | 6972792470238 | Bezdrôtová myš ATTACK SHARK X3 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094391 | 6972792470801 | Bezdrôtová myš ATTACK SHARK X3 (červená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094392 | 6972792470825 | Bezdrôtová myš ATTACK SHARK X3 (oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094393 | 6972792470436 | Bezdrôtová myš ATTACK SHARK X3MAX Tri-mode (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094395 | 6972792470931 | Myš ATTACK SHARK X3MAX (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094396 | 6972792470870 | Myš ATTACK SHARK X3PRO (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094397 | 6972792471013 | Bezdrôtová myš ATTACK SHARK X5 (čierno-biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094398 | 6972792470993 | Bezdrôtová myš ATTACK SHARK X5 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094399 | 6972792471006 | Bezdrôtová myš ATTACK SHARK X5 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094400 | 6972792470832 | Myš ATTACK SHARK X6 (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094401 | 6972792470177 | Myš ATTACK SHARK X6 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094402 | 6972792471341 | Klávesnica ATTACK SHARK X65 HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094403 | 6972792471334 | Klávesnica ATTACK SHARK X65 HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094404 | 6972792470535 | Klávesnica ATTACK SHARK X65 HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094405 | 6972792471310 | Klávesnica ATTACK SHARK X65 HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094407 | 6972792470542 | Klávesnica ATTACK SHARK X65 PRO HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094408 | 6972792471372 | Klávesnica ATTACK SHARK X65 PRO HE (čierna a žltá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094409 | 6972792471020 | Klávesnica ATTACK SHARK X68 HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094410 | 6972792470634 | Klávesnica ATTACK SHARK X68 HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094411 | 6972792471037 | Klávesnica ATTACK SHARK X68 HE (moonglith n) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094412 | 6972792471044 | Klávesnica ATTACK SHARK X68 HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094413 | 6979033730403 | Klávesnica ATTACK SHARK X68 HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094415 | 6972792471051 | Klávesnica ATTACK SHARK X68 HE (ružovočervená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094416 | 6972792470740 | Klávesnica ATTACK SHARK X68MAX (čierny rám) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094417 | 6972792470733 | Klávesnica ATTACK SHARK X68MAX (biele obrysy) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094418 | 6972792471068 | Klávesnica ATTACK SHARK X68PRO HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094419 | 6972792471075 | Klávesnica ATTACK SHARK X68PRO HE (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094420 | 6972792470627 | Klávesnica ATTACK SHARK X68PRO HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094421 | 6972792471785 | Myš ATTACK SHARK X8 SE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094422 | 6972792471792 | Myš ATTACK SHARK X8 SE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094423 | 6972792470719 | Klávesnica ATTACK SHARK X82 PRO HE (manga) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094424 | 6972792470696 | Klávesnica ATTACK SHARK X82 PRO HE (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094425 | 6972792470702 | Bezdrôtová klávesnica ATTACK SHARK X82 PRO HE Tri-mode (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094427 | 6972792471303 | Klávesnica ATTACK SHARK X820 ULTRA (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094428 | 6972792471297 | Bezdrôtová klávesnica ATTACK SHARK X820 ULTRA Tri-mode (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094429 | 6972792471280 | Bezdrôtová klávesnica ATTACK SHARK X820 ULTRA 2.4G+BT (sivo-žltá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094430 | 6972792471242 | Klávesnica ATTACK SHARK X820 ULTRA (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094431 | 6972792471570 | Bezdrôtová klávesnica ATTACK SHARK X85 Tri-mode (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094432 | 6972792471594 | Bezdrôtová klávesnica ATTACK SHARK X85 Tri-mode (fialová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094433 | 6972792470320 | Bezdrôtová klávesnica ATTACK SHARK X85 Tri-mode (čisto biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094434 | 6972792471129 | Klávesnica ATTACK SHARK X85PRO (biely rám) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094435 | 6972792471112 | Bezdrôtová klávesnica ATTACK SHARK X85PRO s 3 režimami (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094436 | 6972792470368 | Bezdrôtová klávesnica ATTACK SHARK X85PRO s 3 režimami (čierna s hviezdami) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094437 | 6972792470429 | Mechanická klávesnica ATTACK SHARK X87 (čierna s hviezdami) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094438 | 6972792471471 | Mechanická klávesnica ATTACK SHARK X87 (syrovo biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094439 | 6979033730106 | Bezdrôtová myš ATTACK SHARK X8 Ultimate Tri-mode (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094440 | 6972792470641 | Klávesnica ATTACK SHARK X98 (mesačná noc) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094441 | 6972792471976 | Klávesnica ATTACK SHARK X98 (čierna s hviezdami) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094442 | 6972792470603 | Klávesnica ATTACK SHARK X98 (biela farba „starlight“) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094443 | 6972792470498 | Klávesnica ATTACK SHARK X98PRO (čierna s hviezdami) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094444 | 6972792470559 | Klávesnica ATTACK SHARK X98PRO (syrovo biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094445 | 6972792471440 | Klávesnica ATTACK SHARK X98PRO (fialová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094446 | 6972792471433 | Klávesnica ATTACK SHARK X98PRO (moonlight) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 089264 | 6937452751379 | Rukoväť s batériou PGY | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095344 | 6952344227503 | LED panel RGBWW GODOX LDX50R | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095353 | 6952344221334 | LED trubicové svietidlo GODOX TL30 | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -463,6 +360,8 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096395 | 5905156114067 | Metal Cutting Disc HILDA MC04 4" | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096396 | 5905156114050 | Metal flap disc HILDA MG04, 4" | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096397 | 5905156114043 | Metal grinding disc HILDA MGT04 4" | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096595 | 6937224158078 | Rukoväť s batériou DJI pre Osmo Pocket 4 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096596 | 6937224177499 | Stativ DJI Osmo Mini (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096597 | 6941565993281 | Solárny kábel DJI POWER MC4 na XT60 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096718 | 6952344249475 | Xenónový blesk GODOX A2 pre smartfóny (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096719 | 6952344249482 | Xenónový blesk GODOX A2 pre smartfóny (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -534,10 +433,10 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096757 | 6975351385943 | Magnetická klávesnica AKKO MonsGeek FUN60 Pro-ST (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096758 | 6975351385950 | Wireless keyboard AKKO MonsGeek FUN60 Pro-ST 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096759 | 6975351385936 | Magnetická klávesnica AKKO MonsGeek FUN60 Pro-ST (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096760 | 6975351385967 | Wireless keyboard AKKO MonsGeek FUN60 Pro-ST 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096760 | 6975351385967 | Bezdrôtová klávesnica AKKO MonsGeek FUN60 Pro-ST 2.4G+BT (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096762 | 6975351386049 | Wireless keyboard AKKO MonsGeek FUN60 Ultra-ST (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096763 | 6975351386742 | Magnetic keyboard AKKO MonsGeek FUN68 HE-ST (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096764 | 6975351386766 | Magnetic keyboard AKKO MonsGeek FUN68 HE-ST (black) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096763 | 6975351386742 | Magnetická klávesnica AKKO MonsGeek FUN68 HE-ST (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096764 | 6975351386766 | Magnetická klávesnica AKKO MonsGeek FUN68 HE-ST (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096765 | 6975351386834 | Wireless keyboard AKKO MonsGeek M1 V5 HE 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096766 | 6975351387565 | Magnetic keyboard AKKO MonsGeek FUN87 HE-ST (blue) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096767 | 6975351386940 | Wireless keyboard AKKO MonsGeek M3 V5 HE 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -547,13 +446,13 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096771 | 6978414659197 | Wireless keyboard AKKO 5108 V5 Cinnamoroll Star 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096772 | 6927388500196 | Wireless keyboard AKKO 5108 V5 SpongeBob RGB 2.4G+BT (yellow) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096773 | 6927388500509 | Wireless keyboard AKKO 5108 V5 Hello Kitty 2.4G+BT (pink) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096774 | 6978414659340 | Wireless keyboard AKKO 5108 V5 Dudu & Bubu 2.4G+BT (yellow) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096774 | 6978414659340 | Bezdrôtová klávesnica AKKO 5108 V5 Dudu & Bubu 2,4 G+BT (žltá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096775 | 6978414650132 | Magnetic keyboard AKKO 5075 V5-HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096776 | 6978414652457 | Wireless keyboard AKKO 5075 V5-TMR 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096777 | 6978414659883 | Wireless keyboard AKKO 5075 V5-TMR 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096778 | 6927388500523 | Wireless keyboard AKKO 5098 V5 screen (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096779 | 6927388500998 | Wireless keyboard AKKO 5098 V5 screen Prunus (white-pink) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096780 | 6927388501216 | Wireless keyboard AKKO 5098 V5 screen Glacier (white-blue) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096776 | 6978414652457 | Bezdrôtová klávesnica AKKO 5075 V5-TMR 2,4 GHz + BT (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096777 | 6978414659883 | Bezdrôtová klávesnica AKKO 5075 V5-TMR 2,4 GHz + BT (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096778 | 6927388500523 | Bezdrôtová klávesnica AKKO 5098 V5 screen (zlatá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096779 | 6927388500998 | Bezdrôtová klávesnica AKKO 5098 V5 s motívom Prunus (bielo-ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096780 | 6927388501216 | Bezdrôtová klávesnica AKKO 5098 V5 s dizajnom Glacier (bielo-modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096781 | 6925758630405 | Bezdrôtová myš AKKO Fortune Cat 2,4 G+BT (bielo-oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096782 | 6925758630146 | Wireless mouse AKKO Calico Cat 2.4G+BT (white-brown) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096783 | 6925758630153 | Bezdrôtová myš AKKO Ragdoll Cat 2,4 G+BT (bielo-hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -602,17 +501,22 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097121 | 6980485250067 | Label printer XPRINTER XP-423B thermal, USB+WIFI (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097122 | 5905156115262 | Label printer XPRINTER XP-423B thermal, USB+LAN (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097123 | 6980485250845 | Label printer XPRINTER XP-T451B thermal, USB+WIFI (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097124 | 6974657412612 | Thermal receipt printer XPRINTER XP-T890H, USB+LAN+WIFI (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097125 | 6974657414586 | Thermal receipt printer XPRINTER XP-Q833L, USB+LAN+WIFI (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097126 | 6974657414401 | Thermal receipt printer XPRINTER XP-Q80K, USB+LAN (black) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097124 | 5905156115965 | Thermal receipt printer XPRINTER XP-T890H, USB+LAN+WIFI (black) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097125 | 5905156115972 | Thermal receipt printer XPRINTER XP-Q833L, USB+LAN+WIFI (black) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097126 | 5905156115989 | Thermal receipt printer XPRINTER XP-Q80K, USB+LAN (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097127 | 5905156115279 | Thermal mobile receipt printer XPRINTER XP-P210, USB+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097128 | 6974657414258 | Thermal Receipt Printer XPRINTER XP-58IIK USB+BT+WIFI (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097129 | 6976654460092 | Label Printer XPRINTER HP4 thermal USB-C (white-pink) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097129 | 6974657415064 | Label Printer XPRINTER HP4 thermal USB-C (white-pink) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097130 | 5905156115286 | Label printer XPRINTER DX5 thermal USB+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097131 | 5905156115293 | Label printer XPRINTER HP6-C thermal, USB+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097132 | 5905156115309 | Label printer XPRINTER BX1 thermal, USB+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097133 | 6976654463260 | Thermal Label Printer XPRINTER MP2, USB+BT (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097133 | 6974657415453 | Thermal Label Printer XPRINTER MP2, USB+BT (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097134 | 6974657415361 | Portable printer A4 XPRINTER P83 thermal, USB+BT (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097219 | 5905156115392 | Inspection camera 3in1 INSKAM Y101 3.9mm | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097680 | 4711377421119 | Nabíjačka pre elektromobily MSI EVSE MS-C80 16 A, trojfázová, 5 m (bielo-čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097681 | 4711377421126 | Nabíjačka pre elektromobily MSI MS-C803 16 A, trojfázová, 5 m (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097682 | 4711377421379 | Domáca nabíjačka MSI EVSE Ezgo MS-C80 16 A, jednofázová, 5 m (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097683 | 4711377421348 | Domáca nabíjačka MSI EVSE Ezgo MS-C806 16 A, jednofázová, 5 m | nulová/neplatná cena |  | 0.00 € |  |  |
+| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |
