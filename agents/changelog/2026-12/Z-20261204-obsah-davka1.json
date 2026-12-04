@@ -6,7 +6,7 @@
   "experiment": null,
   "system": "shoptet",
   "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
-  "zhrnutie": "10:10: dokončená dávka K&M z 1. 12. davka2: preklad KM0576, KM2016 a oprava českých zvyškov v KM0835.",
+  "zhrnutie": "10:10 a 12:10: dokončená dávka K&M z 1. 12. davka2 (KM0576, KM2016, KM0835) a davka3 (KM692T11, KM0838, KM0837, KM0836, KM2020); KM0914 a KM0243FHD-V3 už slovenské.",
   "polozky": [
     {
       "typ": "produkt",
@@ -41,6 +41,74 @@
         "dlhy_popis": {
           "pred": "Popis slovenský, ale s českými zvyškami („svítilna“, „z nabíjecí batéria“).",
           "po": "Opravené na „svietidlo“, „solár“, „z nabíjateľnej batérie“."
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "378905d6-b173-11f1-97ce-bc2411833e01",
+      "model": "KM692T11",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3a8cf2f4-9460-11f1-b9d9-bc2411e8af0e",
+      "model": "KM0838",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        },
+        "nazov": {
+          "pred": "Núdzové rádio Kruger&Matz KM0838",
+          "po": "Núdzové rádio Kruger&Matz KM0838 SOS, FM/AM, powerbanka 10 000 mAh, LCD"
+        },
+        "meta": {
+          "pred": "Generický meta titul a popis",
+          "po": "Nový meta titul a popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "c2b13e94-bbaa-11f1-99bf-bc2411e8af0e",
+      "model": "KM0837",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "3a80ef04-9460-11f1-86a7-bc2411e8af0e",
+      "model": "KM0836",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "České zvyšky („svítilna“, „solar“, „z nabíjecí batéria“)",
+          "po": "Opravené na „svietidlo“, „solár“, „z nabíjateľnej batérie“"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "591c2b20-95f2-11f1-9cb2-bc2411833e01",
+      "model": "KM2020",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "České „couvací kamerou“ v texte",
+          "po": "Opravené na „cúvacou kamerou“"
         }
       }
     }
