@@ -1,0 +1,51 @@
+{
+  "id": "Z-20261204-obsah-davka1",
+  "datum": "2026-12-04",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+  "zhrnutie": "10:10: dokončená dávka K&M z 1. 12. davka2: preklad KM0576, KM2016 a oprava českých zvyškov v KM0835.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "10e37f00-93dd-11f1-b3d6-bc2411833e01",
+      "model": "KM0576",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "18fda6a2-93dd-11f1-8ba2-bc2411833e01",
+      "model": "KM2016",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Pôvodný dlhý popis bol v češtine (text dodávateľa Atos Elektro); originál neuložený, dá sa získať z feedu.",
+          "po": "Slovenský preklad dlhého popisu (obrázky a parametre zachované)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "77eb04b6-93dd-11f1-95b8-bc2411833e01",
+      "model": "KM0835",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "Popis slovenský, ale s českými zvyškami („svítilna“, „z nabíjecí batéria“).",
+          "po": "Opravené na „svietidlo“, „solár“, „z nabíjateľnej batérie“."
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
