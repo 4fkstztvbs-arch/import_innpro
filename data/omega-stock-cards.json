@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600915,
+    "nextCardNumber": 202600921,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5486,6 +5486,42 @@
         "nazov": "GLOX Dávkovač mýdla Pěna bílý",
         "dodavatel": "kb",
         "code": "100002204125"
+      },
+      "5901912282087": {
+        "kod": "202600915",
+        "nazov": "Sat LNB Quattro OPTICUM LRP-06H MULTIFEED (H+V) 0,1dB",
+        "dodavatel": "atos",
+        "code": "KON0052"
+      },
+      "5200378403334": {
+        "kod": "202600916",
+        "nazov": "Modulátor EDISION 3in1 pro HDMI - DVB-T/C/ISDB-T (se zdrojem)",
+        "dodavatel": "atos",
+        "code": "ED-07-06-0013"
+      },
+      "5900804003366": {
+        "kod": "202600917",
+        "nazov": "Baterie olověná 12V / 20 Ah XTREME bezúdržbový akumulátor",
+        "dodavatel": "atos",
+        "code": "BL-82-218"
+      },
+      "8592920121887": {
+        "kod": "202600918",
+        "nazov": "LED vánoční řetěz, 8,4 m, 3x AA, venkovní i vnitřní, studená bílá, Kaltweiß, časova",
+        "dodavatel": "atos",
+        "code": "EMO1550042023"
+      },
+      "8591686103137": {
+        "kod": "202600919",
+        "nazov": "Lopata na sníh GOLD COMPASS 10313",
+        "dodavatel": "atos",
+        "code": "CMP-10313"
+      },
+      "3579518529871": {
+        "kod": "202600920",
+        "nazov": "Vysílač DO Kaon Digi TV OEM",
+        "dodavatel": "atos",
+        "code": ""
       }
     }
   },
