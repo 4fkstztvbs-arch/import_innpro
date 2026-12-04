@@ -179,6 +179,38 @@
           "po": "Smart televízor Kruger&Matz KM0224-V3, 24\", VIDAA + nový meta popis"
         }
       }
+    },
+    {
+      "typ": "produkt",
+      "kod": "V-LED10 KM0370",
+      "guid": "ee2eb796-de45-11f1-bbf5-bc2411e8af0e",
+      "model": "V-LED10 KM0370",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český dlhý popis",
+          "po": "slovenský preklad"
+        },
+        "meta": {
+          "pred": "Projektor KRUGER & MATZ V-LED10 KM0370 | premiumstore.sk + generický meta popis",
+          "po": "Projektor Kruger&Matz V-LED10 KM0370, Full HD, LED + nový meta popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "KM0292",
+      "guid": "3a1fe85e-b9cb-11f1-aed0-bc2411afdf74",
+      "model": "Vision P400 KM0292",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český dlhý popis",
+          "po": "slovenský preklad"
+        },
+        "meta": {
+          "pred": "Kamera akční KRUGER & MATZ KM0292 Vision P400 | PremiumStore.sk",
+          "po": "Akčná kamera Kruger&Matz KM0292 Vision P400, 4K"
+        }
+      }
     }
   ],
   "overenie": "updatedFields potvrdené pri každom zápise.",
