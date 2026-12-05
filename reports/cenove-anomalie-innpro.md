@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-04
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-05
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -24,9 +24,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 091016 | 6952344212486 | Batéria GODOX WB26 AD600Pro | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091862 | 5905156110373 | Puzdro na akčnú kameru Sunnylife Organizer (žlté) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091864 | 5905156110397 | Taška Sunnylife pre AVATA 360 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091991 | 6922572224681 | Sun Filament PLA-Wood 1,75 mm 1 kg (osika) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091992 | 6922572224698 | Sun Filament PLA-Wood 1,75 mm 1 kg (orech) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091993 | 6922572225329 | Sun Filament PLA-Wood 1,75 mm 1 kg (dub) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091994 | 6922572215580 | Vlákno eSun PLA-UV Color Change 1,75 mm (oranžové) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091995 | 6922572215566 | Vlákno eSun PLA-UV Color Change 1,75 mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091996 | 6922572215573 | Vlákno eSun PLA-UV Color Change 1,75 mm (žlté) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -42,181 +39,13 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 092006 | 6922572215702 | Filament eSun PLA-Rock 1,75 mm, 1 kg (vápencový) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092007 | 6922572215719 | Sun Filament PLA-Rock 1,75 mm 1 kg (kvarcit) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092008 | 6922572215726 | Filament eSun PLA-Rock 1,75 mm, 1 kg (pegmatit) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092009 | 6922572217942 | Vlákno eSun PLA-Clear Rainbow 1,75 mm | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092010 | 6922572217874 | Vlákno eSun PLA-Clear Rainbow 1,75 mm (ružové) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092011 | 6922572217867 | Vlákno eSun PLA-Clear Rainbow 1,75 mm (modrý kryštál) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092012 | 6922572217850 | Vlákno eSun PLA-Clear Rainbow 1,75 mm (zelený kryštál) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092013 | 6922572217843 | Vlákno eSun PLA-Clear Rainbow 1,75 mm (cyan crystal) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092014 | 6922572217836 | Vlákno eSun PLA-Clear Rainbow 1,75 mm (plameňový kryštál) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092015 | 6922572217829 | Vlákno eSun PLA-Clear Rainbow 1,75 mm 1 kg (žlto-ružové) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092016 | 6922572217812 | Filament eSun PLA-Clear Rainbow 1,75 mm 1 kg (fialovo-červená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092017 | 6922572217799 | Vlákno eSun PLA-Clear Rainbow 1,75 mm (fialová-modrá-tyrkysová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092018 | 6922572217232 | Filament eSun PETG-Basic 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092019 | 6922572217249 | Filament eSun PETG-Basic 1,75 mm, 1 kg (číry) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092020 | 6922572217256 | Filament eSun PETG-Basic 1,75 mm, 1 kg (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092021 | 6922572217263 | Filament eSun PETG-Basic 1,75 mm 1 kg (sivý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092022 | 6922572217270 | Filament eSun PETG-Basic 1,75 mm, 1 kg (strieborný) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092023 | 6922572217287 | Filament eSun PETG-Basic 1,75 mm, 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092024 | 6922572217294 | Filament eSun PETG-Basic 1,75 mm, 1 kg (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092025 | 6922572217300 | Filament eSun PETG-Basic 1,75 mm, 1 kg (priehľadná zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092026 | 6922572217317 | Filament eSun PETG-Basic 1,75 mm, 1 kg (priehľadná modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092027 | 6922572217324 | Filament eSun PETG-Basic 1,75 mm, 1 kg (priehľadná oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092028 | 6922572225299 | Filament eSun PETG-Basic 1,75 mm (priehľadná svetlozelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092029 | 6922572225305 | Filament eSun PETG-Basic 1,75 mm (priehľadná svetlo modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092030 | 6922572225312 | Filament eSun PETG-Basic 1,75 mm (priehľadná svetloružová) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092031 | 6922572227347 | Filament eSun PETG-Basic 1,75 mm (priehľadná svetlooranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092032 | 6922572225749 | Filament eSun PETG-Basic 1,75 mm (priehľadná svetlofialová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092033 | 6922572227354 | Filament eSun PETG-Basic 1,75 mm, 1 kg (priehľadná červená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092034 | 6922572221758 | Filament eSun PETG-Matte 1,75 mm, 1 kg (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092035 | 6922572222717 | Filament eSun PETG-Matte 1,75 mm 1 kg (svetlo khaki) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092036 | 6922572222724 | Filament eSun PETG-Matte 1,75 mm 1 kg (broskyňovo-ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092037 | 6922572222731 | Filament eSun PETG-Matte 1,75 mm 1 kg (mandľovožltá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092038 | 6922572222748 | Filament Sun PETG matný 1,75 mm 1 kg (marhuľová farba) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092039 | 6922572222755 | Filament eSun PETG matný 1,75 mm 1 kg (tmavošedý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092040 | 6922572222762 | Filament eSun PETG-Matte 1,75 mm 1 kg (svetlo modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092041 | 6922572222779 | Filament Sun PETG s matným povrchom, 1,75 mm, 1 kg (fialová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092042 | 6922572222786 | Filament eSun PETG-Matte 1,75 mm, 1 kg (mätovo zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092043 | 6922572222793 | Filament eSun PETG-Matte 1,75 mm 1 kg (zelená farba) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092044 | 6922572225756 | Filament eSun PETG-Matte 1,75 mm 1 kg (betónovo šedá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092045 | 6922572227873 | Filament eSun PETG-Matte 1,75 mm 1 kg (modrá tehla) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092046 | 6922572227903 | Filament eSun PETG-Matte 1,75 mm 1 kg (terakota) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092047 | 6922572227880 | Filament eSun PETG matný 1,75 mm 1 kg (zemitá hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092048 | 6922572227897 | Filament eSun PETG matný 1,75 mm 1 kg (tehlovo červená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092049 | 6922572225763 | Filament eSun PETG-Matte 1,75 mm 1 kg (alabastrová biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092050 | 6922572229037 | Vlákno eSun ABS+ 1,75 mm, 1 kg (biele) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092051 | 6922572229082 | Filament Sun ABS+ 1,75 mm, 1 kg (oranžový) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092052 | 6922572229020 | Filament Sun ABS+ 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092053 | 6922572229051 | Filament Sun ABS+ 1,75 mm, 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092054 | 6922572229068 | Filament Sun ABS+ 1,75 mm, 1 kg (žltý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092055 | 6922572229129 | Filament Sun ABS+ 1,75 mm, 1 kg (sivý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092056 | 6922572229044 | Filament Sun ABS+ 1,75 mm, 1 kg (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092057 | 6922572229228 | Filament eSun ABS+ 1,75 mm 1 kg (studená biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092058 | 6922572229075 | Filament Sun ABS+ 1,75 mm, 1 kg (zelený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092059 | 6922572229105 | Filament Sun ABS+ 1,75 mm, 1 kg (zelený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092060 | 6922572229136 | Filament eSun ABS+ 1,75 mm 1 kg (svetlo modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092061 | 6922572229235 | Filament eSun ABS+ 1,75 mm 1 kg (hasičská červená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092062 | 6922572229112 | Filament Sun ABS+ 1,75 mm, 1 kg (strieborný) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092063 | 6922572229143 | Filament Sun ABS+ 1,75 mm, 1 kg (fialový) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092064 | 6922572229198 | Filament Sun ABS+ 1,75 mm, 1 kg (hnedý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092065 | 6922572204492 | Sun Filament PLA+HS 1,75 mm 1 kg (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092066 | 6922572204560 | Sun Filament PLA+HS 1,75 mm 1 kg (oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092067 | 6922572205239 | Filament eSun PLA+HS 1,75 mm, 1 kg (ružový) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092068 | 6922572205130 | Filament eSun PLA+HS 1,75 mm, 1 kg (olivovo zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092069 | 6922572205147 | Sun Filament PLA+HS 1,75 mm 1 kg (kostná biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092070 | 6922572204485 | Filament eSun PLA+HS 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092071 | 6922572204546 | Filament eSun PLA+HS 1,75 mm, 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092072 | 6922572204577 | Sun Filament PLA+HS 1,75 mm 1 kg (žltá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092073 | 6922572204515 | Filament eSun PLA+HS 1,75 mm, 1 kg (sivý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092074 | 6922572204522 | Filament eSun PLA+HS 1,75 mm, 1 kg (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092075 | 6922572204508 | Filament eSun PLA+HS 1,75 mm, 1 kg (studená biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092076 | 6922572205109 | Filament eSun PLA+HS 1,75 mm, 1 kg (béžový) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092077 | 6922572205222 | Filament eSun PLA+HS 1.75mm 1kg (green) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092078 | 6922572205178 | Sun Filament PLA+HS 1,75 mm 1 kg (svetlo modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092079 | 6922572205123 | Sun Filament PLA+HS 1,75 mm 1 kg (svetlohnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092080 | 6922572205093 | Filament eSun PLA+HS 1,75 mm, 1 kg (borovicovo zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092081 | 6922572204539 | Filament eSun PLA+HS 1,75 mm, 1 kg (červená ako hasičské auto) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092082 | 6922572204553 | Filament eSun PLA+HS 1,75 mm, 1 kg (strieborný) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092083 | 6922572205185 | Filament eSun PLA+HS 1,75 mm, 1 kg (fialový) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092084 | 6922572205116 | Sun Filament PLA+HS 1,75 mm 1 kg (hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092085 | 6922572218444 | Filament eSun PLA+HS 1,75 mm, 1 kg (sýto zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092086 | 6922572218680 | Sun Filament PLA+HS 1,75 mm 1 kg (horčicovo zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092087 | 6922572218413 | Sun Filament PLA+HS 1,75 mm 1 kg (modrá s oparom) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092088 | 6922572218697 | Filament eSun PLA+HS 1,75 mm, 1 kg (jadeitovo zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092089 | 6922572218420 | Filament eSun PLA+HS 1,75 mm, 1 kg (zelený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092090 | 6922572224889 | Sun Filament PLA+HS 1,75 mm 1 kg (jemne ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092091 | 6922572218468 | Filament eSun PLA+HS 1,75 mm, 1 kg (koralovo oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092092 | 6922572218376 | Filament eSun PLA+HS 1,75 mm, 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092093 | 6922572218475 | Filament eSun PLA+HS 1,75 mm, 1 kg (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092094 | 6922572221765 | Sun Filament PLA+HS 1,75 mm 1 kg (RGB zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092095 | 6922572218703 | Sun Filament PLA+HS 1,75 mm 1 kg (mätovo zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092096 | 6922572224872 | Filament eSun PLA+HS 1,75 mm, 1 kg (svetlo modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092097 | 6922572218710 | Sun Filament PLA+HS 1,75 mm 1 kg (svetlo khaki) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092098 | 6922572218451 | Filament eSun PLA+HS 1,75 mm, 1 kg (lila) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092099 | 6922572218383 | Filament eSun PLA+HS 1,75 mm 1 kg (zelená farba „matcha“) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092100 | 6922572218727 | Filament eSun PLA+HS 1,75 mm, 1 kg (broskyňovo-ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092101 | 6922572218437 | Filament eSun PLA+HS 1,75 mm, 1 kg (mliečno biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092102 | 6922572218390 | Sun Filament PLA+HS 1,75 mm 1 kg (mandľovožltá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092103 | 6922572218352 | Sun Filament PLA+HS 1,75 mm 1 kg (marhuľová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092104 | 6922572222892 | Filament eSun PLA+HS 1,75 mm, 1 kg (tehlovo červená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092105 | 6922572222922 | Filament eSun PLA+HS 1,75 mm, 1 kg (betónovo šedá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092106 | 6922572204867 | Filament eSun PETG+HS 1,75 mm, 1 kg (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092107 | 6922572204904 | Filament Sun PETG+HS 1,75 mm, 1 kg (oranžový) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092108 | 6922572204874 | Filament eSun PETG+HS 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092109 | 6922572204935 | Filament eSun PETG+HS 1,75 mm, 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092110 | 6922572204928 | Filament eSun PETG+HS 1,75 mm, 1 kg (žltý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092111 | 6922572204881 | Filament Sun PETG+HS 1,75 mm 1 kg (sivý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092112 | 6922572204911 | Filament eSun PETG+HS 1,75 mm, 1 kg (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092113 | 6922572204942 | Filament eSun PETG+HS 1,75 mm 1 kg (zelený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092114 | 6922572204959 | Filament eSun PETG+HS 1,75 mm, 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092115 | 6922572204898 | Filament eSun PETG+HS 1,75 mm, 1 kg (strieborný) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092116 | 6922572201491 | Sun Filament PLA-LW 1,75 mm 1 kg (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092117 | 6922572201606 | Sun Filament PLA-LW 1,75 mm 1 kg (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092118 | 6922572200746 | Sun Filament PLA-ST 1,75 mm 1 kg (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092119 | 6922572200753 | Sun Filament PLA-ST 1,75 mm 1 kg (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092120 | 6922572212510 | Sun Filament PLA-ST 1,75 mm 1 kg (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092121 | 6922572204331 | Filament eSun PLA-CF 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092122 | 6922572204706 | Sun Filament PLA-CF 1,75 mm 1 kg (hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092123 | 6922572204713 | Sun Filament PLA-CF 1,75 mm 1 kg (zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092124 | 6922572204720 | Filament eSun PLA-CF 1,75 mm, 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092125 | 6922572204737 | Filament eSun PLA-CF 1,75 mm, 1 kg (fialový) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092126 | 6922572277021 | Filament Sun TPU-95A 1,75 mm, 1 kg (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092127 | 6922572277014 | Filament Sun TPU-95A 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092128 | 6922572277038 | Vlákno Sun TPU-95A 1,75 mm, 1 kg (sivé) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092129 | 6922572223912 | Vlákno Sun TPU-95A 1,75 mm, 1 kg (oranžové) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092130 | 6922572223929 | Vlákno Sun TPU-95A 1,75 mm, 1 kg (červené) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092131 | 6922572223936 | Vlákno Sun TPU-95A 1,75 mm, 1 kg (žlté) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092132 | 6922572223943 | Filament Sun TPU-95A, 1,75 mm, 1 kg (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092133 | 6922572223950 | Vlákno Sun TPU-95A, 1,75 mm, 1 kg (zelené) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092134 | 6922572277106 | Vlákno eSun TPU-95A 1,75 mm 1 kg (priehľadná oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092135 | 6922572277090 | Filament eSun TPU-95A 1,75 mm, 1 kg (priehľadná ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092136 | 6922572277052 | Vlákno eSun TPU-95A 1,75 mm 1 kg (priehľadná červená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092137 | 6922572277069 | Vlákno eSun TPU-95A 1,75 mm, 1 kg (priehľadná žltá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092138 | 6922572277083 | Vlákno eSun TPU-95A 1,75 mm 1 kg (priehľadná modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092139 | 6922572277076 | Vlákno eSun TPU-95A 1,75 mm 1 kg (priehľadná zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092140 | 6922572277045 | Filament Sun TPU-95A 1,75 mm, 1 kg (priehľadný) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092141 | 6922572228320 | Vlákno eSun TPU-95A 1,75 mm (priehľadná svetlofialová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092142 | 6922572228313 | Vlákno eSun TPU-95A 1,75 mm, 1 kg (priehľadná tyrkysová) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092143 | 6922572225589 | Sun Filament TPU-95A 1,75 mm 1 kg (duhová farba C) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092144 | 6922572209244 | Filament Sun TPU-LW 1,75 mm, 0,75 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092145 | 6922572209251 | Filament Sun TPU-LW 1,75 mm, 0,75 kg (sivý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092146 | 6922572209237 | Filament Sun TPU-LW 1,75 mm, 0,75 kg (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092147 | 6922572274068 | Filament Sun TPE-83A 1,75 mm 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092148 | 6922572274013 | Filament Sun TPE-83A 1,75 mm 1 kg (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092149 | 6922572218734 | Filament Sun TPE-83A 1,75 mm 1 kg (maslový losos) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092150 | 6922572231139 | Filament eSun HIPS 1,75 mm, 1 kg (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092151 | 6922572230842 | Filament eSun PETG-Luminous 1,75 mm, 1 kg (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092152 | 6922572230859 | Filament eSun PETG-Luminous 1,75 mm 1 kg (svietiaca zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092153 | 6922572230828 | Sun Filament PLA-HF 1,75 mm 1 kg (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092154 | 6922572230835 | Sun Filament PLA-HF 1,75 mm 1 kg (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092155 | 6922572217966 | Filament Sun TPU-64D 1,75 mm, 1 kg (číry) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092156 | 6922572221789 | Filament Sun TPU-64D 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092157 | 6922572231283 | Filament Sun TPU-85A, 1,75 mm, 1 kg (priehľadný) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092158 | 6922572230927 | Vlákno eSun PETG-UV Color Change 1,75 mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092159 | 6922572230934 | Vlákno eSun PETG-UV Color Change 1,75 mm | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092160 | 6922572229402 | Vlákno eSun PETG+ 1,75 mm, 1 kg (biele) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092161 | 6922572229419 | Filament Sun PETG+ 1,75 mm, 1 kg (oranžový) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092162 | 6922572229426 | Filament Sun PETG+ 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092163 | 6922572229433 | Filament Sun PETG+ 1,75 mm, 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092164 | 6922572229440 | Filament eSun PETG+ 1,75 mm, 1 kg (žltý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092165 | 6922572229457 | Filament Sun PETG+ 1,75 mm 1 kg (sivý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092166 | 6922572229471 | Filament Sun PETG+ 1,75 mm, 1 kg (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092167 | 6922572229488 | Filament Sun PETG+ 1,75 mm, 1 kg (zelený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092168 | 6922572229495 | Filament eSun PETG+ 1,75 mm 1 kg (priehľadná oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092169 | 6922572229747 | Filament eSun PETG+ 1,75 mm, 1 kg (priehľadná šedá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092170 | 6922572229754 | Filament eSun PETG+ 1,75 mm, 1 kg (priehľadná modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092171 | 6922572229761 | Filament eSun PETG+ 1,75 mm 1 kg (priehľadná zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092172 | 6922572229778 | Filament eSun PETG+ 1,75 mm 1 kg (priehľadný) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092173 | 6922572229808 | Filament Sun PETG+ 1,75 mm, 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092174 | 6922572229815 | Filament eSun PETG+ 1,75 mm, 1 kg (strieborný) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092175 | 6922572229839 | Filament eSun PETG+ 1,75 mm, 1 kg (priehľadná červená) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092176 | 6922572229822 | Filament eSun PETG+ 1,75 mm, 1 kg (fialový) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092177 | 6922572210820 | Filament Sun ASA+ 1,75 mm 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092178 | 6922572210844 | Filament eSun ASA+ 1,75 mm, 1 kg (studená biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092179 | 6922572210868 | Filament eSun ASA+ 1,75 mm, 1 kg (teplá biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092180 | 6922572210899 | Filament Sun ASA+ 1,75 mm 1 kg (zelený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092181 | 6922572210837 | Filament Sun ASA+ 1,75 mm 1 kg (sivý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092182 | 6922572210875 | Filament Sun ASA+ 1,75 mm 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092183 | 6922572210851 | Filament Sun ASA+ 1,75 mm 1 kg (strieborný) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092184 | 6922572204683 | Vlákno Sun ABS+HS 1,75 mm, 1 kg (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092185 | 6922572204997 | Filament eSun ABS+HS 1,75 mm, 1 kg (studená biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092186 | 6922572205024 | Filament eSun ABS+HS 1,75 mm, 1 kg (červený) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -228,42 +57,11 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 092192 | 6922572205017 | Filament Sun ABS+HS 1,75 mm, 1 kg (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092193 | 6922572204690 | Filament eSun ABS+HS 1,75 mm, 1 kg (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092194 | 6922572205062 | Vlákno Sun ABS+HS 1,75 mm, 1 kg (žlté) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092195 | 6922572206168 | Filament Sun ABS-CF 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092196 | 6922572206434 | Filament eSun ABS-CF 1,75 mm 1 kg (tmavomodrý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092197 | 6922572206328 | Filament Sun ABS-GF 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092198 | 6922572206311 | Vlákno Sun ABS-HT 1,75 mm, 1 kg (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092199 | 6922572206915 | Vlákno Sun ABS-HT 1,75 mm, 1 kg (žlté) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092200 | 6922572206458 | Filament eSun PETG-CF 1,75 mm 1 kg (tmavomodrý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092201 | 6922572206465 | Filament eSun PETG-CF 1,75 mm 1 kg (tmavošedý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092202 | 6922572206472 | Filament eSun PETG-CF 1,75 mm 1 kg (čierno-červený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092203 | 6922572206489 | Filament eSun PETG-CF 1,75 mm, 1 kg (tmavozelený) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092204 | 6922572206496 | Vlákno eSun PETG-CF 1,75 mm, 1 kg (antická mosadz) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092205 | 6922572206151 | Filament eSun PETG-CF 1,75 mm 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092206 | 6922572217331 | Filament eSun PET-CF 1,75 mm 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092207 | 6922572247413 | Vlákno Sun PA-CF 1,75 mm, 1 kg (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092208 | 6922572210783 | Vlákno Sun PA12+CF 1,75 mm, 1 kg (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092209 | 6922572241619 | Filament eSun PA 1,75 mm, 1 kg (priehľadný) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092210 | 6922572222267 | Filament Sun PA 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091977 | 6922572204034 | Vákuová súprava eSun eVacuum Kit Pro 3 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091978 | 6922572221383 | Príslušenstvo eSun eBox Pro | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091979 | 6922572272019 | Filament Sun TPU-87A 1,75 mm, 1 kg (priehľadný) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091980 | 6922572288713 | Filament eSun ABS-FR 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091981 | 6922572212534 | Sun Filament PLA-GF 1,75 mm 1 kg (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091982 | 6922572200692 | Vlákno eSun PLA-Twinkling 1,75 mm 1 kg (strieborné) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091983 | 6922572243965 | Sun Filament PLA Marble 1,75 mm 1 kg (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091984 | 6922572201576 | Vlákno eSun PLA-Stars 1,75 mm, 1 kg (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091985 | 6922572205512 | Filament eSun PLA-Magic 1,75 mm, 1 kg (tmavá trblietavá zlatá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091986 | 6922572205529 | Filament eSun PLA-Magic 1,75 mm, 1 kg (tmavomodrá s trblietavým efektom) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091987 | 6922572205536 | Filament eSun PLA-Magic 1,75 mm (tmavozelená s trblietavým efektom) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091988 | 6922572205543 | Filament eSun PLA-Magic 1,75 mm (tmavá trblietavá fialová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091989 | 6922572241817 | Filament eSun PLA-Wood 1,75 mm, 1 kg (prírodné drevo) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091990 | 6922572224360 | Sun Filament PLA-Wood 1,75 mm 1 kg (breza) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092211 | 6922572218741 | Filament Sun PC-HT 1,75 mm 1 kg (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092212 | 6922572218758 | Filament Sun PC-HT 1,75 mm 1 kg (sivý) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092213 | 6922572209121 | Filament Sun PETG-ESD 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092214 | 6922572232730 | Vlákno Sun ABS-ESD 1,75 mm, 0,8 kg (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092215 | 6922572231290 | Filament eSun PET-FR 1,75 mm, 1 kg (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 092216 | 6922572230910 | Sun PC-ESD vlákno 1,75 mm, 1 kg (čierne) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092395 | 6922572222939 | Vlákno eSun PLA-Silk Magic 1,75 mm, 1 kg (zlatá ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092396 | 6922572203686 | Vlákno eSun PLA-Silk Magic 1,75 mm, 1 kg (limetkovo-cyanová) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092397 | 6922572203198 | Filament eSun PLA-Silk Magic 1,75 mm, 1 kg (fuchsiovo-zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -300,7 +98,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 093465 | 6975274260402 | Solárny panel ALLPOWERS SF200 200 W, ohybný | nulová/neplatná cena |  | 0.00 € |  |  |
 | 093470 | 6975274260457 | Solárny panel Allpowers SP039 600 W, monokryštalický, prenosný | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094052 | 6975828005206 | Nabíjacia stanica Wallbox dé  11 kW s 5 m káblom | nulová/neplatná cena |  | 0.00 € |  |  |
-| 094341 | 6972792470610 | Slúchadlá ATTACK SHARK L80 PRO (biele) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 089264 | 6937452751379 | Rukoväť s batériou PGY | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095344 | 6952344227503 | LED panel RGBWW GODOX LDX50R | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095353 | 6952344221334 | LED trubicové svietidlo GODOX TL30 | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -510,13 +307,12 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097130 | 5905156115286 | Label printer XPRINTER DX5 thermal USB+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097131 | 5905156115293 | Label printer XPRINTER HP6-C thermal, USB+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097132 | 5905156115309 | Label printer XPRINTER BX1 thermal, USB+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097133 | 6974657415453 | Thermal Label Printer XPRINTER MP2, USB+BT (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097133 | 6974657415453 | Tlačiareň etikiet XPRINTER MP2 termálna (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097134 | 6974657415361 | Portable printer A4 XPRINTER P83 thermal, USB+BT (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097219 | 5905156115392 | Inspection camera 3in1 INSKAM Y101 3.9mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097680 | 4711377421119 | Nabíjačka pre elektromobily MSI EVSE MS-C80 16 A, trojfázová, 5 m (bielo-čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097681 | 4711377421126 | Nabíjačka pre elektromobily MSI MS-C803 16 A, trojfázová, 5 m (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097682 | 4711377421379 | Domáca nabíjačka MSI EVSE Ezgo MS-C80 16 A, jednofázová, 5 m (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097683 | 4711377421348 | Domáca nabíjačka MSI EVSE Ezgo MS-C806 16 A, jednofázová, 5 m | nulová/neplatná cena |  | 0.00 € |  |  |
-| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |

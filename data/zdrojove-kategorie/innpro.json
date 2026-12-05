@@ -171,7 +171,7 @@
   "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery": 185
  },
  "Foto a video > Príslušenstvo > Pre športové kamery": {
-  "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery": 266
+  "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery": 265
  },
  "Foto a video > Príslušenstvo > Pre stabilizátory": {
   "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery": 46
@@ -285,7 +285,7 @@
   "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Počítačové skrine": 44
  },
  "Hry > Skrine > S ventilátorom": {
-  "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Počítačové skrine": 55
+  "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Počítačové skrine": 56
  },
  "Hry > Stojany na slúchadlá": {
   "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC": 3
@@ -462,16 +462,16 @@
   "3D tlač a digitálna výroba > 3D skenery": 3
  },
  "Kreatívne technológie > 3D tlač > 3D tlačiarne": {
-  "3D tlač a digitálna výroba > 3D tlačiarne a materiály > 3D tlačiarne": 66
+  "3D tlač a digitálna výroba > 3D tlačiarne a materiály > 3D tlačiarne": 68
  },
  "Kreatívne technológie > 3D tlač > Diely": {
   "3D tlač a digitálna výroba > 3D tlačiarne a materiály": 8
  },
  "Kreatívne technológie > 3D tlač > Príslušenstvo pre 3D tlačiarne": {
-  "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Príslušenstvo k 3D tlačiarňam": 101
+  "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Príslušenstvo k 3D tlačiarňam": 103
  },
  "Kreatívne technológie > 3D tlač > Vlákna": {
-  "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna": 500
+  "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna": 700
  },
  "Kreatívne technológie > 3D tlač > Živice": {
   "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Živice pre 3D tlač": 34
@@ -630,7 +630,7 @@
   "Cestovanie, šport a outdoor > Turistika a outdoor": 6
  },
  "Outdoor > Osvetlenie > Kempingové svetlá": {
-  "Cestovanie, šport a outdoor > Turistika a outdoor": 12
+  "Cestovanie, šport a outdoor > Turistika a outdoor": 13
  },
  "Outdoor > Osvetlenie > Vonkajšie svetlá": {
   "Cestovanie, šport a outdoor > Turistika a outdoor": 12
@@ -813,7 +813,7 @@
   "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 63
  },
  "Smart hodinky > Smart prstene": {
-  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 98
+  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 97
  },
  "Smartfóny a tablety > Smartfóny": {
   "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Smart telefóny": 18
@@ -832,6 +832,9 @@
  },
  "šport > Elektrické bicykle": {
   "Cestovanie, šport a outdoor > Elektrické bicykle a cyklotrenažéry": 11
+ },
+ "šport > Exoskelety": {
+  "(bez pravidla)": 1
  },
  "šport > Fitness Vybavenie": {
   "Cestovanie, šport a outdoor > Posilňovanie a fitness > Fitness náradie a vybavenie": 42

@@ -1,8 +1,8 @@
 # Chýbajúce pravidlá zaradenia — innpro
 
-Kontrola z 2026-12-04 18:32 UTC.
+Kontrola z 2026-12-05 01:58 UTC.
 
-**9 ciest bez pravidla, 28 produktov bez kategórie.**
+**10 ciest bez pravidla, 29 produktov bez kategórie.**
 
 Doplň ich do `data/kategorie/innpro.json` — kľúč je cesta z feedu, hodnota uzol
 stromu. Stačí pravidlo na spoločnom prefixe, platí pre celú vetvu pod ním.
@@ -17,4 +17,5 @@ stromu. Stačí pravidlo na spoločnom prefixe, platí pre celú vetvu pod ním.
 | `Malé domáce spotrebiče > Grily > Toastovače` | 2 | Elektrický gril MOVA IG20 Pro; Elektrický gril AMZCHEF CE-LS-GC02C-H-WP |
 | `DJI Care Refresh > DJI Care Refresh - elektroniczne` | 1 | Program ochrany DJI Care Refresh pre Osmo Mobile 8P (2-ročný program) – digitálny kód |
 | `Príslušenstvo GSM > Lokátory Bluetooth` | 1 | GPS lokátor MOVA SureTrack Pro pre domáce zvieratá |
+| `šport > Exoskelety` | 1 | Exoskelet NAVEE Exo S Pro |
 | `Príslušenstvo GSM > Obaly na telefóny > Puzdrá na príslušenstvo` | 1 | Samostatné nabíjacie puzdro pre VR RayNeo iO |
