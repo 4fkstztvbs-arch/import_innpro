@@ -1,0 +1,27 @@
+{
+  "id": "Z-20261205-obsah-davka2",
+  "datum": "2026-12-05",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+  "zhrnutie": "Overenie Guzzanti (davka4: GZ 325, GZ 409BT) a QCY (29. 11. davka1: N65, C30S): všetko slovenské. Oprava orezaného meta titulu QCY C30S.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "QCY C30S",
+      "guid": "ea91fee0-b6ea-11f1-a5f6-bc2411e8af0e",
+      "model": "QCY Crossky C30S strieborné",
+      "polia": {
+        "meta": {
+          "pred": "Strieborné klipsové slúchadlá QCY Crossky C30S s LDAC a (orezané)",
+          "po": "Klipsové slúchadlá QCY Crossky C30S, LDAC, 40 h"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
