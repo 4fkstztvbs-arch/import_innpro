@@ -1,0 +1,27 @@
+{
+  "id": "Z-20261205-obsah-davka4",
+  "datum": "2026-12-05",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+  "zhrnutie": "Oprava preklepu KM2016 („pojazdné kancelárie“) a FAQ o slovenských znakoch (neoverené tvrdenie nahradené neutrálnou formuláciou o RDS).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "KM2016",
+      "guid": "18fda6a2-93dd-11f1-8ba2-bc2411833e01",
+      "model": "KM2016",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "preklep „pojazdné kancelárie“; FAQ tvrdilo podporu slovenských znakov",
+          "po": "oprava na „pojazdnú kanceláriu“, FAQ neutrálne"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
