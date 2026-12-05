@@ -50,6 +50,8 @@ function main() {
     if (!active) {
       st.reset++;
       let r = setTag(b, 'ACTION_PRICE', price.toFixed(2));
+      // Po skončení akcie zruší aj prečiarknutú cenu: Shoptet import prázdnu STANDARD_PRICE nevymaže.
+      r = setTag(r, 'STANDARD_PRICE', price.toFixed(2));
       // Marža platí stále: mimo akcie sa nákup počíta z bežnej predajnej ceny.
       if (data.marginPct > 0 && data.marginPct < 100) {
         const rv = Number(tag(b, 'PURCHASE_VAT') || 23);
