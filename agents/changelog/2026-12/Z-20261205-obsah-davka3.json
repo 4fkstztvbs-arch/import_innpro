@@ -1,0 +1,27 @@
+{
+  "id": "Z-20261205-obsah-davka3",
+  "datum": "2026-12-05",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+  "zhrnutie": "Oprava preklepu v popise IRON 4 4G („váš vrecko“ na „vaše vrecko“) a zhustenie HTML.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "KM0467",
+      "guid": "54eff5a8-93dc-11f1-914c-bc2411833e01",
+      "model": "IRON 4 4G",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "preklep „váš vrecko“",
+          "po": "oprava na „vaše vrecko“, mierne upravené FAQ a technické riadky"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
