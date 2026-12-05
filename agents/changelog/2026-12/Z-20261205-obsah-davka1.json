@@ -1,0 +1,27 @@
+{
+  "id": "Z-20261205-obsah-davka1",
+  "datum": "2026-12-05",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+  "zhrnutie": "Overenie K&M z Z-20261201-obsah-davka6: vzorka 6 produktov je už slovenská; oprava preklepu „Brašna“ v meta KM0127. Limit: zvyšných 9 z davka6 neoverených.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "KM0127",
+      "guid": "3b6472ca-93dd-11f1-8cfe-bc2411833e01",
+      "model": "KM0127",
+      "polia": {
+        "meta": {
+          "pred": "Brašna na rám bicykla Kruger&Matz KM0127, 0,8 l (preklep)",
+          "po": "Brašňa na rám bicykla Kruger&Matz KM0127, 0,8 l + opravený meta popis"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
