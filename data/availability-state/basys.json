@@ -518,6 +518,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-B 887612-0700",
+      "code": "BASYS-B 887612-0700",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-B 892116-0200",
       "code": "BASYS-B 892116-0200",
       "ean": ""
@@ -590,6 +595,11 @@
     {
       "key": "code:BASYS-B A01477-0200",
       "code": "BASYS-B A01477-0200",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-B A01684-0100",
+      "code": "BASYS-B A01684-0100",
       "ean": ""
     },
     {
@@ -2473,11 +2483,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-SPL 1160",
-      "code": "BASYS-SPL 1160",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-SPL 1502",
       "code": "BASYS-SPL 1502",
       "ean": ""
@@ -2545,11 +2550,6 @@
     {
       "key": "code:BASYS-SPL 2420",
       "code": "BASYS-SPL 2420",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-SPL 2485",
-      "code": "BASYS-SPL 2485",
       "ean": ""
     },
     {
@@ -3778,6 +3778,11 @@
       "ean": "0017817803731"
     },
     {
+      "key": "ean:0017817803755",
+      "code": "BASYS-B 829708-0110",
+      "ean": "0017817803755"
+    },
+    {
       "key": "ean:0017817803854",
       "code": "BASYS-B 829679-0110",
       "ean": "0017817803854"
@@ -4436,11 +4441,6 @@
       "key": "ean:0736211844873",
       "code": "BASYS-DN9652",
       "ean": "0736211844873"
-    },
-    {
-      "key": "ean:0761062120609",
-      "code": "BASYS-M99C-BBS4.4",
-      "ean": "0761062120609"
     },
     {
       "key": "ean:0761062120630",
@@ -6940,18 +6940,8 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-B 887612-0700",
-      "code": "BASYS-B 887612-0700",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-B 893797-0100",
       "code": "BASYS-B 893797-0100",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-B A01684-0100",
-      "code": "BASYS-B A01684-0100",
       "ean": ""
     },
     {
@@ -7020,6 +7010,16 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-SPL 1160",
+      "code": "BASYS-SPL 1160",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-SPL 2485",
+      "code": "BASYS-SPL 2485",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-SU9920",
       "code": "BASYS-SU9920",
       "ean": ""
@@ -7060,11 +7060,6 @@
       "ean": "0017817783521"
     },
     {
-      "key": "ean:0017817803755",
-      "code": "BASYS-B 829708-0110",
-      "ean": "0017817803755"
-    },
-    {
       "key": "ean:0017817804882",
       "code": "BASYS-B 831246-0060",
       "ean": "0017817804882"
@@ -7093,6 +7088,11 @@
       "key": "ean:0713757159715",
       "code": "BASYS-B1200D-PRO",
       "ean": "0713757159715"
+    },
+    {
+      "key": "ean:0761062120609",
+      "code": "BASYS-M99C-BBS4.4",
+      "ean": "0761062120609"
     },
     {
       "key": "ean:4010118445316",

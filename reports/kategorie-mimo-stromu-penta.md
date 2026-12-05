@@ -1,5 +1,5 @@
 # Kategórie mimo stromu — penta
 
-Kontrola z 2026-12-05 17:22 UTC.
+Kontrola z 2026-12-05 17:26 UTC.
 
 Žiadne — všetky kategórie v tomto feede existujú v našom strome.
