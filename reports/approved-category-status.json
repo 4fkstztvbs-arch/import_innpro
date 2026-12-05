@@ -1,8 +1,8 @@
 {
   "minimum": 8,
-  "totalProducts": 30865,
+  "totalProducts": 30860,
   "matchedRules": 1911,
-  "changedProducts": 418,
+  "changedProducts": 417,
   "rejected": [
     {
       "supplier": "atos",
@@ -2679,7 +2679,7 @@
     },
     {
       "supplier": "kb",
-      "code": "100002203429",
+      "code": "100000855831",
       "reason": "Reviewed product name changed"
     },
     {
@@ -2689,7 +2689,7 @@
     },
     {
       "supplier": "kb",
-      "code": "100000855831",
+      "code": "100002203429",
       "reason": "Reviewed product name changed"
     },
     {
@@ -2901,22 +2901,7 @@
       "feedEan": "0602581806288"
     }
   ],
-  "categoryDrifts": [
-    {
-      "supplier": "innpro",
-      "code": "073522",
-      "reason": "Reviewed product moved outside its approved scope",
-      "feedCategories": [
-        "Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony"
-      ],
-      "approvedCurrent": [
-        "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery"
-      ],
-      "approvedProposed": [
-        "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery"
-      ]
-    }
-  ],
+  "categoryDrifts": [],
   "categories": [
     {
       "path": "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna > ABS a ASA filamenty",

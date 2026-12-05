@@ -1,7 +1,7 @@
 {
-  "products": 30865,
-  "matched": 696,
-  "categoryChanges": 187,
+  "products": 30860,
+  "matched": 694,
+  "categoryChanges": 183,
   "nameChanges": 0,
   "descriptionChanges": 49,
   "automaticCategoryChanges": 0,
@@ -421,6 +421,12 @@
       "supplier": "innpro",
       "code": "071368",
       "ean": "6955578044649",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "innpro",
+      "code": "073522",
+      "ean": "5907085523224",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -3880,6 +3886,11 @@
       "supplier": "kb",
       "code": "340520028043",
       "ean": "7613036306270"
+    },
+    {
+      "supplier": "kb",
+      "code": "100001937519",
+      "ean": "8445290398222"
     },
     {
       "supplier": "kb",
