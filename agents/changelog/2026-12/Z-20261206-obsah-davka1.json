@@ -1,0 +1,27 @@
+{
+  "id": "Z-20261206-obsah-davka1",
+  "datum": "2026-12-06",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-vlna-1-produkty-s-navstevnostou",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadna čeština v eshope (ruší ľahší postup)",
+  "zhrnutie": "Oprava preklepov v popise KM0576 („pýši“ so skrytým rozdeľovačom, „zmesi“ na „spleti“); popis mierne skrátený (odstránené duplicitné marketingové vety).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "KM0576",
+      "guid": "10e37f00-93dd-11f1-b3d6-bc2411833e01",
+      "model": "KM0576",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "preklepy „py­ší“, „zmesi zbytočných káblov“",
+          "po": "opravené, text mierne skrátený"
+        }
+      }
+    }
+  ],
+  "overenie": "updatedFields potvrdené pri každom zápise.",
+  "trvanlivost": "Import názvy, popisy ani meta neprepisuje (Martin 2026-11-12); overiť po nočnom importe.",
+  "navrat": "Pôvodné krátke popisy sú v poliach pred (skrátené); pôvodné dlhé popisy dodávateľa nie sú uložené, dajú sa získať z feedu dodávateľa INNPRO."
+}
