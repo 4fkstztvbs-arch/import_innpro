@@ -30400,6 +30400,7 @@
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <CURRENCY>EUR</CURRENCY>
@@ -32384,48 +32385,6 @@
 <RECYCLING_FEE_PRICE>3.86</RECYCLING_FEE_PRICE>
 <RECYCLING_FEE_CURRENCY>EUR</RECYCLING_FEE_CURRENCY>
 <RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[MAXXO rolky 2x28cmx3m]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Náhradní universální rolky pro všechny typy vakuových baliček. 2ks(rozměr 28cm x 300cm) čtyvrststvé rolky jsou vyrobené ze speciální odolné a umyvatelné fólie, lze používat opakovaně.]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>MAXXO rolky 2x28cmx3m</h3>
-<p>MAXXO rolky 2x28cmx3m je produkt od Maxxo.</p>
-<p style="text-align:center"><img alt="MAXXO rolky 2x28cmx3m" src="https://img.b2b.k-b.cz/fotocache/mid/images/orig/LAICA/491400015652-202.jpg"></p>
-<p>Náhradní universální rolky pro všechny typy vakuových baliček. 2ks(rozměr 28cm x 300cm) čtyvrststvé rolky jsou vyrobené ze speciální odolné a umyvatelné fólie, lze používat opakovaně.</p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/prislusenstvo-k-malym-spotrebicom/">Príslušenstvo k spotrebičom</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Maxxo]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>491400015652</CODE>
-<EAN>8595235807736</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<IMAGES>
-  <IMAGE description="MAXXO rolky 2x28cmx3m">https://img.b2b.k-b.cz/fotocache/mid/images/orig/LAICA/491400015652-202.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Maxxo]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[6-20 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[6-20 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>6.20</PRICE_VAT>
-<PURCHASE_PRICE>4.53</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[DOMO DO7052S]]></NAME>
@@ -63644,57 +63603,6 @@
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <RECYCLING_FEE_CATEGORY><![CDATA[RP SK19 - SEWA 5.1.1]]></RECYCLING_FEE_CATEGORY>
 <RECYCLING_FEE_PRICE>0.79</RECYCLING_FEE_PRICE>
-<RECYCLING_FEE_CURRENCY>EUR</RECYCLING_FEE_CURRENCY>
-<RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Ardes 4R07M2]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[7 topných žeber, speciální termické otvory pro efektivnější topení, prostorový termostat s funkcí proti zamrznutí, výkon 800W, praktický úchyt pro přenášení - pohodlné držadlo, prostor pro navinutí přívodního kabelu, vhodný do místnosti o cca 25 m3,ochran]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Ardes 4R07M2</h3>
-<p>Ardes 4R07M2 je produkt od Ardes.</p>
-<p style="text-align:center"><img alt="Ardes 4R07M2" src="https://img.b2b.k-b.cz/fotocache/mid/images/orig/Ardes/100002066142-202.jpg"></p>
-<p>7 topných žeber, speciální termické otvory pro efektivnější topení, prostorový termostat s funkcí proti zamrznutí, výkon 800W, praktický úchyt pro přenášení - pohodlné držadlo, prostor pro navinutí přívodního kabelu, vhodný do místnosti o cca 25 m3,ochrana proti přehřátí</p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/vykurovacie-telesa/">Ohrievače a vykurovacie telesá</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Ardes]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>100002066142</CODE>
-<EAN>8004032115857</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Vykurovanie a ohrev vody > Ohrievače a vykurovacie telesá]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Vykurovanie a ohrev vody]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Ardes 4R07M2">https://img.b2b.k-b.cz/fotocache/mid/images/orig/Ardes/100002066142-202.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Ardes]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Výkon]]></NAME>
-    <VALUE><![CDATA[800 W]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[1-2 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[1-2 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>37.90</PRICE_VAT>
-<PURCHASE_PRICE>27.95</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<RECYCLING_FEE_CATEGORY><![CDATA[Poplatek HELIOS SE1.1.1]]></RECYCLING_FEE_CATEGORY>
-<RECYCLING_FEE_PRICE>1.20</RECYCLING_FEE_PRICE>
 <RECYCLING_FEE_CURRENCY>EUR</RECYCLING_FEE_CURRENCY>
 <RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
 </SHOPITEM>
@@ -104723,62 +104631,6 @@
 <RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[LENOVO YOGA TAB (ZAG60226CZ)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Dotykový displej 11,1" (3200x2000), Qualcomm Snapdragon 8 Gen 3, RAM 12GB, 256GB paměť, čtečka karet MicroSD (až 1TB), WiFi 7, Bluetooth, 2x webkamera, USB-C, baterie 8860 mAh, Android 15]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[Dotykový displej 11,1" (3200x2000), Qualcomm Snapdragon 8 Gen 3, RAM 12GB, 256GB paměť, čtečka karet MicroSD (až 1TB), WiFi 7, Bluetooth, 2x webkamera, USB-C, baterie 8860 mAh, Android 15
-<p>Ďalšie produkty nájdete v kategórii <a href="/tablety-4/">Tablety</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Lenovo]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>100002189512</CODE>
-<EAN>0198158754811</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="LENOVO YOGA TAB (ZAG60226CZ)">https://img.b2b.k-b.cz/fotocache/mid/images/orig/Lenovo/100002189512-202.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Lenovo]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pamäť RAM]]></NAME>
-    <VALUE><![CDATA[12 GB]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Uhlopriečka]]></NAME>
-    <VALUE><![CDATA[11,1"]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[Bluetooth, Wi-Fi, USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[1-2 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[1-2 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<CURRENCY>EUR</CURRENCY>
-<FREE_SHIPPING>1</FREE_SHIPPING>
-<PRICE_VAT>453.90</PRICE_VAT>
-<PURCHASE_PRICE>335.40</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<RECYCLING_FEE_CATEGORY><![CDATA[Poplatek HELIOS SE2.1.1]]></RECYCLING_FEE_CATEGORY>
-<RECYCLING_FEE_PRICE>0.05</RECYCLING_FEE_PRICE>
-<RECYCLING_FEE_CURRENCY>EUR</RECYCLING_FEE_CURRENCY>
-<RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Niceboy ION Sonic Kids]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Dětský elektrický/sonický zubní kartáček; až 60000 oscilací/stěrů za minutu; určený pro děti od 3 let, typ baterie Li-Ion; výdrž baterie až 40 dní; 3 režimy čištění, plně vodotěsný (stupně IPX7)]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[Dětský elektrický/sonický zubní kartáček; až 60000 oscilací/stěrů za minutu; určený pro děti od 3 let, typ baterie Li-Ion; výdrž baterie až 40 dní; 3 režimy čištění, plně vodotěsný (stupně IPX7)
@@ -135212,52 +135064,6 @@
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Russell Hobbs 27371-56]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Chromové prvkyTopinkovač na dva plátky pečiva6 nastavitelných možností opékáníFunkce nadzvednutí pečiva pro rychlou kontrolu pečivaFunkce rozmrazení, přerušení a rozpékáníVyjímatelný tác na drobkyMřížka na rozpékání pečivaDélka kabelu 61 cm800 W]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Russell Hobbs 27371-56</h3>
-<p>Russell Hobbs 27371-56 je produkt od Russell Hobbs.</p>
-<p style="text-align:center"><img alt="Russell Hobbs 27371-56" src="https://img.b2b.k-b.cz/fotocache/mid/images/orig/Russell%20Hobbs/100002103418-202.jpg"></p>
-<p>Chromové prvkyTopinkovač na dva plátky pečiva6 nastavitelných možností opékáníFunkce nadzvednutí pečiva pro rychlou kontrolu pečivaFunkce rozmrazení, přerušení a rozpékáníVyjímatelný tác na drobkyMřížka na rozpékání pečivaDélka kabelu 61 cm800 W</p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/sendvicovace--hriankovace--vaflovace/">Sendvičovače, hriankovače, vaflovače</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Russell Hobbs]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>100002103418</CODE>
-<EAN>5038061163155</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sendvičovače, hriankovače, vaflovače]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Russell Hobbs 27371-56">https://img.b2b.k-b.cz/fotocache/mid/images/orig/Russell%20Hobbs/100002103418-202.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Russell Hobbs]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[1-2 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[1-2 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>31.90</PRICE_VAT>
-<PURCHASE_PRICE>23.38</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<RECYCLING_FEE_CATEGORY><![CDATA[RP SK19 - SEWA 5.4.2]]></RECYCLING_FEE_CATEGORY>
-<RECYCLING_FEE_PRICE>0.13</RECYCLING_FEE_PRICE>
-<RECYCLING_FEE_CURRENCY>EUR</RECYCLING_FEE_CURRENCY>
-<RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Koma KF02 - Filtr do kávovaru č. 2]]></NAME>
 <DESCRIPTION><![CDATA[<h3>Koma KF02 - Filtr do kávovaru č. 2</h3>
 <p>Koma KF02 - Filtr do kávovaru č. 2 je produkt od Koma.</p>
@@ -136381,8 +136187,8 @@
     <VALUE><![CDATA[24 mesiacov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[3-5 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[3-5 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[1-2 ks skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[1-2 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <CURRENCY>EUR</CURRENCY>
@@ -142023,8 +141829,8 @@
     <VALUE><![CDATA[24 mesiacov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[6-20 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[6-20 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[3-5 ks skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[3-5 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <CURRENCY>EUR</CURRENCY>
@@ -196437,58 +196243,6 @@
 <RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[ASUS TUF Gaming A16 (FA607NUQ-RL094W)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Displej 16" Full HD IPS WUXGA, AMD Ryzen 7 170 (4.75 GHz), RAM 16GB, SSD 1000GB, NVIDIA GeForce RTX4050 6144MB, Bluetooth, WiFi 6, webkamera, HDMI, USB-C, podsvícená klávesnice, Windows 11 Home, napájecí adaptér je součástí balení]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[Displej 16" Full HD IPS WUXGA, AMD Ryzen 7 170 (4.75 GHz), RAM 16GB, SSD 1000GB, NVIDIA GeForce RTX4050 6144MB, Bluetooth, WiFi 6, webkamera, HDMI, USB-C, podsvícená klávesnice, Windows 11 Home, napájecí adaptér je součástí balení
-<p>Ďalšie produkty nájdete v kategórii <a href="/notebooky-2/">Notebooky</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Asus]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>100002203196</CODE>
-<EAN>4711636414418</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty > Notebooky]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="ASUS TUF Gaming A16 (FA607NUQ-RL094W)">https://img.b2b.k-b.cz/fotocache/mid/images/orig/Asus/100002203196-202.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Asus]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pamäť RAM]]></NAME>
-    <VALUE><![CDATA[16 GB]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Uhlopriečka]]></NAME>
-    <VALUE><![CDATA[16"]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[Bluetooth, Wi-Fi, USB-C, HDMI]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[1-2 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[1-2 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<CURRENCY>EUR</CURRENCY>
-<FREE_SHIPPING>1</FREE_SHIPPING>
-<PRICE_VAT>1105.90</PRICE_VAT>
-<PURCHASE_PRICE>817.17</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Carrera 71599 SkokánekGO/GO+/D143]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Skokánek a 6x rovinka 342mm pro autodráhy Carrera GO!!!, GO!!!+ a Digital 143.Svou autodráhu si prodloužíte o další 2m dráhy!]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[Skokánek a 6x rovinka 342mm pro autodráhy Carrera GO!!!, GO!!!+ a Digital 143.Svou autodráhu si prodloužíte o další 2m dráhy!
@@ -209485,8 +209239,8 @@
     <VALUE><![CDATA[24 mesiacov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[3-5 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[3-5 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[1-2 ks skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[1-2 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <CURRENCY>EUR</CURRENCY>
@@ -224947,6 +224701,7 @@
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <CURRENCY>EUR</CURRENCY>
@@ -261121,56 +260876,6 @@
 <RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[RUSSELL HOBBS 20630-56]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[napařovací, příkon 3100 W, Power Steam Ultra, keramická žehlicí plocha, 45g stálý výstup páry, 210g parní ráz, automatické vypnutí, odvápoňování, Anti-drip, 350ml zásobník na vodu, samočistící funkce]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>RUSSELL HOBBS 20630-56</h3>
-<p>Žehlička RUSSELL HOBBS 20630-56 od Russell Hobbs uľahčí žehlenie bielizne.</p>
-<p style="text-align:center"><img alt="RUSSELL HOBBS 20630-56" src="https://img.b2b.k-b.cz/fotocache/mid/images/orig/Russell%20Hobbs/342010097393-202.jpg"></p>
-<p>napařovací, příkon 3100 W, Power Steam Ultra, keramická žehlicí plocha, 45g stálý výstup páry, 210g parní ráz, automatické vypnutí, odvápoňování, Anti-drip, 350ml zásobník na vodu, samočistící funkce</p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zehlicky/">Žehličky</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Russell Hobbs]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>342010097393</CODE>
-<EAN>4008496813711</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Žehličky]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="RUSSELL HOBBS 20630-56">https://img.b2b.k-b.cz/fotocache/mid/images/orig/Russell%20Hobbs/342010097393-202.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Russell Hobbs]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Výkon]]></NAME>
-    <VALUE><![CDATA[3100 W]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[1-2 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[1-2 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>46.90</PRICE_VAT>
-<PURCHASE_PRICE>34.52</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<RECYCLING_FEE_CATEGORY><![CDATA[RP SK19 - SEWA 5.4.2]]></RECYCLING_FEE_CATEGORY>
-<RECYCLING_FEE_PRICE>0.13</RECYCLING_FEE_PRICE>
-<RECYCLING_FEE_CURRENCY>EUR</RECYCLING_FEE_CURRENCY>
-<RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Koma BS67S - Bosch Typ G SMS]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Bosch BBS 6, 7 SMS]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Koma BS67S - Bosch Typ G SMS</h3>
@@ -261581,203 +261286,6 @@
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <RECYCLING_FEE_CATEGORY><![CDATA[Poplatek HELIOS SE6.1.1]]></RECYCLING_FEE_CATEGORY>
 <RECYCLING_FEE_PRICE>0.02</RECYCLING_FEE_PRICE>
-<RECYCLING_FEE_CURRENCY>EUR</RECYCLING_FEE_CURRENCY>
-<RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[ROWENTA CF 9530 F0]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Rowenta Brush Activ Volume & Shine CF9530, Teplovzdušná kefa, Teplé, Suché/mokré vlasy, Fialová, Biela, Syntetický, Pútko na zavesenie]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[Rowenta Brush Activ Volume & Shine CF9530. Model: Teplovzdušná kefa, Technológia: Teplé, Účel: Suché/mokré vlasy. Farba: Fialová, Biela, Materiál štetín: Syntetický, Typ závesu: Pútko na zavesenie. Dĺžka šnúry: 1,8 m. Príkon: 1000 W, Napájací zdroj: AC, Vstupné striedavé napätie: 220 - 240 V. Farba kábla: Biela
-<p>Ďalšie produkty nájdete v kategórii <a href="/starostlivost-o-vlasy/">Starostlivosť o vlasy</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Rowenta]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>342010394051</CODE>
-<EAN>3121040062753</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Zdravie a starostlivosť > Starostlivosť o vlasy]]></CATEGORY>
-  <CATEGORY><![CDATA[Zdravie a starostlivosť]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<IMAGES>
-  <IMAGE description="ROWENTA CF 9530 F0">https://img.b2b.k-b.cz/fotocache/mid/images/orig/Rowenta/342010394051-202.jpg</IMAGE>
-  <IMAGE>https://images.icecat.biz/img/gallery/78652691_2154944750.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Model]]></NAME>
-    <VALUE><![CDATA[Teplovzdušná kefa]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Technológia]]></NAME>
-    <VALUE><![CDATA[Teplé]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Textúrovanie vlasov]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Sušenie vlasov]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Ionizátor]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Nastaviteľný termostat]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet teplotných nastavení]]></NAME>
-    <VALUE><![CDATA[2]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet rýchlostí]]></NAME>
-    <VALUE><![CDATA[2]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet nastavení]]></NAME>
-    <VALUE><![CDATA[2]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Účel]]></NAME>
-    <VALUE><![CDATA[Suché/mokré vlasy]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Automatické otáčanie]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rotačná kefa]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Antistatická úprava]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Fúkanie studeným vzduchom]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[Fialová, Biela]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál štetín]]></NAME>
-    <VALUE><![CDATA[Syntetický]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Keramický povlak]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Zavesiteľné]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ závesu]]></NAME>
-    <VALUE><![CDATA[Pútko na zavesenie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Odnímateľná mriežka]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Krajina pôvodu]]></NAME>
-    <VALUE><![CDATA[Čína]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Vstavaný displej]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Automatické vypnutie]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka šnúry]]></NAME>
-    <VALUE><![CDATA[1,8 m]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[On/off vypínač]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Bezšnúrový]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Otočná šnúra]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Príkon]]></NAME>
-    <VALUE><![CDATA[1000 W]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Napájací zdroj]]></NAME>
-    <VALUE><![CDATA[AC]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Vstupné striedavé napätie]]></NAME>
-    <VALUE><![CDATA[220 - 240 V]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba kábla]]></NAME>
-    <VALUE><![CDATA[biela]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Šírka]]></NAME>
-    <VALUE><![CDATA[564 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hĺbka]]></NAME>
-    <VALUE><![CDATA[264 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Výška]]></NAME>
-    <VALUE><![CDATA[62 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hmotnosť]]></NAME>
-    <VALUE><![CDATA[1,07 kg]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Priemer hlavy kefy]]></NAME>
-    <VALUE><![CDATA[4 cm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Priemer hlavice kefy 2]]></NAME>
-    <VALUE><![CDATA[5 cm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Šírka balenia]]></NAME>
-    <VALUE><![CDATA[90 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hĺbka balenia]]></NAME>
-    <VALUE><![CDATA[340 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Výška balenia]]></NAME>
-    <VALUE><![CDATA[242 mm]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[1-2 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[1-2 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.19</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>52.90</PRICE_VAT>
-<PURCHASE_PRICE>38.83</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<RECYCLING_FEE_CATEGORY><![CDATA[RP SK19 - SEWA 5.3.2]]></RECYCLING_FEE_CATEGORY>
-<RECYCLING_FEE_PRICE>0.05</RECYCLING_FEE_PRICE>
 <RECYCLING_FEE_CURRENCY>EUR</RECYCLING_FEE_CURRENCY>
 <RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
 </SHOPITEM>
@@ -271495,8 +271003,8 @@
     <VALUE><![CDATA[24 mesiacov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[21 a viac ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[21 a viac ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[6-20 ks skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[6-20 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <CURRENCY>EUR</CURRENCY>
@@ -271744,8 +271252,8 @@
     <VALUE><![CDATA[24 mesiacov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[3-5 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[3-5 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[1-2 ks skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[1-2 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <CURRENCY>EUR</CURRENCY>
@@ -285361,14 +284869,14 @@
 <p style="text-align:center"><img alt="Tefal Sense KO6921E0 rychlovarná konvice" src="https://img.b2b.k-b.cz/fotocache/mid/images/orig/2026-10/100002203916-202.jpg"></p>
 <h3>Kľúčové parametre</h3>
 <ul><li>Objem: 1 l; příkon: 1800 W; nastavení teploty: 40</li><li>70</li><li>80</li><li>90 a 100 °C; displej: LED; funkce udržování teploty: až 30 min; automatické vypnutí: ano; vyjímatelný filtr: ano; základna: otočná 360°; bezkabelové provedení: ano; napájení: 220–240 V / 50–60 Hz; barva: bílá</li></ul>
-<p>Ďalšie produkty nájdete v kategórii <a href="/priprava-napojov-rychlovarne-kanvice/">Rýchlovarné kanvice</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/priprava-napojov/">Káva a príprava nápojov</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[Tefal]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>100002203916</CODE>
 <EAN>3045387297985</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Rýchlovarné kanvice]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Káva a príprava nápojov]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Káva a príprava nápojov]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Káva a príprava nápojov]]></CATEGORY></CATEGORIES>
 <IMAGES>
   <IMAGE description="Tefal Sense KO6921E0 rychlovarná konvice">https://img.b2b.k-b.cz/fotocache/mid/images/orig/2026-10/100002203916-202.jpg</IMAGE>
   <IMAGE>https://images.icecat.biz/img/gallery/aa4083aa35c9fd33347f688aacfc891b83f0184a.jpg</IMAGE>
@@ -304223,6 +303731,13 @@
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>100002066142</CODE>
+    <EAN>8004032115857</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+    <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>100002066147</CODE>
     <EAN>4957812693547</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -305618,6 +305133,13 @@
   <SHOPITEM>
     <CODE>100002103373</CODE>
     <EAN>4007486640344</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+    <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>100002103418</CODE>
+    <EAN>5038061163155</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
     <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -310033,6 +309555,13 @@
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>100002189512</CODE>
+    <EAN>0198158754811</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+    <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>100002193593</CODE>
     <EAN>6932204511881</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -311678,6 +311207,13 @@
   <SHOPITEM>
     <CODE>100002203179</CODE>
     <EAN>8806099105402</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+    <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>100002203196</CODE>
+    <EAN>4711636414418</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
     <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -313373,6 +312909,20 @@
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>342010097393</CODE>
+    <EAN>4008496813711</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+    <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>342010394051</CODE>
+    <EAN>3121040062753</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+    <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>342010424051</CODE>
     <EAN>3221614001154</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -313571,6 +313121,13 @@
   <SHOPITEM>
     <CODE>490901275098</CODE>
     <EAN>8592417793993</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+    <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>491400015652</CODE>
+    <EAN>8595235807736</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
     <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
