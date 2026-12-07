@@ -1,0 +1,17 @@
+{
+  "id": "Z-20261207-obsah-davka5",
+  "datum": "2026-12-07",
+  "rola": "obsah",
+  "uloha": "Oprava preklepov v slovenských popisoch (zadanie hlavného agenta, bod 1)",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (obsah produktov)",
+  "zhrnutie": "Opravené preklepy v dlhom popise 2 produktov Kruger&Matz.",
+  "polozky": [
+    {"typ": "produkt", "kod": "KMDP-45P-BK", "guid": "96231e2c-9460-11f1-b0df-bc2411e8af0e", "model": "Kruger&Matz KMDP-45P-BK", "polia": {"dlhy_popis": {"pred": "„čistú dozvuk“; FAQ 7 s nepodloženým tvrdením o kryte klávesov", "po": "„čistý dozvuk“; FAQ 7 neutrálne podľa popisu výrobcu"}}},
+    {"typ": "produkt", "kod": "KM2022", "guid": "1484b8a2-a285-11f1-8dfc-bc24110eff41", "model": "Kruger&Matz KM2022", "polia": {"dlhy_popis": {"pred": "„záznam dianie na ceste“", "po": "„záznam diania na ceste“"}}}
+  ],
+  "overenie": "product_update vrátil updatedFields description",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodný text v changelogu"
+}
