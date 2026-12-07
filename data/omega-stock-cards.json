@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600927,
+    "nextCardNumber": 202600936,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5558,6 +5558,60 @@
         "nazov": "External Filter SUNSUN",
         "dodavatel": "innpro",
         "code": "086499"
+      },
+      "6972391281471": {
+        "kod": "202600927",
+        "nazov": "Gosund Smart Switch 2 gang",
+        "dodavatel": "innpro",
+        "code": "024661"
+      },
+      "5907085523538": {
+        "kod": "202600928",
+        "nazov": "Sunnylife Butterfly Storage",
+        "dodavatel": "innpro",
+        "code": "073742"
+      },
+      "6976037361985": {
+        "kod": "202600929",
+        "nazov": "Avatto WT598 WiFi Smart",
+        "dodavatel": "innpro",
+        "code": "079285"
+      },
+      "5905156100442": {
+        "kod": "202600930",
+        "nazov": "Sunnylife Nylon Case for RC",
+        "dodavatel": "innpro",
+        "code": "081521"
+      },
+      "4897118836296": {
+        "kod": "202600931",
+        "nazov": "DEG1 Oculink Docking",
+        "dodavatel": "innpro",
+        "code": "084882"
+      },
+      "6933582320607": {
+        "kod": "202600932",
+        "nazov": "SUNLU Fila Dryer SP2",
+        "dodavatel": "innpro",
+        "code": "087878"
+      },
+      "6955974914737": {
+        "kod": "202600933",
+        "nazov": "Hang On Filter SUNSUN",
+        "dodavatel": "innpro",
+        "code": "086548"
+      },
+      "6978515256097": {
+        "kod": "202600934",
+        "nazov": "Multi surface floor cleaner for",
+        "dodavatel": "innpro",
+        "code": "086857"
+      },
+      "6941590008738": {
+        "kod": "202600935",
+        "nazov": "Monitor Mount SMALLRIG",
+        "dodavatel": "innpro",
+        "code": "093604"
       }
     }
   },
