@@ -1,0 +1,31 @@
+{
+  "id": "Z-20261207-obsah-davka2",
+  "datum": "2026-12-07",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01 (žiadna čeština v eshope)",
+  "zhrnutie": "Preklad českého popisu Barkan 2400.B do slovenčiny (krátky aj dlhý popis; v krátkom opravená uhlopriečka 13\"–39\" na 13\"–43\" podľa názvu a parametrov).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_B2400.B",
+      "guid": "71ed8788-93dc-11f1-af70-bc2411833e01",
+      "model": "Barkan 2400.B",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český popis",
+          "po": "slovenský popis"
+        },
+        "kratky_popis": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    }
+  ],
+  "overenie": "kontrola 14 dní po zmene: nezmenená návštevnosť",
+  "trvanlivost": "trvalé",
+  "navrat": "pred hodnoty v git histórii nie sú; popis je prepisom, návrat netreba"
+}
