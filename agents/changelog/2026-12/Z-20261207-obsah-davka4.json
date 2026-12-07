@@ -1,0 +1,27 @@
+{
+  "id": "Z-20261207-obsah-davka4",
+  "datum": "2026-12-07",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "zadanie hlavného agenta 2026-12-07",
+  "zhrnutie": "Oprava pokazeného atribútu alt pri obrázku 6.jpg v popise QCY Crossky C30S.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "081502",
+      "guid": "ea91fee0-b6ea-11f1-a5f6-bc2411e8af0e",
+      "model": "QCY Crossky C30S strieborné",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "pokazený alt pri 6.jpg (cudzie atribúty)",
+          "po": "opravený alt, text nezmenený"
+        }
+      }
+    }
+  ],
+  "overenie": "kontrola 14 dní po zmene",
+  "trvanlivost": "trvalé",
+  "navrat": "netreba"
+}
