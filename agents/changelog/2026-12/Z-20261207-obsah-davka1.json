@@ -1,0 +1,79 @@
+{
+  "id": "Z-20261207-obsah-davka1",
+  "datum": "2026-12-07",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01 (žiadna čeština v eshope)",
+  "zhrnutie": "Preklad českých popisov do slovenčiny: Philips SQM3642/00, Barkan 464XL, 3400LB, 3400 L.W. V 3400LB opravené chybné tvrdenia o bielej farbe pri čiernom produkte.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "SQM3642/00",
+      "guid": "2e52ac5a-92ac-11f1-9022-bc2411833e01",
+      "model": "Philips SQM3642/00",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český popis",
+          "po": "slovenský popis"
+        },
+        "kratky_popis": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "464XL",
+      "guid": "bb4ca4fa-93db-11f1-b94d-bc2411833e01",
+      "model": "Barkan 464XL",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český popis",
+          "po": "slovenský popis"
+        },
+        "kratky_popis": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "3400LB",
+      "guid": "3e1e1594-93dc-11f1-94ca-bc2411833e01",
+      "model": "Barkan 3400LB",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český popis (s chybnou zmienkou o bielej farbe)",
+          "po": "slovenský popis"
+        },
+        "kratky_popis": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "3400 L.W",
+      "guid": "3e2af110-93dc-11f1-b97c-bc2411833e01",
+      "model": "Barkan 3400 L.W",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český popis",
+          "po": "slovenský popis"
+        },
+        "kratky_popis": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    }
+  ],
+  "overenie": "kontrola 14 dní po zmene: nezmenená návštevnosť",
+  "trvanlivost": "trvalé",
+  "navrat": "pred hodnoty v git histórii nie sú; popis je prepisom, návrat netreba"
+}
