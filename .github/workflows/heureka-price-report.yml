@@ -61,6 +61,13 @@ jobs:
         env:
           HEUREKA_PRICE_OVERRIDE: '1'
 
+      # Po skončení Black Friday: apply-price-targets zmení PRICE_VAT, ale nie ACTION_PRICE. Reset BF
+      # (idempotentný) znova vyrovná ACTION_PRICE a STANDARD_PRICE na PRICE_VAT, aby nezostala falošná akcia.
+      - name: Vyrovnať ACTION_PRICE po skončení Black Friday
+        run: |
+          node scripts/apply-innpro-black-friday.js output/innpro.xml
+          INNPRO_BF_DATA=data/wiim-black-friday.json BF_LABEL=WiiM node scripts/apply-innpro-black-friday.js output/wiim.xml
+
       # Skrytie produktov so slabou konverziou podľa nového reportu.
       - name: Heureka konverzné pravidlá
         run: node scripts/apply-heureka-conversion-rules.js
