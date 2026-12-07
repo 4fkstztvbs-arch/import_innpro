@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600921,
+    "nextCardNumber": 202600927,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5522,6 +5522,42 @@
         "nazov": "Vysílač DO Kaon Digi TV OEM",
         "dodavatel": "atos",
         "code": ""
+      },
+      "6953156299221": {
+        "kod": "202600921",
+        "nazov": "ANLAN Anti-slip White",
+        "dodavatel": "innpro",
+        "code": "036280"
+      },
+      "5907085523965": {
+        "kod": "202600922",
+        "nazov": "Flytec RC Boat V900",
+        "dodavatel": "innpro",
+        "code": "078876"
+      },
+      "6946639813960": {
+        "kod": "202600923",
+        "nazov": "Zeblaze GTS 4 Smartwatch",
+        "dodavatel": "innpro",
+        "code": "083523"
+      },
+      "6933582314224": {
+        "kod": "202600924",
+        "nazov": "Filament PETG 1.75mm 1kg",
+        "dodavatel": "innpro",
+        "code": "085185"
+      },
+      "6970076588518": {
+        "kod": "202600925",
+        "nazov": "Jump Starter UTRAI JS4",
+        "dodavatel": "innpro",
+        "code": "087167"
+      },
+      "6955974905483": {
+        "kod": "202600926",
+        "nazov": "External Filter SUNSUN",
+        "dodavatel": "innpro",
+        "code": "086499"
       }
     }
   },
