@@ -1,0 +1,43 @@
+{
+  "id": "Z-20261207-obsah-davka3",
+  "datum": "2026-12-07",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "zadanie hlavného agenta 2026-12-07",
+  "zhrnutie": "Oprava pokazeného HTML a tabuľky parametrov DDPAI Z50 Pro, dokončenie orezaných (…) krátkych popisov Z50 Pro a Z50 Pro Dual 4G.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "096056",
+      "guid": "0bbb4cba-d72b-11f1-9b43-bc2411833e01",
+      "model": "DDPAI Z50 Pro",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "nadpisy obalujúce odseky, rozbitý odkaz, tabuľka s posunutými názvami a hodnotami",
+          "po": "čisté HTML, tabuľka parametrov opravená"
+        },
+        "kratky_popis": {
+          "pred": "orezaný na „…“",
+          "po": "úplný slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "096057",
+      "guid": "0bbb6cf4-d72b-11f1-91ee-bc2411833e01",
+      "model": "DDPAI Z50 Pro Dual 4G",
+      "polia": {
+        "kratky_popis": {
+          "pred": "orezaný na „…“",
+          "po": "úplný slovenský krátky popis"
+        }
+      }
+    }
+  ],
+  "overenie": "kontrola 14 dní po zmene",
+  "trvanlivost": "trvalé",
+  "navrat": "netreba"
+}
