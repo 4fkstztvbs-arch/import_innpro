@@ -1,0 +1,195 @@
+{
+  "id": "Z-20261208-obsah-davka2",
+  "datum": "2026-12-08",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (obsah produktov)",
+  "zhrnutie": "Preklad českých a anglických popisov 15 produktov z kategórie TV stolíky a držiaky do slovenčiny; poľské alt texty PSPILFK1 a PGMFK6 preložené.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_LP-UCH0205",
+      "guid": "3f43c684-93dd-11f1-bcf2-bc2411833e01",
+      "model": "AT_LP-UCH0205",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LP-UCH0151",
+      "guid": "3f51bcf8-93dd-11f1-8c64-bc2411833e01",
+      "model": "AT_LP-UCH0151",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0022-S",
+      "guid": "418cc7c0-93dc-11f1-bd39-bc2411833e01",
+      "model": "AT_LEC-UCH0022-S",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0124-1",
+      "guid": "5df9f446-e558-11f1-b086-bc2411833e01",
+      "model": "AT_LEC-UCH0124-1",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069293",
+      "guid": "61a102de-afd8-11f1-a3f5-bc2411e8af0e",
+      "model": "069293",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069287",
+      "guid": "619be182-afd8-11f1-abe3-bc2411e8af0e",
+      "model": "069287",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0129",
+      "guid": "9f47824c-93dc-11f1-8b8f-bc2411833e01",
+      "model": "AT_LEC-UCH0129",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0208-1",
+      "guid": "a49e2a70-93dc-11f1-bbf5-bc2411833e01",
+      "model": "AT_LEC-UCH0208-1",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0219",
+      "guid": "7e672a8c-93dc-11f1-8fd4-bc2411833e01",
+      "model": "AT_LEC-UCH0219",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0220",
+      "guid": "d9fb9028-93db-11f1-8381-bc2411833e01",
+      "model": "AT_LEC-UCH0220",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0219-1",
+      "guid": "e1bb85a2-9d04-11f1-8a0e-bc2411833e01",
+      "model": "AT_LEC-UCH0219-1",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "079511",
+      "guid": "6fa64772-afd8-11f1-ad3e-bc2411e8af0e",
+      "model": "079511",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "079510",
+      "guid": "6fa9f07a-afd8-11f1-8101-bc2411e8af0e",
+      "model": "079510",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_EMO3232226500",
+      "guid": "ea3feb82-93db-11f1-8ea5-bc2411833e01",
+      "model": "AT_EMO3232226500",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_BARS320.B",
+      "guid": "bfa24096-93db-11f1-9279-bc2411833e01",
+      "model": "AT_BARS320.B",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český/anglický text",
+          "po": "slovenský preklad"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields description (a shortDescription)",
+  "trvanlivost": "trvalé",
+  "navrat": "preklad; pôvodný text nie je uložený"
+}
