@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600939,
+    "nextCardNumber": 202600947,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5630,6 +5630,54 @@
         "nazov": "Flextail Zero Flashlight 1200",
         "dodavatel": "innpro",
         "code": "084221"
+      },
+      "4823059347348": {
+        "kod": "202600939",
+        "nazov": "Ventilátor VENTS 100 MAL 12V s automat. žaluzií 1099922 1901211",
+        "dodavatel": "atos",
+        "code": "ELE-1099922"
+      },
+      "5908254846564": {
+        "kod": "202600940",
+        "nazov": "Elektroměr 3F na DIN lištu třífázový ORNO OR-WE-530 digitální, RS-485, MID, vícetar",
+        "dodavatel": "atos",
+        "code": "ATO-OR-WE-530"
+      },
+      "5900779965416": {
+        "kod": "202600941",
+        "nazov": "Pumpa kompresor pro paddleboard Trizand 27838 AKU",
+        "dodavatel": "atos",
+        "code": "ITR-00019137"
+      },
+      "8595689800284": {
+        "kod": "202600942",
+        "nazov": "Vysílač DO TESLA TE-3000 +++ORIGINÁL+++",
+        "dodavatel": "atos",
+        "code": "IST-DOVTE3000"
+      },
+      "8592920106839": {
+        "kod": "202600943",
+        "nazov": "LED svítilna EMOS P3400 na čtení, 10 lm, 1× AAA",
+        "dodavatel": "atos",
+        "code": "EMO1440211100"
+      },
+      "5999883018965": {
+        "kod": "202600944",
+        "nazov": "Vysílač DO Amiko 8150, 8320, 8330, 8340, 8820, Mini HD, Micro HD, Impulse +++ORIG",
+        "dodavatel": "atos",
+        "code": "AMDO83XX"
+      },
+      "5412810299188": {
+        "kod": "202600945",
+        "nazov": "F konektor rychlospojka F-F - zástrčka NEDIS CSGP41958ME",
+        "dodavatel": "atos",
+        "code": "NED-CSGP41958ME"
+      },
+      "5901436741251": {
+        "kod": "202600946",
+        "nazov": "Zkoušečka napětí UNI-T UT15C | MIE0116",
+        "dodavatel": "atos",
+        "code": "TIP-07750028"
       }
     }
   },
