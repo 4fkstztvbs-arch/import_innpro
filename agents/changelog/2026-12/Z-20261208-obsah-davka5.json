@@ -1,0 +1,103 @@
+{
+ "id": "Z-20261208-obsah-davka5",
+ "datum": "2026-12-08",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "stály pokyn Martina 2026-12-01 (všetko po slovensky)",
+ "zhrnutie": "Preklad českých/anglických popisov a doplnenie orezaných krátkych popisov (držiaky TV).",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_MAS-BAR4400B",
+   "guid": "6902f64a-a029-11f1-8ca2-bc2411e8af0e",
+   "model": "Barkan 4400",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_AXHERMES",
+   "guid": "53cac94e-9460-11f1-94b4-bc2411e8af0e",
+   "model": "AX Opticum HERMES",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_ATO-TVSM5840BK",
+   "guid": "41162772-93dd-11f1-a159-bc2411833e01",
+   "model": "Nedis TVSM5840BK",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "069296",
+   "guid": "61a85a52-afd8-11f1-aecb-bc2411e8af0e",
+   "model": "Perlesmith PSLTK1",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "069336",
+   "guid": "61bb3ab4-afd8-11f1-b570-bc2411e8af0e",
+   "model": "Perlegear PGLF12-EU",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "092261",
+   "guid": "2f67451c-b2fd-11f1-ad91-bc2411e8af0e",
+   "model": "Perlegear PGLF8B-N1",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields pre všetky položky",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodný text je v histórii Shoptetu / dodávateľskom feede"
+}
