@@ -10,8 +10,8 @@
   if (!ENABLED || !document.body || document.getElementById('ps-dorucenie-lista')) return;
   var st = document.createElement('style');
   st.id = 'ps-dorucenie-lista-css';
-  st.textContent = '#ps-dorucenie-lista{display:block;box-sizing:border-box;width:100%;margin:0;padding:10px 16px;background:#fff4d6;border-bottom:1px solid #f0d58a;color:#4a3a05;font-size:14px;font-weight:600;line-height:1.4;letter-spacing:0;text-align:center;white-space:normal;overflow-wrap:anywhere;position:relative;z-index:1}' +
-    '@media (max-width:767px){#ps-dorucenie-lista{padding:8px 12px;font-size:13px;line-height:1.35}}';
+  st.textContent = 'html body #ps-dorucenie-lista{display:block!important;box-sizing:border-box;width:100%;margin:0!important;padding:8px 16px!important;background:#fff4d6;border-bottom:1px solid #f0d58a;color:#4a3a05;font-size:14px!important;font-weight:600!important;line-height:1.35!important;letter-spacing:0!important;text-align:center;white-space:normal;overflow-wrap:anywhere;text-wrap:balance;-webkit-text-size-adjust:100%;position:relative;z-index:1}' +
+    '@media (max-width:767px){html body #ps-dorucenie-lista{padding:6px 10px!important;font-size:11.5px!important;line-height:1.3!important;font-weight:600!important}}';
   document.head.appendChild(st);
   var el = document.createElement('div');
   el.id = 'ps-dorucenie-lista';
