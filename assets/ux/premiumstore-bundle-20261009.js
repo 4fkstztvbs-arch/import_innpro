@@ -4067,7 +4067,7 @@ try {
 /* ---- premiumstore-dorucenie-lista-20261208.js ---- */
 try {
 /* PS-DORUCENIE-LISTA (predvianočná informačná lišta, 8. 12. 2026)
-   Vloží skutočný prvok na úplný začiatok BODY (v bežnom toku, nie fixed), vrátane vlastných štýlov,
+   Vloží skutočný prvok pod hlavičku, pred obsah stránky (v bežnom toku, nie fixed), vrátane vlastných štýlov,
    takže nezávisí od CSS ani jeho cache. Neprekrýva hlavičku, menu ani vyhľadávanie.
    VYPNUTIE PO SVIATKOCH: nastaviť ENABLED na false (alebo zmazať celý súbor a odstrániť ho zo SOURCES
    v scripts/build-ux-js-bundle.js), spustiť build a zvýšiť ?v= pri premiumstore-bundle-20261009.js
@@ -4085,7 +4085,16 @@ try {
   el.id = 'ps-dorucenie-lista';
   el.setAttribute('role', 'note');
   el.textContent = TEXT;
-  document.body.insertBefore(el, document.body.firstChild);
+  /* Hlavička je na mobile pripnutá (fixed), lišta na začiatku BODY by bola pod ňou skrytá.
+     Preto sa vkladá tesne pred obsah stránky, teda pod hlavičku (aj jej náhradný priestor). */
+  var anchor = document.querySelector('.content-wrapper') || document.getElementById('content');
+  if (anchor && anchor.parentNode) {
+    anchor.parentNode.insertBefore(el, anchor);
+  } else {
+    var h = document.getElementById('header');
+    if (h && h.parentNode) h.parentNode.insertBefore(el, h.nextSibling);
+    else document.body.insertBefore(el, document.body.firstChild);
+  }
 })();
 
 } catch (e) { if (window.console) console.error("PS bundle: premiumstore-dorucenie-lista-20261208.js", e); }
