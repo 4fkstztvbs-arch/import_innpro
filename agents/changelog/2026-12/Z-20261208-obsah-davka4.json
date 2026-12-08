@@ -1,0 +1,195 @@
+{
+ "id": "Z-20261208-obsah-davka4",
+ "datum": "2026-12-08",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "stály pokyn Martina 2026-12-01 (všetko po slovensky)",
+ "zhrnutie": "Preklad českých/anglických popisov a doplnenie konkrétnych krátkych popisov (držiaky TV).",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "069335",
+   "guid": "61b7823e-afd8-11f1-9c3a-bc2411e8af0e",
+   "model": "Perlegear PGTVS26-US",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "069342",
+   "guid": "61cbaffc-afd8-11f1-9f9d-bc2411e8af0e",
+   "model": "Perlegear PGFS08-US",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_NED-TVWM1530BK",
+   "guid": "26685eb2-9460-11f1-9cdc-bc2411e8af0e",
+   "model": "Nedis TVWM1530BK",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002201553",
+   "guid": "02752d6e-cff7-11f1-9d55-bc24110eff41",
+   "model": "Neutralle LPA78-443",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100001434548",
+   "guid": "0c87e316-b3ad-11f1-bad3-bc2411833e01",
+   "model": "Mk-Floria MKF 17DF441",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MK01",
+   "guid": "0362ce7e-92d6-11f1-9bad-bc24110eff41",
+   "model": "Solight 1MK01",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MF40",
+   "guid": "06b7b6de-92d6-11f1-9641-bc24110eff41",
+   "model": "Solight 1MF40",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MK20",
+   "guid": "03ac4b4e-92d6-11f1-bfaf-bc24110eff41",
+   "model": "Solight 1MK20",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MK22",
+   "guid": "0b29b078-92d6-11f1-beab-bc24110eff41",
+   "model": "Solight 1MK22",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MN01",
+   "guid": "0bb60a3c-92d6-11f1-a553-bc24110eff41",
+   "model": "Solight 1MN01",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MN20",
+   "guid": "0fe7ab4c-92d6-11f1-9a1d-bc24110eff41",
+   "model": "Solight 1MN20",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MK40A",
+   "guid": "138449c2-92d6-11f1-9b3e-bc24110eff41",
+   "model": "Solight 1MK40A",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MK23",
+   "guid": "150d223c-92d6-11f1-90bd-bc24110eff41",
+   "model": "Solight 1MK23",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MF20",
+   "guid": "1574f948-92d6-11f1-80de-bc24110eff41",
+   "model": "Solight 1MF20",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MN40",
+   "guid": "f90ab25c-92d5-11f1-b9ce-bc24110eff41",
+   "model": "Solight 1MN40",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/anglický alebo orezaný text",
+     "po": "slovenský text"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields pre všetky položky",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodný text je v histórii Shoptetu / dodávateľskom feede"
+}
