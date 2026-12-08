@@ -4074,7 +4074,7 @@ try {
    v pätičke Shoptetu. Pozri assets/ux/dorucenie-lista.md */
 (function () {
   var ENABLED = true;
-  var TEXT = 'Vzhľadom na predvianočný čas, nápor objednávok a vyťaženosť kuriérskych služieb je doručenie tovaru 4 až 7 dní.';
+  var TEXT = 'Predvianočné obdobie: z dôvodu vysokého počtu objednávok a vyťaženosti kuriérskych služieb je doručenie predĺžené na 4 až 7 dní.';
   if (!ENABLED || !document.body || document.getElementById('ps-dorucenie-lista')) return;
   var st = document.createElement('style');
   st.id = 'ps-dorucenie-lista-css';
