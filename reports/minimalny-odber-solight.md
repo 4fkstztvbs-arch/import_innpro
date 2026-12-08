@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-07 01:12 UTC.
+Kontrola z 2026-12-08 06:28 UTC.
 
-Solight pri **465** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **464** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -312,7 +312,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PS04` | Solight predlžovací prívod - spojka, 1 zásuvka, 5m, 3 x 1mm2 | 3 | 40 |
 | `SSC1902-S` | Solight USB-C/Lightning kábel, USB-C konektor - Lightning ko | 3 | 100 |
 | `PP12` | Solight predlžovací prívod, 3 zásuvky, biely, vypínač, 3m | 3 | 40 |
-| `P69` | Solight dvojzásuvka do vlhka, IP44, čierna | 3 | 50 |
 | `PP71` | Solight predlžovací prívod, 6 zásuviek, biely, vypínač, 2m | 3 | 50 |
 | `1V57-W` | Solight LED vonkajšia vianočná reťaz, 100LED, 10m, 3m prívod | 3 | 24 |
 | `SSC2001` | Solight magnetický Lightning kábel, USB 2.0 A konektor - Lig | 3 | 100 |
