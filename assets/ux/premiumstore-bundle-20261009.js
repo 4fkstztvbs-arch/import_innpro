@@ -4078,8 +4078,8 @@ try {
   if (!ENABLED || !document.body || document.getElementById('ps-dorucenie-lista')) return;
   var st = document.createElement('style');
   st.id = 'ps-dorucenie-lista-css';
-  st.textContent = 'html body #ps-dorucenie-lista{display:block!important;box-sizing:border-box;width:100%;margin:0!important;padding:8px 16px!important;background:#fff4d6;border-bottom:1px solid #f0d58a;color:#4a3a05;font-size:14px!important;font-weight:600!important;line-height:1.35!important;letter-spacing:0!important;text-align:center;white-space:normal;overflow-wrap:anywhere;text-wrap:balance;-webkit-text-size-adjust:100%;position:relative;z-index:1}' +
-    '@media (max-width:767px){html body #ps-dorucenie-lista{padding:6px 10px!important;font-size:11.5px!important;line-height:1.3!important;font-weight:600!important}}';
+  st.textContent = 'html body #ps-dorucenie-lista{display:block!important;box-sizing:border-box;width:auto;margin:12px 16px 0!important;padding:8px 16px!important;background:#fff4d6;border:1px solid #f0d58a;border-radius:8px;color:#4a3a05;font-size:14px!important;font-weight:600!important;line-height:1.35!important;letter-spacing:0!important;text-align:center;white-space:normal;overflow-wrap:anywhere;text-wrap:balance;-webkit-text-size-adjust:100%;position:relative;z-index:1}' +
+    '@media (max-width:767px){html body #ps-dorucenie-lista{margin:10px 10px 0!important;padding:6px 10px!important;font-size:11.5px!important;line-height:1.3!important;font-weight:600!important}}';
   document.head.appendChild(st);
   var el = document.createElement('div');
   el.id = 'ps-dorucenie-lista';
