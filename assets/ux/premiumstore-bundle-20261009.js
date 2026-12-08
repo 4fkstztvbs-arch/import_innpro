@@ -1,5 +1,5 @@
 /* PremiumStore – spoločný skript (generované: node scripts/build-ux-js-bundle.js). Neupravovať ručne, upravuj zdrojové súbory.
-   Zdroje: premiumstore-cro.js, premiumstore-pdp-final.js, premiumstore-pdp-mobile-buybar.js, premiumstore-pdp-conversion-20261004.js, premiumstore-pdp-polish-20261008.js, premiumstore-pdp-soldout-20261008.js, premiumstore-audit-fixes-20261003.js, premiumstore-home-desktop-20261009.js, premiumstore-home-v2-20261012.js, premiumstore-home-categories-mobile.js, premiumstore-checkout-20261009.js, premiumstore-category-20261009.js, premiumstore-search-assist-20261009.js, premiumstore-search-20261009.js, premiumstore-search-bestseller-20261016.js, premiumstore-trust-20261009.js, premiumstore-checkout-pickup-20261016.js, premiumstore-checkout-combos-20261024.js, premiumstore-checkout-redesign-20261024.js, premiumstore-pdp-pilot-20261016.js, premiumstore-pdp-avail-20261017.js, premiumstore-menu-ab-20261022.js, premiumstore-mobile-nav-20261022.js, premiumstore-pdp-schema-20261102.js */
+   Zdroje: premiumstore-cro.js, premiumstore-pdp-final.js, premiumstore-pdp-mobile-buybar.js, premiumstore-pdp-conversion-20261004.js, premiumstore-pdp-polish-20261008.js, premiumstore-pdp-soldout-20261008.js, premiumstore-audit-fixes-20261003.js, premiumstore-home-desktop-20261009.js, premiumstore-home-v2-20261012.js, premiumstore-home-categories-mobile.js, premiumstore-checkout-20261009.js, premiumstore-category-20261009.js, premiumstore-search-assist-20261009.js, premiumstore-search-20261009.js, premiumstore-search-bestseller-20261016.js, premiumstore-trust-20261009.js, premiumstore-checkout-pickup-20261016.js, premiumstore-checkout-combos-20261024.js, premiumstore-checkout-redesign-20261024.js, premiumstore-pdp-pilot-20261016.js, premiumstore-pdp-avail-20261017.js, premiumstore-menu-ab-20261022.js, premiumstore-mobile-nav-20261022.js, premiumstore-pdp-schema-20261102.js, premiumstore-dorucenie-lista-20261208.js */
 
 /* ---- premiumstore-cro.js ---- */
 try {
@@ -4063,3 +4063,29 @@ try {
 })();
 
 } catch (e) { if (window.console) console.error("PS bundle: premiumstore-pdp-schema-20261102.js", e); }
+
+/* ---- premiumstore-dorucenie-lista-20261208.js ---- */
+try {
+/* PS-DORUCENIE-LISTA (predvianočná informačná lišta, 8. 12. 2026)
+   Vloží skutočný prvok na úplný začiatok BODY (v bežnom toku, nie fixed), vrátane vlastných štýlov,
+   takže nezávisí od CSS ani jeho cache. Neprekrýva hlavičku, menu ani vyhľadávanie.
+   VYPNUTIE PO SVIATKOCH: nastaviť ENABLED na false (alebo zmazať celý súbor a odstrániť ho zo SOURCES
+   v scripts/build-ux-js-bundle.js), spustiť build a zvýšiť ?v= pri premiumstore-bundle-20261009.js
+   v pätičke Shoptetu. Pozri assets/ux/dorucenie-lista.md */
+(function () {
+  var ENABLED = true;
+  var TEXT = 'Vzhľadom na predvianočný čas, nápor objednávok a vyťaženosť kuriérskych služieb je doručenie tovaru 4 až 7 dní.';
+  if (!ENABLED || !document.body || document.getElementById('ps-dorucenie-lista')) return;
+  var st = document.createElement('style');
+  st.id = 'ps-dorucenie-lista-css';
+  st.textContent = '#ps-dorucenie-lista{display:block;box-sizing:border-box;width:100%;margin:0;padding:10px 16px;background:#fff4d6;border-bottom:1px solid #f0d58a;color:#4a3a05;font-size:14px;font-weight:600;line-height:1.4;letter-spacing:0;text-align:center;white-space:normal;overflow-wrap:anywhere;position:relative;z-index:1}' +
+    '@media (max-width:767px){#ps-dorucenie-lista{padding:8px 12px;font-size:13px;line-height:1.35}}';
+  document.head.appendChild(st);
+  var el = document.createElement('div');
+  el.id = 'ps-dorucenie-lista';
+  el.setAttribute('role', 'note');
+  el.textContent = TEXT;
+  document.body.insertBefore(el, document.body.firstChild);
+})();
+
+} catch (e) { if (window.console) console.error("PS bundle: premiumstore-dorucenie-lista-20261208.js", e); }
