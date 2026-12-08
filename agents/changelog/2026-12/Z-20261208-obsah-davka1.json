@@ -1,0 +1,255 @@
+{
+  "id": "Z-20261208-obsah-davka1",
+  "datum": "2026-12-08",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (obsah produktov)",
+  "zhrnutie": "Preklad českých dlhých (a krátkych) popisov 15 držiakov Cabletech UCH* do slovenčiny.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0184",
+      "guid": "90cfb4ec-93db-11f1-b04e-bc2411833e01",
+      "model": "Cabletech UCH0184",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0154",
+      "guid": "90db8506-93db-11f1-94f3-bc2411833e01",
+      "model": "Cabletech UCH0154",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0193",
+      "guid": "90e7a8ea-93db-11f1-bc83-bc2411833e01",
+      "model": "Cabletech UCH0193",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0204",
+      "guid": "aa97d756-93db-11f1-87f8-bc2411833e01",
+      "model": "Cabletech UCH0204",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0023A1",
+      "guid": "ab304ebe-93db-11f1-8e7b-bc2411833e01",
+      "model": "Cabletech UCH0023A1",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0210",
+      "guid": "ab3e5130-93db-11f1-bc3b-bc2411833e01",
+      "model": "Cabletech UCH0210",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0155",
+      "guid": "c0a09934-93db-11f1-b706-bc2411833e01",
+      "model": "Cabletech UCH0155",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0042A",
+      "guid": "c0ad21e0-93db-11f1-b33e-bc2411833e01",
+      "model": "Cabletech UCH0042A",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0113",
+      "guid": "c0b9a6ae-93db-11f1-8f13-bc2411833e01",
+      "model": "Cabletech UCH0113",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0215",
+      "guid": "c0c59fa4-93db-11f1-bd80-bc2411833e01",
+      "model": "Cabletech UCH0215",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0153",
+      "guid": "9f53fc02-93dc-11f1-b3eb-bc2411833e01",
+      "model": "Cabletech UCH0153",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0214",
+      "guid": "9f6112c0-93dc-11f1-b1ac-bc2411833e01",
+      "model": "Cabletech UCH0214",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0043A",
+      "guid": "a4aafb24-93dc-11f1-ac4e-bc2411833e01",
+      "model": "Cabletech UCH0043A",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0041A",
+      "guid": "a4b988c4-93dc-11f1-b4f0-bc2411833e01",
+      "model": "Cabletech UCH0041A",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-UCH0232",
+      "guid": "ba11a5bc-93dc-11f1-b3e6-bc2411833e01",
+      "model": "Cabletech UCH0232",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        },
+        "kratky_popis": {
+          "pred": "český text",
+          "po": "slovenský preklad"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields description/shortDescription",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodný text v Shoptete nie je uložený; ide o preklad"
+}
