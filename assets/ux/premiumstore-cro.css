@@ -1914,3 +1914,35 @@ body.type-category #content :is([id^="ps-cat-"]:not([id$="-help"]),#ps-tech,#psh
 body.type-category #content :is([id^="ps-cat-"]:not([id$="-help"]),#ps-tech,#psh-domacnost,[id^="psh-workshop-"],[id^="psh-automoto-"],[id^="psh-health-"]) .grid,
 body.type-category #content :is([id^="ps-cat-"]:not([id$="-help"]),#ps-tech,#psh-domacnost,[id^="psh-workshop-"],[id^="psh-automoto-"],[id^="psh-health-"]) .psh-grid{ grid-template-columns: 1fr !important; }
 }
+
+/* === PS-DORUCENIE-LISTA:START (predvianočná informačná lišta, 8. 12. 2026) ===
+   Lišta na vrchu každej stránky, bez JS, v bežnom toku dokumentu (nie fixed),
+   takže neprekrýva hlavičku, menu, vyhľadávanie ani mobilnú navigáciu.
+   VYPNUTIE PO SVIATKOCH: zmazať celý blok medzi START a END (alebo zmeniť
+   `display: block` na `display: none`) a zvýšiť číslo ?v= pri odkaze na
+   premiumstore-cro.css v administrácii Shoptetu. Pozri assets/ux/dorucenie-lista.md */
+body:before {
+  content: "Vzhľadom na predvianočný čas, nápor objednávok a vyťaženosť kuriérskych služieb je doručenie tovaru 4 až 7 dní.";
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px 16px;
+  background: #fff4d6;
+  border-bottom: 1px solid #f0d58a;
+  color: #4a3a05;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 767px) {
+  body:before {
+    padding: 8px 12px;
+    font-size: 13px;
+    line-height: 1.35;
+  }
+}
+/* === PS-DORUCENIE-LISTA:END === */
