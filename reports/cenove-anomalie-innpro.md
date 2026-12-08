@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-07
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-08
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -99,15 +99,9 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 093470 | 6975274260457 | Solárny panel Allpowers SP039 600 W, monokryštalický, prenosný | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094052 | 6975828005206 | Nabíjacia stanica Wallbox dé  11 kW s 5 m káblom | nulová/neplatná cena |  | 0.00 € |  |  |
 | 089264 | 6937452751379 | Rukoväť s batériou PGY | nulová/neplatná cena |  | 0.00 € |  |  |
-| 095344 | 6952344227503 | LED panel RGBWW GODOX LDX50R | nulová/neplatná cena |  | 0.00 € |  |  |
-| 095353 | 6952344221334 | LED trubicové svietidlo GODOX TL30 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095355 | 6952344243183 | Dvojfarebné LED svietidlo GODOX Litemons LA300Bi | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095356 | 6952344239315 | Plnofarebné LED svietidlo Godox Litemons LA200R | nulová/neplatná cena |  | 0.00 € |  |  |
-| 095369 | 6952344242896 | Fotoaparátový blesk Godox iFlash iT22 S | nulová/neplatná cena |  | 0.00 € |  |  |
-| 095370 | 6952344243886 | Fotoaparátový blesk Godox iFlash iT22 C | nulová/neplatná cena |  | 0.00 € |  |  |
-| 095372 | 6952344238295 | Súprava prenosného LED videosvetla GODOX ML100BI Kit3 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095374 | 6952344242377 | Súprava farebných LED svetiel GODOX Litemons LA150R K2 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 095378 | 6952344241752 | Flexibilné plnofarebné LED svietidlo Godox FL100R K1 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096061 | 6934915213405 | Autokamera DDPAI Z60 Pro 2026 4G Wi-Fi 2CH | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096143 | 6976037363446 | AVATTO GW40-W Brána pre inteligentnú domácnosť ZigBee, Wi-Fi (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096506 | 6942580510460 | Smartfón FOSSIBOT F117 s operačným systémom Android 16 a 8 GB RAM (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -160,10 +154,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096595 | 6937224158078 | Rukoväť s batériou DJI pre Osmo Pocket 4 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096596 | 6937224177499 | Stativ DJI Osmo Mini (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096597 | 6941565993281 | Solárny kábel DJI POWER MC4 na XT60 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096718 | 6952344249475 | Xenónový blesk GODOX A2 pre smartfóny (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096719 | 6952344249482 | Xenónový blesk GODOX A2 pre smartfóny (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096720 | 6952344216477 | Všestranná lampa GODOX AD400Pro II | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096721 | 6952344236963 | Všestranný blesk GODOX AD600Pro II | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096727 | 5905156115316 | Power Station ABOK ARK2000 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096729 | 5905156115323 | Power Station ABOK ARK2800 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096761 | 5905156115330 | Power Station ABOK ARK3600 | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -314,7 +304,5 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097681 | 4711377421126 | Nabíjačka pre elektromobily MSI MS-C803 16 A, trojfázová, 5 m (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097682 | 4711377421379 | Domáca nabíjačka MSI EVSE Ezgo MS-C80 16 A, jednofázová, 5 m (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097683 | 4711377421348 | Domáca nabíjačka MSI EVSE Ezgo MS-C806 16 A, jednofázová, 5 m | nulová/neplatná cena |  | 0.00 € |  |  |
-| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
-| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |
