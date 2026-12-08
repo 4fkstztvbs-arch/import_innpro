@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "activeItemCount": 1380,
+  "activeItemCount": 1378,
   "activeProducts": [
     {
       "key": "code:BASYS-109P-1.5",
@@ -893,11 +893,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-BH 470",
-      "code": "BASYS-BH 470",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-BOD400",
       "code": "BASYS-BOD400",
       "ean": ""
@@ -1235,11 +1230,6 @@
     {
       "key": "code:BASYS-EN 451739",
       "code": "BASYS-EN 451739",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-EN 451777",
-      "code": "BASYS-EN 451777",
       "ean": ""
     },
     {
@@ -1698,11 +1688,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-HA-10G",
-      "code": "BASYS-HA-10G",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-HA6000",
       "code": "BASYS-HA6000",
       "ean": ""
@@ -1710,11 +1695,6 @@
     {
       "key": "code:BASYS-HB01",
       "code": "BASYS-HB01",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-HC 2000B",
-      "code": "BASYS-HC 2000B",
       "ean": ""
     },
     {
@@ -3358,6 +3338,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-WING RACK",
+      "code": "BASYS-WING RACK",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-X-DANTE",
       "code": "BASYS-X-DANTE",
       "ean": ""
@@ -4441,6 +4426,11 @@
       "key": "ean:0736211844873",
       "code": "BASYS-DN9652",
       "ean": "0736211844873"
+    },
+    {
+      "key": "ean:0761062120609",
+      "code": "BASYS-M99C-BBS4.4",
+      "ean": "0761062120609"
     },
     {
       "key": "ean:0761062120630",
@@ -6975,6 +6965,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-BH 470",
+      "code": "BASYS-BH 470",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-DF1000",
       "code": "BASYS-DF1000",
       "ean": ""
@@ -6982,6 +6977,21 @@
     {
       "key": "code:BASYS-DW 20BR",
       "code": "BASYS-DW 20BR",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-EN 451777",
+      "code": "BASYS-EN 451777",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-HA-10G",
+      "code": "BASYS-HA-10G",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-HC 2000B",
+      "code": "BASYS-HC 2000B",
       "ean": ""
     },
     {
@@ -7045,11 +7055,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-WING RACK",
-      "code": "BASYS-WING RACK",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-XM1800S",
       "code": "BASYS-XM1800S",
       "ean": ""
@@ -7088,11 +7093,6 @@
       "key": "ean:0713757159715",
       "code": "BASYS-B1200D-PRO",
       "ean": "0713757159715"
-    },
-    {
-      "key": "ean:0761062120609",
-      "code": "BASYS-M99C-BBS4.4",
-      "ean": "0761062120609"
     },
     {
       "key": "ean:4010118445316",
