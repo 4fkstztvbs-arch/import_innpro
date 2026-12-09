@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600949,
+    "nextCardNumber": 202600957,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5690,6 +5690,54 @@
         "nazov": "Vysílač DO Kaon Digi TV OEM",
         "dodavatel": "atos",
         "code": ""
+      },
+      "6974944460548": {
+        "kod": "202600949",
+        "nazov": "The 3rd generation 3.0 meter",
+        "dodavatel": "innpro",
+        "code": "052527"
+      },
+      "6973734689381": {
+        "kod": "202600950",
+        "nazov": "M12/H12 Pro/H12 Core/H12",
+        "dodavatel": "innpro",
+        "code": "061017"
+      },
+      "5907085523972": {
+        "kod": "202600951",
+        "nazov": "Flytec RC Boat",
+        "dodavatel": "innpro",
+        "code": "078877"
+      },
+      "0810150547375": {
+        "kod": "202600952",
+        "nazov": "SwitchBot Smart Radiator",
+        "dodavatel": "innpro",
+        "code": "082232"
+      },
+      "6975116295678": {
+        "kod": "202600953",
+        "nazov": "Rojeco 3.2L Automatic",
+        "dodavatel": "innpro",
+        "code": "084338"
+      },
+      "6974944466212": {
+        "kod": "202600954",
+        "nazov": "Master Grip for iphone 17 pro",
+        "dodavatel": "innpro",
+        "code": "088375"
+      },
+      "6924922235569": {
+        "kod": "202600955",
+        "nazov": "Yeelight Obsid Rgbic",
+        "dodavatel": "innpro",
+        "code": "092656"
+      },
+      "6974944467981": {
+        "kod": "202600956",
+        "nazov": "Master Lens for 17 Pro Max",
+        "dodavatel": "innpro",
+        "code": "093781"
       }
     }
   },
