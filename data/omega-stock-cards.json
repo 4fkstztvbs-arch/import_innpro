@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600959,
+    "nextCardNumber": 202600963,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5750,6 +5750,30 @@
         "nazov": "HL05-L LED headlamp, black",
         "dodavatel": "innpro",
         "code": "089386"
+      },
+      "6934399225543": {
+        "kod": "202600959",
+        "nazov": "Double automatic pet feeder",
+        "dodavatel": "innpro",
+        "code": "073312"
+      },
+      "1230000282031": {
+        "kod": "202600960",
+        "nazov": "Mobile Dock Mount for",
+        "dodavatel": "innpro",
+        "code": "080687"
+      },
+      "6974944466861": {
+        "kod": "202600961",
+        "nazov": "Waterproof housing case for",
+        "dodavatel": "innpro",
+        "code": "083030"
+      },
+      "6935750532409": {
+        "kod": "202600962",
+        "nazov": "Uni- T 2 in 1 thermometer",
+        "dodavatel": "innpro",
+        "code": "085015"
       }
     }
   },
