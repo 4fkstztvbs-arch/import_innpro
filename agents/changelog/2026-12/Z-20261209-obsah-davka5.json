@@ -1,0 +1,63 @@
+{
+ "id": "Z-20261209-obsah-davka5",
+ "datum": "2026-12-09",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "stály pokyn Martina 2026-12-01 (všetko po slovensky)",
+ "zhrnutie": "Preklad českých popisov Deramax AVES, Echo a Trap do slovenčiny.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-0260",
+   "guid": "974e4a6a-9460-11f1-9e20-bc2411e8af0e",
+   "model": "Deramax AVES",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-ECHO",
+   "guid": "975acff6-9460-11f1-bc3d-bc2411e8af0e",
+   "model": "Deramax Echo",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-08854104",
+   "guid": "7a6aa4f8-a805-11f1-8d1c-bc2411e8af0e",
+   "model": "Deramax Trap",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodný text je v histórii Shoptetu / dodávateľskom feede"
+}
