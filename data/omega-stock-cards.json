@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601011,
+    "nextCardNumber": 202601014,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6062,6 +6062,24 @@
         "nazov": "Z50 Pro Dual 4G",
         "dodavatel": "innpro",
         "code": "096057"
+      },
+      "8592718001612": {
+        "kod": "202601011",
+        "nazov": "Univerzálny zdroj pre netbooky a notebooky,",
+        "dodavatel": "solight",
+        "code": "DA32"
+      },
+      "8592718020354": {
+        "kod": "202601012",
+        "nazov": "Stredný konzolový držiak pre ploché TV,",
+        "dodavatel": "solight",
+        "code": "1MK22"
+      },
+      "8592718051860": {
+        "kod": "202601013",
+        "nazov": "Bezdrôtové tlačidlo pre",
+        "dodavatel": "solight",
+        "code": "1L20T"
       }
     }
   },
