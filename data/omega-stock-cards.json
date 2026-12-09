@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600963,
+    "nextCardNumber": 202600966,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5774,6 +5774,24 @@
         "nazov": "Uni- T 2 in 1 thermometer",
         "dodavatel": "innpro",
         "code": "085015"
+      },
+      "850046603228": {
+        "kod": "202600963",
+        "nazov": "SwitchBot Hub 2",
+        "dodavatel": "innpro",
+        "code": "047221"
+      },
+      "5905156103818": {
+        "kod": "202600964",
+        "nazov": "Anycubic Smooth Plate for",
+        "dodavatel": "innpro",
+        "code": "086296"
+      },
+      "6977328067852": {
+        "kod": "202600965",
+        "nazov": "Cleaning Kit R20 U/UA,",
+        "dodavatel": "innpro",
+        "code": "086855"
       }
     }
   },
