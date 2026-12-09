@@ -1,6 +1,6 @@
 # Chýbajúce pravidlá zaradenia — kb
 
-Kontrola z 2026-12-09 04:04 UTC.
+Kontrola z 2026-12-09 23:35 UTC.
 
 **7 ciest bez pravidla, 8 produktov bez kategórie.**
 
