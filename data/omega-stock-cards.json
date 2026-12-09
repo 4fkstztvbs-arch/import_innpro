@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600995,
+    "nextCardNumber": 202601011,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5966,6 +5966,102 @@
         "nazov": "Action Camera SJCAM C400",
         "dodavatel": "innpro",
         "code": "093529"
+      },
+      "5907489606653": {
+        "kod": "202600995",
+        "nazov": "Digital clamp meter HT206D",
+        "dodavatel": "innpro",
+        "code": "026072"
+      },
+      "6972470563498": {
+        "kod": "202600996",
+        "nazov": "Onikuma Keyboard G55",
+        "dodavatel": "innpro",
+        "code": "069417"
+      },
+      "6977728940984": {
+        "kod": "202600997",
+        "nazov": "MOVA 10 Pro Pet Feeder",
+        "dodavatel": "innpro",
+        "code": "074758"
+      },
+      "6930444801908": {
+        "kod": "202600998",
+        "nazov": "Pen Display Kamvas 12",
+        "dodavatel": "innpro",
+        "code": "077178"
+      },
+      "6923520249725": {
+        "kod": "202600999",
+        "nazov": "Edifer W820NB Plus V25",
+        "dodavatel": "innpro",
+        "code": "080620"
+      },
+      "4779060890253": {
+        "kod": "202601000",
+        "nazov": "OBDeleven 3 + 200 Credits",
+        "dodavatel": "innpro",
+        "code": "082272"
+      },
+      "6937267000518": {
+        "kod": "202601001",
+        "nazov": "BoboVR G3 VR Grip Cove",
+        "dodavatel": "innpro",
+        "code": "083397"
+      },
+      "6975755962535": {
+        "kod": "202601002",
+        "nazov": "Flextail Max Shower with",
+        "dodavatel": "innpro",
+        "code": "084218"
+      },
+      "6971670131032": {
+        "kod": "202601003",
+        "nazov": "Flextail Zero Pillow grey",
+        "dodavatel": "innpro",
+        "code": "084225"
+      },
+      "6933582314965": {
+        "kod": "202601004",
+        "nazov": "Filament PLA+ 2.0 1.75mm",
+        "dodavatel": "innpro",
+        "code": "085162"
+      },
+      "6970076588785": {
+        "kod": "202601005",
+        "nazov": "Jump Starter UTRAI JS-One",
+        "dodavatel": "innpro",
+        "code": "087164"
+      },
+      "6974246475288": {
+        "kod": "202601006",
+        "nazov": "MOES ZSS-KB-TH-LF-C-MS",
+        "dodavatel": "innpro",
+        "code": "087516"
+      },
+      "6976230008083": {
+        "kod": "202601007",
+        "nazov": "Hat press HTVRONT A300",
+        "dodavatel": "innpro",
+        "code": "088924"
+      },
+      "6979127740752": {
+        "kod": "202601008",
+        "nazov": "Air Duster GOOLOO F3",
+        "dodavatel": "innpro",
+        "code": "092460"
+      },
+      "6974944464362": {
+        "kod": "202601009",
+        "nazov": "TELESIN Magnetic Neck",
+        "dodavatel": "innpro",
+        "code": "095381"
+      },
+      "6934915208661": {
+        "kod": "202601010",
+        "nazov": "Z50 Pro Dual 4G",
+        "dodavatel": "innpro",
+        "code": "096057"
       }
     }
   },
