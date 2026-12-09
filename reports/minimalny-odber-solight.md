@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-08 06:28 UTC.
+Kontrola z 2026-12-09 04:07 UTC.
 
-Solight pri **464** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **463** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -156,7 +156,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WZ433-3` | ECOLUX LED žiarovka Ecolux 3-pack, miniglobe, 6W, E14, 3000K | 5 | 40 |
 | `WO2000-ND1` | Solight závesné príslušenstvo pre lineárne osvetlenie, dĺžka | 5 | 120 |
 | `PP11` | Solight predlžovací prívod, 3 zásuvky, biely, vypínač, 2m | 5 | 50 |
-| `1V52-W` | Solight LED vianočná reťaz, hviezdy, 1,5m, 10x LED, 2x AA, b | 5 | 40 |
 | `PP02` | Solight predlžovací prívod, 3 zásuvky, biely, 2m | 5 | 50 |
 | `P107` | Solight rozbočovač, 2 x 10A, biely, vypínač | 5 | 100 |
 | `PF01` | Solight flexo šnúra, 3x 1mm2, biela, 2m | 5 | 100 |
