@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600957,
+    "nextCardNumber": 202600959,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5738,6 +5738,18 @@
         "nazov": "Master Lens for 17 Pro Max",
         "dodavatel": "innpro",
         "code": "093781"
+      },
+      "6975377554880": {
+        "kod": "202600957",
+        "nazov": "RCA-02 Gen 2 Air #10",
+        "dodavatel": "innpro",
+        "code": "082720"
+      },
+      "6975515773531": {
+        "kod": "202600958",
+        "nazov": "HL05-L LED headlamp, black",
+        "dodavatel": "innpro",
+        "code": "089386"
       }
     }
   },
