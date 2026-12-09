@@ -1,0 +1,163 @@
+{
+ "id": "Z-20261209-obsah-davka2",
+ "datum": "2026-12-09",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "stály pokyn Martina 2026-12-01 (všetko po slovensky)",
+ "zhrnutie": "Preklad českých popisov značky Deramax (odpudzovače, zdroje, káble) do slovenčiny.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-DUAL",
+   "guid": "5e25c1f6-93dd-11f1-8123-bc2411833e01",
+   "model": "Deramax-Dual",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-NADOBA",
+   "guid": "aed25526-93db-11f1-8f65-bc2411833e01",
+   "model": "Deramax náhradná nádoba",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-0491",
+   "guid": "c3da3cc2-93db-11f1-8ac7-bc2411833e01",
+   "model": "Deramax kábel k akumulátoru 2 m",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-1010",
+   "guid": "f0a565f6-93db-11f1-b184-bc2411833e01",
+   "model": "Deramax T03",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-0492",
+   "guid": "5cedfc32-93dc-11f1-99e1-bc2411833e01",
+   "model": "Deramax rozbočovací kábel",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-04210113",
+   "guid": "20267306-93dc-11f1-8a4a-bc2411833e01",
+   "model": "Deramax CN01",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-0490",
+   "guid": "3a824404-93dd-11f1-9b4e-bc2411833e01",
+   "model": "Deramax predlžovací kábel 5 m",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-10M",
+   "guid": "3bd3e812-c9cf-11f1-a849-bc24110eff41",
+   "model": "Deramax predlžovací kábel 10 m",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "meta_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-0460",
+   "guid": "018b1b2c-93dc-11f1-a108-bc2411833e01",
+   "model": "Deramax AUDIT",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields pre všetky položky",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodný text je v histórii Shoptetu / dodávateľskom feede"
+}
