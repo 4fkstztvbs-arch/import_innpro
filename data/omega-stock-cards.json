@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600983,
+    "nextCardNumber": 202600995,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5894,6 +5894,78 @@
         "nazov": "Eiliko Mini Robot - Blue",
         "dodavatel": "innpro",
         "code": "096149"
+      },
+      "6972237681847": {
+        "kod": "202600983",
+        "nazov": "Maono AMC2 Neo Audio",
+        "dodavatel": "innpro",
+        "code": "057849"
+      },
+      "6937267000341": {
+        "kod": "202600984",
+        "nazov": "BOBOVR M3 Pro Battery",
+        "dodavatel": "innpro",
+        "code": "058847"
+      },
+      "6928493309056": {
+        "kod": "202600985",
+        "nazov": "Gens ace G-Tech Soaring",
+        "dodavatel": "innpro",
+        "code": "065056"
+      },
+      "6974662350312": {
+        "kod": "202600986",
+        "nazov": "Anycubic Kobra 2 Neo 3D",
+        "dodavatel": "innpro",
+        "code": "063852"
+      },
+      "5907085523293": {
+        "kod": "202600987",
+        "nazov": "Sunnylife Storage Combo",
+        "dodavatel": "innpro",
+        "code": "073530"
+      },
+      "6976037362579": {
+        "kod": "202600988",
+        "nazov": "Avatto WT20R-WH-3A WiFi",
+        "dodavatel": "innpro",
+        "code": "079282"
+      },
+      "6971636407645": {
+        "kod": "202600989",
+        "nazov": "TPU Black Filament",
+        "dodavatel": "innpro",
+        "code": "079802"
+      },
+      "5905156101210": {
+        "kod": "202600990",
+        "nazov": "Arzopa 16,1'' Sleeve bag",
+        "dodavatel": "innpro",
+        "code": "082764"
+      },
+      "6953156301764": {
+        "kod": "202600991",
+        "nazov": "ANLAN Multi-polar RF",
+        "dodavatel": "innpro",
+        "code": "081303"
+      },
+      "6974662353177": {
+        "kod": "202600992",
+        "nazov": "Anycubic TPU Filament",
+        "dodavatel": "innpro",
+        "code": "086704"
+      },
+      "6974028141929": {
+        "kod": "202600993",
+        "nazov": "OneOdio A70 Gen 2",
+        "dodavatel": "innpro",
+        "code": "091132"
+      },
+      "6972476164712": {
+        "kod": "202600994",
+        "nazov": "Action Camera SJCAM C400",
+        "dodavatel": "innpro",
+        "code": "093529"
       }
     }
   },
