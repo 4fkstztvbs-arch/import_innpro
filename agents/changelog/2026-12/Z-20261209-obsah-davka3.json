@@ -1,0 +1,47 @@
+{
+ "id": "Z-20261209-obsah-davka3",
+ "datum": "2026-12-09",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "stály pokyn Martina 2026-12-01 (všetko po slovensky)",
+ "zhrnutie": "Preklad českých popisov Deramax Profi a Auto do slovenčiny.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-08854112",
+   "guid": "06ac675a-93dc-11f1-816f-bc2411833e01",
+   "model": "Deramax Profi",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-08854105",
+   "guid": "d9e6a7e8-93dc-11f1-849b-bc2411833e01",
+   "model": "Deramax Auto",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodný text je v histórii Shoptetu / dodávateľskom feede"
+}
