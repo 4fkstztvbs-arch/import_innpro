@@ -1,0 +1,119 @@
+{
+ "id": "Z-20261209-obsah-davka1",
+ "datum": "2026-12-09",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "stály pokyn Martina 2026-12-01 (všetko po slovensky)",
+ "zhrnutie": "Preklad českých popisov, preklad poľských alt textov a nahradenie generických krátkych popisov konkrétnymi (držiaky TV).",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_GLAXPRIMA",
+   "guid": "731a48e4-93dc-11f1-8d3e-bc2411833e01",
+   "model": "AX Opticum Strong Prima",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/poľský alebo generický text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český/poľský alebo generický text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_1MK41",
+   "guid": "fb43e39a-92d5-11f1-a0a6-bc24110eff41",
+   "model": "Solight 1MK41",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/poľský alebo generický text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_LP-KM1300",
+   "guid": "9c4fa462-93db-11f1-9b35-bc2411833e01",
+   "model": "Kruger&Matz KM1300",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/poľský alebo generický text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_LP-KM1303",
+   "guid": "eff874e6-be05-11f1-a021-bc2411833e01",
+   "model": "Kruger&Matz KM1303",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/poľský alebo generický text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_LEC-KM1300-1",
+   "guid": "f8219ffc-93db-11f1-b03d-bc2411833e01",
+   "model": "Kruger&Matz KM1300-1",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/poľský alebo generický text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_LEC-KM1304-1",
+   "guid": "f82de06e-93db-11f1-b0e0-bc2411833e01",
+   "model": "Kruger&Matz KM1304-1",
+   "polia": {
+    "kratky_popis": {
+     "pred": "český/poľský alebo generický text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "079510",
+   "guid": "6fa9f07a-afd8-11f1-8101-bc2411e8af0e",
+   "model": "Perlegear PGMFK6",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/poľský alebo generický text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002069612",
+   "guid": "b5f9cbf4-9507-11f1-8bd8-bc2411e8af0e",
+   "model": "Samsung WMN-B50EB/XC",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český/poľský alebo generický text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český/poľský alebo generický text",
+     "po": "slovenský text"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields pre všetky položky",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodný text je v histórii Shoptetu / dodávateľskom feede"
+}
