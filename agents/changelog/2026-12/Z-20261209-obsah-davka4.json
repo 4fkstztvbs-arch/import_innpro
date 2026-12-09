@@ -1,0 +1,47 @@
+{
+ "id": "Z-20261209-obsah-davka4",
+ "datum": "2026-12-09",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "stály pokyn Martina 2026-12-01 (všetko po slovensky)",
+ "zhrnutie": "Preklad českých popisov Deramax ULTIMA a OMEGA do slovenčiny.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-0450",
+   "guid": "672e5862-93dd-11f1-b869-bc2411833e01",
+   "model": "Deramax ULTIMA",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DER-0470",
+   "guid": "4109077c-93dd-11f1-b190-bc2411833e01",
+   "model": "Deramax OMEGA",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    },
+    "kratky_popis": {
+     "pred": "český text",
+     "po": "slovenský text"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodný text je v histórii Shoptetu / dodávateľskom feede"
+}
