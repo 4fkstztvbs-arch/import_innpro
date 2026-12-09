@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600971,
+    "nextCardNumber": 202600983,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5822,6 +5822,78 @@
         "nazov": "Remote KVM GL.iNet",
         "dodavatel": "innpro",
         "code": "093440"
+      },
+      "6953156301269": {
+        "kod": "202600971",
+        "nazov": "ANLAN 3 Color Photon",
+        "dodavatel": "innpro",
+        "code": "039400"
+      },
+      "6953156301535": {
+        "kod": "202600972",
+        "nazov": "ANLAN Mini Electric Heated",
+        "dodavatel": "innpro",
+        "code": "050845"
+      },
+      "6972436985319": {
+        "kod": "202600973",
+        "nazov": "Colmi i28 Ultra Smartwatch",
+        "dodavatel": "innpro",
+        "code": "064562"
+      },
+      "6972470564129": {
+        "kod": "202600974",
+        "nazov": "Magnetic Switch Keyboard",
+        "dodavatel": "innpro",
+        "code": "079658"
+      },
+      "6974944466533": {
+        "kod": "202600975",
+        "nazov": "Medium size of DisAdv EVA",
+        "dodavatel": "innpro",
+        "code": "083035"
+      },
+      "6953156301504": {
+        "kod": "202600976",
+        "nazov": "ANLAN Chargeable Electric",
+        "dodavatel": "innpro",
+        "code": "081304"
+      },
+      "6978507851033": {
+        "kod": "202600977",
+        "nazov": "MOES ZHUB-C-MS Gateway",
+        "dodavatel": "innpro",
+        "code": "087505"
+      },
+      "6974662350954": {
+        "kod": "202600978",
+        "nazov": "Anycubic ABS-Like Resin",
+        "dodavatel": "innpro",
+        "code": "090208"
+      },
+      "6977905744398": {
+        "kod": "202600979",
+        "nazov": "Falcon A1C AI 5W Laser",
+        "dodavatel": "innpro",
+        "code": "092856"
+      },
+      "6975116296323": {
+        "kod": "202600980",
+        "nazov": "Rojeco 3.2L Stainless Steel",
+        "dodavatel": "innpro",
+        "code": "092701"
+      },
+      "6952344235232": {
+        "kod": "202600981",
+        "nazov": "LED video light Godox",
+        "dodavatel": "innpro",
+        "code": "095314"
+      },
+      "6975240500174": {
+        "kod": "202600982",
+        "nazov": "Eiliko Mini Robot - Blue",
+        "dodavatel": "innpro",
+        "code": "096149"
       }
     }
   },
