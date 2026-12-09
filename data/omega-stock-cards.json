@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202600966,
+    "nextCardNumber": 202600971,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -5792,6 +5792,36 @@
         "nazov": "Cleaning Kit R20 U/UA,",
         "dodavatel": "innpro",
         "code": "086855"
+      },
+      "6930460008824": {
+        "kod": "202600966",
+        "nazov": "SkyRC Type35 2–4S Lithium",
+        "dodavatel": "innpro",
+        "code": "084516"
+      },
+      "6979127740509": {
+        "kod": "202600967",
+        "nazov": "Jump Starter GOOLOO",
+        "dodavatel": "innpro",
+        "code": "087304"
+      },
+      "6976391039506": {
+        "kod": "202600968",
+        "nazov": "IMOU Doorbell 2S Kit",
+        "dodavatel": "innpro",
+        "code": "087811"
+      },
+      "5905156109476": {
+        "kod": "202600969",
+        "nazov": "Squat Machine MERACH",
+        "dodavatel": "innpro",
+        "code": "090794"
+      },
+      "6971131385646": {
+        "kod": "202600970",
+        "nazov": "Remote KVM GL.iNet",
+        "dodavatel": "innpro",
+        "code": "093440"
       }
     }
   },
