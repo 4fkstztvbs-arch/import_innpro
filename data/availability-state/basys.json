@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "activeItemCount": 1371,
+  "activeItemCount": 1365,
   "activeProducts": [
     {
       "key": "code:BASYS-109P-1.5",
@@ -135,11 +135,6 @@
     {
       "key": "code:BASYS-B 344871-2430",
       "code": "BASYS-B 344871-2430",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-B 361810-4110",
-      "code": "BASYS-B 361810-4110",
       "ean": ""
     },
     {
@@ -513,16 +508,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-B 884369-0010",
-      "code": "BASYS-B 884369-0010",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-B 887612-0700",
-      "code": "BASYS-B 887612-0700",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-B 892116-0200",
       "code": "BASYS-B 892116-0200",
       "ean": ""
@@ -565,6 +550,11 @@
     {
       "key": "code:BASYS-B 893797-0200",
       "code": "BASYS-B 893797-0200",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-B 894001-2700",
+      "code": "BASYS-B 894001-2700",
       "ean": ""
     },
     {
@@ -1693,11 +1683,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-HM300",
-      "code": "BASYS-HM300",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-HPA40",
       "code": "BASYS-HPA40",
       "ean": ""
@@ -2005,11 +1990,6 @@
     {
       "key": "code:BASYS-MODEL 15",
       "code": "BASYS-MODEL 15",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-MONITOR1",
-      "code": "BASYS-MONITOR1",
       "ean": ""
     },
     {
@@ -3215,11 +3195,6 @@
     {
       "key": "code:BASYS-UMC204HD",
       "code": "BASYS-UMC204HD",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-UMC22",
-      "code": "BASYS-UMC22",
       "ean": ""
     },
     {
@@ -6028,11 +6003,6 @@
       "ean": "4033653081474"
     },
     {
-      "key": "ean:4033653081689",
-      "code": "BASYS-P16-HQ",
-      "ean": "4033653081689"
-    },
-    {
       "key": "ean:4033653081702",
       "code": "BASYS-BH40",
       "ean": "4033653081702"
@@ -6870,6 +6840,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-B 361810-4110",
+      "code": "BASYS-B 361810-4110",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-B 810965-2110",
       "code": "BASYS-B 810965-2110",
       "ean": ""
@@ -6890,8 +6865,18 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-B 884369-0010",
+      "code": "BASYS-B 884369-0010",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-B 887612-0400",
       "code": "BASYS-B 887612-0400",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-B 887612-0700",
+      "code": "BASYS-B 887612-0700",
       "ean": ""
     },
     {
@@ -6965,8 +6950,18 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-HM300",
+      "code": "BASYS-HM300",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-K-2 MK II",
       "code": "BASYS-K-2 MK II",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-MONITOR1",
+      "code": "BASYS-MONITOR1",
       "ean": ""
     },
     {
@@ -7037,6 +7032,11 @@
     {
       "key": "code:BASYS-UFO202",
       "code": "BASYS-UFO202",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-UMC22",
+      "code": "BASYS-UMC22",
       "ean": ""
     },
     {
@@ -7158,6 +7158,11 @@
       "key": "ean:4033653080262",
       "code": "BASYS-XM1800S",
       "ean": "4033653080262"
+    },
+    {
+      "key": "ean:4033653081689",
+      "code": "BASYS-P16-HQ",
+      "ean": "4033653081689"
     },
     {
       "key": "ean:4033653090360",
