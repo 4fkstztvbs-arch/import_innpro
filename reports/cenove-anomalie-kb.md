@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — kb — 2026-12-09
+# Cenové anomálie vynechané z feedu — kb — 2026-12-10
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
