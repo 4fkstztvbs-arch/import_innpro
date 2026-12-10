@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "activeItemCount": 1862,
+  "activeItemCount": 1863,
   "activeProducts": [
     {
       "key": "code:AES-7",
@@ -1676,6 +1676,11 @@
       "key": "ean:3700752719997",
       "code": "DA300",
       "ean": "3700752719997"
+    },
+    {
+      "key": "ean:3700752720009",
+      "code": "MDSP48",
+      "ean": "3700752720009"
     },
     {
       "key": "ean:3700752720016",
