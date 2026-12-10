@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-09
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-10
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -199,8 +199,8 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096739 | 6927388500578 | mechanical keyboard AKKO 5075 V5-HE RSG RGB 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096816 | 6978414651405 | Magnetic keyboard AKKO MOD007 V5 HE (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096817 | 6978414659098 | Magnetic keyboard AKKO MOD007 V5 HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096740 | 6978414652983 | Magnetic keyboard AKKO TAC75-ST (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096741 | 6978414652990 | Magnetic keyboard AKKO TAC75-ST (white) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096740 | 6978414652983 | Magnetická klávesnica AKKO TAC75-ST (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096741 | 6978414652990 | Magnetická klávesnica AKKO TAC75-ST (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096742 | 6978414654581 | Wireless keyboard AKKO 5087 V5-TMR (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096743 | 6978414659494 | Wireless keyboard AKKO 5087 V5-TMR (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096744 | 6925758630528 | Wireless keyboard AKKO MU01 Mountain Seclusion 2.4G+BT (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -305,7 +305,5 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097681 | 4711377421126 | Nabíjačka pre elektromobily MSI MS-C803 16 A, trojfázová, 5 m (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097682 | 4711377421379 | Domáca nabíjačka MSI EVSE Ezgo MS-C80 16 A, jednofázová, 5 m (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097683 | 4711377421348 | Domáca nabíjačka MSI EVSE Ezgo MS-C806 16 A, jednofázová, 5 m | nulová/neplatná cena |  | 0.00 € |  |  |
-| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
-| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |

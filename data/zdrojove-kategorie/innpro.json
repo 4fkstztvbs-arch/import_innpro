@@ -36,7 +36,7 @@
   "TV, audio, video a foto technika > Audio technika > HiFi a domáce reproduktory": 33
  },
  "Audio > Reproduktory > Prenosné Bluetooth reproduktory": {
-  "TV, audio, video a foto technika > Audio technika > HiFi a domáce reproduktory": 27
+  "TV, audio, video a foto technika > Audio technika > HiFi a domáce reproduktory": 28
  },
  "Audio > Reproduktory > Sady reproduktorov": {
   "TV, audio, video a foto technika > Audio technika > HiFi a domáce reproduktory": 11
@@ -78,7 +78,7 @@
   "Cestovanie, šport a outdoor": 1
  },
  "Drony > Príslušenstvo pre drony > DJI": {
-  "Cestovanie, šport a outdoor > Príslušenstvo pre drony": 82
+  "Cestovanie, šport a outdoor > Príslušenstvo pre drony": 83
  },
  "Drony > Príslušenstvo pre drony > Filtre pre drony": {
   "Cestovanie, šport a outdoor > Príslušenstvo pre drony": 112
@@ -294,7 +294,7 @@
   "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC": 2
  },
  "Inteligentná domácnosť > IP kamery": {
-  "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť": 46
+  "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť": 47
  },
  "Inteligentná domácnosť > Osvetlenie > Dekoratívne osvetlenie": {
   "Elektro, Smart Home a osvetlenie > Osvetlenie": 7
@@ -357,7 +357,7 @@
   "Elektro, Smart Home a osvetlenie > Smart domácnosť > Huby a centrálne jednotky": 33
  },
  "Inteligentná domácnosť > Riadiace jednotky > Smart ovládače": {
-  "Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart ovládače a panely": 117
+  "Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart ovládače a panely": 118
  },
  "Inteligentná domácnosť > Smart záhrada": {
   "Elektro, Smart Home a osvetlenie > Smart domácnosť": 11
@@ -420,7 +420,7 @@
   "TV, audio, video a foto technika > Projektory": 10
  },
  "IT príslušenstvo > Projektory a plátna > Projektory": {
-  "TV, audio, video a foto technika > Projektory": 54
+  "TV, audio, video a foto technika > Projektory": 53
  },
  "IT príslušenstvo > Rámčeky pre disky": {
   "Počítače, mobily a tablety > Disky a pamäťové médiá > Externé disky": 9
@@ -471,7 +471,7 @@
   "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Príslušenstvo k 3D tlačiarňam": 102
  },
  "Kreatívne technológie > 3D tlač > Vlákna": {
-  "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna": 699
+  "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna": 698
  },
  "Kreatívne technológie > 3D tlač > Živice": {
   "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Živice pre 3D tlač": 34
@@ -800,6 +800,12 @@
  "RC modely > Nástroje a meradlá": {
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie": 1
  },
+ "RC modely > Riadenie > Elektrické motory": {
+  "(bez pravidla)": 1
+ },
+ "RC modely > Riadenie > Regulátory": {
+  "(bez pravidla)": 2
+ },
  "Roboty > Roboty Czworonożne > Seria Go2": {
   "Dielňa, náradie a záhrada": 1
  },
@@ -810,7 +816,7 @@
   "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom": 1
  },
  "Smart hodinky > Smart hodinky": {
-  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 63
+  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 65
  },
  "Smart hodinky > Smart prstene": {
   "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 97
@@ -946,6 +952,9 @@
  },
  "Zdravie a krása > Váhy": {
   "Zdravie a starostlivosť > Osobné váhy": 1
+ },
+ "Zvieratá > Akvaristika > Akváriá a nádrže": {
+  "Chovateľské potreby > Akvaristika": 3
  },
  "Zvieratá > Akvaristika > Akváriové čerpadlá": {
   "Chovateľské potreby > Akvaristika": 32

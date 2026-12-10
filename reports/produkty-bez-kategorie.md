@@ -1,6 +1,6 @@
 # Produkty bez kategórie (skryté)
 
-Kontrola z 2026-12-10 08:19 UTC.
+Kontrola z 2026-12-10 08:29 UTC.
 
 Týmto produktom dodávateľ neposiela vo feede kategóriu, takže by v e-shope
 zostali mimo navigácie. Sú preto nastavené ako **skryté**. Keď sa pre ne nájde správna
@@ -13,10 +13,19 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 |---|---|
 | `MS-GARNI 1NG3` | Integrované čidlo Garni 1NG pre meteostanice Garni (AT_MS-GARNI 1NG3) |
 
-## innpro — 22 ks
+## basys — 1 ks
 
 | Kód | Produkt |
 |---|---|
+| `BASYS-B112D2` | Aktívny PA reproduktor Behringer EUROLIVE B112D, 12″ |
+
+## innpro — 25 ks
+
+| Kód | Produkt |
+|---|---|
+| `054888` | Regulátor Hobbywing EZRUN MAX10 G2 140A |
+| `065218` | Regulator Hobbywing Flyfun 30A mini V5 |
+| `065225` | Brushless motor Hobbywing Skywalker 2312SL 1250kv |
 | `081314` | Elektrický gril MOVA IG20 Pro |
 | `087489` | Program ochrany DJI Care Refresh pre Osmo Mobile 8P (2-ročný program) – digitáln |
 | `087490` | Program ochrany DJI Care Refresh pre Osmo Mobile 8P (1-ročný program) |
