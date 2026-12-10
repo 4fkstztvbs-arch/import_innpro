@@ -6,7 +6,7 @@
  "experiment": null,
  "system": "shoptet",
  "schvalenie": "povolené bez pýtania (zápisy do eshopu)",
- "zhrnutie": "Oprava preklepov v dlhých popisoch Kruger&Matz (3 produkty).",
+ "zhrnutie": "Oprava preklepov a odstránenie nefunkčných obrázkov v dlhých popisoch Kruger&Matz (5 produktov).",
  "polozky": [
   {
    "typ": "produkt",
@@ -41,6 +41,30 @@
     "dlhy_popis": {
      "pred": "kým sa venujete varenu",
      "po": "kým varíte"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_LEC-KM0674",
+   "guid": "27f86a30-93dc-11f1-b733-bc2411833e01",
+   "model": "GH-10",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "Mikrofón snímá zvuk; české obrázky obr_shop",
+     "po": "Mikrofón zachytáva zvuk; nefunkčné obrázky odstránené"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_LEC-KM0232-V3",
+   "guid": "138ad7ae-93dc-11f1-bfca-bc2411833e01",
+   "model": "KM0232-V3",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "v centre dianí; české obrázky obr_shop; sekcia Sociálne dôkazy",
+     "po": "v centre diania; obrázky a sekcia Sociálne dôkazy odstránené"
     }
    }
   }
