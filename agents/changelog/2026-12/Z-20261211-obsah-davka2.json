@@ -1,0 +1,35 @@
+{
+ "id": "Z-20261211-obsah-davka2",
+ "datum": "2026-12-11",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "povolené bez pýtania (zápisy do eshopu)",
+ "zhrnutie": "Preklad celého českého textu (krátky popis, dlhý popis, meta) Rebel Active RBA-6028 do slovenčiny; odstránené nefunkčné obrázky.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_LEC-RBA-6028",
+   "guid": "b8f4b420-f058-11f1-ab5e-bc2411e8af0e",
+   "model": "RBA-6028",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "celý text česky, české obrázky",
+     "po": "celý text po slovensky, obrázky odstránené"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "po slovensky"
+    },
+    "meta": {
+     "pred": "české meta, „skladom“",
+     "po": "slovenské meta bez „skladom“"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields description, shortDescription, metaTitle, metaDescription",
+ "trvanlivost": "trvalá",
+ "navrat": "pôvodný text v poli pred"
+}
