@@ -29,3 +29,8 @@ Ak na produktových stránkach, ktoré sú v Googli na pozíciách 4 až 10 s n�
 ## Vyhodnotenie
 
 Dopĺňa meranie: výstup z `experiment-stats.js`, zásahy poistiek, súbežné vplyvy (Black Friday, vianočná sezóna), verdikt a odporúčanie.
+
+## Poznámka seo k čistote experimentu (11. 12.)
+
+- Pri hľadaní príležitostí som 9. 12. zmenil v KONTROLE len názov produktu (nie titulok ani meta) u VITURE Pro 2 (Z-20261209-seo-viture-pro-2) a GL.iNet Flint 2 (Z-20261209-seo-glinet-flint-2). Pri týchto dvoch stránkach treba pred vyhodnotením zvážiť vylúčenie z KONTROLY alebo ich porovnať samostatne. Beryl AX, Samsung HW-B420F, Magcubic HY350MAX, Creality a GMKtec EVO X3 som len skontroloval, bez zmeny.
+- Odteraz seo pred zmenou stránky overí, či nie je v CSV experimentu.
