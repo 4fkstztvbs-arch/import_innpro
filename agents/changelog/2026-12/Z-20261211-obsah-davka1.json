@@ -1,0 +1,39 @@
+{
+ "id": "Z-20261211-obsah-davka1",
+ "datum": "2026-12-11",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "povolené bez pýtania (zápisy do eshopu)",
+ "zhrnutie": "Oprava preklepov v dlhých popisoch Deramax Profi a Kruger&Matz Simple 923 (2G).",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-08854112",
+   "guid": "06ac675a-93dc-11f1-816f-bc2411833e01",
+   "model": "Deramax Profi",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "veľmi úsporný prevádzku",
+     "po": "veľmi úspornú prevádzku"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_LEC-KM0923-2G",
+   "guid": "10f18668-93dd-11f1-8e38-bc2411833e01",
+   "model": "Simple 923 2G",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "nepreskočili žiadne zvonenie; české obrázky",
+     "po": "nezmeškali žiadne zvonenie; obrázky odstránené"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields description",
+ "trvanlivost": "trvalá",
+ "navrat": "pôvodný text v poli pred"
+}
