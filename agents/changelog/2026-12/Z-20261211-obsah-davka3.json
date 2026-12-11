@@ -1,0 +1,27 @@
+{
+ "id": "Z-20261211-obsah-davka3",
+ "datum": "2026-12-11",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "povolené bez pýtania (zápisy do eshopu)",
+ "zhrnutie": "Preklad dlhého českého popisu dotovaného Kaon MZ-52 do slovenčiny, odstránená česká cena.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_IST-DBSKAIR0011",
+   "guid": "09cb7a92-df0f-11f1-b807-bc2411833e01",
+   "model": "Kaon MZ-52 dotovaný",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "celý text česky, česká cena za prijímač",
+     "po": "po slovensky, cena odstránená"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields description",
+ "trvanlivost": "trvalá",
+ "navrat": "pôvodný text v poli pred"
+}
