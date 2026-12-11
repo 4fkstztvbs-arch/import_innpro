@@ -1,10 +1,15 @@
 {
   "version": 2,
-  "activeItemCount": 1365,
+  "activeItemCount": 1372,
   "activeProducts": [
     {
       "key": "code:BASYS-109P-1.5",
       "code": "BASYS-109P-1.5",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-109P-3",
+      "code": "BASYS-109P-3",
       "ean": ""
     },
     {
@@ -333,11 +338,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-B 829679-0120",
-      "code": "BASYS-B 829679-0120",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-B 829719-0010",
       "code": "BASYS-B 829719-0010",
       "ean": ""
@@ -468,11 +468,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-B 871761-0411",
-      "code": "BASYS-B 871761-0411",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-B 876599-0200",
       "code": "BASYS-B 876599-0200",
       "ean": ""
@@ -505,6 +500,16 @@
     {
       "key": "code:BASYS-B 883848-0400",
       "code": "BASYS-B 883848-0400",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-B 884369-0010",
+      "code": "BASYS-B 884369-0010",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-B 887612-0700",
+      "code": "BASYS-B 887612-0700",
       "ean": ""
     },
     {
@@ -820,11 +825,6 @@
     {
       "key": "code:BASYS-BD 716952",
       "code": "BASYS-BD 716952",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-BD 717789",
-      "code": "BASYS-BD 717789",
       "ean": ""
     },
     {
@@ -1933,6 +1933,16 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-LIR-3",
+      "code": "BASYS-LIR-3",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-LIR-EP",
+      "code": "BASYS-LIR-EP",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-LM DRUM",
       "code": "BASYS-LM DRUM",
       "ean": ""
@@ -1955,6 +1965,21 @@
     {
       "key": "code:BASYS-MDX4600 V2",
       "code": "BASYS-MDX4600 V2",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-MEM-C6.3",
+      "code": "BASYS-MEM-C6.3",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-MEM-LA",
+      "code": "BASYS-MEM-LA",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-MEM-S3.5",
+      "code": "BASYS-MEM-S3.5",
       "ean": ""
     },
     {
@@ -3195,6 +3220,11 @@
     {
       "key": "code:BASYS-UMC204HD",
       "code": "BASYS-UMC204HD",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-UMC22",
+      "code": "BASYS-UMC22",
       "ean": ""
     },
     {
@@ -6813,6 +6843,11 @@
       "ean": "8432426457564"
     },
     {
+      "key": "ean:8432426457700",
+      "code": "BASYS-EN 457700",
+      "ean": "8432426457700"
+    },
+    {
       "key": "ean:8432426458394",
       "code": "BASYS-EN 458394",
       "ean": "8432426458394"
@@ -6850,6 +6885,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-B 829679-0120",
+      "code": "BASYS-B 829679-0120",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-B 834167-0100",
       "code": "BASYS-B 834167-0100",
       "ean": ""
@@ -6860,23 +6900,18 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-B 871761-0411",
+      "code": "BASYS-B 871761-0411",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-B 881046-0020",
       "code": "BASYS-B 881046-0020",
       "ean": ""
     },
     {
-      "key": "code:BASYS-B 884369-0010",
-      "code": "BASYS-B 884369-0010",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-B 887612-0400",
       "code": "BASYS-B 887612-0400",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-B 887612-0700",
-      "code": "BASYS-B 887612-0700",
       "ean": ""
     },
     {
@@ -6902,6 +6937,11 @@
     {
       "key": "code:BASYS-BD 717657",
       "code": "BASYS-BD 717657",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-BD 717789",
+      "code": "BASYS-BD 717789",
       "ean": ""
     },
     {
@@ -7032,11 +7072,6 @@
     {
       "key": "code:BASYS-UFO202",
       "code": "BASYS-UFO202",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-UMC22",
-      "code": "BASYS-UMC22",
       "ean": ""
     },
     {
@@ -7208,11 +7243,6 @@
       "key": "ean:8432426454938",
       "code": "BASYS-EN 454938",
       "ean": "8432426454938"
-    },
-    {
-      "key": "ean:8432426457700",
-      "code": "BASYS-EN 457700",
-      "ean": "8432426457700"
     },
     {
       "key": "ean:8432426458790",
