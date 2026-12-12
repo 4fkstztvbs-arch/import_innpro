@@ -22,7 +22,13 @@ async function fetchOrders(url) {
   if (!url) {
     throw new Error('Chýba URL orders.xml exportu (ORDERS_XML_URL).');
   }
-  const res = await fetch(url);
+  // Export zo Shoptetu občas krátko vráti 403/429/5xx (limit požiadaviek); pár opakovaní s pauzou to pokryje.
+  let res;
+  for (let attempt = 1; attempt <= 4; attempt++) {
+    res = await fetch(url);
+    if (res.ok || ![403, 429, 500, 502, 503, 504].includes(res.status) || attempt === 4) break;
+    await new Promise((r) => setTimeout(r, attempt * 20000));
+  }
   if (!res.ok) {
     throw new Error(`Nepodarilo sa stiahnuť orders.xml: HTTP ${res.status}`);
   }

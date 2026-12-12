@@ -24,10 +24,15 @@ async function fetchSafe(label, envName) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 60000);
   try {
-    const res = await fetch(url, {
-      headers: { 'user-agent': 'PremiumStore-Agent-Export-Validator/1.0' },
-      signal: controller.signal,
-    });
+    let res;
+    for (let attempt = 1; attempt <= 4; attempt++) {
+      res = await fetch(url, {
+        headers: { 'user-agent': 'PremiumStore-Agent-Export-Validator/1.0' },
+        signal: controller.signal,
+      });
+      if (res.ok || ![403, 429, 500, 502, 503, 504].includes(res.status) || attempt === 4) break;
+      await new Promise((r) => setTimeout(r, attempt * 15000));
+    }
     if (!res.ok) throw new Error(`${label}: HTTP ${res.status}`);
     const buf = Buffer.from(await res.arrayBuffer());
     return {
