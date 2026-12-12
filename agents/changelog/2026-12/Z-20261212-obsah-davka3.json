@@ -1,0 +1,211 @@
+{
+  "id": "Z-20261212-obsah-davka3",
+  "datum": "2026-12-12",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadny český text v eshope",
+  "zhrnutie": "Oprava preklepu RBA-6028, preklad Roadstar HED-2490GHBT a BlueLine ABL22, PLASTROL názov/krátky popis/meta, 10 českých názvov káblov.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-RBA-6028",
+      "guid": "b8f4b420-f058-11f1-ab5e-bc2411e8af0e",
+      "model": "Rebel Active RBA-6028",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "masážnych hlaviciach",
+          "po": "masážnych hlavičkách (oprava preklepu)"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "KB_100002129284",
+      "guid": "87a17f70-e85b-11f1-b4b1-bc2411e8af0e",
+      "model": "Roadstar HED-2490GHBT",
+      "polia": {
+        "nazov": {
+          "pred": "Roadstar HED-2490GHBT TV Sluchátka",
+          "po": "TV slúchadlá Roadstar HED-2490GHBT bezdrôtové, 2,4 GHz + Bluetooth"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "prázdna/česká",
+          "po": "slovenská"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_FIR-2116005",
+      "guid": "f1d4cbce-de45-11f1-ab5c-bc2411e8af0e",
+      "model": "PLASTROL W-08650",
+      "polia": {
+        "nazov": {
+          "pred": "Přenosná nabíječka PLASTROL 5m /16A…",
+          "po": "Prenosná nabíjačka PLASTROL 5 m, 16 A, 3,5 kW, 230 V, Schuko – Type 2"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká/zmiešaná",
+          "po": "slovenská"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL22",
+      "guid": "254d0778-93dc-11f1-a6da-bc2411833e01",
+      "model": "BlueLine ABL22",
+      "polia": {
+        "nazov": {
+          "pred": "Anténny zosilňovač Zosilňovač satelitního a TV signálu BlueLine ABL22",
+          "po": "Zosilňovač satelitného a TV signálu BlueLine ABL22, 20 dB, 47 – 2150 MHz"
+        },
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "zmiešaná",
+          "po": "slovenská"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "088f5db0-df0f-11f1-be77-bc2411833e01",
+      "model": "CB 113 UV",
+      "polia": {
+        "nazov": {
+          "pred": "Koaxiální kabel CB 113 UV / 7 mm venkovní - METRÁŽ",
+          "po": "Koaxiálny kábel CB 113 UV, 7 mm, vonkajší – METRÁŽ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "0e7ca818-df0f-11f1-aa85-bc2411833e01",
+      "model": "Solárny kábel 3 m",
+      "polia": {
+        "nazov": {
+          "pred": "Solární kabel 3m prodlužovací…",
+          "po": "Solárny kábel 3 m predlžovací H1Z2Z2-K…"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "0e7cdbf8-df0f-11f1-a228-bc2411833e01",
+      "model": "Solárny kábel 5 m",
+      "polia": {
+        "nazov": {
+          "pred": "Solární kabel 5m prodlužovací…",
+          "po": "Solárny kábel 5 m predlžovací H1Z2Z2-K…"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "0e7d115e-df0f-11f1-ad4b-bc2411833e01",
+      "model": "Solárny kábel 10 m",
+      "polia": {
+        "nazov": {
+          "pred": "Solární kabel 10m prodlužovací…",
+          "po": "Solárny kábel 10 m predlžovací H1Z2Z2-K…"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "6866df20-e558-11f1-9897-bc2411833e01",
+      "model": "CYKY-J 3x2,5 metráž",
+      "polia": {
+        "nazov": {
+          "pred": "Silový kabel pro pevné uložení CYKY-J 3x2,5 --METRÁŽ--",
+          "po": "Silový kábel na pevné uloženie CYKY-J 3x2,5 – METRÁŽ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "392e9094-e946-11f1-9405-bc2411833e01",
+      "model": "CYKY-J 3x2,5",
+      "polia": {
+        "nazov": {
+          "pred": "Silový kabel pro pevné uložení CYKY-J 3x2,5",
+          "po": "Silový kábel na pevné uloženie CYKY-J 3x2,5"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "4a8b40ee-e946-11f1-8216-bc2411833e01",
+      "model": "ITS CCR 96G+D",
+      "polia": {
+        "nazov": {
+          "pred": "Kabel koaxiální ITS CCR 96G+D…",
+          "po": "Koaxiálny kábel ITS CCR 96G+D Cu…"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "67569420-ea0f-11f1-979c-bc24110eff41",
+      "model": "ITS CCR 96D",
+      "polia": {
+        "nazov": {
+          "pred": "Kabel koaxiální ITS CCR 96D…",
+          "po": "Koaxiálny kábel ITS CCR 96D Cu…"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "85350034-ed12-11f1-b159-bc2411833e01",
+      "model": "InAkustik 671920",
+      "polia": {
+        "nazov": {
+          "pred": "InAkustik 671920 Kabel vidlice cinch 3 m",
+          "po": "InAkustik 671920 kábel s cinch vidlicami, 3 m"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "",
+      "guid": "dab10a7e-eea4-11f1-90e4-bc2411e8af0e",
+      "model": "Fixed FIXDW-1176",
+      "polia": {
+        "nazov": {
+          "pred": "Fixed kabel X M B/S B 8/9/P/A FIXDW-1176",
+          "po": "Fixed kábel X M B/S B 8/9/P/A FIXDW-1176"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodné znenie v poli pred"
+}
