@@ -1,0 +1,39 @@
+{
+ "id": "Z-20261212-obsah-davka1",
+ "datum": "2026-12-12",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "povolené bez pýtania (zápisy do eshopu)",
+ "zhrnutie": "Preklad celých českých dlhých popisov Amiko Mini HD365 (s Wi-Fi aj bez) do slovenčiny, krátky popis s Wi-Fi tiež.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_IST-DBSAMHC0304W",
+   "guid": "64e694be-b6f3-11f1-b086-bc2411833e01",
+   "model": "Amiko Mini HD365 Wi-Fi",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "celý text česky",
+     "po": "po slovensky (aj krátky popis)"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_IST-DBSAMHC0303",
+   "guid": "697512e0-ea0f-11f1-914f-bc24110eff41",
+   "model": "Amiko Mini HD365 bez Wi-Fi",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "celý text česky",
+     "po": "po slovensky"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields description (+shortDescription)",
+ "trvanlivost": "trvalá",
+ "navrat": "pôvodný text v poli pred"
+}
