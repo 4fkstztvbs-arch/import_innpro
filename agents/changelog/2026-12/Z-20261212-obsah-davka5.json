@@ -1,0 +1,51 @@
+{
+  "id": "Z-20261212-obsah-davka5",
+  "datum": "2026-12-12",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadny český text v eshope",
+  "zhrnutie": "CB 113 UV celý preklad; Qoltec 52476 krátky popis a meta preložené.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_CXMCB113UV",
+      "guid": "088f5db0-df0f-11f1-be77-bc2411833e01",
+      "model": "EMOS CB 113 UV",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky (české ceny/obrázok atoselektro odstránené)"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká",
+          "po": "slovenská"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_Q-52476",
+      "guid": "f2b2e4e0-de45-11f1-a17d-bc2411e8af0e",
+      "model": "Qoltec 52476",
+      "polia": {
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká",
+          "po": "slovenská"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodné znenie v poli pred"
+}
