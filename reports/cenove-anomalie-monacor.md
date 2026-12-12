@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — monacor — 2026-12-11
+# Cenové anomálie vynechané z feedu — monacor — 2026-12-12
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -56,16 +56,17 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | REPO-MIC | 8051706393721 | Univerzálna mikrofónna základňa s elektretovým husím krkom, tlačidlom hlásenia a | nulová/neplatná cena |  | 0.00 € |  |  |
 | STM-720-BK | 8051706393165 | Kondenzátorový hraničný mikrofón, čierny | nulová/neplatná cena |  | 0.00 € |  |  |
 | STM-720-WH | 8051706393172 | Kondenzátorový hraničný mikrofón, biely | nulová/neplatná cena |  | 0.00 € |  |  |
-| T-208A | 4007754026047 | Monacor T-208A 6.3 mm mono zástrčka | cena mimo 8x rozsah mediánu kategórie | 5.10 € | 0.60 € | 1/8.5x | 33 |
+| GM-5212C | 4712832616002 | Elektretový mikrofón na husom krku s káblom | nulová/neplatná cena |  | 0.00 € |  |  |
+| T-208A | 4007754026047 | Monacor T-208A 6.3 mm mono zástrčka | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 0.60 € | 1/8.3x | 28 |
 | AIRMT-130 | 4007754250268 | Monacor AIRMT-130 Špičkový výškový reproduktor AIR MOTION TRANSFORMER, 60 W, 8 Ω | cena mimo 8x rozsah mediánu kategórie | 34.90 € | 305.00 € | 8.7x | 27 |
 | ATT-19100 | 4007754205626 | Monacor ATT-19100 6-pásmový ovládač hlasitosti PA pre 482 mm (19") inštaláciu do | cena mimo 8x rozsah mediánu kategórie | 42.00 € | 378.00 € | 9.0x | 34 |
 | CAT-1TEST | 4007754232011 | Monacor CAT-1TEST Tester liniek | cena mimo 8x rozsah mediánu kategórie | 247.25 € | 12.00 € | 1/20.6x | 6 |
+| CC-142 | 4050821808435 | ORG CC-142 2-vodičová pripojovacia svorka od WAGO | cena mimo 8x rozsah mediánu kategórie | 14.50 € | 0.80 € | 1/18.1x | 10 |
 | CDMX-3 | 4007754210811 | Monacor CDMX-3 Ovládací kábel, 100 m | cena mimo 8x rozsah mediánu kategórie | 11.70 € | 185.00 € | 15.8x | 12 |
 | CR-2016 |  | Panasonic CR-2016 Lítiové batérie CR2016 | cena mimo 8x rozsah mediánu kategórie | 36.00 € | 1.90 € | 1/18.9x | 9 |
 | DM-70/SW | 4007754094039 | Monacor DM-70/SW Dynamický mikrofón | cena mimo 8x rozsah mediánu kategórie | 63.75 € | 7.90 € | 1/8.1x | 24 |
 | LST-6 | 4007754176872 | Monacor LST-6 Pár univerzálnych držiakov | cena mimo 8x rozsah mediánu kategórie | 4.40 € | 45.50 € | 10.3x | 8 |
 | MCS-180 | 4007754166415 | Monacor MCS-180 Zásuvková lišta pre montáž do racku | cena mimo 8x rozsah mediánu kategórie | 4.30 € | 165.00 € | 38.4x | 7 |
-| NA-2MJTX | 4007754192490 | Neutrik NA-2MJTX NEUTRIK XLR/6.3 mm vyrovnávací adaptér/uzemňovací izolátor | cena mimo 8x rozsah mediánu kategórie | 5.10 € | 56.00 € | 11.0x | 33 |
 | PA-1120DMT | 4007754242935 | Monacor PA-1120DMT Digitálny modul pre ukladanie správ a časov | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 625.00 € | 11.8x | 11 |
 | PA-1140RCD | 4007754226812 | Monacor PA-1140RCD RDS tuner/CD prehrávač s USB rozhraním | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 545.00 € | 10.3x | 11 |
 | RBT-35SR | 4007754239737 | Monacor RBT-35SR Vysokokvalitné stuhové výškové reproduktory, v páre, 12 W, 7 Ω | cena mimo 8x rozsah mediánu kategórie | 34.90 € | 340.00 € | 9.7x | 27 |
@@ -90,8 +91,8 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | R-H6200T/SW | 8588008802427 | ARVOX R-H6200T/SW Štadiónový reproduktor | cena mimo 8x rozsah mediánu kategórie | 71.00 € | 712.50 € | 10.0x | 19 |
 | RM-4125DX | 4007754428261 | Monacor RM-4125DX 482 mm (19") mounting bracket kit for PA-4125DX and PA-4125DX/ | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 41.90 € | 1/19.9x | 10 |
 | WM-4125DX | 4007754428278 | Monacor WM-4125DX Wall mounting bracket for PA-4125DX and PA-4125DX/DT | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 22.00 € | 1/37.9x | 10 |
-| MZZX300 | 8051361591432 | ZZIPP MZZX300 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 158.00 € | 15.00 € | 1/10.5x | 14 |
-| MZZX500 | 8051361591449 | ZZIPP MZZX500 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 158.00 € | 17.90 € | 1/8.8x | 14 |
+| MZZX300 | 8051361591432 | ZZIPP MZZX300 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 167.00 € | 15.00 € | 1/11.1x | 15 |
+| MZZX500 | 8051361591449 | ZZIPP MZZX500 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 167.00 € | 17.90 € | 1/9.3x | 15 |
 | SPZZ515 | 8051361591890 | ZZIPP SPZZ515 Reproduktorový kábel | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 2.00 € | 1/111.5x | 26 |
 | EVOCAHP300B | 8051706393875 | Helvia EVOCAHP300B High-Power 2-Way 12” Projector Speaker for Outdoor (Black) | cena mimo 8x rozsah mediánu kategórie | 71.00 € | 822.00 € | 11.6x | 19 |
 | SM-FRC5-100BL | 8054301335769 | Helvia SM-FRC5-100BL Flame Retardant CAT5e cable reel (100 mt) | cena mimo 8x rozsah mediánu kategórie | 39.50 € | 370.00 € | 9.4x | 9 |
