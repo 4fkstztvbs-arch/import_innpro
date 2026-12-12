@@ -21,8 +21,28 @@ concurrency:
   queue: max
 
 jobs:
-  transform:
+  # Dodávateľské API (i6ws) vracia mimo nočného okna 21:00-07:00 HTTP 500 "Unsupported Hour".
+  # GitHub niekedy spustí naplánovaný beh o hodiny neskôr (aj cez deň); taký beh sa radšej
+  # preskočí ako zlyhá. Ranná kontrola feedov aj tak hlási zastaraný posledný úspešný beh.
+  window:
     if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    outputs:
+      ok: ${{ steps.w.outputs.ok }}
+    steps:
+      - id: w
+        run: |
+          h=$(TZ=Europe/Bratislava date +%H); h=$((10#$h))
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "$h" -ge 21 ] || [ "$h" -le 7 ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::Beh spustený o ${h}:xx SK mimo nočného okna dodávateľského API (21-07), preskakujem."
+          fi
+
+  transform:
+    needs: window
+    if: github.ref == 'refs/heads/main' && needs.window.outputs.ok == 'true'
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
