@@ -1,0 +1,123 @@
+{
+ "id": "Z-20261212-obsah-davka2",
+ "datum": "2026-12-12",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "povolené bez pýtania (zápisy do eshopu)",
+ "zhrnutie": "Preklad českých názvov (7 produktov) a celého textu Amiko Mini HD265 WIFI do slovenčiny; URL nezmenené.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "f2b2e4e0-de45-11f1-a17d-bc2411e8af0e",
+   "model": "Qoltec 52476",
+   "polia": {
+    "nazov": {
+     "pred": "Přenosná nabíječka Qoltec 52476 5m /16A, 3.5kW, 230V, Schuko - Type 2, WiFi/",
+     "po": "Prenosná nabíjačka Qoltec 52476 pre elektromobily, 5 m, 16 A, 3,5 kW, Schuko – Type 2, Wi-Fi"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "c4deeb98-f058-11f1-bf79-bc2411e8af0e",
+   "model": "Qoltec 53182",
+   "polia": {
+    "nazov": {
+     "pred": "Přenosná nabíječka Qoltec 53182 5m /16A, 3.5kW, 230V, Schuko - Type 2/",
+     "po": "Prenosná nabíjačka Qoltec 53182 pre elektromobily, 5 m, 16 A, 3,5 kW, Schuko – Type 2"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "980318e8-e9fe-11f1-adff-bc2411e8af0e",
+   "model": "Byron BTA",
+   "polia": {
+    "nazov": {
+     "pred": "beyerdynamic Byron BTA bezdrátová sluchátka",
+     "po": "Bezdrôtové slúchadlá Beyerdynamic Byron BTA"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "2b058f0e-eb80-11f1-9e1b-bc2411e8af0e",
+   "model": "Tesla EB10",
+   "polia": {
+    "nazov": {
+     "pred": "Tesla SOUND EB10 sluchátka Metallic blue",
+     "po": "Slúchadlá Tesla SOUND EB10, metalická modrá"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "97d5aebc-e9fe-11f1-b98f-bc2411e8af0e",
+   "model": "BOSE SoundLink Mini nabíjačka",
+   "polia": {
+    "nazov": {
+     "pred": "BOSE SoundLink Mini nabíječka do auta, černé",
+     "po": "Nabíjačka do auta BOSE SoundLink Mini, čierna"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "025233de-f1eb-11f1-974f-bc2411e8af0e",
+   "model": "Victron BlueSmart 12V/25A",
+   "polia": {
+    "nazov": {
+     "pred": "Nabíječka chytrá Victron Energy BlueSmart 12V/25A + DC konektor, Bluetooth, IP65",
+     "po": "Inteligentná nabíjačka Victron Energy BlueSmart 12 V/25 A + DC konektor, Bluetooth, IP65"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "9c316b04-93dc-11f1-9f14-bc2411833e01",
+   "model": "BlueLine ABL21",
+   "polia": {
+    "nazov": {
+     "pred": "Anténny zosilňovač Zosilňovač satelitního a TV signálu BlueLine ABL21",
+     "po": "Anténny zosilňovač satelitného a TV signálu BlueLine ABL21"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002134301",
+   "guid": "33ffcabe-d8a4-11f1-9cc5-bc2411833e01",
+   "model": "Amiko Mini HD265 WIFI",
+   "polia": {
+    "nazov": {
+     "pred": "Amiko DVB-S2 přijímač Mini HD265 WIFI",
+     "po": "Satelitný prijímač Amiko Mini HD265 Wi-Fi, DVB-S2, Full HD"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "po slovensky"
+    },
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "po slovensky"
+    },
+    "meta": {
+     "pred": "prázdne",
+     "po": "doplnené po slovensky"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields name (a ďalšie)",
+ "trvanlivost": "trvalá",
+ "navrat": "pôvodný text v poli pred"
+}
