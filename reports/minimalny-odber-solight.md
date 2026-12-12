@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-11 09:43 UTC.
+Kontrola z 2026-12-12 10:08 UTC.
 
-Solight pri **463** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **458** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -232,7 +232,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WN900` | Solight náhradný akumulátor typ 18650, 3,7V, Li-Ion, 2200mAh | 3 | 400 |
 | `TE09` | Solight teplomer, teplota, veľký displej, dátum, čas, biely | 3 | 40 |
 | `WM501` | Solight LED pásik pre TV, 100cm, USB, vypínač, studená biela | 3 | 50 |
-| `1V53-WW` | Solight LED vonkajšia vianočná reťaz, 50LED, 5m, 8 funkcií,  | 3 | 20 |
 | `CN03` | Solight anténny adaptér, s napájací výhybkou, 100mA | 3 | 100 |
 | `WL17` | Solight LED kovové svietidlo malé, 50lm, 1W LED, čierna, 1 x | 3 | 288 |
 | `5B114` | Solight vypínač Slim č. 7 krížový, biely | 3 | 120 |
@@ -246,7 +245,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `SSC11X0E` | Solight UTP CAT.5E kábel, RJ45 konektor - RJ45 konektor, 10m | 3 | 50 |
 | `DT06` | Solight časový spínač, 24 h., vypínač, 1 režim | 3 | 48 |
 | `SSV1215` | Solight HDMI kábel s Ethernetom, HDMI 1.4 A konektor - HDMI  | 3 | 100 |
-| `1V53-W` | Solight LED vonkajšia vianočná reťaz, 50LED, 5m, 8 funkcií,  | 3 | 20 |
 | `DC70` | Solight USB-C 20W fast charger | 3 | 100 |
 | `PP21` | Solight predlžovací prívod, 4 zásuvky, biely, 2m | 3 | 50 |
 | `PF31` | Solight flexo šnúra, 2x 1mm2, gumová, čierna, 5m | 3 | 10 |
@@ -350,7 +348,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `1MK01` | Solight malý konzolový držiak pre ploché TV, 26cm - 69cm (10 | 2 | 10 |
 | `PA21` | Solight cestovný adaptér, univerzálny, neuzemnený | 2 | 40 |
 | `V15` | Solight multimeter, max. AC 600V, max. DC 600V / 10A, test d | 2 | 60 |
-| `WL95` | Solight LED svetielko s diaľkovým ovládaním, 5 LED, 3x AA ba | 2 | 48 |
 | `PO39` | Solight prepäťová ochrana, 3z, 1,5m, biela | 2 | 40 |
 | `DT26` | Solight digitálny merač spotreby el. energie | 2 | 24 |
 | `WO751` | Solight LED vonkajšie osvetlenie štvorcové, 13W, 910lm, 4000 | 2 | 36 |
@@ -427,12 +424,10 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PP112PD20` | Solight predlžovací prívod 3 zásuvky, USB A+C 20W PD, 3m, 3  | 2 | 50 |
 | `WN36` | Solight LED čelové nabíjacie svietidlo, 3W, 150lm, zoom, Li- | 2 | 72 |
 | `PP325` | Solight predlžovací prívod kocka 3m, 3 zásuvky IP44, 3 x 1mm | 2 | 10 |
-| `1V264` | Solight LED vianočné dekorácie, zasnežená krajina s domčekom | 2 | 24 |
 | `P112-PD20` | Solight rozbočovač 3x 16A, USB A+C rychlonabíjačka 20W PD, b | 2 | 100 |
 | `1V255` | Solight LED vianočná hviezda, závesná, 60cm, 20x LED, časova | 2 | 12 |
 | `PS16` | Solight predlžovací prívod - spojka, 1 zásuvka, 10m, 3 x 1mm | 2 | 20 |
 | `P112B-PD20` | Solight rozbočovač 3x 16A, USB A+C rychlonabíjačka 20W PD, č | 2 | 100 |
-| `1V294` | Solight LED vianočná hviezda strieborná, závesná, časovač, 6 | 2 | 12 |
 | `PP43` | Solight predlžovací prívod, 5 zásuviek, biely, 5m | 2 | 40 |
 | `AV04` | Solight ventilátor do kúpeľne | 2 | 200 |
 | `1V295` | Solight LED vianočná hviezda zlatá, závesná, časovač, 60cm,  | 2 | 12 |
