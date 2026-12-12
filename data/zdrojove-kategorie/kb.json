@@ -155,11 +155,14 @@
  "Dům a Byt > Chytrá domácnost > Chytré zásuvky": {
   "Elektro, Smart Home a osvetlenie > Smart domácnosť": 1
  },
+ "Dům a Byt > Hračky": {
+  "Cestovanie, šport a outdoor > Hračky": 1
+ },
  "Dům a Byt > Hračky > Auta, letadla, lodě": {
   "Cestovanie, šport a outdoor > Hračky": 2
  },
  "Dům a Byt > Hračky > Autodráhy": {
-  "Cestovanie, šport a outdoor > Hračky": 15
+  "Cestovanie, šport a outdoor > Hračky": 17
  },
  "Dům a Byt > Hračky > Elektronické hračky": {
   "Cestovanie, šport a outdoor > Hračky": 3
@@ -588,7 +591,7 @@
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 1
  },
  "Péče o tělo, zdraví > Holicí strojky": {
-  "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 13
+  "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 12
  },
  "Péče o tělo, zdraví > Holicí strojky > Dámské holicí strojky a depilátory": {
   "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 1
@@ -642,7 +645,7 @@
   "Zdravie a starostlivosť > Starostlivosť o vlasy": 3
  },
  "Péče o tělo, zdraví > Péče o vlasy > Kulmy na vlasy": {
-  "Zdravie a starostlivosť > Starostlivosť o vlasy": 63
+  "Zdravie a starostlivosť > Starostlivosť o vlasy": 62
  },
  "Péče o tělo, zdraví > Péče o vlasy > Příslušenství k péči o vlasy": {
   "Zdravie a starostlivosť > Starostlivosť o vlasy": 4
@@ -734,8 +737,11 @@
  "Počítače, kancelář > Kalkulačky": {
   "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 4
  },
+ "Počítače, kancelář > Monitory": {
+  "Počítače, mobily a tablety > Monitory a PC periférie > Monitory": 1
+ },
  "Počítače, kancelář > Monitory > LCD monitory": {
-  "Počítače, mobily a tablety > Monitory a PC periférie > Monitory": 7
+  "Počítače, mobily a tablety > Monitory a PC periférie > Monitory": 6
  },
  "Počítače, kancelář > Monitory > Plátna a projektory > Držáky k projektorům": {
   "Počítače, mobily a tablety > Monitory a PC periférie > Monitory": 1
@@ -761,11 +767,14 @@
  "Počítače, kancelář > Paměťová média > USB flash disky": {
   "Počítače, mobily a tablety > Disky a pamäťové médiá > USB kľúče": 7
  },
+ "Počítače, kancelář > PC periferie": {
+  "Počítače, mobily a tablety > Monitory a PC periférie > PC periférie": 1
+ },
  "Počítače, kancelář > PC periferie > Klávesnice": {
   "Počítače, mobily a tablety > Monitory a PC periférie > PC periférie": 10
  },
  "Počítače, kancelář > PC periferie > Myši": {
-  "Počítače, mobily a tablety > Monitory a PC periférie > PC periférie": 13
+  "Počítače, mobily a tablety > Monitory a PC periférie > PC periférie": 10
  },
  "Počítače, kancelář > PC periferie > Podložky pod myš": {
   "Počítače, mobily a tablety > Monitory a PC periférie > PC periférie": 4
@@ -933,7 +942,7 @@
   "TV, audio, video a foto technika > AV káble": 4
  },
  "TV, audio, video > Audio technika > HiFi komponenty > Gramofony": {
-  "TV, audio, video a foto technika > Audio technika": 1
+  "TV, audio, video a foto technika > Audio technika": 2
  },
  "TV, audio, video > Audio technika > HiFi komponenty > Tunery a síťové přehrávače": {
   "TV, audio, video a foto technika > Audio technika": 1
@@ -990,13 +999,13 @@
   "TV, audio, video a foto technika > Príslušenstvo k TV, audio a video technike": 2
  },
  "TV, audio, video > Příslušenství k TV, audio, video > Dálkové ovladače": {
-  "TV, audio, video a foto technika > Diaľkové ovládače": 7
+  "TV, audio, video a foto technika > Diaľkové ovládače": 6
  },
  "TV, audio, video > Příslušenství k TV, audio, video > TV držáky": {
   "TV, audio, video a foto technika > TV stolíky a držiaky": 1
  },
  "TV, audio, video > Reproduktory > Bezdrátové reproduktory": {
-  "TV, audio, video a foto technika > Audio technika > HiFi a domáce reproduktory": 16
+  "TV, audio, video a foto technika > Audio technika > HiFi a domáce reproduktory": 15
  },
  "TV, audio, video > Reproduktory > Drátové reproduktory": {
   "TV, audio, video a foto technika > Audio technika > HiFi a domáce reproduktory": 2
@@ -1008,7 +1017,7 @@
   "TV, audio, video a foto technika > Audio technika > HiFi a domáce reproduktory": 1
  },
  "TV, audio, video > Sluchátka > Bezdrátová": {
-  "TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá": 31
+  "TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá": 32
  },
  "TV, audio, video > Sluchátka > Drátová": {
   "TV, audio, video a foto technika > Audio technika > Slúchadlá > Drôtové slúchadlá": 15
@@ -1017,7 +1026,7 @@
   "TV, audio, video a foto technika > Audio technika > Slúchadlá": 3
  },
  "TV, audio, video > Sluchátka > True Wireless": {
-  "TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá": 7
+  "TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá": 8
  },
  "TV, audio, video > Televizory > LED televize": {
   "TV, audio, video a foto technika > Televízory": 9
