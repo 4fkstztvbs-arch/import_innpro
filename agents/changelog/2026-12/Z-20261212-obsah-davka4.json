@@ -1,0 +1,27 @@
+{
+  "id": "Z-20261212-obsah-davka4",
+  "datum": "2026-12-12",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadny český text v eshope",
+  "zhrnutie": "PLASTROL W-08650 celý dlhý popis preložený do slovenčiny (české predpisy a tarif D27d odstránené).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_FIR-2116005",
+      "guid": "f1d4cbce-de45-11f1-ab5c-bc2411e8af0e",
+      "model": "PLASTROL W-08650",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields description",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodné znenie v produkte pred zmenou nie je archivované"
+}
