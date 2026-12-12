@@ -21,7 +21,7 @@
   "TV, audio, video a foto technika > Audio technika": 4
  },
  "Audio > Mikrofóny > Smerové mikrofóny": {
-  "TV, audio, video a foto technika > Audio technika": 3
+  "TV, audio, video a foto technika > Audio technika": 2
  },
  "Audio > Mikrofóny > Štúdiové mikrofóny": {
   "TV, audio, video a foto technika > Audio technika": 4
@@ -231,10 +231,10 @@
   "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC": 3
  },
  "Hry > Herné podložky > Podložky": {
-  "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC > Herné podložky a mikrofóny": 28
+  "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC > Herné podložky a mikrofóny": 27
  },
  "Hry > Herné podložky > Príslušenstvo": {
-  "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC > Herné podložky a mikrofóny": 5
+  "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC > Herné podložky a mikrofóny": 3
  },
  "Hry > Herné príslušenstvo - docky, stojany": {
   "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC": 1
@@ -387,7 +387,7 @@
   "Počítače, mobily a tablety > Počítače, notebooky a komponenty > USB káble": 1
  },
  "IT príslušenstvo > Mini PC": {
-  "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Mini PC": 92
+  "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Mini PC": 90
  },
  "IT príslušenstvo > Monitor stands": {
   "Počítače, mobily a tablety > Monitory a PC periférie > Monitory": 6
@@ -420,7 +420,7 @@
   "TV, audio, video a foto technika > Projektory": 10
  },
  "IT príslušenstvo > Projektory a plátna > Projektory": {
-  "TV, audio, video a foto technika > Projektory": 53
+  "TV, audio, video a foto technika > Projektory": 52
  },
  "IT príslušenstvo > Rámčeky pre disky": {
   "Počítače, mobily a tablety > Disky a pamäťové médiá > Externé disky": 9
@@ -432,7 +432,7 @@
   "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Dokovacie stanice": 2
  },
  "IT príslušenstvo > Sieťové zariadenia": {
-  "Počítače, mobily a tablety > Siete a dátové úložiská > NAS servery a sieťové úložiská": 16
+  "Počítače, mobily a tablety > Siete a dátové úložiská > NAS servery a sieťové úložiská": 15
  },
  "IT príslušenstvo > SSD disky": {
   "Počítače, mobily a tablety > Disky a pamäťové médiá": 5
@@ -459,7 +459,7 @@
   "3D tlač a digitálna výroba > 3D skenery": 36
  },
  "Kreatívne technológie > 3D SLAM ručné skenery": {
-  "3D tlač a digitálna výroba > 3D skenery": 3
+  "3D tlač a digitálna výroba > 3D skenery": 2
  },
  "Kreatívne technológie > 3D tlač > 3D tlačiarne": {
   "3D tlač a digitálna výroba > 3D tlačiarne a materiály > 3D tlačiarne": 69
@@ -477,16 +477,13 @@
   "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Živice pre 3D tlač": 34
  },
  "Kreatívne technológie > CNC stroje": {
-  "3D tlač a digitálna výroba": 11
+  "3D tlač a digitálna výroba": 12
  },
  "Kreatívne technológie > Laserové gravírovacie a rezacie stroje > Príslušenstvo": {
   "3D tlač a digitálna výroba > Laserové gravírovacie a rezacie stroje": 17
  },
  "Kreatívne technológie > Laserové gravírovacie a rezacie stroje > Zariadenie": {
   "3D tlač a digitálna výroba > Laserové gravírovacie a rezacie stroje": 33
- },
- "Kreatívne technológie > Metalurgia": {
-  "Dielňa, náradie a záhrada > Dielenské vybavenie": 1
  },
  "Kreatívne technológie > Potlač textilu": {
   "3D tlač a digitálna výroba > Tlačiarne a lisy na potlač textilu": 79
@@ -498,13 +495,13 @@
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Ostatné domáce spotrebiče": 7
  },
  "Malé domáce spotrebiče > Čistenie": {
-  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Upratovacie pomôcky": 15
+  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Upratovacie pomôcky": 19
  },
  "Malé domáce spotrebiče > Čističky vzduchu": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 12
+  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 15
  },
  "Malé domáce spotrebiče > Fritézy": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Horúcovzdušné fritézy a multifunkčné hrnce": 4
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Horúcovzdušné fritézy a multifunkčné hrnce": 11
  },
  "Malé domáce spotrebiče > Grily > Toastovače": {
   "(bez pravidla)": 2
@@ -513,13 +510,13 @@
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Ostatné domáce spotrebiče": 2
  },
  "Malé domáce spotrebiče > Kávovary": {
-  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 28
+  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 32
  },
  "Malé domáce spotrebiče > Kuchynské príslušenstvo > Na varenie": {
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Kuchynské pomôcky": 25
  },
  "Malé domáce spotrebiče > Kuchynské príslušenstvo > Ostatné": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Kuchynské pomôcky": 11
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Kuchynské pomôcky": 12
  },
  "Malé domáce spotrebiče > Mini chladničky": {
   "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Chladničky": 3
@@ -528,7 +525,10 @@
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 5
  },
  "Malé domáce spotrebiče > Naparovače odevov": {
-  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Žehličky": 1
+  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Žehličky": 2
+ },
+ "Malé domáce spotrebiče > Odvlhčovače vzduchu": {
+  "(bez pravidla)": 2
  },
  "Malé domáce spotrebiče > Ostatné": {
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Ostatné domáce spotrebiče": 9
@@ -546,28 +546,31 @@
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče": 15
  },
  "Malé domáce spotrebiče > Ventilátory": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Ventilátory": 5
+  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Ventilátory": 6
+ },
+ "Malé domáce spotrebiče > Vykurovanie a klimatizácia": {
+  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Vykurovanie a ohrev vody > Ohrievače a vykurovacie telesá": 1
  },
  "Malé domáce spotrebiče > Vysávače > Náhradné diely": {
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 169
  },
  "Malé domáce spotrebiče > Vysávače > Ostatné": {
-  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 2
+  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 5
  },
  "Malé domáce spotrebiče > Vysávače > Robotické vysávače": {
-  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 45
+  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 86
  },
  "Malé domáce spotrebiče > Vysávače > Ručné vysávače": {
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 1
  },
  "Malé domáce spotrebiče > Vysávače > Tyčové vysávače": {
-  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 26
+  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 48
  },
  "Malé domáce spotrebiče > Zvlhčovače vzduchu > Náhradné diely": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 15
+  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 14
  },
  "Malé domáce spotrebiče > Zvlhčovače vzduchu > Zvlhčovače vzduchu": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 3
+  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 4
  },
  "Matka a dieťa > Detská izba > Osvetlenie": {
   "Zdravie a starostlivosť > Matka a dieťa": 2
@@ -765,7 +768,7 @@
   "Auto-moto > Autobatérie, nabíjačky a štartovacie boxy": 4
  },
  "Príslušenstvo pre automobily > Nezávislé kúrenie": {
-  "(bez pravidla)": 6
+  "(bez pravidla)": 5
  },
  "Príslušenstvo pre automobily > Ostatné": {
   "Auto-moto > Príslušenstvo do auta": 4
@@ -816,7 +819,7 @@
   "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom": 1
  },
  "Smart hodinky > Smart hodinky": {
-  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 65
+  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 64
  },
  "Smart hodinky > Smart prstene": {
   "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 97
@@ -881,6 +884,9 @@
  "šport > Turizmus": {
   "Cestovanie, šport a outdoor > Turistika a outdoor": 1
  },
+ "Spotrebná elektronika > Televízory": {
+  "TV, audio, video a foto technika > Televízory": 3
+ },
  "Záhrada > Jazierka": {
   "Dielňa, náradie a záhrada > Záhrada a bazén > Jazierka a jazierková technika": 1
  },
@@ -897,7 +903,7 @@
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 1
  },
  "Zdravie a krása > Holiace strojčeky a zastrihávače > Holiace strojčeky": {
-  "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 3
+  "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 7
  },
  "Zdravie a krása > Holiace strojčeky a zastrihávače > Príslušenstvo": {
   "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 1
@@ -909,7 +915,7 @@
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 4
  },
  "Zdravie a krása > Osobná starostlivosť": {
-  "Zdravie a starostlivosť > Starostlivosť o zdravie": 3
+  "Zdravie a starostlivosť > Starostlivosť o zdravie": 4
  },
  "Zdravie a krása > Otoskopy": {
   "Zdravie a starostlivosť > Otoskopy a prístroje na čistenie pokožky": 13
@@ -918,7 +924,7 @@
   "Zdravie a starostlivosť > Prístroje na tvár": 3
  },
  "Zdravie a krása > Prístroje na tvár > Iné": {
-  "Zdravie a starostlivosť > Prístroje na tvár": 3
+  "Zdravie a starostlivosť > Prístroje na tvár": 4
  },
  "Zdravie a krása > Prístroje na tvár > Masážne prístroje": {
   "Zdravie a starostlivosť > Prístroje na tvár": 9
@@ -942,10 +948,10 @@
   "Zdravie a starostlivosť > Prístroje na tvár": 2
  },
  "Zdravie a krása > Starostlivosť o vlasy > Fény": {
-  "Zdravie a starostlivosť > Starostlivosť o vlasy": 17
+  "Zdravie a starostlivosť > Starostlivosť o vlasy": 37
  },
  "Zdravie a krása > Starostlivosť o vlasy > Žehličky na vlasy a kulmy": {
-  "Zdravie a starostlivosť > Starostlivosť o vlasy": 4
+  "Zdravie a starostlivosť > Starostlivosť o vlasy": 11
  },
  "Zdravie a krása > Ústne sprchy > Ústne sprchy": {
   "Zdravie a starostlivosť > Starostlivosť o zuby": 1
@@ -972,7 +978,7 @@
   "Chovateľské potreby > Akvaristika": 8
  },
  "Zvieratá > Dávkovače krmiva > misky": {
-  "Chovateľské potreby > Misky a dávkovače krmiva": 45
+  "Chovateľské potreby > Misky a dávkovače krmiva": 46
  },
  "Zvieratá > Dozowniki karmy > Miski": {
   "Chovateľské potreby > Misky a dávkovače krmiva": 4
@@ -981,7 +987,7 @@
   "Chovateľské potreby > Fontány a napájačky": 5
  },
  "Zvieratá > Fontány > napájačky": {
-  "Chovateľské potreby > Fontány a napájačky": 33
+  "Chovateľské potreby > Fontány a napájačky": 34
  },
  "Zvieratá > Hračky": {
   "Chovateľské potreby": 12
@@ -990,10 +996,10 @@
   "Chovateľské potreby > Inteligentné toalety pre zvieratá": 4
  },
  "Zvieratá > Inteligentné toalety pre zvieratá": {
-  "Chovateľské potreby > Inteligentné toalety pre zvieratá": 22
+  "Chovateľské potreby > Inteligentné toalety pre zvieratá": 23
  },
  "Zvieratá > Ostatné príslušenstvo": {
-  "Chovateľské potreby": 28
+  "Chovateľské potreby": 29
  },
  "Zvieratá > Pohlcovače zápachu": {
   "Chovateľské potreby > Pohlcovače zápachu": 10
@@ -1002,7 +1008,7 @@
   "Chovateľské potreby > Mačacie toalety a príslušenstvo": 37
  },
  "Zvieratá > Starostlivosť o zvieratá": {
-  "Chovateľské potreby > Starostlivosť o zvieratá": 41
+  "Chovateľské potreby > Starostlivosť o zvieratá": 42
  },
  "Zvieratá > Venčenie a transport": {
   "Chovateľské potreby > Venčenie a transport": 26

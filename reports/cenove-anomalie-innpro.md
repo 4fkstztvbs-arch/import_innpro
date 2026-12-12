@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-11
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-12
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -11,6 +11,8 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 023379X |  | Antény pre prijímač DJI Pro | nulová/neplatná cena |  | 0.00 € |  |  |
 | 011632X |  | Monitor 5,5" DJI CrystalSky | nulová/neplatná cena |  | 0.00 € |  |  |
 | 019838X |  | Vysielač ovládača DJI FPV System (režim 2) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 081675 | 6937224131859 | VÝROBOK P | nulová/neplatná cena |  | 0.00 € |  |  |
+| 081680 | 6937224131866 | VÝROBOK S | nulová/neplatná cena |  | 0.00 € |  |  |
 | 084203 | 6975755966342 | Flextail Tiny Tire Pump 200 (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 084217 | 6971670130851 | Flextail Portable Hookah Pump (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 084223 | 6975755962559 | Flextail Portable Evo Lantern 2in1 (orange) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -161,7 +163,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096588 | 5905156115231 | Otoscope with screen INSKAM Q10 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096587 | 5905156115224 | Hunting Camera INSKAM D300 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096586 | 5905156115194 | Kids microscope INSKAM 372 (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096585 | 5905156115200 | Ultrasonic dental scaler with camera INSKAM T15 Pro | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096584 | 5905156115187 | Inspection camera INSKAM G101 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096583 | 5905156115217 | Kids binoculars INSKAM 390 (blue) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096582 | 5905156115170 | Inspection camera INSKAM C30-M 8.5mm 5m single lens | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -169,10 +170,8 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096580 | 5905156115156 | Fishing Endoscope INSKAM F101 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096579 | 5905156115149 | Inspection camera INSKAM W300 7.9mm 3m single lens | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096578 | 5905156115132 | Inspection camera camera INSKAM 113-B-2 8mm 5m dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096577 | 5905156115125 | Inspection camera 3in1 INSKAM 107 3.9mm 3.5m | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096576 | 5905156115095 | Lightning Inspection camera INSKAM W400-B 8mm 5m for iPhone | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096575 | 5905156115118 | Inspection camera with screen INSKAM G30-M 10m | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096574 | 5905156115101 | WiFi Inspection camera INSKAM 315-W | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096573 | 5905156115064 | WiFi Inspection camera INSKAM W300 7.9mm 3m dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096568 | 5905156114937 | Microscope INSKAM 370 (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096566 | 5905156115040 | Microscope with screen INSKAM 306 | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -181,7 +180,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096563 | 5905156115019 | Inspection camera INSKAM S10 6mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096562 | 5905156115002 | Inspection camera with screen INSKAM 112B-1 3.9mm 1m | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096561 | 5905156114920 | Dash camera INSKAM X121 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096551 | 5905156114975 | Inspection camera INSKAM G10 Pro 5m | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096550 | 5905156115255 | WiFi Endoscope INSKAM W600 7.9mm 5m dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096548 | 5905156115248 | Inspection camera INSKAM S10 3.9mm 1m single lens | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096547 | 5905156114951 | Inspection camera INSKAM S23 6mm dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -300,16 +298,29 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097132 | 5905156115309 | Label printer XPRINTER BX1 thermal, USB+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097133 | 6974657415453 | Tlačiareň etikiet XPRINTER MP2 termálna (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097134 | 6974657415361 | Portable printer A4 XPRINTER P83 thermal, USB+BT (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097219 | 5905156115392 | Inspection camera 3in1 INSKAM Y101 3.9mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097945 | 6975240500181 | AI Station ENERGIZE LAB pre roboty Eilik | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097946 | 6975240500150 | Diaľkovo ovládané vozidlo ENERGIZE LAB Panxer pre roboty Eilik (modré) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097947 | 6975240500167 | Diaľkovo ovládané vozidlo ENERGIZE LAB Panxer pre roboty Eilik (ružové) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098216 | 6979469752550 | Termokamera pre smartfóny HIKMICRO MiniK | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098217 | 6979469752574 | Termokamera pre smartfóny HIKMICRO MINI2 V3 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098227 | 6974004642426 | Termokamera pre smartfón HIKMICRO Mini2Plus V2 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098218 | 6974004643966 | Thermal Camera for Smartphone HIKMICRO Mini3 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098219 | 6974004646257 | Thermal Camera for Smartphone HIKMICRO MiniX | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098228 | 6974004648831 | Thermal Camera HIKMICRO ECO LITE | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098220 | 6974004642914 | Thermal Camera HIKMICRO Eco | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098221 | 6974004642921 | Thermal Camera HIKMICRO Eco-V | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098222 | 6974004644765 | Thermal Camera HIKMICRO B20S | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098229 | 6974004644789 | Thermal Camera HIKMICRO B21LS | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098230 | 6974004642945 | Thermal Camera HIKMICRO PocketE | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098231 | 6974004641245 | Thermal Camera HIKMICRO Pocket 2 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098223 | 6974004642860 | Thermal Camera HIKMICRO M11 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098224 | 6974004642853 | Thermal Camera HIKMICRO M11W | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098225 | 6974004642013 | Thermal Camera HIKMICRO M20 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098226 | 6974004642006 | Thermal Camera HIKMICRO M20W | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098360 | 6977390120165 | AR Glasses EVEN REALITIES G2 A (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098361 | 6977390120189 | AR Glasses EVEN REALITIES G2B (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098362 | 6977390121100 | Glasses chain EVEN REALITIES G2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098363 | 6977390121124 | Clip-on sunglasses EVEN REALITIES G2 A (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098364 | 6977390121131 | Clip-on sunglasses EVEN REALITIES for G2 B (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
-| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |
