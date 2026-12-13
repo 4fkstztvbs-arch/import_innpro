@@ -3,12 +3,12 @@ id: E-20261112-seo-pilot-pozicie-4-10
 nazov: Pilot titulkov a meta popisov na pozíciách 4 až 10
 typ: seo-skupiny
 rola: seo
-stav: bezi
+stav: vyhodnotene
 uloha: T-20261110-seo-pilot-pozicie-4-10
 start: 2026-11-13
-vyhodnotenie: 2026-12-11
+vyhodnotenie: 2026-12-13
 metrika: CTR
-verdikt:
+verdikt: nerozhodne
 ---
 
 ## Hypotéza
@@ -28,7 +28,13 @@ Ak na produktových stránkach, ktoré sú v Googli na pozíciách 4 až 10 s n�
 
 ## Vyhodnotenie
 
-Dopĺňa meranie: výstup z `experiment-stats.js`, zásahy poistiek, súbežné vplyvy (Black Friday, vianočná sezóna), verdikt a odporúčanie.
+Formálny verdikt (meranie, 13. 12.): **nerozhodne**. Podklad je predbežné vyhodnotenie roly seo z 13. 12. (Search Console, nástroj `experiment-stats.js seo`, bez zmeny čísel). Meranie nezopakovalo výpočet z jednotlivých URL, výsledok prevzal z vyhodnotenia seo.
+
+- TEST (8 stránok): CTR 5,5 % → 7,7 %. KONTROLA (6 stránok): CTR 4,3 % → 4,1 %. Rozdiel rozdielov +2,35 p. b., p 0,23. Bez jednej najsilnejšej stránky TEST +1,2 p. b.
+- Hypotéza (+1,5 p. b.) sa nepotvrdila ani nevyvrátila. Kontrola má 6 stránok, minimum sú 8.
+- Poistky: 6 z 8 TEST stránok malo po zmene výrazne menej zobrazení. Vplyv sezóny a Black Friday nie je vylúčený.
+- Čistota: dve KONTROLNÉ stránky (VITURE Pro 2, GL.iNet Flint 2) mali 9. 12. zmenený názov. Ich vylúčenie by menilo výsledok, nerobí sa to pri verdikte.
+- Odporúčanie: ak sa pilot ďalej sleduje, rozšíriť skupiny na aspoň 15 stránok každú a vyhodnotiť na CTR. Nové skupiny zapisovať samostatným experimentom.
 
 ## Poznámka seo k čistote experimentu (11. 12.)
 
