@@ -27,3 +27,9 @@ rola: hlavny-agent
 
 ## Kde pokračovať
 - 14. 12. (pondelok): týždenné zhodnotenie, vyhodnotenie pilotu a experimentov Flytec/Carlinkit, Creality.
+
+## Týždenné zhodnotenie (13. 12., na Martinovu žiadosť)
+- Objednávky za 6.–12. 12. sa podľa denného priemeru držia mierne nad predchádzajúcimi piatimi dňami napriek zastaveným kampaniam; organika ich nesie. Jediný slabý deň bol 9. 12.
+- Search Console: stabilná pozícia 8–11, pokles z 5. 12. bol jednodňový.
+- Experimenty (pilot pozícií, Flytec/Carlinkit, Creality) sú po termíne; meranie ich vyhodnotí cez experiment-stats.js (pilot bez VITURE Pro 2 a Flint 2).
+- Martin 13. 12. večer pripojil Mac a prihlásil administráciu; reklama má doplniť čísla za 9.–13. 12. a overiť kredit.
