@@ -1,8 +1,8 @@
 # Minimálny odber — InnPro
 
-Kontrola z 2026-12-12 19:05 UTC.
+Kontrola z 2026-12-13 08:03 UTC.
 
-InnPro pri **354** produktoch uvádza minimálny odber väčší než 1 kus.
+InnPro pri **355** produktoch uvádza minimálny odber väčší než 1 kus.
 Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 
 | Kód | Produkt | Maloobchodné | Veľkoobchodné |
@@ -129,6 +129,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `063492` | Adaptér OTG USB-C na Lightning Puluz PU649B | — | 5 |
 | `064473` | Rolax InnovaGoods self-massaging roller V0103075 | — | 3 |
 | `065622` | Storage Bag Sunnylife for Insta360 X4 / X5 | — | 5 |
+| `065401` | 2 sets Tempered Glass Film Sunnylife for Insta360 X4 / X5 | — | 5 |
 | `065855` | Phone case Joyroom Dancing Circle PN-15L2 Iphone 15 Pro (pur | — | 5 |
 | `065860` | Phone case Joyroom Dancing Circle PN-15L2 Iphone 15 Pro (blu | — | 2 |
 | `066305` | Tempered Glass PULUZ  for Insta360 X4 / X5 | — | 5 |
@@ -348,7 +349,6 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `091927` | Sunnylife Pocket 4P – ochranné sklo na displej a diaľkový ov | — | 5 |
 | `091928` | Sunnylife Pocket 4P/4/3 – tvrdené ochranné sklo, balenie po  | — | 5 |
 | `091929` | Ochranná fólia Sunnylife Insta360 Luna Ultra, balenie po 2 k | — | 5 |
-| `091951` | Filter Sunnylife Pocket 4/3 ND32 | — | 5 |
 | `089389` | Čelovka SUPERFIRE HL106 | — | 5 |
 | `093393` | UV baterka Supfire S11-H, 365 nm, USB-C | — | 5 |
 | `093563` | Popruh na prilbu SJCAM | — | 5 |
@@ -357,6 +357,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `093578` | Malý statív SJCAM | — | 5 |
 | `093581` | SJCAM Floaty Bobber – držiak na zvýšenie vztlaku | — | 3 |
 | `093715` | SJCAM C400 Mini Light | — | 5 |
+| `093705` | Držiak na rám SJCAM C200 Pro | — | 5 |
 | `093717` | Magnetický držiak na krk pre SJCAM C300 | — | 5 |
 | `093816` | Ochranná fólia TELESIN pre Pocket3/4 | — | 5 |
 | `093815` | Ochranná fólia TELESIN pre Luna | — | 5 |
