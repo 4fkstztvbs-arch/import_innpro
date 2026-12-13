@@ -1,6 +1,6 @@
 # Produkty bez kategórie (skryté)
 
-Kontrola z 2026-12-13 00:27 UTC.
+Kontrola z 2026-12-13 07:57 UTC.
 
 Týmto produktom dodávateľ neposiela vo feede kategóriu, takže by v e-shope
 zostali mimo navigácie. Sú preto nastavené ako **skryté**. Keď sa pre ne nájde správna
@@ -12,6 +12,12 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 | Kód | Produkt |
 |---|---|
 | `MS-GARNI 1NG3` | Integrované čidlo Garni 1NG pre meteostanice Garni (AT_MS-GARNI 1NG3) |
+
+## basys — 1 ks
+
+| Kód | Produkt |
+|---|---|
+| `BASYS-B112D2` | Aktívny PA reproduktor Behringer EUROLIVE B112D, 12″ |
 
 ## innpro — 26 ks
 
@@ -50,12 +56,12 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 |---|---|
 | `100001405220` | Beper BEP-P206ZAN200 |
 | `700000308251` | Colop COL-MICRO0101 Razítková poduška |
-| `100002204242` | GLOX Sprchová hadice silik. 180 cm bílá |
 | `100001880301` | Drosselmeyer NCGP03 |
-| `100002136154` | Leifheit Odpeckovávač třešní s nádobkou |
-| `100002206793` | Black&Decker BXFC1000E |
+| `100002204242` | GLOX Sprchová hadice silik. 180 cm bílá |
 | `100000033333` | Leifheit Odpeckovávač švestek s nádobkou |
 | `100001090392` | Fleg Dron/Ponorka s kamerou Fleg |
+| `100002206793` | Black&Decker BXFC1000E |
+| `100002136154` | Leifheit Odpeckovávač třešní s nádobkou |
 
 ## solight — 3 ks
 
