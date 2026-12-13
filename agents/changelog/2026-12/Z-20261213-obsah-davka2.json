@@ -1,0 +1,35 @@
+{
+  "id": "Z-20261213-obsah-davka2",
+  "datum": "2026-12-13",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadny český text v eshope",
+  "zhrnutie": "Qoltec 53182 celý text (krátky, dlhý, meta) preložený do SK; český banner atoselektro a české predpisy odstránené.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_Q-53182",
+      "guid": "c4deeb98-f058-11f1-bf79-bc2411e8af0e",
+      "model": "Qoltec 53182",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká",
+          "po": "slovenská"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodné znenie nearchivované"
+}
