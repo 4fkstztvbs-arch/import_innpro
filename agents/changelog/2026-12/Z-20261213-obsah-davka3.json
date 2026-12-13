@@ -1,0 +1,75 @@
+{
+  "id": "Z-20261213-obsah-davka3",
+  "datum": "2026-12-13",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadny český text v eshope",
+  "zhrnutie": "Solárne káble H1Z2Z2-K 3/5/10 m: celý text preložený do SK.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ATO-N350J",
+      "guid": "0e7ca818-df0f-11f1-aa85-bc2411833e01",
+      "model": "Solárny kábel H1Z2Z2-K 3 m",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká",
+          "po": "slovenská"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_ATO-N350K",
+      "guid": "0e7cdbf8-df0f-11f1-a228-bc2411833e01",
+      "model": "Solárny kábel H1Z2Z2-K 5 m",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká",
+          "po": "slovenská"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_ATO-N350L",
+      "guid": "0e7d115e-df0f-11f1-ad4b-bc2411833e01",
+      "model": "Solárny kábel H1Z2Z2-K 10 m",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká",
+          "po": "slovenská"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodné znenie nearchivované"
+}
