@@ -1,0 +1,55 @@
+{
+  "id": "Z-20261213-obsah-davka4",
+  "datum": "2026-12-13",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadny český text v eshope",
+  "zhrnutie": "CYKY-J 3x2,5 (metráž aj 100 m): celý text preložený do SK.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_EMS-ELKASLJ325001",
+      "guid": "6866df20-e558-11f1-9897-bc2411833e01",
+      "model": "CYKY-J 3x2,5 metráž",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká",
+          "po": "slovenská"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_SPR-E-ELKASL0430992",
+      "guid": "392e9094-e946-11f1-9405-bc2411833e01",
+      "model": "CYKY-J 3x2,5 100 m",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká",
+          "po": "slovenská"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodné znenie nearchivované"
+}
