@@ -1,0 +1,35 @@
+{
+  "id": "Z-20261213-obsah-davka5",
+  "datum": "2026-12-13",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01: žiadny český text v eshope",
+  "zhrnutie": "ITS CCR 96G+D: celý text preložený do SK (obrázok atoselektro odstránený).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_IST-KABZCK2292",
+      "guid": "4a8b40ee-e946-11f1-8216-bc2411833e01",
+      "model": "ITS CCR 96G+D",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká",
+          "po": "slovenská"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodné znenie nearchivované"
+}
