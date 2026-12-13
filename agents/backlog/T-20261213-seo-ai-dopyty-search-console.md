@@ -28,3 +28,4 @@ Zoznam stránok a dopytov s AI zobrazením, záver, či to prináša kliky, a pr
 ## Priebeh
 
 - 13. 12. zadal hlavný agent na Martinovu žiadosť. Začať v pondelok 14. 12.
+- 13. 12. večer Martin poslal snímku: Search Console má nový report Výkonnosť > Funkcie generatívnej umelej inteligencie (Beta), Typ vyhľadávania Web (text). Za 3 mesiace cca 1,46 tis. kliknutí, 16,2 tis. zobrazení, CTR cca 9 % (výrazne nad bežným CTR webu). Rast od polovice novembra, vo vrchole cca 45 klikov a 400 zobrazení denne. Najsilnejšie stránky: domovská stránka, bezdrôtový adaptér Ottocast Ottoaibox P3 a diagnostika VGATE iCar Pro 2S. Začať touto stránkou: karty Dopyty, Strany, Krajiny, Zariadenia; export cez Chrome (Mac pripojený).
