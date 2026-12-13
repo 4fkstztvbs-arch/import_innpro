@@ -3,7 +3,7 @@ id: E-20261112-seo-pilot-pozicie-4-10
 nazov: Pilot titulkov a meta popisov na pozíciách 4 až 10
 typ: seo-skupiny
 rola: seo
-stav: vyhodnotene
+stav: vyhodnoteny
 uloha: T-20261110-seo-pilot-pozicie-4-10
 start: 2026-11-13
 vyhodnotenie: 2026-12-13
