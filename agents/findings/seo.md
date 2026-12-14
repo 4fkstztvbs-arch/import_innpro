@@ -119,3 +119,7 @@ Odhad prínosu je hrubý (hodnoty z posledných 28 dní SC/GA4), slúži na zora
 - 14. 11.–11. 12.: cca 800 klikov, 9 000 zobrazení, CTR okolo 9 % (celý web cca 3 %), denne 15–25 klikov v novembri, 35–45 v decembri. Je to súčasť bežných čísel.
 - Stránky s najviac AI klikmi: Ottocast OttoAIBox P3 Pro 22, úvodná 15, Vgate iCar Pro 2S 15, Energize Lab Eilik 8 (+2 druhá farba), MOES BHT-002 6, Utrai JS5 6, MOES ZHUB-C 5, Smartmi 3 5, Even Realities G2A 5, Flytec V060 4. Aj stránky kontakty a doprava-a-platba majú AI zobrazenia (kontakty 47).
 - Postup: seo upravuje názvy, krátke popisy, meta; obsah dlhé popisy, parametre a FAQ (T-20261214-obsah-ai-odpovede). Týždenné meranie: Search Console scope generativeAi, 28 dní, rovnaké stránky.
+
+### Návštevy z AI asistentov v GA4, 14. 11.–13. 12.
+- chatgpt.com (ai-assistant) cca 340 relácií, tretí najväčší zdroj po priamom vstupe a Google organike; konverzný pomer približne 7 %, zhruba dvojnásobok Google organiky (cca 3 %). Gemini cca 50 relácií bez nákupu, Perplexity 1. Čísla v eurách sú v súkromnom priečinku.
+- Mimo témy: trafficheap.com / referral 502 relácií, 99,8 % engagement a žiadna transakcia, vyzerá ako umelá návštevnosť; treba ju vylúčiť z meraní (návrh pre meranie).
