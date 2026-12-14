@@ -1,0 +1,39 @@
+{
+ "id": "Z-20261214-obsah-davka5",
+ "datum": "2026-12-14",
+ "rola": "obsah",
+ "uloha": "T-20261214-obsah-ai-odpovede",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "MOES ZHUB-C a Smartmi 3: úvod s priamou odpoveďou, parametre, FAQ.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "087505",
+   "guid": "375f422c-a021-11f1-8e41-bc24110eff41",
+   "model": "MOES ZHUB-C",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu a FAQ, odkaz na dokument dodávateľa",
+     "po": "úvod s priamou odpoveďou, parametre, FAQ 6, odkaz odstránený"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "053415",
+   "guid": "92f419d4-a27c-11f1-955d-bc2411e8af0e",
+   "model": "Smartmi 3",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu a FAQ, odkaz na dokument dodávateľa",
+     "po": "úvod s priamou odpoveďou, skrátené sekcie, parametre, FAQ 6, odkaz odstránený"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields description",
+ "trvanlivost": "trvala",
+ "navrat": "predchádzajúci text v histórii Shoptetu"
+}
