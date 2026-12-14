@@ -123,3 +123,7 @@ Odhad prínosu je hrubý (hodnoty z posledných 28 dní SC/GA4), slúži na zora
 ### Návštevy z AI asistentov v GA4, 14. 11.–13. 12.
 - chatgpt.com (ai-assistant) cca 340 relácií, tretí najväčší zdroj po priamom vstupe a Google organike; konverzný pomer približne 7 %, zhruba dvojnásobok Google organiky (cca 3 %). Gemini cca 50 relácií bez nákupu, Perplexity 1. Čísla v eurách sú v súkromnom priečinku.
 - Mimo témy: trafficheap.com / referral 502 relácií, 99,8 % engagement a žiadna transakcia, vyzerá ako umelá návštevnosť; treba ju vylúčiť z meraní (návrh pre meranie).
+
+### Otázkové dopyty a vzorková kontrola (14. 12.)
+- Search Console 14. 11.–11. 12. (1 000 dopytov s aspoň 5 zobrazeniami): otázkových dopytov je veľmi málo (cca 36 s otázkovým slovom alebo 5+ slovami, väčšina sú názvy modelov). Dopyty typu „kde kúpiť“ a „kolko stoja“ majú pozíciu 3–4,5. Hlavný signál pre AI zostáva názov modelu + typ produktu.
+- Vzorková kontrola cez webové vyhľadávanie (3 dopyty: Ottocast P3 Pro, Vgate iCar Pro 2S, Jednotka DVB-T2): nástroj je len pre USA a vracia české/zahraničné obchody; PremiumStore sa v týchto výsledkoch neobjavil. Slovenské AI odpovede sa takto overiť nedajú, preto vzorku 20–30 otázok nerobím. Spoľahlivé merania: GA4 návštevy z AI asistentov a Search Console scope generativeAi (týždenne). Platený sledovač OpenSEO by AI odpovede meral priamo; odhad ceny pripraviť na požiadanie.
