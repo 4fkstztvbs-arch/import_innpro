@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601019,
+    "nextCardNumber": 202601022,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6110,6 +6110,24 @@
         "nazov": "Solac Bremen Digital Soft+ CT8703",
         "dodavatel": "kb",
         "code": "100002129064"
+      },
+      "8004032110944": {
+        "kod": "202601019",
+        "nazov": "Ardes 4R09S",
+        "dodavatel": "kb",
+        "code": "100001020880"
+      },
+      "3838782895470": {
+        "kod": "202601020",
+        "nazov": "Gorenje BMX201M2BG",
+        "dodavatel": "kb",
+        "code": "100002142416"
+      },
+      "8690842767111": {
+        "kod": "202601021",
+        "nazov": "Beko Mezikus NPSKW",
+        "dodavatel": "kb",
+        "code": "100002200454"
       }
     }
   },
