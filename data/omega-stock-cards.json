@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601016,
+    "nextCardNumber": 202601018,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6092,6 +6092,18 @@
         "nazov": "Beko B5T4924SWW",
         "dodavatel": "kb",
         "code": "100002201203"
+      },
+      "8590393292875": {
+        "kod": "202601016",
+        "nazov": "ETA Fenité 9327 90000, bílá bílá",
+        "dodavatel": "kb",
+        "code": "100000478076"
+      },
+      "5411397138132": {
+        "kod": "202601017",
+        "nazov": "DOMO DO716BL",
+        "dodavatel": "kb",
+        "code": "100001162175"
       }
     }
   },
