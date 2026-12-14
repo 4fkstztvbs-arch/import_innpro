@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601022,
+    "nextCardNumber": 202601032,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6128,6 +6128,66 @@
         "nazov": "Beko Mezikus NPSKW",
         "dodavatel": "kb",
         "code": "100002200454"
+      },
+      "5900804104391": {
+        "kod": "202601022",
+        "nazov": "Baterie olověná 12V / 40 Ah XTREME bezúdržbový akumulátor",
+        "dodavatel": "atos",
+        "code": "BL-82-227"
+      },
+      "5901890116411": {
+        "kod": "202601023",
+        "nazov": "Zdroj záložní KEMOT PROsinus 1000 URZ3406-LFP4 700W 12V",
+        "dodavatel": "atos",
+        "code": "LEC-URZ3406-LFP4"
+      },
+      "5900804081135": {
+        "kod": "202601024",
+        "nazov": "Napájecí zdroj spínaný (pulzní) 12V / 3A - 2,1/5,5 /BLOW 3491/",
+        "dodavatel": "atos",
+        "code": "BL3A"
+      },
+      "5901560502803": {
+        "kod": "202601025",
+        "nazov": "Ventilátor DOSPEL PLAY CLASSIC 100 WC bílý 1020095",
+        "dodavatel": "atos",
+        "code": "ELE-1020095"
+      },
+      "6972185560430": {
+        "kod": "202601026",
+        "nazov": "CarlinKit 5.0 CPC-2Air bezdrátové CarPlay a Android Auto pro originální autorád",
+        "dodavatel": "atos",
+        "code": "P-78-423"
+      },
+      "1233214566541": {
+        "kod": "202601027",
+        "nazov": "Vysílač DO Kaon Digi TV OEM",
+        "dodavatel": "atos",
+        "code": ""
+      },
+      "0726529719338": {
+        "kod": "202601028",
+        "nazov": "Přenosná nabíječka SECTRON BASIC 5m /16A, 400V, CEE 5pin - Type 2/",
+        "dodavatel": "atos",
+        "code": "EL-CEE5T2-3F16A-5M-B"
+      },
+      "5901890066594": {
+        "kod": "202601029",
+        "nazov": "Vysílač DO univerzální SH-1LC SHARP",
+        "dodavatel": "atos",
+        "code": "LP-PIL1044"
+      },
+      "5901890116336": {
+        "kod": "202601030",
+        "nazov": "Zdroj záložní REBEL POWER 800-LFP4 RB-4027 500W 12V",
+        "dodavatel": "atos",
+        "code": "LEC-RB-4027"
+      },
+      "8591686041170": {
+        "kod": "202601031",
+        "nazov": "Potah sedadla vyhřívaný s termostatem 12V LADDER šedý 04117",
+        "dodavatel": "atos",
+        "code": "CMP-04117"
       }
     }
   },
