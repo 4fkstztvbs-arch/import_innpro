@@ -45,3 +45,9 @@ Do e-shopu zapisuje len pri návrate zmeny z poistky alebo po verdikte `vratit`,
 ## Odhad zdroja objednávok (od 30. 11. 2026)
 
 Martin potvrdil, že iný platený zdroj než Google reklamu cez Shoptet kampane nepoužívajú. Objednávka je preto z reklamy, alebo z organiky a priameho návštevníka. Zdroj sa odhaduje takto: počet objednávok z reklamy podľa tabuľky reklamy (Shoptet kampane a Google Ads) delený počtom objednávok zo Shoptetu bez storna, zvyšok je organika a ostatné. Odhad sa píše do súkromného súboru, do repozitára len percentá. Presné priradenie po objednávke čaká na obnovenie prihlásenia Shoptet MCP.
+
+## Vylúčené zdroje (od 14. 12. 2026)
+
+- trafficheap.com (referral, umelá návštevnosť: 502 relácií, nula nákupov) je z meraní vylúčená. Schválil Martin 14. 12.
+- Vylúčenie platí pre všetky výpočty a reporty: podiel zdrojov, GA4 porovnania, týždenné prehľady, handoffy. Ak sa referral z tejto domény zobrazí v pomeroch, nezapočítava sa.
+- V GA4 sa vylúčenie robí filtrom na úrovni reportu alebo dátového toku, ak to Martin potvrdí. Zmena v GA4 je nastavenie účtu, preto ju meranie len navrhne, nevykoná sama.
