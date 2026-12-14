@@ -1,8 +1,8 @@
 # Minimálny odber — InnPro
 
-Kontrola z 2026-12-14 08:41 UTC.
+Kontrola z 2026-12-14 20:11 UTC.
 
-InnPro pri **352** produktoch uvádza minimálny odber väčší než 1 kus.
+InnPro pri **350** produktoch uvádza minimálny odber väčší než 1 kus.
 Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 
 | Kód | Produkt | Maloobchodné | Veľkoobchodné |
@@ -199,7 +199,6 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `077873` | Ochranná fólia Puluz 3 v 1 pre Insta 360 Ace Pro 2 | — | 5 |
 | `077868` | Ochranné puzdro Puluz pre DJI Mic Mini (čierne) | — | 5 |
 | `077869` | Ochranné puzdro Puluz pre DJI Mic 2 (čierne) | — | 5 |
-| `077820` | Dvojfarebné štítky do tlačiarne T50*30-230 (biele) | — | 5 |
 | `078020` | Tvrdené sklo Sunnylife pre RC PRO 2 (2 kusy) | — | 5 |
 | `078077` | Vrecko na prach MOVA pre Z50 Ultra 4L 3 ks | — | 5 |
 | `078081` | Filter MOVA pre Z50 Ultra 2 ks | — | 5 |
@@ -355,7 +354,6 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `093581` | SJCAM Floaty Bobber – držiak na zvýšenie vztlaku | — | 3 |
 | `093715` | SJCAM C400 Mini Light | — | 5 |
 | `093705` | Držiak na rám SJCAM C200 Pro | — | 5 |
-| `093717` | Magnetický držiak na krk pre SJCAM C300 | — | 5 |
 | `093816` | Ochranná fólia TELESIN pre Pocket3/4 | — | 5 |
 | `093815` | Ochranná fólia TELESIN pre Luna | — | 5 |
 | `093797` | Silikónové puzdro a kryt objektívu TELESIN pre OSMO Action 6 | — | 5 |

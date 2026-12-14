@@ -11,8 +11,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 023379X |  | Antény pre prijímač DJI Pro | nulová/neplatná cena |  | 0.00 € |  |  |
 | 011632X |  | Monitor 5,5" DJI CrystalSky | nulová/neplatná cena |  | 0.00 € |  |  |
 | 019838X |  | Vysielač ovládača DJI FPV System (režim 2) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 081675 | 6937224131859 | VÝROBOK P | nulová/neplatná cena |  | 0.00 € |  |  |
-| 081680 | 6937224131866 | VÝROBOK S | nulová/neplatná cena |  | 0.00 € |  |  |
 | 084203 | 6975755966342 | Flextail Tiny Tire Pump 200 (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 084217 | 6971670130851 | Flextail Portable Hookah Pump (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 084223 | 6975755962559 | Flextail Portable Evo Lantern 2in1 (orange) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -23,7 +21,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 091008 | 6952344216590 | Batéria GODOX WB400P pre AD400Pro | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091009 | 6952344211144 | Batéria GODOX WB29 AD200 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091016 | 6952344212486 | Batéria GODOX WB26 AD600Pro | nulová/neplatná cena |  | 0.00 € |  |  |
-| 091862 | 5905156110373 | Puzdro na akčnú kameru Sunnylife Organizer (žlté) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091864 | 5905156110397 | Taška Sunnylife pre AVATA 360 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091994 | 6922572215580 | Vlákno eSun PLA-UV Color Change 1,75 mm (oranžové) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091995 | 6922572215566 | Vlákno eSun PLA-UV Color Change 1,75 mm | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -154,7 +151,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096397 | 5905156114043 | Metal grinding disc HILDA MGT04 4" | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096595 | 6937224158078 | Rukoväť s batériou DJI pre Osmo Pocket 4 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096596 | 6937224177499 | Stativ DJI Osmo Mini (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096597 | 6941565993281 | Solárny kábel DJI POWER MC4 na XT60 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096727 | 5905156115316 | Power Station ABOK ARK2000 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096729 | 5905156115323 | Power Station ABOK ARK2800 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096761 | 5905156115330 | Power Station ABOK ARK3600 | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -322,5 +318,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 098362 | 6977390121100 | Glasses chain EVEN REALITIES G2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098363 | 6977390121124 | Clip-on sunglasses EVEN REALITIES G2 A (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098364 | 6977390121131 | Clip-on sunglasses EVEN REALITIES for G2 B (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
+| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |
