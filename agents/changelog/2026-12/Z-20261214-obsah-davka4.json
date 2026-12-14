@@ -1,0 +1,39 @@
+{
+ "id": "Z-20261214-obsah-davka4",
+ "datum": "2026-12-14",
+ "rola": "obsah",
+ "uloha": "T-20261214-obsah-ai-odpovede",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "Eilik ružový a DQ: úvod s priamou odpoveďou a FAQ.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "096147",
+   "guid": "88561c06-e7ab-11f1-97ca-bc2411e8af0e",
+   "model": "Eilik ružový",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu a FAQ",
+     "po": "úvod s priamou odpoveďou, skrátené sekcie, parametre, FAQ 6"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "096148",
+   "guid": "88563c18-e7ab-11f1-ac9f-bc2411e8af0e",
+   "model": "Eilik DQ",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu a FAQ",
+     "po": "úvod s priamou odpoveďou, parametre, FAQ 5"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields description",
+ "trvanlivost": "trvala",
+ "navrat": "predchádzajúci text v histórii Shoptetu"
+}
