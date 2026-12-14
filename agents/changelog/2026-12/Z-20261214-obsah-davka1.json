@@ -1,0 +1,59 @@
+{
+  "id": "Z-20261214-obsah-davka1",
+  "datum": "2026-12-14",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-01 (bez českého textu); Martin 2026-12-14 (AI viditeľnosť)",
+  "zhrnutie": "Oprava českého znaku ř v ABL22 a ITS CCR 96G+D (texty prepísané s priamou odpoveďou na začiatku a FAQ); ITS CCR 96D preložený celý.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL22",
+      "guid": "254d0778-93dc-11f1-a6da-bc2411833e01",
+      "model": "BlueLine ABL22",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "multipřepínačom",
+          "po": "multiprepínačom + úvod s priamou odpoveďou a FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_IST-KABZCK2292",
+      "guid": "4a8b40ee-e946-11f1-8216-bc2411833e01",
+      "model": "ITS CCR 96G+D",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "multipřepínačov",
+          "po": "prepísaný: úvod s priamou odpoveďou, parametre, FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_IST-KABZCK2289",
+      "guid": "67569420-ea0f-11f1-979c-bc24110eff41",
+      "model": "ITS CCR 96D",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky, úvod s priamou odpoveďou, parametre, FAQ"
+        },
+        "kratky_popis": {
+          "pred": "česky",
+          "po": "slovensky"
+        },
+        "meta": {
+          "pred": "česká",
+          "po": "slovenská"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodné znenie nearchivované"
+}
