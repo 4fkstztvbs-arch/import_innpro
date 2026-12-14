@@ -1,0 +1,39 @@
+{
+  "id": "Z-20261214-obsah-davka2",
+  "datum": "2026-12-14",
+  "rola": "obsah",
+  "uloha": "T-20261214-obsah-ai-odpovede",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-14 (AI viditeľnosť), 2026-12-01 (slovensky)",
+  "zhrnutie": "Vgate iCar Pro 2S celý dlhý popis preložený a prepísaný (priama odpoveď, parametre, FAQ); Eilik modrý doplnený o úvodnú odpoveď a FAQ.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ATO-R288H",
+      "guid": "a6c6b2e2-b6f3-11f1-a06e-bc2411833e01",
+      "model": "Vgate iCar Pro 2S",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "česky",
+          "po": "slovensky, úvod s priamou odpoveďou a FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "096146",
+      "guid": "8855fb86-e7ab-11f1-8314-bc2411e8af0e",
+      "model": "ENERGIZE LAB Eilik modrý",
+      "polia": {
+        "dlhy_popis": {
+          "pred": "slovensky bez FAQ",
+          "po": "pridaný úvod s priamou odpoveďou a FAQ"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalé",
+  "navrat": "pôvodné znenie nearchivované"
+}
