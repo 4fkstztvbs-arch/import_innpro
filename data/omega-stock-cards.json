@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601014,
+    "nextCardNumber": 202601016,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6080,6 +6080,18 @@
         "nazov": "Bezdrôtové tlačidlo pre",
         "dodavatel": "solight",
         "code": "1L20T"
+      },
+      "8592359013012": {
+        "kod": "202601014",
+        "nazov": "MKF 23DRY03 koule do sušičky",
+        "dodavatel": "kb",
+        "code": "100001959062"
+      },
+      "8690842632662": {
+        "kod": "202601015",
+        "nazov": "Beko B5T4924SWW",
+        "dodavatel": "kb",
+        "code": "100002201203"
       }
     }
   },
