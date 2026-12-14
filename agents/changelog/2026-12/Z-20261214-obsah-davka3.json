@@ -1,0 +1,39 @@
+{
+ "id": "Z-20261214-obsah-davka3",
+ "datum": "2026-12-14",
+ "rola": "obsah",
+ "uloha": "T-20261214-obsah-ai-odpovede",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "AI forma dlhého popisu: úvod s priamou odpoveďou a FAQ.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "087531",
+   "guid": "38aaac02-a021-11f1-8b92-bc24110eff41",
+   "model": "MOES BHT-002",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu a FAQ, odkaz na dokument dodávateľa",
+     "po": "úvod s priamou odpoveďou, parametre, FAQ 6 otázok, odkaz odstránený"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "087168",
+   "guid": "1d4844be-92c6-11f1-94a7-bc2411833e01",
+   "model": "Utrai JS5",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "marketingový text bez FAQ",
+     "po": "úvod s priamou odpoveďou, skrátené sekcie, parametre, FAQ 6 otázok"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields description",
+ "trvanlivost": "trvala",
+ "navrat": "predchádzajúci text v histórii Shoptetu"
+}
