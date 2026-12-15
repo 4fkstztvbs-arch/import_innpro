@@ -1,15 +1,15 @@
 # Chýbajúce pravidlá zaradenia — innpro
 
-Kontrola z 2026-12-14 20:11 UTC.
+Kontrola z 2026-12-15 14:45 UTC.
 
-**13 ciest bez pravidla, 33 produktov bez kategórie.**
+**13 ciest bez pravidla, 34 produktov bez kategórie.**
 
 Doplň ich do `data/kategorie/innpro.json` — kľúč je cesta z feedu, hodnota uzol
 stromu. Stačí pravidlo na spoločnom prefixe, platí pre celú vetvu pod ním.
 
 | Cesta z feedu | Produktov | Príklady |
 |---|---|---|
-| `Foto a video > Pamäťové karty` | 7 | Pamäťová karta GODOX microSD 4 GB; Pamäťová karta GODOX microSD s kapacitou 8 GB; Pamäťová karta GODOX microSD 16 GB; Pamäťová karta GODOX microSD 32 GB; Pamäťová karta DDPAI 64GB microSD U3 |
+| `Foto a video > Pamäťové karty` | 8 | Pamäťová karta GODOX microSD 4 GB; Pamäťová karta GODOX microSD s kapacitou 8 GB; Pamäťová karta GODOX microSD 16 GB; Pamäťová karta GODOX microSD 32 GB; Pamäťová karta DDPAI 64GB microSD U3 |
 | `Príslušenstvo pre automobily > Nezávislé kúrenie` | 5 | Nezávislé kúrenie Blitzwolf BW-AH-V2-BT, 5 kW, 12 V, ovládané aplikáciou so štandardným banánovým rozhraním + ovládač s displejom + Bluetooth; Parkovacie kúrenie Hcalory HBS-3; Parkovacie kúrenie Hcalory HBH-3; Parkovacie kúrenie Hcalory HBS-3S; Parkovacie kúrenie Hcalory HBH-3S |
 | `DJI Care Refresh > DJI Care Refresh - fizyczne` | 4 | Program ochrany DJI Care Refresh pre Osmo Mobile 8P (1-ročný program); Program ochrany DJI Care Refresh pre Osmo Mobile 8P (2-ročný program); DJI Care Refresh pre DJI Osmo Pocket 4P (ročný balík); DJI Care Refresh pre DJI Osmo Pocket 4P (2-ročný balík) |
 | `IT príslušenstvo > Monitory` | 3 | Monitor DarkFlash 9,2" IPS V92 (čierny); Monitor Darkflash 9,2" IPS V92 (biely); Monitor Uperfect UGame C2 Pro 16" |

@@ -1,6 +1,6 @@
 # Produkty bez kategórie (skryté)
 
-Kontrola z 2026-12-15 14:43 UTC.
+Kontrola z 2026-12-15 14:46 UTC.
 
 Týmto produktom dodávateľ neposiela vo feede kategóriu, takže by v e-shope
 zostali mimo navigácie. Sú preto nastavené ako **skryté**. Keď sa pre ne nájde správna
@@ -12,6 +12,12 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 | Kód | Produkt |
 |---|---|
 | `MS-GARNI 1NG3` | Integrované čidlo Garni 1NG pre meteostanice Garni (AT_MS-GARNI 1NG3) |
+
+## basys — 1 ks
+
+| Kód | Produkt |
+|---|---|
+| `BASYS-B112D2` | Aktívny PA reproduktor Behringer EUROLIVE B112D, 12″ |
 
 ## innpro — 26 ks
 
@@ -36,13 +42,13 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 | `093069` | DJI Care Refresh pre DJI Osmo Pocket 4P (2-ročný balík) |
 | `092672` | Odvlhčovač Dreame DB40 |
 | `092680` | Odvlhčovač Dreame DD20 |
-| `095291` | Pamäťová karta GODOX microSD 4 GB |
 | `095292` | Pamäťová karta GODOX microSD s kapacitou 8 GB |
 | `095293` | Pamäťová karta GODOX microSD 16 GB |
 | `095728` | Softvér Revo Design Pro (trvalá licencia) – elektronický kód |
 | `095731` | Softvér Revo Measure, samostatná verzia (trvalá licencia) – elektronický kód |
 | `095733` | Revo Measure Software Professional Edition (3-ročná licencia) – elektronický kód |
 | `096162` | Pamäťová karta DDPAI 64GB microSD U3 |
+| `097818` | Pamäťová karta LEXAR MICRO SD 3.0 32 GB |
 
 ## kb — 7 ks
 

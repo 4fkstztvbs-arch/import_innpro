@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-14
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-15
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -93,6 +93,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 092392 | 6922572221727 | Vlákno eSun PLA-Silk Magic 1,75 mm, 1 kg (zlatozelená) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092393 | 6922572221734 | Vlákno eSun PLA-Silk Magic 1,75 mm, 1 kg (čierno-ružové) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 092394 | 6922572221741 | Vlákno eSun PLA-Silk Magic 1,75 mm, 1 kg (fialovo-strieborná) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 093336 | 6937224160972 | DJI ROMO 2 – tekutá vôňa | nulová/neplatná cena |  | 0.00 € |  |  |
 | 093465 | 6975274260402 | Solárny panel ALLPOWERS SF200 200 W, ohybný | nulová/neplatná cena |  | 0.00 € |  |  |
 | 093470 | 6975274260457 | Solárny panel Allpowers SP039 600 W, monokryštalický, prenosný | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094052 | 6975828005206 | Nabíjacia stanica Wallbox dé  11 kW s 5 m káblom | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -154,11 +155,11 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096727 | 5905156115316 | Power Station ABOK ARK2000 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096729 | 5905156115323 | Power Station ABOK ARK2800 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096761 | 5905156115330 | Power Station ABOK ARK3600 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096600 | 5905156114944 | Digital microscope INSKAM 307-B | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096599 | 5905156114982 | Inspection camera INSKAM 5003B-2 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096600 | 5905156114944 | Digitálny mikroskop INSKAM 307-B | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096599 | 5905156114982 | Inšpekčná kamera INSKAM 5003B-2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096588 | 5905156115231 | Otoscope with screen INSKAM Q10 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096587 | 5905156115224 | Hunting Camera INSKAM D300 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096586 | 5905156115194 | Kids microscope INSKAM 372 (white) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096586 | 5905156115194 | Detský mikroskop INSKAM 372 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096584 | 5905156115187 | Inspection camera INSKAM G101 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096583 | 5905156115217 | Kids binoculars INSKAM 390 (blue) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096582 | 5905156115170 | Inspection camera INSKAM C30-M 8.5mm 5m single lens | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -193,32 +194,22 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096739 | 6927388500578 | mechanical keyboard AKKO 5075 V5-HE RSG RGB 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096816 | 6978414651405 | Magnetic keyboard AKKO MOD007 V5 HE (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096817 | 6978414659098 | Magnetic keyboard AKKO MOD007 V5 HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096740 | 6978414652983 | Magnetická klávesnica AKKO TAC75-ST (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096741 | 6978414652990 | Magnetická klávesnica AKKO TAC75-ST (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096742 | 6978414654581 | Wireless keyboard AKKO 5087 V5-TMR (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096743 | 6978414659494 | Wireless keyboard AKKO 5087 V5-TMR (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096744 | 6925758630528 | Wireless keyboard AKKO MU01 Mountain Seclusion 2.4G+BT (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096745 | 6978414651207 | Wireless Keyboard AKKO Air 01 Cloud Switch (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096746 | 6978414653058 | Wireless Keyboard AKKO Air 01 drift switch (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096747 | 6978414653065 | Wireless Keyboard AKKO Air 01 Summer switch (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096748 | 6978414653072 | Bezdrôtová klávesnica AKKO Air 01 Winter Switch (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096749 | 6978414653027 | Wireless Keyboard AKKO Air 01 Cloud Switch (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096750 | 6978414652976 | Wireless Keyboard AKKO Air 01 drift switch (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096751 | 6978414654369 | Wireless keyboard AKKO Air 01 2.4G+BT (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096752 | 6978414653041 | Wireless Keyboard AKKO Air 01 Winter Switch (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096753 | 6925758630979 | Bezdrôtová klávesnica AKKO MU02 Mountain Seclusion 2.4G+BT (hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096754 | 6978414653591 | Mechanical Keyboard AKKO 3108 V3 (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096755 | 6978414653607 | Mechanical keyboard AKKO 3108 V3 Glacier (white-blue) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096756 | 6978414653584 | Mechanical keyboard AKKO 3108 V3 Prunus Lannesiana (white-pink) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096757 | 6975351385943 | Magnetická klávesnica AKKO MonsGeek FUN60 Pro-ST (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096758 | 6975351385950 | Wireless keyboard AKKO MonsGeek FUN60 Pro-ST 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096759 | 6975351385936 | Magnetická klávesnica AKKO MonsGeek FUN60 Pro-ST (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096760 | 6975351385967 | Bezdrôtová klávesnica AKKO MonsGeek FUN60 Pro-ST 2.4G+BT (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096762 | 6975351386049 | Wireless keyboard AKKO MonsGeek FUN60 Ultra-ST (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096763 | 6975351386742 | Magnetická klávesnica AKKO MonsGeek FUN68 HE-ST (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096764 | 6975351386766 | Magnetická klávesnica AKKO MonsGeek FUN68 HE-ST (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096765 | 6975351386834 | Wireless keyboard AKKO MonsGeek M1 V5 HE 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096766 | 6975351387565 | Magnetic keyboard AKKO MonsGeek FUN87 HE-ST (blue) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096767 | 6975351386940 | Wireless keyboard AKKO MonsGeek M3 V5 HE 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096768 | 6975351386957 | Wireless keyboard AKKO MonsGeek M3 V5 HE 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096769 | 6975351386889 | Wireless keyboard AKKO MonsGeek M2 V5 HE RGB 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -226,20 +217,8 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096771 | 6978414659197 | Wireless keyboard AKKO 5108 V5 Cinnamoroll Star 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096772 | 6927388500196 | Wireless keyboard AKKO 5108 V5 SpongeBob RGB 2.4G+BT (yellow) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096773 | 6927388500509 | Wireless keyboard AKKO 5108 V5 Hello Kitty 2.4G+BT (pink) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096774 | 6978414659340 | Bezdrôtová klávesnica AKKO 5108 V5 Dudu & Bubu 2,4 G+BT (žltá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096775 | 6978414650132 | Magnetic keyboard AKKO 5075 V5-HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096776 | 6978414652457 | Bezdrôtová klávesnica AKKO 5075 V5-TMR 2,4 GHz + BT (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096777 | 6978414659883 | Bezdrôtová klávesnica AKKO 5075 V5-TMR 2,4 GHz + BT (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096778 | 6927388500523 | Bezdrôtová klávesnica AKKO 5098 V5 screen (zlatá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096779 | 6927388500998 | Bezdrôtová klávesnica AKKO 5098 V5 s motívom Prunus (bielo-ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096780 | 6927388501216 | Bezdrôtová klávesnica AKKO 5098 V5 s dizajnom Glacier (bielo-modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096781 | 6925758630405 | Bezdrôtová myš AKKO Fortune Cat 2,4 G+BT (bielo-oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096782 | 6925758630146 | Wireless mouse AKKO Calico Cat 2.4G+BT (white-brown) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096783 | 6925758630153 | Bezdrôtová myš AKKO Ragdoll Cat 2,4 G+BT (bielo-hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096784 | 6925758627252 | Bezdrôtová myš AKKO Cat Angie 2,4 G+BT (ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096785 | 6925758627276 | Bezdrôtová myš AKKO Cat Kate 2,4 G+BT (oranžová) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096786 | 6925758627269 | Bezdrôtová myš AKKO Cat Mimo 2,4 G+BT (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096787 | 6925758629362 | Bezdrôtová myš AKKO Capybara 2,4 G+BT (hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096788 | 6925758630399 | Wireless Mouse AKKO Capybara 2.4G (pink) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096789 | 6978414652761 | Mouse pad AKKO Lord of Mysteries frosted glass 400x300mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096790 | 6978414651535 | Mouse pad AKKO Spy Family | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -294,31 +273,33 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097132 | 5905156115309 | Label printer XPRINTER BX1 thermal, USB+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097133 | 6974657415453 | Tlačiareň etikiet XPRINTER MP2 termálna (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097134 | 6974657415361 | Portable printer A4 XPRINTER P83 thermal, USB+BT (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097938 | 6975179761684 | AI okuliare INMO GO3 rám na dioptrické šošovky s magnetickým slnečným klipom (či | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097935 | 6975179766016 | Frame for perscription lens INMO for GO3 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097936 | 6975179762438 | Magnetic sunglass clip INMO for GO3 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097937 | 6975179763732 | Puzdro na okuliare INMO pre GO3 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097945 | 6975240500181 | AI Station ENERGIZE LAB pre roboty Eilik | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097946 | 6975240500150 | Diaľkovo ovládané vozidlo ENERGIZE LAB Panxer pre roboty Eilik (modré) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097947 | 6975240500167 | Diaľkovo ovládané vozidlo ENERGIZE LAB Panxer pre roboty Eilik (ružové) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 097947 | 6975240500259 | Diaľkovo ovládané vozidlo ENERGIZE LAB Panxer pre roboty Eilik (ružové) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098216 | 6979469752550 | Termokamera pre smartfóny HIKMICRO MiniK | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098217 | 6979469752574 | Termokamera pre smartfóny HIKMICRO MINI2 V3 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098227 | 6974004642426 | Termokamera pre smartfón HIKMICRO Mini2Plus V2 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098218 | 6974004643966 | Thermal Camera for Smartphone HIKMICRO Mini3 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098219 | 6974004646257 | Thermal Camera for Smartphone HIKMICRO MiniX | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098228 | 6974004648831 | Thermal Camera HIKMICRO ECO LITE | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098220 | 6974004642914 | Thermal Camera HIKMICRO Eco | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098221 | 6974004642921 | Thermal Camera HIKMICRO Eco-V | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098222 | 6974004644765 | Thermal Camera HIKMICRO B20S | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098229 | 6974004644789 | Thermal Camera HIKMICRO B21LS | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098230 | 6974004642945 | Thermal Camera HIKMICRO PocketE | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098231 | 6974004641245 | Thermal Camera HIKMICRO Pocket 2 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098223 | 6974004642860 | Thermal Camera HIKMICRO M11 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098224 | 6974004642853 | Thermal Camera HIKMICRO M11W | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098225 | 6974004642013 | Thermal Camera HIKMICRO M20 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098226 | 6974004642006 | Thermal Camera HIKMICRO M20W | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098218 | 6974004643966 | Termokamera pre smartfóny HIKMICRO Mini3 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098219 | 6974004646257 | Termokamera pre smartfóny HIKMICRO MiniX | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098228 | 6974004648831 | Termokamera HIKMICRO ECO LITE | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098220 | 6974004642914 | Termokamera HIKMICRO Eco | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098221 | 6974004642921 | Termovízna kamera HIKMICRO Eco-V | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098222 | 6974004644765 | Termokamera HIKMICRO B20S | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098229 | 6974004644789 | Termovízna kamera HIKMICRO B21LS | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098230 | 6974004642945 | Termokamera HIKMICRO PocketE | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098231 | 6974004641245 | Termokamera HIKMICRO Pocket 2 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098223 | 6974004642860 | Termokamera HIKMICRO M11 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098224 | 6974004642853 | Termovízna kamera HIKMICRO M11W | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098225 | 6974004642013 | Termovízna kamera HIKMICRO M20 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098226 | 6974004642006 | Termokamera HIKMICRO M20W | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098360 | 6977390120165 | AR Glasses EVEN REALITIES G2 A (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098361 | 6977390120189 | AR Glasses EVEN REALITIES G2B (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098362 | 6977390121100 | Glasses chain EVEN REALITIES G2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098363 | 6977390121124 | Clip-on sunglasses EVEN REALITIES G2 A (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098364 | 6977390121131 | Clip-on sunglasses EVEN REALITIES for G2 B (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
-| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |
