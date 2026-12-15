@@ -1,0 +1,27 @@
+{
+ "id": "Z-20261215-obsah-davka3",
+ "datum": "2026-12-15",
+ "rola": "obsah",
+ "uloha": "T-20261214-obsah-ai-odpovede",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "Eiliko ružové: úvod s priamou odpoveďou, parametre, FAQ.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "096150",
+   "guid": "88567e12-e7ab-11f1-abff-bc2411e8af0e",
+   "model": "Eiliko ružové",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu a FAQ",
+     "po": "úvod, parametre, FAQ 6"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields description",
+ "trvanlivost": "trvala",
+ "navrat": "predchádzajúci text v histórii Shoptetu"
+}
