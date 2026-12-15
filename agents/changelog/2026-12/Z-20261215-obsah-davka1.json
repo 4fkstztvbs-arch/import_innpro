@@ -1,0 +1,51 @@
+{
+ "id": "Z-20261215-obsah-davka1",
+ "datum": "2026-12-15",
+ "rola": "obsah",
+ "uloha": "T-20261214-obsah-ai-odpovede",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "Eiliko modrý, Flytec V060, Even Realities G2A sivé: úvod s priamou odpoveďou, parametre, FAQ.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "096149",
+   "guid": "88565d2e-e7ab-11f1-9c95-bc2411e8af0e",
+   "model": "Eiliko modrý",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu s priamou odpoveďou a FAQ",
+     "po": "úvod, parametre, FAQ 6"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "078907",
+   "guid": "f5a9eb8e-ad7c-11f1-9593-bc2411e8af0e",
+   "model": "Flytec V060",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu s priamou odpoveďou a FAQ",
+     "po": "úvod, parametre, FAQ 6, odstránený cudzí odkaz"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "093226",
+   "guid": "63513342-bd34-11f1-b875-bc24110eff41",
+   "model": "Even Realities G2A sivé",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu s priamou odpoveďou a FAQ",
+     "po": "úvod, parametre, FAQ 6, odkaz na dokument dodávateľa odstránený"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields description",
+ "trvanlivost": "trvala",
+ "navrat": "predchádzajúci text v histórii Shoptetu"
+}
