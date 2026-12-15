@@ -160,15 +160,15 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096588 | 5905156115231 | Otoscope with screen INSKAM Q10 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096587 | 5905156115224 | Hunting Camera INSKAM D300 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096586 | 5905156115194 | Detský mikroskop INSKAM 372 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096584 | 5905156115187 | Inspection camera INSKAM G101 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096583 | 5905156115217 | Kids binoculars INSKAM 390 (blue) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096582 | 5905156115170 | Inspection camera INSKAM C30-M 8.5mm 5m single lens | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096581 | 5905156115163 | Ear irrigator INSKAM E80-C | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096584 | 5905156115187 | Inšpekčná kamera INSKAM G101 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096583 | 5905156115217 | Detský ďalekohľad INSKAM 390 (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096582 | 5905156115170 | Inšpekčná kamera INSKAM C30-M 8,5 mm, 5 m, s jedným objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096581 | 5905156115163 | Irigátor uší INSKAM E80-C | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096580 | 5905156115156 | Fishing Endoscope INSKAM F101 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096579 | 5905156115149 | Inspection camera INSKAM W300 7.9mm 3m single lens | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096578 | 5905156115132 | Inspection camera camera INSKAM 113-B-2 8mm 5m dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096576 | 5905156115095 | Lightning Inspection camera INSKAM W400-B 8mm 5m for iPhone | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096575 | 5905156115118 | Inspection camera with screen INSKAM G30-M 10m | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096579 | 5905156115149 | Inšpekčná kamera INSKAM W300 7,9 mm, 3 m, s jedným objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096578 | 5905156115132 | Inšpekčná kamera INSKAM 113-B-2, 8 mm, 5 m, s dvojitým objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096576 | 5905156115095 | Kamera na kontrolu bleskov INSKAM W400-B 8 mm, 5 m pre iPhone | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096575 | 5905156115118 | Inšpekčná kamera s displejom INSKAM G30-M 10 m | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096573 | 5905156115064 | WiFi Inspection camera INSKAM W300 7.9mm 3m dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096568 | 5905156114937 | Microscope INSKAM 370 (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096566 | 5905156115040 | Microscope with screen INSKAM 306 | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -301,5 +301,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 098362 | 6977390121100 | Glasses chain EVEN REALITIES G2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098363 | 6977390121124 | Clip-on sunglasses EVEN REALITIES G2 A (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098364 | 6977390121131 | Clip-on sunglasses EVEN REALITIES for G2 B (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
+| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |
