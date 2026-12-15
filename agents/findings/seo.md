@@ -127,3 +127,7 @@ Odhad prínosu je hrubý (hodnoty z posledných 28 dní SC/GA4), slúži na zora
 ### Otázkové dopyty a vzorková kontrola (14. 12.)
 - Search Console 14. 11.–11. 12. (1 000 dopytov s aspoň 5 zobrazeniami): otázkových dopytov je veľmi málo (cca 36 s otázkovým slovom alebo 5+ slovami, väčšina sú názvy modelov). Dopyty typu „kde kúpiť“ a „kolko stoja“ majú pozíciu 3–4,5. Hlavný signál pre AI zostáva názov modelu + typ produktu.
 - Vzorková kontrola cez webové vyhľadávanie (3 dopyty: Ottocast P3 Pro, Vgate iCar Pro 2S, Jednotka DVB-T2): nástroj je len pre USA a vracia české/zahraničné obchody; PremiumStore sa v týchto výsledkoch neobjavil. Slovenské AI odpovede sa takto overiť nedajú, preto vzorku 20–30 otázok nerobím. Spoľahlivé merania: GA4 návštevy z AI asistentov a Search Console scope generativeAi (týždenne). Platený sledovač OpenSEO by AI odpovede meral priamo; odhad ceny pripraviť na požiadanie.
+
+### Product štruktúrované údaje (krok 2 AI úlohy), 15. 12.
+- Kontrola cez Search Console (inspect_urls) na stránke MOES BHT-002: Product snippets a Merchant listings sú platné (PASS), Breadcrumbs sú. Len upozornenia: chýba aggregateRating a review (produkt nemá hodnotenia) a returnShippingFeesAmount (náklady na vrátenie tovaru v Merchant údajoch).
+- Nie je tam FAQPage; Google ho v zobrazení väčšinou už nepoužíva, ale FAQ v texte stránky (úloha obsahu) pre AI odpovede stačí. Návrh pre ux-cro/kostru: doplniť returnShippingFeesAmount do Product údajov šablóny a zobrazovať hodnotenia (Heureka/Shoptet recenzie) ako aggregateRating, ak sú overené.
