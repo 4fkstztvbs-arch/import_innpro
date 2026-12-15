@@ -1,5 +1,5 @@
 # Kategórie mimo stromu — innpro
 
-Kontrola z 2026-12-15 14:46 UTC.
+Kontrola z 2026-12-15 19:24 UTC.
 
 Žiadne — všetky kategórie v tomto feede existujú v našom strome.
