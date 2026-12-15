@@ -1,6 +1,6 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-14 08:37 UTC.
+Kontrola z 2026-12-15 14:41 UTC.
 
 Solight pri **458** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
@@ -41,7 +41,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WZ420-1` | Solight LED žiarovka, miniglobe, 6W, E14, 6000K, 510lm | 10 | 100 |
 | `WZ418-1` | Solight LED žiarovka, miniglobe, 6W, E27, 4000K, 510lm | 10 | 100 |
 | `SSC5000E` | Solight USB A - USB-C adaptér | 10 | 500 |
-| `P52` | Solight zástrčka priama s úchytom, IP20, biela | 10 | 200 |
 | `P97` | Solight rozbočovač, 2x 10 A, biely, vypínač | 10 | 100 |
 | `WZ414-1` | Solight LED žiarovka reflektorová, R50, 5W, E14, 4000K, 440l | 10 | 100 |
 | `WZ505-2` | Solight LED žiarovka, klasický tvar, 10W, E27, 3000K, 270°,  | 10 | 100 |
@@ -249,6 +248,7 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PP21` | Solight predlžovací prívod, 4 zásuvky, biely, 2m | 3 | 50 |
 | `PF31` | Solight flexo šnúra, 2x 1mm2, gumová, čierna, 5m | 3 | 10 |
 | `1MN01` | Solight malý naklápací držiak pre ploché TV, 26cm - 69cm (10 | 3 | 20 |
+| `5e+54` | Solight rozbočka dvojnásobná | 3 | 50 |
 | `SSV1202` | Solight HDMI kábel s Ethernetom, HDMI 1.4 A konektor - HDMI  | 3 | 100 |
 | `SSV12215` | Solight HDMI kábel s Ethernetom, HDMI 2.0 A konektor - HDMI  | 3 | 100 |
 | `WL108` | Solight LED svietidlo pracovné, 120+40lm, 3W COB + 3 SMD LED | 3 | 72 |
