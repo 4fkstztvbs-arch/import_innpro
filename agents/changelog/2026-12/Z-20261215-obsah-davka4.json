@@ -1,0 +1,147 @@
+{
+ "id": "Z-20261215-obsah-davka4",
+ "datum": "2026-12-15",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "Anténne zosilňovače: české názvy preložené, ALCAD AI-201 celý preklad.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "7ba41db0-93db-11f1-ba2b-bc2411833e01",
+   "model": "Televes 552320",
+   "polia": {
+    "nazov": {
+     "pred": "český koniec názvu (domovní zesilovač)",
+     "po": "slovenský názov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "9d23855c-93db-11f1-845e-bc2411833e01",
+   "model": "Nedis SAMP42222WT",
+   "polia": {
+    "nazov": {
+     "pred": "český koniec názvu (domovní zesilovač)",
+     "po": "slovenský názov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "1022fb9a-93dd-11f1-b942-bc2411833e01",
+   "model": "Lem DSP15-5G V2",
+   "polia": {
+    "nazov": {
+     "pred": "český koniec názvu (domovní zesilovač)",
+     "po": "slovenský názov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "19fa34f8-93dd-11f1-b333-bc2411833e01",
+   "model": "Lem DSP25 V2",
+   "polia": {
+    "nazov": {
+     "pred": "český koniec názvu (domovní zesilovač)",
+     "po": "slovenský názov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "7583c2da-93dd-11f1-92d6-bc2411833e01",
+   "model": "Lem DSA15-5G",
+   "polia": {
+    "nazov": {
+     "pred": "český koniec názvu (domovní zesilovač)",
+     "po": "slovenský názov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "7c438574-93dd-11f1-a737-bc2411833e01",
+   "model": "Nedis SAMP42244WT",
+   "polia": {
+    "nazov": {
+     "pred": "český koniec názvu (domovní zesilovač)",
+     "po": "slovenský názov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "20679b54-9460-11f1-ba74-bc2411e8af0e",
+   "model": "Televes 552220",
+   "polia": {
+    "nazov": {
+     "pred": "český koniec názvu (domovní zesilovač)",
+     "po": "slovenský názov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "635843fc-b173-11f1-9bf3-bc2411833e01",
+   "model": "SWA-9",
+   "polia": {
+    "nazov": {
+     "pred": "český koniec názvu (domovní zesilovač)",
+     "po": "slovenský názov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "66a665ca-b173-11f1-968c-bc2411833e01",
+   "model": "SWA-1",
+   "polia": {
+    "nazov": {
+     "pred": "český koniec názvu (domovní zesilovač)",
+     "po": "slovenský názov"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-14430914",
+   "guid": "38859390-c9cf-11f1-9c3a-bc24110eff41",
+   "model": "ALCAD AI-201",
+   "polia": {
+    "nazov": {
+     "pred": "Anténní zesilovač ALCAD AI-201 (česky)",
+     "po": "Anténny zosilňovač ALCAD AI-201"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "dlhy_popis": {
+     "pred": "celý česky",
+     "po": "slovensky, priama odpoveď, parametre, FAQ 7"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvala",
+ "navrat": "predchádzajúci text v histórii Shoptetu"
+}
