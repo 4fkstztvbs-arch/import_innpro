@@ -1,0 +1,39 @@
+{
+ "id": "Z-20261215-obsah-davka2",
+ "datum": "2026-12-15",
+ "rola": "obsah",
+ "uloha": "T-20261214-obsah-ai-odpovede",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "Even Realities G2A hnedé a zelené: úvod s priamou odpoveďou, čistá tabuľka parametrov, FAQ.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "093227",
+   "guid": "6355eee6-bd34-11f1-acf8-bc24110eff41",
+   "model": "G2A hnedé",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu a FAQ, pokazená tabuľka parametrov",
+     "po": "úvod, opravená tabuľka, FAQ 6, odkaz na dokument odstránený"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "093228",
+   "guid": "635af40e-bd34-11f1-bfe1-bc24110eff41",
+   "model": "G2A zelené",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "bez úvodu a FAQ",
+     "po": "úvod, tabuľka, FAQ 6, odkaz na dokument odstránený"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields description",
+ "trvanlivost": "trvala",
+ "navrat": "predchádzajúci text v histórii Shoptetu"
+}
