@@ -1,5 +1,5 @@
 # Kategórie mimo stromu — wiim
 
-Kontrola z 2026-12-16 11:40 UTC.
+Kontrola z 2026-12-16 14:59 UTC.
 
 Žiadne — všetky kategórie v tomto feede existujú v našom strome.
