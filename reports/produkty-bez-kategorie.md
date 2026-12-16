@@ -1,6 +1,6 @@
 # Produkty bez kategórie (skryté)
 
-Kontrola z 2026-12-15 23:57 UTC.
+Kontrola z 2026-12-16 03:50 UTC.
 
 Týmto produktom dodávateľ neposiela vo feede kategóriu, takže by v e-shope
 zostali mimo navigácie. Sú preto nastavené ako **skryté**. Keď sa pre ne nájde správna
@@ -54,13 +54,13 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 
 | Kód | Produkt |
 |---|---|
-| `100001405220` | Beper BEP-P206ZAN200 |
-| `100002204242` | GLOX Sprchová hadice silik. 180 cm bílá |
-| `100001880301` | Drosselmeyer NCGP03 |
-| `700000308251` | Colop COL-MICRO0101 Razítková poduška |
-| `100002206793` | Black&Decker BXFC1000E |
-| `100000033333` | Leifheit Odpeckovávač švestek s nádobkou |
 | `100001090392` | Fleg Dron/Ponorka s kamerou Fleg |
+| `700000308251` | Colop COL-MICRO0101 Razítková poduška |
+| `100001405220` | Beper BEP-P206ZAN200 |
+| `100001880301` | Drosselmeyer NCGP03 |
+| `100000033333` | Leifheit Odpeckovávač švestek s nádobkou |
+| `100002204242` | GLOX Sprchová hadice silik. 180 cm bílá |
+| `100002206793` | Black&Decker BXFC1000E |
 
 ## solight — 3 ks
 
