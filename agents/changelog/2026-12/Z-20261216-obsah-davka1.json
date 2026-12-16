@@ -1,0 +1,95 @@
+{
+ "id": "Z-20261216-obsah-davka1",
+ "datum": "2026-12-16",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "Preklad anténnych zosilňovačov SWA-1, SWA-9, Televes 552220 a 552320 do slovenčiny (úvod s priamou odpoveďou, parametre, FAQ).",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_AZSWA1",
+   "guid": "66a665ca-b173-11f1-968c-bc2411833e01",
+   "model": "SWA-1",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "preklad, FAQ 5"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky/cena",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_AZSWA9",
+   "guid": "635843fc-b173-11f1-9bf3-bc2411833e01",
+   "model": "SWA-9",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "preklad, FAQ 5"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky/cena",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TELE552220",
+   "guid": "20679b54-9460-11f1-ba74-bc2411e8af0e",
+   "model": "Televes 552220",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "preklad, FAQ 7"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky/cena",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TELE552320",
+   "guid": "7ba41db0-93db-11f1-ba2b-bc2411833e01",
+   "model": "Televes 552320",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "preklad, FAQ 7"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky/cena",
+     "po": "slovensky"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvala",
+ "navrat": "predchádzajúci text v histórii Shoptetu"
+}
