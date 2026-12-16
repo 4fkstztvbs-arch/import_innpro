@@ -1,0 +1,159 @@
+{
+ "id": "Z-20261216-obsah-davka4",
+ "datum": "2026-12-16",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "Preklad 6 českých napájacích zdrojov (názov, popis, krátky popis, meta).",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_T-579401",
+   "guid": "417e09aa-c9cf-11f1-a496-bc24110eff41",
+   "model": "Televes 579401",
+   "polia": {
+    "nazov": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "dlhy_popis": {
+     "pred": "česky/bez FAQ",
+     "po": "preklad, AI forma s FAQ"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_ABT-529009",
+   "guid": "e4d52030-d4d7-11f1-9d39-bc2411e8af0e",
+   "model": "Sunny 12V 2A 24W",
+   "polia": {
+    "nazov": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "dlhy_popis": {
+     "pred": "česky/bez FAQ",
+     "po": "preklad, AI forma s FAQ"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_BL5A",
+   "guid": "ea2e1526-d98e-11f1-92cc-bc2411e8af0e",
+   "model": "BLOW 12V 5A",
+   "polia": {
+    "nazov": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "dlhy_popis": {
+     "pred": "česky/bez FAQ",
+     "po": "preklad, AI forma s FAQ"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_EMO1703100022",
+   "guid": "df0e942a-de45-11f1-9e86-bc2411e8af0e",
+   "model": "EMOS N3111N",
+   "polia": {
+    "nazov": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "dlhy_popis": {
+     "pred": "česky/bez FAQ",
+     "po": "preklad, AI forma s FAQ"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_EMO1703225022",
+   "guid": "df0ece5e-de45-11f1-a87e-bc2411e8af0e",
+   "model": "EMOS N3113N",
+   "polia": {
+    "nazov": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "dlhy_popis": {
+     "pred": "česky/bez FAQ",
+     "po": "preklad, AI forma s FAQ"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_EMO1703150022",
+   "guid": "ececb4f0-de45-11f1-babe-bc2411e8af0e",
+   "model": "EMOS N3112N",
+   "polia": {
+    "nazov": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "dlhy_popis": {
+     "pred": "česky/bez FAQ",
+     "po": "preklad, AI forma s FAQ"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vratil updatedFields",
+ "trvanlivost": "trvala",
+ "navrat": "povodny cesky text nie je zalohovany"
+}
