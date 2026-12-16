@@ -1,0 +1,55 @@
+{
+ "id": "Z-20261216-obsah-davka2",
+ "datum": "2026-12-16",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "Preklad Nedis SAMP42222WT a SAMP42244WT do slovenčiny.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_ATO-SAMP42222WT",
+   "guid": "9d23855c-93db-11f1-845e-bc2411833e01",
+   "model": "Nedis SAMP42222WT",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "preklad, FAQ 5; opravený xmlFeedName (bol názov iného modelu)"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_ATO-SAMP42244WT",
+   "guid": "7c438574-93dd-11f1-a737-bc2411833e01",
+   "model": "Nedis SAMP42244WT",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "preklad, FAQ 5"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvala",
+ "navrat": "predchádzajúci text v histórii Shoptetu"
+}
