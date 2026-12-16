@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601036,
+    "nextCardNumber": 202601039,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6212,6 +6212,24 @@
         "nazov": "Z50 Pro Dual GPS",
         "dodavatel": "innpro",
         "code": "096056"
+      },
+      "6978763360591": {
+        "kod": "202601036",
+        "nazov": "Car compressor Etenwolf X6",
+        "dodavatel": "innpro",
+        "code": "089556"
+      },
+      "6978794732930": {
+        "kod": "202601037",
+        "nazov": "Z70 Ultra Roller Complete -",
+        "dodavatel": "innpro",
+        "code": "090100"
+      },
+      "6972476169007": {
+        "kod": "202601038",
+        "nazov": "Head Strap SJCAM S10",
+        "dodavatel": "innpro",
+        "code": "093568"
       }
     }
   },
