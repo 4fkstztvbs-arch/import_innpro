@@ -188,7 +188,7 @@ async function main() {
 
     const seoCore = [p.baseName, p.manufacturer, p.number].filter(Boolean).join(' ').trim() || name;
     const seoTitle = buildSeoTitle(seoCore, STORE_NAME, 70);
-    const metaDescription = truncateAtWord(`${seoCore} – ${availability.toLowerCase()}. Kúpte na ${STORE_NAME}.`, 155);
+    const metaDescription = truncateAtWord(`${seoCore}. Parametre a cenu nájdete na ${STORE_NAME}.`, 155);
 
     candidates.push({
       code, ean, name, category: defaultCategory, price,

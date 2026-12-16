@@ -333,7 +333,7 @@ async function main() {
     const titleCore = (p.manufacturer && !nameHasManufacturer) ? `${p.name} – ${p.manufacturer}` : p.name;
     const seoTitle = buildSeoTitle(titleCore, STORE_NAME, 70);
     const metaDescription = truncateAtWord(
-      `${p.name}${p.manufacturer && !nameHasManufacturer ? ' od ' + p.manufacturer : ''} – ${availability.toLowerCase()}. Kúpte na ${STORE_NAME}.`,
+      `${p.name}${p.manufacturer && !nameHasManufacturer ? ' od ' + p.manufacturer : ''}. Parametre a cenu nájdete na ${STORE_NAME}.`,
       155
     );
 

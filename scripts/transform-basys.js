@@ -469,7 +469,7 @@ async function main() {
 
     const shortDescription = truncateAtWord(stripTags(description), 200);
     const seoTitle = buildSeoTitle(name, STORE_NAME, 70);
-    const metaDescription = truncateAtWord(`${name} – ${availability.toLowerCase()}. Kúpte na ${STORE_NAME}.`, 155);
+    const metaDescription = truncateAtWord(`${name}. Parametre a cenu nájdete na ${STORE_NAME}.`, 155);
 
     rawCandidates.push({
       code: 'BASYS-' + item.objKod, ean: item.ean, name, category: defaultCategory, price,

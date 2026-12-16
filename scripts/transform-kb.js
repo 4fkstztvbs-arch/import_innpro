@@ -398,7 +398,7 @@ async function main() {
     const availText = availability ? availability.toLowerCase() : 'dostupnosť na dopyt';
     const warrantyText = warranty ? `${warranty} mesiacov záruka` : 'záruka podľa výrobcu';
     const metaDescription = truncateAtWord(
-      `${name}${manufacturer && !nameHasManufacturer ? ' od ' + manufacturer : ''} – ${availText}, ${warrantyText}. Kúpte na ${STORE_NAME}.`,
+      `${name}${manufacturer && !nameHasManufacturer ? ' od ' + manufacturer : ''} – ${warrantyText}. Parametre a cenu nájdete na ${STORE_NAME}.`,
       155
     );
 

@@ -159,7 +159,7 @@ function main() {
     const price = roundPrice(r.priceEur * (1 + MARKUP_PCT / 100));
 
     const seoTitle = buildSeoTitle(name, STORE_NAME, 70);
-    const metaDescription = truncateAtWord(`${name} – ${AVAILABILITY.toLowerCase()}. Kúpte na ${STORE_NAME}.`, 155);
+    const metaDescription = truncateAtWord(`${name}. Parametre a cenu nájdete na ${STORE_NAME}.`, 155);
 
     candidates.push({
       code, ean: r.ean, name, category, price,
