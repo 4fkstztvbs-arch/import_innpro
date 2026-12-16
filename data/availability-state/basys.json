@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "activeItemCount": 1362,
+  "activeItemCount": 1361,
   "activeProducts": [
     {
       "key": "code:BASYS-109P-1.5",
@@ -1020,11 +1020,6 @@
     {
       "key": "code:BASYS-DEH-S120UBA",
       "code": "BASYS-DEH-S120UBA",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-DEH-S120UBB",
-      "code": "BASYS-DEH-S120UBB",
       "ean": ""
     },
     {
@@ -6917,6 +6912,11 @@
     {
       "key": "code:BASYS-BOD400",
       "code": "BASYS-BOD400",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-DEH-S120UBB",
+      "code": "BASYS-DEH-S120UBB",
       "ean": ""
     },
     {
