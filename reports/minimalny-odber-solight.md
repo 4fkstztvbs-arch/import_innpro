@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-15 14:41 UTC.
+Kontrola z 2026-12-16 08:58 UTC.
 
-Solight pri **458** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **459** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -41,6 +41,7 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WZ420-1` | Solight LED žiarovka, miniglobe, 6W, E14, 6000K, 510lm | 10 | 100 |
 | `WZ418-1` | Solight LED žiarovka, miniglobe, 6W, E27, 4000K, 510lm | 10 | 100 |
 | `SSC5000E` | Solight USB A - USB-C adaptér | 10 | 500 |
+| `P52` | Solight zástrčka priama s úchytom, IP20, biela | 10 | 200 |
 | `P97` | Solight rozbočovač, 2x 10 A, biely, vypínač | 10 | 100 |
 | `WZ414-1` | Solight LED žiarovka reflektorová, R50, 5W, E14, 4000K, 440l | 10 | 100 |
 | `WZ505-2` | Solight LED žiarovka, klasický tvar, 10W, E27, 3000K, 270°,  | 10 | 100 |
@@ -244,6 +245,7 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `SSC11X0E` | Solight UTP CAT.5E kábel, RJ45 konektor - RJ45 konektor, 10m | 3 | 50 |
 | `DT06` | Solight časový spínač, 24 h., vypínač, 1 režim | 3 | 48 |
 | `SSV1215` | Solight HDMI kábel s Ethernetom, HDMI 1.4 A konektor - HDMI  | 3 | 100 |
+| `1V53-W` | Solight LED vonkajšia vianočná reťaz, 50LED, 5m, 8 funkcií,  | 3 | 20 |
 | `DC70` | Solight USB-C 20W fast charger | 3 | 100 |
 | `PP21` | Solight predlžovací prívod, 4 zásuvky, biely, 2m | 3 | 50 |
 | `PF31` | Solight flexo šnúra, 2x 1mm2, gumová, čierna, 5m | 3 | 10 |
@@ -410,7 +412,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `P97-PD20` | Solight rozbočovač 2 x 16A, USB A+C rychlonabíjačka 20W PD,  | 2 | 100 |
 | `WD240-W` | Solight LED mini panel kúpeľňový 2v1, 3CCT, podhľadový / pri | 2 | 40 |
 | `PP13` | Solight predlžovací prívod, 3 zásuvky, biely, vypínač, 5m | 2 | 40 |
-| `HN18` | Solight vonkajšia anténa, DVB-T2, 11dB | 2 | 1 |
 | `WN52` | Solight LED čelové nabíjacia svietidlo, 170lm, teplé+studené | 2 | 72 |
 | `DT34` | Solight časovač so súmrakovým senzorom, 230V, 3600W | 2 | 48 |
 | `P97B-PD20` | Solight rozbočovač 2 x 16A, USB A+C rychlonabíjačka 20W PD,  | 2 | 100 |
