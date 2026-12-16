@@ -1,0 +1,75 @@
+{
+ "id": "Z-20261216-obsah-davka3",
+ "datum": "2026-12-16",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "Preklad troch Lem zosilňovačov do slovenčiny.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_DSP15-5G-V2",
+   "guid": "1022fb9a-93dd-11f1-b942-bc2411833e01",
+   "model": "Lem DSP15-5G V2",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "preklad do slovenčiny"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DSP25V2",
+   "guid": "19fa34f8-93dd-11f1-b333-bc2411833e01",
+   "model": "Lem DSP25 V2",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "preklad do slovenčiny"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_DSA15",
+   "guid": "7583c2da-93dd-11f1-92d6-bc2411833e01",
+   "model": "Lem DSA15-5G",
+   "polia": {
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "preklad do slovenčiny"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vratil updatedFields",
+ "trvanlivost": "trvala",
+ "navrat": "povodny text nie je zalohovany; preklad nahradil cesky text"
+}
