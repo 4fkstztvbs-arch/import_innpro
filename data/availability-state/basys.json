@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "activeItemCount": 1366,
+  "activeItemCount": 1362,
   "activeProducts": [
     {
       "key": "code:BASYS-109P-1.5",
@@ -513,11 +513,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-B 887612-0700",
-      "code": "BASYS-B 887612-0700",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-B 892116-0200",
       "code": "BASYS-B 892116-0200",
       "ean": ""
@@ -880,11 +875,6 @@
     {
       "key": "code:BASYS-BD 945584",
       "code": "BASYS-BD 945584",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-BOD400",
-      "code": "BASYS-BOD400",
       "ean": ""
     },
     {
@@ -1290,11 +1280,6 @@
     {
       "key": "code:BASYS-EN 457847",
       "code": "BASYS-EN 457847",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-EN 457885",
-      "code": "BASYS-EN 457885",
       "ean": ""
     },
     {
@@ -2050,6 +2035,11 @@
     {
       "key": "code:BASYS-MVH-230BT",
       "code": "BASYS-MVH-230BT",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-MVH-280FD",
+      "code": "BASYS-MVH-280FD",
       "ean": ""
     },
     {
@@ -3265,11 +3255,6 @@
     {
       "key": "code:BASYS-VREC-Z810SH",
       "code": "BASYS-VREC-Z810SH",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-VREC-Z820DC",
-      "code": "BASYS-VREC-Z820DC",
       "ean": ""
     },
     {
@@ -6443,11 +6428,6 @@
       "ean": "4033653230766"
     },
     {
-      "key": "ean:4033653231244",
-      "code": "BASYS-PK110A",
-      "ean": "4033653231244"
-    },
-    {
       "key": "ean:4033653231381",
       "code": "BASYS-TA 000-E0Y00",
       "ean": "4033653231381"
@@ -6880,6 +6860,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-B 887612-0700",
+      "code": "BASYS-B 887612-0700",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-B 893797-0100",
       "code": "BASYS-B 893797-0100",
       "ean": ""
@@ -6930,6 +6915,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-BOD400",
+      "code": "BASYS-BOD400",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-DF1000",
       "code": "BASYS-DF1000",
       "ean": ""
@@ -6947,6 +6937,11 @@
     {
       "key": "code:BASYS-EN 451777",
       "code": "BASYS-EN 451777",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-EN 457885",
+      "code": "BASYS-EN 457885",
       "ean": ""
     },
     {
@@ -6977,11 +6972,6 @@
     {
       "key": "code:BASYS-MONITOR1",
       "code": "BASYS-MONITOR1",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-MVH-280FD",
-      "code": "BASYS-MVH-280FD",
       "ean": ""
     },
     {
@@ -7067,6 +7057,11 @@
     {
       "key": "code:BASYS-VQ1800D",
       "code": "BASYS-VQ1800D",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-VREC-Z820DC",
+      "code": "BASYS-VREC-Z820DC",
       "ean": ""
     },
     {
@@ -7208,6 +7203,11 @@
       "key": "ean:4033653230858",
       "code": "BASYS-B105D",
       "ean": "4033653230858"
+    },
+    {
+      "key": "ean:4033653231244",
+      "code": "BASYS-PK110A",
+      "ean": "4033653231244"
     },
     {
       "key": "ean:5706622021823",
