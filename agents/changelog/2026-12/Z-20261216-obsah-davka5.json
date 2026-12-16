@@ -1,0 +1,39 @@
+{
+ "id": "Z-20261216-obsah-davka5",
+ "datum": "2026-12-16",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": null,
+ "system": "shoptet",
+ "schvalenie": "bez schvalenia (povolene)",
+ "zhrnutie": "Preklad českého svetla na bicykel do slovenčiny.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_ATO-T234H",
+   "guid": "6e0947ea-ea0f-11f1-acc1-bc24110eff41",
+   "model": "Svetlo na bicykel USB s tachometrom",
+   "polia": {
+    "nazov": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "dlhy_popis": {
+     "pred": "česky",
+     "po": "preklad, FAQ"
+    },
+    "kratky_popis": {
+     "pred": "česky",
+     "po": "slovensky"
+    },
+    "meta": {
+     "pred": "česky",
+     "po": "slovensky"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vratil updatedFields",
+ "trvanlivost": "trvala",
+ "navrat": "povodny cesky text nie je zalohovany"
+}
