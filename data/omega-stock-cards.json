@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601040,
+    "nextCardNumber": 202601043,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6236,6 +6236,24 @@
         "nazov": "Concept IDV5160wh",
         "dodavatel": "kb",
         "code": "100002141856"
+      },
+      "6970995787566": {
+        "kod": "202601040",
+        "nazov": "Roborock Dust Bag Qrevo / QR798",
+        "dodavatel": "kb",
+        "code": "100002202248"
+      },
+      "3838783100337": {
+        "kod": "202601041",
+        "nazov": "Gorenje DG2P7D",
+        "dodavatel": "kb",
+        "code": "100002204662"
+      },
+      "8591680194674": {
+        "kod": "202601042",
+        "nazov": "FIXED kabel USB-C/C 2 m FIXDBP2-",
+        "dodavatel": "kb",
+        "code": "100002204851"
       }
     }
   },
