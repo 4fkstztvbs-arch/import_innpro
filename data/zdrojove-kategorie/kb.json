@@ -129,13 +129,13 @@
   "Dielňa, náradie a záhrada > Záhrada a bazén > Záhradné zavlažovacie systémy": 2
  },
  "Dům a Byt": {
-  "(bez pravidla)": 1
+  "(bez pravidla)": 3
  },
  "Dům a Byt > Bydlení a doplňky": {
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Žehličky": 1
  },
  "Dům a Byt > Bydlení a doplňky > Dávkovače mýdla": {
-  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Žehličky": 9
+  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Žehličky": 11
  },
  "Dům a Byt > Bydlení a doplňky > Hodiny a budíky": {
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Hodiny a budíky": 3
@@ -152,8 +152,11 @@
  "Dům a Byt > Chytrá domácnost": {
   "Elektro, Smart Home a osvetlenie > Smart domácnosť": 1
  },
+ "Dům a Byt > Chytrá domácnost > Chytré zabezpečení > Chytré senzory": {
+  "Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart senzory": 2
+ },
  "Dům a Byt > Chytrá domácnost > Chytré žárovky": {
-  "Elektro, Smart Home a osvetlenie > Smart domácnosť": 1
+  "Elektro, Smart Home a osvetlenie > Smart domácnosť": 2
  },
  "Dům a Byt > Chytrá domácnost > Chytré zásuvky": {
   "Elektro, Smart Home a osvetlenie > Smart domácnosť": 3
@@ -171,7 +174,7 @@
   "Cestovanie, šport a outdoor > Hračky": 2
  },
  "Dům a Byt > Hračky > RC modely": {
-  "Cestovanie, šport a outdoor > Hračky": 2
+  "Cestovanie, šport a outdoor > Hračky": 1
  },
  "Dům a Byt > Hračky > Stavebnice > Ostatní stavebnice": {
   "Cestovanie, šport a outdoor > Hračky": 2
@@ -198,7 +201,7 @@
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Kuchynské pomôcky": 2
  },
  "Dům a Byt > Kuchyňské potřeby > Kuchyňské váhy": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Kuchynské pomôcky > Kuchynské váhy": 19
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Kuchynské pomôcky > Kuchynské váhy": 18
  },
  "Dům a Byt > Kuchyňské potřeby > Lisy na potraviny": {
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Kuchynské pomôcky": 1
@@ -237,7 +240,7 @@
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie": 14
  },
  "Dům a Byt > Nádobí > Dózy na potraviny": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie": 5
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie": 4
  },
  "Dům a Byt > Nádobí > Hrnce": {
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Hrnce a panvice": 29
@@ -249,19 +252,19 @@
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Hrnce a panvice": 3
  },
  "Dům a Byt > Nádobí > Pánve": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Hrnce a panvice": 26
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Hrnce a panvice": 27
  },
  "Dům a Byt > Nádobí > Pečící formy": {
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Formy na pečenie": 13
  },
  "Dům a Byt > Nádobí > Pekáče a zapékací mísy": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Formy na pečenie": 3
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Formy na pečenie": 4
  },
  "Dům a Byt > Nádobí > Poklice": {
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Hrnce a panvice": 1
  },
  "Dům a Byt > Nádobí > Sklenice a láhve": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Poháre a fľaše": 12
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Poháre a fľaše": 14
  },
  "Dům a Byt > Nádobí > Termosky a termohrnky": {
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Termosky a termohrnčeky": 1
@@ -270,7 +273,7 @@
   "(bez pravidla)": 1
  },
  "Dům a Byt > Sport a fitness": {
-  "Cestovanie, šport a outdoor > Posilňovanie a fitness": 6
+  "Cestovanie, šport a outdoor > Posilňovanie a fitness": 10
  },
  "Dům a Byt > Sport a fitness > Elektrovozítka a příslušenství > Elektrokoloběžky": {
   "Auto-moto > Elektromobilita": 7
@@ -315,7 +318,7 @@
   "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Vypínače a zásuvky": 1
  },
  "Malé spotřebiče > Fritézy a hrnce > Elektrické pánve": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Horúcovzdušné fritézy a multifunkčné hrnce": 4
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Horúcovzdušné fritézy a multifunkčné hrnce": 3
  },
  "Malé spotřebiče > Fritézy a hrnce > Fritézy": {
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Horúcovzdušné fritézy a multifunkčné hrnce": 52
@@ -333,7 +336,7 @@
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Horúcovzdušné fritézy a multifunkčné hrnce": 6
  },
  "Malé spotřebiče > Fritézy a hrnce > Rýžovary": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče": 5
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče": 6
  },
  "Malé spotřebiče > Fritézy a hrnce > Sous-Vide": {
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče": 2
@@ -357,13 +360,13 @@
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče": 1
  },
  "Malé spotřebiče > Grily, pekárny, vařiče > Pece na pizzu": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče": 13
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče": 12
  },
  "Malé spotřebiče > Kávovary a espressa > Automatická espressa": {
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 17
  },
  "Malé spotřebiče > Kávovary a espressa > Káva": {
-  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 25
+  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 23
  },
  "Malé spotřebiče > Kávovary a espressa > Kávovary na kapsle": {
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 12
@@ -372,7 +375,7 @@
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 48
  },
  "Malé spotřebiče > Kávovary a espressa > Mlýnky na kávu": {
-  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 5
+  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 4
  },
  "Malé spotřebiče > Kávovary a espressa > Moka konvice a frenchpressy": {
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 13
@@ -381,13 +384,13 @@
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 9
  },
  "Malé spotřebiče > Kávovary a espressa > Pákové kávovary": {
-  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 14
+  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 15
  },
  "Malé spotřebiče > Kávovary a espressa > Překapávače": {
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Kávovary a espressá": 10
  },
  "Malé spotřebiče > Kuchyňské roboty a kráječe > Kráječe potravin": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 20
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 19
  },
  "Malé spotřebiče > Kuchyňské roboty a kráječe > Kuchyňské roboty": {
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 16
@@ -396,13 +399,13 @@
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 10
  },
  "Malé spotřebiče > Kuchyňské roboty a kráječe > Mixéry a šlehače > Mixéry > Stolní mixéry": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 40
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 39
  },
  "Malé spotřebiče > Kuchyňské roboty a kráječe > Mixéry a šlehače > Mixéry > Tyčové mixéry": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 19
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 18
  },
  "Malé spotřebiče > Kuchyňské roboty a kráječe > Mixéry a šlehače > Šlehače": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 12
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 11
  },
  "Malé spotřebiče > Kuchyňské roboty a kráječe > Mixéry a šlehače > Zmrzlinovače a jogurtovače": {
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače": 18
@@ -414,7 +417,7 @@
   "Domáce spotrebiče a domácnosť": 4
  },
  "Malé spotřebiče > Ostatní domáci spotřebiče": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Ostatné domáce spotrebiče": 7
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Ostatné domáce spotrebiče": 6
  },
  "Malé spotřebiče > Palačinkovače a lívanečníky": {
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče": 4
@@ -429,7 +432,7 @@
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Meteostanice": 3
  },
  "Malé spotřebiče > Potřeby pro domácnost > Sušičky ovoce a potravin": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sušičky potravín": 16
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sušičky potravín": 15
  },
  "Malé spotřebiče > Potřeby pro domácnost > Vakuovačky a svářečky fólií": {
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Vákuovačky a zváračky fólií": 11
@@ -438,7 +441,7 @@
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Vákuovačky a zváračky fólií": 16
  },
  "Malé spotřebiče > Potřeby pro domácnost > Vakuovačky a svářečky fólií > Vakuovačky a svářečky": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Vákuovačky a zváračky fólií": 13
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Vákuovačky a zváračky fólií": 14
  },
  "Malé spotřebiče > Příprava nápojů > Čaje": {
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 1
@@ -453,13 +456,13 @@
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 6
  },
  "Malé spotřebiče > Příprava nápojů > Odšťavňovače": {
-  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 9
+  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 10
  },
  "Malé spotřebiče > Příprava nápojů > Příslušenství pro filtrační konvice": {
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 27
  },
  "Malé spotřebiče > Příprava nápojů > Rychlovarné konvice": {
-  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 69
+  "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 68
  },
  "Malé spotřebiče > Příprava nápojů > Sirupy a lahve pro výrobníky sody": {
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 2
@@ -471,22 +474,22 @@
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 6
  },
  "Malé spotřebiče > Příslušenství k malým spotřebičům": {
-  "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 21
+  "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 22
  },
  "Malé spotřebiče > Příslušenství k malým spotřebičům > Filtry do vysavačů": {
   "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 23
  },
  "Malé spotřebiče > Příslušenství k malým spotřebičům > Příslušenství k vysavačům": {
-  "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 46
+  "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 45
  },
  "Malé spotřebiče > Příslušenství k malým spotřebičům > Příslušenství k žehlení": {
-  "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 14
+  "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 13
  },
  "Malé spotřebiče > Příslušenství k malým spotřebičům > Příslušenství ke grilům": {
   "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 1
  },
  "Malé spotřebiče > Příslušenství k malým spotřebičům > Příslušenství ke kávovarům": {
-  "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 34
+  "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 32
  },
  "Malé spotřebiče > Příslušenství k malým spotřebičům > Příslušenství ke kuchyňským robotům": {
   "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 3
@@ -495,13 +498,13 @@
   "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 1
  },
  "Malé spotřebiče > Příslušenství k malým spotřebičům > Sáčky do vysavačů": {
-  "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 84
+  "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 83
  },
  "Malé spotřebiče > Příslušenství k malým spotřebičům > Vůně do vysavače": {
   "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom": 2
  },
  "Malé spotřebiče > Sendvičovače, topinkovače, vaflovače > Sendvičovače": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sendvičovače, hriankovače, vaflovače": 18
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sendvičovače, hriankovače, vaflovače": 19
  },
  "Malé spotřebiče > Sendvičovače, topinkovače, vaflovače > Topinkovače": {
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sendvičovače, hriankovače, vaflovače": 25
@@ -510,7 +513,7 @@
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sendvičovače, hriankovače, vaflovače": 8
  },
  "Malé spotřebiče > Vysavače > Aku vysavače": {
-  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 12
+  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 11
  },
  "Malé spotřebiče > Vysavače > Parní mopy a čističe": {
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 10
@@ -519,22 +522,22 @@
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 20
  },
  "Malé spotřebiče > Vysavače > Robotické vysavače": {
-  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 42
+  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 46
  },
  "Malé spotřebiče > Vysavače > Tyčové vysavače": {
-  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 46
+  "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 47
  },
  "Malé spotřebiče > Vysavače > Víceúčelové vysavače": {
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 9
  },
  "Malé spotřebiče > Vzduchotechnika > Aroma difuzéry": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Aróma difuzéry": 5
+  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Aróma difuzéry": 6
  },
  "Malé spotřebiče > Vzduchotechnika > Čističky vzduchu": {
   "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 8
  },
  "Malé spotřebiče > Vzduchotechnika > Odvlhčovače vzduchu": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Odvlhčovače vzduchu": 4
+  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Odvlhčovače vzduchu": 5
  },
  "Malé spotřebiče > Vzduchotechnika > Topidla": {
   "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Vykurovanie a ohrev vody > Ohrievače a vykurovacie telesá": 6
@@ -582,13 +585,13 @@
   "Zdravie a starostlivosť > Prístroje na tvár": 3
  },
  "Péče o tělo, zdraví > Elektrické dečky": {
-  "Zdravie a starostlivosť > Starostlivosť o zdravie": 21
+  "Zdravie a starostlivosť > Starostlivosť o zdravie": 23
  },
  "Péče o tělo, zdraví > Elektrické manikúry a pedikúry": {
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 1
  },
  "Péče o tělo, zdraví > Holicí strojky": {
-  "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 11
+  "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 12
  },
  "Péče o tělo, zdraví > Holicí strojky > Dámské holicí strojky a depilátory": {
   "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 2
@@ -597,16 +600,16 @@
   "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 17
  },
  "Péče o tělo, zdraví > Holicí strojky > Pánské holicí strojky": {
-  "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 7
+  "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 6
  },
  "Péče o tělo, zdraví > Holicí strojky > Příslušenství k holicím strojkům": {
-  "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 11
+  "Zdravie a starostlivosť > Holiace strojčeky a epilátory": 12
  },
  "Péče o tělo, zdraví > Masážní přístroje": {
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 1
  },
  "Péče o tělo, zdraví > Masážní přístroje > Masážní pistole": {
-  "Zdravie a starostlivosť > Starostlivosť o zdravie": 2
+  "Zdravie a starostlivosť > Starostlivosť o zdravie": 4
  },
  "Péče o tělo, zdraví > Masážní přístroje > Masážní podložky": {
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 1
@@ -618,7 +621,7 @@
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 3
  },
  "Péče o tělo, zdraví > Osobní váhy": {
-  "Zdravie a starostlivosť > Osobné váhy": 30
+  "Zdravie a starostlivosť > Osobné váhy": 32
  },
  "Péče o tělo, zdraví > Parfémy a kosmetika > Pánské parfémy > Pánské balzámy po holení": {
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 1
@@ -630,13 +633,13 @@
   "Zdravie a starostlivosť > Monitorovanie dieťaťa": 3
  },
  "Péče o tělo, zdraví > Péče o dítě > Dětské chůvičky": {
-  "Zdravie a starostlivosť > Monitorovanie dieťaťa": 8
+  "Zdravie a starostlivosť > Monitorovanie dieťaťa": 9
  },
  "Péče o tělo, zdraví > Péče o dítě > Ostatní dětské zboží": {
   "Zdravie a starostlivosť > Monitorovanie dieťaťa": 3
  },
  "Péče o tělo, zdraví > Péče o vlasy > Fény na vlasy": {
-  "Zdravie a starostlivosť > Starostlivosť o vlasy": 67
+  "Zdravie a starostlivosť > Starostlivosť o vlasy": 69
  },
  "Péče o tělo, zdraví > Péče o vlasy > Hřebeny na vlasy": {
   "Zdravie a starostlivosť > Starostlivosť o vlasy": 3
@@ -648,16 +651,16 @@
   "Zdravie a starostlivosť > Starostlivosť o vlasy": 5
  },
  "Péče o tělo, zdraví > Péče o vlasy > Zastřihovače": {
-  "Zdravie a starostlivosť > Starostlivosť o vlasy": 41
+  "Zdravie a starostlivosť > Starostlivosť o vlasy": 45
  },
  "Péče o tělo, zdraví > Péče o vlasy > Žehličky na vlasy, krepovací kleště": {
-  "Zdravie a starostlivosť > Starostlivosť o vlasy": 36
+  "Zdravie a starostlivosť > Starostlivosť o vlasy": 38
  },
  "Péče o tělo, zdraví > Péče o zdraví > Inhalátory": {
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 1
  },
  "Péče o tělo, zdraví > Péče o zdraví > Ostatní péče o zdraví": {
-  "Zdravie a starostlivosť > Starostlivosť o zdravie": 11
+  "Zdravie a starostlivosť > Starostlivosť o zdravie": 20
  },
  "Péče o tělo, zdraví > Péče o zdraví > Teploměry": {
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 4
@@ -669,13 +672,13 @@
   "Zdravie a starostlivosť > Starostlivosť o zdravie": 1
  },
  "Péče o tělo, zdraví > Péče o zuby > Elektrické zubní kartáčky": {
-  "Zdravie a starostlivosť > Starostlivosť o zuby": 56
+  "Zdravie a starostlivosť > Starostlivosť o zuby": 59
  },
  "Péče o tělo, zdraví > Péče o zuby > Příslušenství k zubním kartáčkům": {
   "Zdravie a starostlivosť > Starostlivosť o zuby": 70
  },
  "Péče o tělo, zdraví > Péče o zuby > Ústní sprchy": {
-  "Zdravie a starostlivosť > Starostlivosť o zuby": 9
+  "Zdravie a starostlivosť > Starostlivosť o zuby": 10
  },
  "Péče o tělo, zdraví > Péče o zuby > Zubní kartáčky": {
   "Zdravie a starostlivosť > Starostlivosť o zuby": 9
@@ -693,7 +696,7 @@
   "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné konzoly": 10
  },
  "Počítače, kancelář > Herní zařízení > Herní ovladače > Volanty": {
-  "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné konzoly": 2
+  "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné konzoly": 3
  },
  "Počítače, kancelář > Herní zařízení > Herní příslušenství": {
   "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné konzoly": 1
@@ -735,10 +738,10 @@
   "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 5
  },
  "Počítače, kancelář > Monitory": {
-  "Počítače, mobily a tablety > Monitory a PC periférie > Monitory": 2
+  "Počítače, mobily a tablety > Monitory a PC periférie > Monitory": 3
  },
  "Počítače, kancelář > Monitory > LCD monitory": {
-  "Počítače, mobily a tablety > Monitory a PC periférie > Monitory": 9
+  "Počítače, mobily a tablety > Monitory a PC periférie > Monitory": 8
  },
  "Počítače, kancelář > Monitory > Plátna a projektory > Držáky k projektorům": {
   "Počítače, mobily a tablety > Monitory a PC periférie > Monitory": 1
@@ -762,7 +765,7 @@
   "Počítače, mobily a tablety > Disky a pamäťové médiá > Pamäťové karty": 12
  },
  "Počítače, kancelář > Paměťová média > USB flash disky": {
-  "Počítače, mobily a tablety > Disky a pamäťové médiá > USB kľúče": 5
+  "Počítače, mobily a tablety > Disky a pamäťové médiá > USB kľúče": 6
  },
  "Počítače, kancelář > PC periferie > Klávesnice": {
   "Počítače, mobily a tablety > Monitory a PC periférie > PC periférie": 10
@@ -786,19 +789,22 @@
   "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Príslušenstvo k notebookom": 8
  },
  "Počítače, kancelář > Příslušenství k notebookům > Nabíječky k notebookům": {
-  "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Príslušenstvo k notebookom": 4
+  "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Príslušenstvo k notebookom": 3
  },
  "Počítače, kancelář > Příslušenství k notebookům > Ostatní příslušenství k notebookům": {
   "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Príslušenstvo k notebookom": 4
  },
- "Počítače, kancelář > Příslušenství k tabletům > Ostatní k tabletu": {
+ "Počítače, kancelář > Příslušenství k tabletům": {
   "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Tablety": 1
+ },
+ "Počítače, kancelář > Příslušenství k tabletům > Ostatní k tabletu": {
+  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Tablety": 2
  },
  "Počítače, kancelář > Síťové prvky > 3G/LTE modemy": {
   "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 5
  },
  "Počítače, kancelář > Síťové prvky > Extendery": {
-  "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 2
+  "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 4
  },
  "Počítače, kancelář > Síťové prvky > IP kamery": {
   "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 2
@@ -807,13 +813,13 @@
   "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 1
  },
  "Počítače, kancelář > Síťové prvky > Síťové karty": {
-  "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 14
+  "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 17
  },
  "Počítače, kancelář > Síťové prvky > Switche": {
-  "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 16
+  "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 19
  },
  "Počítače, kancelář > Síťové prvky > WiFi routery": {
-  "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 56
+  "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty": 60
  },
  "Počítače, kancelář > Skartovačky a laminovačky": {
   "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 2
@@ -822,10 +828,10 @@
   "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Mini PC": 2
  },
  "Počítače, kancelář > Tablety": {
-  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Tablety": 28
+  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Tablety": 30
  },
  "Počítače, kancelář > Tiskárny a skenery": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Tlačiarne, skenery a spotrebný materiál": 6
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Tlačiarne, skenery a spotrebný materiál": 5
  },
  "Počítače, kancelář > Tiskárny a skenery > Fototiskárny": {
   "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Tlačiarne, skenery a spotrebný materiál": 1
@@ -834,13 +840,13 @@
   "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Tlačiarne, skenery a spotrebný materiál": 15
  },
  "Počítače, kancelář > Tiskárny a skenery > Inkousty": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Tlačiarne, skenery a spotrebný materiál": 118
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Tlačiarne, skenery a spotrebný materiál": 121
  },
  "Počítače, kancelář > Tiskárny a skenery > Laserové tiskárny": {
   "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Tlačiarne, skenery a spotrebný materiál": 2
  },
  "Počítače, kancelář > Tiskárny a skenery > Multifunkční tiskárny > Inkoustové multifunkční tiskárny": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Tlačiarne, skenery a spotrebný materiál": 29
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Tlačiarne, skenery a spotrebný materiál": 32
  },
  "Počítače, kancelář > Tiskárny a skenery > Multifunkční tiskárny > Laserové multifunkční tiskárny": {
   "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Tlačiarne, skenery a spotrebný materiál": 3
@@ -864,22 +870,22 @@
   "Auto-moto > Elektronika do auta": 2
  },
  "Telefony, Foto, GPS > Powerbanky": {
-  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Powerbanky": 9
+  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Powerbanky": 14
  },
  "Telefony, Foto, GPS > Příslušenství k fotoaparátům > Ostatní příslušenství k fotoaparátům": {
   "TV, audio, video a foto technika > Foto a príslušenstvo": 1
  },
  "Telefony, Foto, GPS > Příslušenství pro mobilní telefony a GPS > Držáky na mobily": {
-  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Držiaky na mobily": 21
+  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Držiaky na mobily": 22
  },
  "Telefony, Foto, GPS > Příslušenství pro mobilní telefony a GPS > HandsFree": {
   "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom": 5
  },
  "Telefony, Foto, GPS > Příslušenství pro mobilní telefony a GPS > Kabely pro mobily": {
-  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom": 12
+  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom": 14
  },
  "Telefony, Foto, GPS > Příslušenství pro mobilní telefony a GPS > Nabíječky pro mobily": {
-  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Nabíjačky pre mobily": 41
+  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Nabíjačky pre mobily": 45
  },
  "Telefony, Foto, GPS > Příslušenství pro mobilní telefony a GPS > Ochranné fólie pro mobilní telefony": {
   "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom": 2
@@ -888,16 +894,16 @@
   "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom": 7
  },
  "Telefony, Foto, GPS > Příslušenství pro mobilní telefony a GPS > Pouzdra na mobilní telefony": {
-  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Puzdrá na mobilné telefóny": 205
+  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Puzdrá na mobilné telefóny": 217
  },
  "Telefony, Foto, GPS > Příslušenství pro mobilní telefony a GPS > Příslušenství pro chytré hodinky": {
-  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom": 8
+  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom": 10
  },
  "Telefony, Foto, GPS > Příslušenství pro mobilní telefony a GPS > Sim karty a kupony": {
   "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom": 3
  },
  "Telefony, Foto, GPS > Příslušenství pro mobilní telefony a GPS > Tvrzená skla pro mobilní telefony": {
-  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Tvrdené sklá a fólie": 102
+  "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Tvrdené sklá a fólie": 108
  },
  "Telefony, Foto, GPS > SMART nositelná elektronika > Chytré brýle": {
   "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 2
@@ -912,7 +918,7 @@
   "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika": 2
  },
  "Telefony, Foto, GPS > Telefony > Chytré telefony": {
-  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Smart telefóny": 127
+  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Smart telefóny": 126
  },
  "Telefony, Foto, GPS > Telefony > Domácí telefony > Bezdrátové telefony": {
   "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Tlačidlové telefóny": 8
@@ -921,7 +927,7 @@
   "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Tlačidlové telefóny": 3
  },
  "Telefony, Foto, GPS > Telefony > Tlačítkové telefony": {
-  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Tlačidlové telefóny": 25
+  "Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Tlačidlové telefóny": 27
  },
  "Telefony, Foto, GPS > Vysílačky": {
   "TV, audio, video a foto technika > Audio technika": 6
@@ -930,7 +936,7 @@
   "TV, audio, video a foto technika > AV káble": 3
  },
  "TV, audio, video > Audio - video kabely > HDMI kabely": {
-  "TV, audio, video a foto technika > AV káble": 1
+  "TV, audio, video a foto technika > AV káble": 2
  },
  "TV, audio, video > Audio - video kabely > Redukce": {
   "TV, audio, video a foto technika > AV káble": 4
@@ -957,7 +963,7 @@
   "TV, audio, video a foto technika > Audio technika > Soundbary": 7
  },
  "TV, audio, video > Auto HiFi > Autorádia > Autorádia s CD": {
-  "Auto-moto > Elektronika do auta": 3
+  "Auto-moto > Elektronika do auta": 4
  },
  "TV, audio, video > Auto HiFi > Autorádia > Autorádia s USB": {
   "Auto-moto > Elektronika do auta": 2
@@ -977,9 +983,6 @@
  "TV, audio, video > Digitální příjem > Satelitní přijímače": {
   "TV, audio, video a foto technika > Antény a satelity > Satelitné prijímače a set-top boxy": 1
  },
- "TV, audio, video > Drony": {
-  "(bez pravidla)": 1
- },
  "TV, audio, video > Příslušenství k TV, audio, video": {
   "TV, audio, video a foto technika > Príslušenstvo k TV, audio a video technike": 7
  },
@@ -990,10 +993,7 @@
   "TV, audio, video a foto technika > Príslušenstvo k TV, audio a video technike": 2
  },
  "TV, audio, video > Příslušenství k TV, audio, video > Dálkové ovladače": {
-  "TV, audio, video a foto technika > Diaľkové ovládače": 6
- },
- "TV, audio, video > Příslušenství k TV, audio, video > TV držáky": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače": 5
  },
  "TV, audio, video > Reproduktory > Bezdrátové reproduktory": {
   "TV, audio, video a foto technika > Audio technika > HiFi a domáce reproduktory": 14
@@ -1008,7 +1008,7 @@
   "TV, audio, video a foto technika > Audio technika > HiFi a domáce reproduktory": 1
  },
  "TV, audio, video > Sluchátka > Bezdrátová": {
-  "TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá": 31
+  "TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá": 33
  },
  "TV, audio, video > Sluchátka > Drátová": {
   "TV, audio, video a foto technika > Audio technika > Slúchadlá > Drôtové slúchadlá": 14
@@ -1017,7 +1017,7 @@
   "TV, audio, video a foto technika > Audio technika > Slúchadlá": 3
  },
  "TV, audio, video > Sluchátka > True Wireless": {
-  "TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá": 5
+  "TV, audio, video a foto technika > Audio technika > Slúchadlá > Bezdrôtové slúchadlá": 7
  },
  "TV, audio, video > Televizory > LED televize": {
   "TV, audio, video a foto technika > Televízory": 9
@@ -1056,7 +1056,7 @@
   "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Chladničky": 8
  },
  "Velké spotřebiče > Ledničky > Monoklimatické ledničky": {
-  "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Chladničky": 22
+  "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Chladničky": 21
  },
  "Velké spotřebiče > Ledničky > Příslušenství k ledničkám": {
   "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Chladničky": 6
@@ -1071,7 +1071,7 @@
   "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Mrazničky": 11
  },
  "Velké spotřebiče > Myčky nádobí > Myčky nádobí 45 cm": {
-  "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Umývačky riadu": 8
+  "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Umývačky riadu": 7
  },
  "Velké spotřebiče > Myčky nádobí > Myčky nádobí 60 cm": {
   "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Umývačky riadu": 15
@@ -1083,10 +1083,10 @@
   "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Umývačky riadu": 1
  },
  "Velké spotřebiče > Pračky > Pračky s vrchním plněním": {
-  "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Práčky": 18
+  "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Práčky": 17
  },
  "Velké spotřebiče > Pračky > Pračky zepředu plněné": {
-  "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Práčky": 50
+  "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Práčky": 49
  },
  "Velké spotřebiče > Pračky > Příslušenství k pračkám a sušičkám": {
   "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Práčky": 24
@@ -1110,7 +1110,7 @@
   "Domáce spotrebiče a domácnosť > Veľké domáce spotrebiče > Vinotéky a vitríny": 12
  },
  "Velké spotřebiče > Vytápění a ohřev vody > Ohřívače vody": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Vykurovanie a ohrev vody": 10
+  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Vykurovanie a ohrev vody": 11
  },
  "Vestavné spotřebiče > Digestoře > Filtry do digestoří": {
   "Domáce spotrebiče a domácnosť > Varenie a pečenie > Digestory": 1
@@ -1134,7 +1134,7 @@
   "Domáce spotrebiče a domácnosť > Varenie a pečenie > Varné dosky": 1
  },
  "Vestavné spotřebiče > Varné desky > Indukční varné desky": {
-  "Domáce spotrebiče a domácnosť > Varenie a pečenie > Varné dosky": 30
+  "Domáce spotrebiče a domácnosť > Varenie a pečenie > Varné dosky": 29
  },
  "Vestavné spotřebiče > Varné desky > Plynové varné desky": {
   "Domáce spotrebiče a domácnosť > Varenie a pečenie > Varné dosky": 11
