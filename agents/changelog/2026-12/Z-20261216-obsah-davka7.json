@@ -1,0 +1,291 @@
+{
+  "id": "Z-20261216-obsah-davka7",
+  "datum": "2026-12-16",
+  "rola": "obsah",
+  "uloha": "T-20261216-obsah-ai-experiment",
+  "experiment": "E-20261216-obsah-ai-styl",
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-16 (rozšírenie experimentu AI štýl na 40 testových)",
+  "zhrnutie": "Rozšírenie experimentu: 23 ďalších testových produktov (predávané, vybrané podľa objednávok) prepísaných do AI štýlu po slovensky; české popisy (Televes, F konektor) preložené.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "dd68cad0-92c5-11f1-9a83-bc2411833e01",
+      "model": "baterka-superfire-tf02",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "591d0572-a5a1-11f1-b4e5-bc2411e8af0e",
+      "model": "celovka-superfire-hl05-l",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "732ca0f6-92c5-11f1-8576-bc2411833e01",
+      "model": "zivica-anycubic-abs-like-pro-2--cierna-",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "22509560-92c6-11f1-8c21-bc2411833e01",
+      "model": "inteligentny-wifi-spinac-na-zaluzie-meross-mrs100ma-eu-matter",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "432009ba-92c6-11f1-8ce4-bc2411833e01",
+      "model": "paska-niimbot-c1--biela",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "18243254-ae46-11f1-a411-bc2411e8af0e",
+      "model": "odstranovac-zapachu-n60-pre-podstielku-petkit-purobot-ultra--3-ks",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "0b19e076-b234-11f1-a8a8-bc2411e8af0e",
+      "model": "petkit-pura-max-2-krmivo-pre-macky",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "577b096a-c1eb-11f1-9f86-bc24110eff41",
+      "model": "cycplus-as100-pocket-se-airbank---mini-pumpa-na-bicykel",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "734caed2-92c5-11f1-b312-bc2411833e01",
+      "model": "zivica-anycubic-dlp-craftsman--bezova",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "b3b0a62c-92c5-11f1-a2d6-bc2411833e01",
+      "model": "detektor-drotov-uni-t-ut25cl",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "8f1d3188-9845-11f1-819e-bc24110eff41",
+      "model": "godox-lc500r-mini-studiove-osvetlenie",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "1e7cbd02-95ea-11f1-85cf-bc24110eff41",
+      "model": "holograficka-samolepiaca-folia-htvront--30-5-cm--90-cm--tyrkysova",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "13e31b32-92d6-11f1-82c6-bc24110eff41",
+      "model": "solight-lista-pre-akumulatorovu-pilu-rnp100-a-a1",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "3a8cf2f4-9460-11f1-b9d9-bc2411e8af0e",
+      "model": "radio-kruger-matz-km0838-sos-fm--am--powerbanka-10000mah--svitilna--solar--dynamo",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "b976bb60-bad8-11f1-8044-bc24110eff41",
+      "model": "inteligentny-termostat-wifi-avatto-wt20r-eh-16a-w-wifi",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "743f7460-a417-11f1-8369-bc2411e8af0e",
+      "model": "konektor-f-7-2-mm",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "16683e7e-92c6-11f1-a485-bc2411833e01",
+      "model": "linogy-aa-li-ion-pro-bateria-sada-sada-8-ks",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "e38433aa-92ac-11f1-8bd8-bc2411833e01",
+      "model": "evolveo-strongvision-lte-cloud",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "24fcf06a-92c6-11f1-a880-bc2411833e01",
+      "model": "filament-elegoo-rapid-pla-cierny-5-kg",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "1304dab2-9460-11f1-be26-bc2411e8af0e",
+      "model": "kabel-koaxialni-televes-t100-pe-215501-cu-100m-6-6-mm-venkovni",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "e878ceea-b8e3-11f1-bfcb-bc2411cab27b",
+      "model": "laserovy-dialkomer-fanttik-a10-pro-2-v-1",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "56bed736-cc22-11f1-9c47-bc2411e8af0e",
+      "model": "reproduktory-edifier-r1855db-2-0-cierne",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "-",
+      "guid": "2f59d3ba-92d6-11f1-98e7-bc24110eff41",
+      "model": "solight-nahradny-napajaci-zdroj-k-led-panelom",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields pri všetkých 23; opravené stray </th> (Avatto) a preklep (Anycubic DLP).",
+  "trvanlivost": "trvalá",
+  "navrat": "pôvodné popisy nie sú zálohované v repozitári; návrat len na Martinov pokyn"
+}

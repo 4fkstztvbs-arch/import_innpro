@@ -17,10 +17,10 @@ Ak testovým produktom prepíšeme dlhý popis do AI štýlu (priama odpoveď v 
 
 ## Skupiny
 
-- TEST: 17 predávaných produktov s AI zobrazeniami, popis prepísaný 16. 12. 2026 (Samsung HW-B420F vypustený, už mal AI formu).
-- KONTROLA: 17 podobných predávaných produktov (párované podľa kategórie a zobrazení), nemenené.
+- TEST: 40 predávaných produktov (17 s AI zobrazeniami + 23 vybraných podľa objednávok), popis prepísaný 16. 12. 2026 (Samsung HW-B420F vypustený, už mal AI formu).
+- KONTROLA: 40 podobných predávaných produktov (párované podľa kategórie a zobrazení), nemenené.
 - Zoznam a východiskové čísla: súkromný súbor (nie v repozitári).
-- Záznamy zmien: Z-20261216-obsah-davka1 až davka6 (testové), pozri aj backlog T-20261216-obsah-ai-experiment.
+- Záznamy zmien: Z-20261216-obsah-davka1 až davka7 (testové), pozri aj backlog T-20261216-obsah-ai-experiment.
 
 ## Obdobia
 

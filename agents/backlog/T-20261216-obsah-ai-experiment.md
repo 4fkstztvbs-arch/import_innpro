@@ -39,3 +39,5 @@ Mimo experimentu už 16. 12. prepísané (nie sú ani test, ani kontrola): GL.iN
 
 
 Stav 16. 12. večer: všetkých 17 testových prepísaných (Samsung vypustený, takže 17 testových a 17 kontrolných). Vyhodnotenie 23. 12. (7 dní) a 30. 12. (14 dní), meria rola meranie, nezávislé overenie seo.
+
+Rozšírenie 16. 12. večer (Martin: aspoň 40): pridaných 23 testových a 23 kontrolných párov, všetky testové prepísané; zoznam v E-20261216-obsah-ai-styl-skupiny.csv.
