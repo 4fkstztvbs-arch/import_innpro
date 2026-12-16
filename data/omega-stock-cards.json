@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601032,
+    "nextCardNumber": 202601036,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6188,6 +6188,30 @@
         "nazov": "Potah sedadla vyhřívaný s termostatem 12V LADDER šedý 04117",
         "dodavatel": "atos",
         "code": "CMP-04117"
+      },
+      "6974944463358": {
+        "kod": "202601032",
+        "nazov": "Magnetic Phone table stand",
+        "dodavatel": "innpro",
+        "code": "070623"
+      },
+      "6974065451906": {
+        "kod": "202601033",
+        "nazov": "ZEUSLAP Portable Monitor",
+        "dodavatel": "innpro",
+        "code": "087453"
+      },
+      "6975116295722": {
+        "kod": "202601034",
+        "nazov": "Rojeco Water Fountain",
+        "dodavatel": "innpro",
+        "code": "094855"
+      },
+      "6934915208623": {
+        "kod": "202601035",
+        "nazov": "Z50 Pro Dual GPS",
+        "dodavatel": "innpro",
+        "code": "096056"
       }
     }
   },
