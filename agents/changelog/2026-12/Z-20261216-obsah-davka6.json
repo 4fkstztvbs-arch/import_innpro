@@ -1,0 +1,143 @@
+{
+  "id": "Z-20261216-obsah-davka6",
+  "datum": "2026-12-16",
+  "rola": "obsah",
+  "uloha": "T-20261216-obsah-ai-experiment",
+  "experiment": "E-20261216-obsah-ai-styl",
+  "system": "shoptet",
+  "schvalenie": "Martin 2026-12-16 (experiment AI štýl popisov)",
+  "zhrnutie": "Testové produkty experimentu: popis prepísaný do AI štýlu (priama odpoveď v úvode, tabuľka parametrov, FAQ), po slovensky. Trina a Alien preložené z češtiny; odstránené české dotácie a odkazy na dokumenty dodávateľa.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_TSM-NEG9R.28455WPBF",
+      "guid": "48e163e6-93dc-11f1-9395-bc2411833e01",
+      "model": "Trina TSM-NEG9R.28",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        },
+        "shortDescription": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "SOL_1V404-WW",
+      "guid": "ff029c28-a0fa-11f1-a85e-bc2411e8af0e",
+      "model": "Solight 1V404-WW",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        },
+        "shortDescription": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "086336",
+      "guid": "f7985a90-a8c5-11f1-90ea-bc2411e8af0e",
+      "model": "Magcubic HY350MAX",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        },
+        "shortDescription": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "061017",
+      "guid": "a97a8e96-d598-11f1-8f8d-bc2411833e01",
+      "model": "Dreame AWH10 (mimo experimentu, omylom prepísané namiesto AWH6)",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        },
+        "shortDescription": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "087571",
+      "guid": "a6bc5060-a733-11f1-b4c8-bc2411833e01",
+      "model": "UBPet C41",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        },
+        "shortDescription": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_DONTH812",
+      "guid": "d94cec98-93dc-11f1-9a44-bc2411833e01",
+      "model": "Alien Thomson THS 812",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        },
+        "shortDescription": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        },
+        "metaDescription": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "096057",
+      "guid": "0bbb6cf4-d72b-11f1-91ee-bc2411833e01",
+      "model": "DDPAI Z50 Pro Dual 4G",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "060954",
+      "guid": "ff86700c-ca8f-11f1-80b8-bc2411833e01",
+      "model": "Dreame AWH6 (1 l)",
+      "polia": {
+        "description": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        },
+        "shortDescription": {
+          "pred": "pôvodný popis",
+          "po": "AI štýl, po slovensky"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields pre všetky; blok ps-christmas pri Solight zachovaný; DDPAI tabuľka opravená (stray </th>).",
+  "trvanlivost": "trvalá",
+  "navrat": "pôvodné popisy nie sú zálohované v repozitári; návrat len na Martinov pokyn"
+}

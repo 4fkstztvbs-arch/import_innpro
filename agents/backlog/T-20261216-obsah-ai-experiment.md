@@ -4,7 +4,7 @@ nazov: Experiment AI štýl popisov: testové stránky prepísať (kontrolné ne
 rola: obsah
 stav: v-praci
 priorita: 1
-vytvoril: koordinator
+vytvoril: martin
 vytvorene: 2026-12-16
 zavisi-od: []
 experiment: E-20261216-obsah-ai-styl
@@ -16,23 +16,26 @@ Martin 16. 12. schválil experiment: produkty, ktoré sa reálne predávajú a m
 
 ## Testové stránky (slug na premiumstore.sk)
 
-- [ ] ultrazvukovy-masazny-pristroj-na-tvar-so-svetelnou-terapiou-anlan-01-adry15-001
-- [ ] behringer-u-control-uca222-usb-audio-interface
-- [ ] monacor-hf-145-gumena-nozicka
-- [ ] mobilny-ovladac-gamesir-g8-galileo-usb-c-s-drziakom-na-telefon--sivy-n-
-- [ ] merac-lcr-uni-t-ut612
-- [ ] samsung-soundbar-hw-b420f
-- [ ] router-gl-inet-flint-2-wi-fi-6
-- [ ] strong-leap-s3-v2-google-tv-box
-- [ ] bobovr-s3-pro---popruh-s-bateriou-a-ventilatorom-pre-meta-quest-3-3s
-- [ ] tlaciaren-na-oznacovanie-kablov-niimbot-c1
-- [ ] nabijacka-skyrc-imax-b6ac-v2
-- [ ] solarni-panel-trina-tsm-neg9r-28-vertex-s--455wp-cerny-ram-1762--1134--30-mm
-- [ ] vianocne-led-cencule-solight-1v404-ww--20-m--tepla-biela--400-led--ip44
-- [ ] projektor-magcubic-hy350max
-- [ ] inteligentna-samocistiaca-toaleta-pre-macky-ubpet-c41
-- [ ] dialkovy-ovladac-alien-thomson-ths-812
-- [ ] cistiaci-prostriedok-na-tvrde-povrchy-pre-vsetky-cistiace-roboty-dreame-awh6-1-l
-- [ ] autokamera-ddpai-z50-pro-dual-4g
+- [x] ultrazvukovy-masazny-pristroj-na-tvar-so-svetelnou-terapiou-anlan-01-adry15-001
+- [x] behringer-u-control-uca222-usb-audio-interface
+- [x] monacor-hf-145-gumena-nozicka
+- [x] mobilny-ovladac-gamesir-g8-galileo-usb-c-s-drziakom-na-telefon--sivy-n-
+- [x] merac-lcr-uni-t-ut612
+- [~] samsung-soundbar-hw-b420f (už mal AI formu z 15. 12., nemenené, vypustené z experimentu aj s párom oneodio-a70)
+- [x] router-gl-inet-flint-2-wi-fi-6
+- [x] strong-leap-s3-v2-google-tv-box
+- [x] bobovr-s3-pro---popruh-s-bateriou-a-ventilatorom-pre-meta-quest-3-3s
+- [x] tlaciaren-na-oznacovanie-kablov-niimbot-c1
+- [x] nabijacka-skyrc-imax-b6ac-v2
+- [x] solarni-panel-trina-tsm-neg9r-28-vertex-s--455wp-cerny-ram-1762--1134--30-mm
+- [x] vianocne-led-cencule-solight-1v404-ww--20-m--tepla-biela--400-led--ip44
+- [x] projektor-magcubic-hy350max
+- [x] inteligentna-samocistiaca-toaleta-pre-macky-ubpet-c41
+- [x] dialkovy-ovladac-alien-thomson-ths-812
+- [x] cistiaci-prostriedok-na-tvrde-povrchy-pre-dreame-h11-… (Dreame AWH10, 500 ml)
+- [x] autokamera-ddpai-z50-pro-dual-4g
 
 Mimo experimentu už 16. 12. prepísané (nie sú ani test, ani kontrola): GL.iNet Beryl AX, GMKtec EVO-X3, Creality Falcon 2 Pro S 22 W, GameSir X5 Lite BK, Urevo Strol 2E.
+
+
+Stav 16. 12. večer: všetkých 17 testových prepísaných (Samsung vypustený, takže 17 testových a 17 kontrolných). Vyhodnotenie 23. 12. (7 dní) a 30. 12. (14 dní), meria rola meranie, nezávislé overenie seo.
