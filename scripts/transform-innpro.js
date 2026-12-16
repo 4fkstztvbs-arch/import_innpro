@@ -143,6 +143,29 @@ function xmlNum(n) { return (Math.round(n * 100) / 100).toFixed(2); }
 function stripTags(html) {
   return String(html || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 }
+// Meta popis bez tvrdení o dostupnosti: názov + až 3 krátke parametre z karty (názov hodnoty ; hodnota)
+// + názov obchodu. Dostupnosť sa v meta údajoch neuvádza (môže byť neaktuálna a vypredané produkty by
+// sa tvárili ako skladom). Bez parametrov zostane názov a výzva na pozretie parametrov a ceny.
+const META_PARAM_SKIP = /^(výrobca|model|názov|farba|ean|kód|kod|záruka|hmotnosť|rozmery balenia|obsah balenia|použitie)$/i;
+function buildMetaDescription(name, manufacturer, params, storeName, maxLen) {
+  const head = `${name}${manufacturer ? ' od ' + manufacturer : ''}`;
+  const picked = [];
+  for (const pv of params || []) {
+    const idx = pv.indexOf(';');
+    if (idx <= 0) continue;
+    const key = pv.slice(0, idx).trim();
+    const val = pv.slice(idx + 1).replace(/\s+/g, ' ').trim();
+    if (!key || !val || META_PARAM_SKIP.test(key) || val.length > 28 || /[<>]/.test(val)) continue;
+    picked.push(`${key.toLowerCase()} ${val}`);
+    if (picked.length === 3) break;
+  }
+  const tail = `PremiumStore.sk.`;
+  const body = picked.length ? `${head}: ${picked.join(', ')}. ${tail}` : `${head}. Parametre a cenu nájdete na ${storeName}.`;
+  if (body.length <= maxLen) return body;
+  const shortHead = truncateAtWord(head, Math.max(20, maxLen - tail.length - 2));
+  return picked.length ? truncateAtWord(`${shortHead}: ${picked.join(', ')}. ${tail}`, maxLen) : truncateAtWord(body, maxLen);
+}
+
 function truncateAtWord(s, maxLen) {
   if (!s || s.length <= maxLen) return s || '';
   const cut = s.slice(0, maxLen);
@@ -350,10 +373,7 @@ async function main() {
     const nameHasManufacturer = p.manufacturer && p.name.toLowerCase().includes(p.manufacturer.toLowerCase());
     const titleCore = (p.manufacturer && !nameHasManufacturer) ? `${p.name} – ${p.manufacturer}` : p.name;
     const seoTitle = buildSeoTitle(titleCore, STORE_NAME, 70);
-    const metaDescription = truncateAtWord(
-      `${p.name}${p.manufacturer && !nameHasManufacturer ? ' od ' + p.manufacturer : ''} – ${availability.toLowerCase()}. Kúpte na ${STORE_NAME}.`,
-      155
-    );
+    const metaDescription = buildMetaDescription(p.name, nameHasManufacturer ? '' : p.manufacturer, p.params, STORE_NAME, 155);
 
     candidates.push({
       code: productCode, ean: p.ean, name: p.name, category, price,
