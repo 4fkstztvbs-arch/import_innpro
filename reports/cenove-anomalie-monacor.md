@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — monacor — 2026-12-15
+# Cenové anomálie vynechané z feedu — monacor — 2026-12-16
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -70,8 +70,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | MZF-8645 | 4007754072433 | Monacor MZF-8645 Sada montážnych skrutiek | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 5.30 € | 1/8.3x | 23 |
 | MZF-8648 | 4007754160581 | Monacor MZF-8648 Sada montážnych skrutiek | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 4.30 € | 1/10.2x | 23 |
 | NA-2MJTX | 4007754192490 | Neutrik NA-2MJTX NEUTRIK XLR/6.3 mm vyrovnávací adaptér/uzemňovací izolátor | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 56.00 € | 11.2x | 35 |
-| PA-1120DMT | 4007754242935 | Monacor PA-1120DMT Digitálny modul pre ukladanie správ a časov | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 625.00 € | 11.8x | 11 |
-| PA-1140RCD | 4007754226812 | Monacor PA-1140RCD RDS tuner/CD prehrávač s USB rozhraním | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 545.00 € | 10.3x | 11 |
+| PA-1120DMT | 4007754242935 | Monacor PA-1120DMT Digitálny modul pre ukladanie správ a časov | cena mimo 8x rozsah mediánu kategórie | 74.25 € | 625.00 € | 8.4x | 10 |
 | RBT-35SR | 4007754239737 | Monacor RBT-35SR Vysokokvalitné stuhové výškové reproduktory, v páre, 12 W, 7 Ω | cena mimo 8x rozsah mediánu kategórie | 34.90 € | 340.00 € | 9.7x | 27 |
 | RF-EXPLORER/3 | 4007754232738 | Monacor RF-EXPLORER/3 RF spektrum analyzér, 15-2,700 MHz | cena mimo 8x rozsah mediánu kategórie | 54.50 € | 653.00 € | 12.0x | 5 |
 | SP-39 | 4007754226379 | Monacor SP-39 Slúchadlový reproduktor, 32 Ω | cena mimo 8x rozsah mediánu kategórie | 34.50 € | 3.60 € | 1/9.6x | 10 |
@@ -95,7 +94,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | RM/MXR-60 | 4007754275841 | IMG Stage Line RM/MXR-60 482 mm (19") sada montážnych konzol pre MXR-60 | cena mimo 8x rozsah mediánu kategórie | 195.00 € | 22.50 € | 1/8.7x | 26 |
 | RM/MXR-80 | 4007754275858 | IMG Stage Line RM/MXR-80 482 mm sada montážnych konzol pre MXR-80 | cena mimo 8x rozsah mediánu kategórie | 195.00 € | 22.50 € | 1/8.7x | 26 |
 | IT-400DTM | 4007754417647 | Monacor IT-400DTM Weatherproof active 2-way horn speaker (music horn) with integ | cena mimo 8x rozsah mediánu kategórie | 95.90 € | 873.00 € | 9.1x | 15 |
-| PA-1200IRD | 4007754418002 | Monacor PA-1200IRD Internet radio DAB+/FM RDS tuner insertion with BT and USB in | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 439.00 € | 8.3x | 11 |
 | R-H6200T/SW | 8588008802427 | ARVOX R-H6200T/SW Štadiónový reproduktor | cena mimo 8x rozsah mediánu kategórie | 69.90 € | 712.50 € | 10.2x | 17 |
 | RM-4125DX | 4007754428261 | Monacor RM-4125DX 482 mm (19") mounting bracket kit for PA-4125DX and PA-4125DX/ | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 41.90 € | 1/19.9x | 10 |
 | WM-4125DX | 4007754428278 | Monacor WM-4125DX Wall mounting bracket for PA-4125DX and PA-4125DX/DT | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 22.00 € | 1/37.9x | 10 |
@@ -113,5 +111,5 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | BOBHP15MM10M0 | 3700752706904 | Plugg BOBHP15MM10M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 13.90 € | 1/16.0x | 25 |
 | BOBHP15MM20M0 | 3700752706911 | Plugg BOBHP15MM20M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 25.50 € | 1/8.7x | 25 |
 | BOBHP25MM10M0 | 3700752706942 | Plugg BOBHP25MM10M0 Speaker Cable | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 21.00 € | 1/10.6x | 25 |
-| HPMA-RACKKIT1 | 8054301339828 | Helvia HPMA-RACKKIT1 Rack-Mount Kit for HELVIA HPMA Series Mixer Amplifiers | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 6.00 € | 1/8.8x | 11 |
+| HPMA-RACKKIT1 | 8054301339828 | Helvia HPMA-RACKKIT1 Rack-Mount Kit for HELVIA HPMA Series Mixer Amplifiers | cena mimo 8x rozsah mediánu kategórie | 74.25 € | 6.00 € | 1/12.4x | 10 |
 | LINK-2150 | 5903181690143 | LAUD LINK-2150 Inštalačný reproduktorový kábel 100 V, 2 × 1,5 mm², samozhášavý,  | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 1.80 € | 1/123.9x | 25 |
