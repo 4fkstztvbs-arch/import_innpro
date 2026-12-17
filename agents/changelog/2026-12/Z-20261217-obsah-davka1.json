@@ -8,9 +8,90 @@
   "schvalenie": "bez-schvalenia (povolene zapisy do eshopu; pravidlo Martin 1. 12. - ziadna cestina)",
   "zhrnutie": "Preklad z češtiny do slovenčiny a prepis do AI formy: 3 držiaky hasiaceho prístroja Sixtol CAR FIRE 2/3/4.",
   "polozky": [
-    {"typ": "produkt", "kod": "AT_TOC-SX1396", "guid": "629e34b4-f834-11f1-850d-bc24110eff41", "model": "CAR FIRE 2", "polia": ["name","shortDescription","description","metaTitle","metaDescription"]},
-    {"typ": "produkt", "kod": "AT_TOC-SX1397", "guid": "64e9303e-f834-11f1-89d0-bc24110eff41", "model": "CAR FIRE 3", "polia": ["name","shortDescription","description","metaTitle","metaDescription"]},
-    {"typ": "produkt", "kod": "AT_TOC-SX1398", "guid": "6742acc0-f834-11f1-b30b-bc24110eff41", "model": "CAR FIRE 4", "polia": ["name","shortDescription","description","metaTitle","metaDescription"]}
+    {
+      "typ": "produkt",
+      "kod": "AT_TOC-SX1396",
+      "guid": "629e34b4-f834-11f1-850d-bc24110eff41",
+      "model": "CAR FIRE 2",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_TOC-SX1397",
+      "guid": "64e9303e-f834-11f1-89d0-bc24110eff41",
+      "model": "CAR FIRE 3",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_TOC-SX1398",
+      "guid": "6742acc0-f834-11f1-b30b-bc24110eff41",
+      "model": "CAR FIRE 4",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    }
   ],
   "overenie": "product_update vrátil updatedFields pre všetky polia",
   "trvanlivost": "trvale",
