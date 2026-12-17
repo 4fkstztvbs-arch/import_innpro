@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — monacor — 2026-12-16
+# Cenové anomálie vynechané z feedu — monacor — 2026-12-17
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -57,24 +57,26 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | STM-720-BK | 8051706393165 | Kondenzátorový hraničný mikrofón, čierny | nulová/neplatná cena |  | 0.00 € |  |  |
 | STM-720-WH | 8051706393172 | Kondenzátorový hraničný mikrofón, biely | nulová/neplatná cena |  | 0.00 € |  |  |
 | GM-5212C | 4712832616002 | Elektretový mikrofón na husom krku s káblom | nulová/neplatná cena |  | 0.00 € |  |  |
-| T-208A | 4007754026047 | Monacor T-208A 6.3 mm mono zástrčka | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 0.60 € | 1/8.3x | 35 |
+| T-208A | 4007754026047 | Monacor T-208A 6.3 mm mono zástrčka | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 0.60 € | 1/8.3x | 31 |
 | AIRMT-130 | 4007754250268 | Monacor AIRMT-130 Špičkový výškový reproduktor AIR MOTION TRANSFORMER, 60 W, 8 Ω | cena mimo 8x rozsah mediánu kategórie | 34.90 € | 305.00 € | 8.7x | 27 |
-| ATT-19100 | 4007754205626 | Monacor ATT-19100 6-pásmový ovládač hlasitosti PA pre 482 mm (19") inštaláciu do | cena mimo 8x rozsah mediánu kategórie | 41.50 € | 378.00 € | 9.1x | 35 |
-| CDMX-3 | 4007754210811 | Monacor CDMX-3 Ovládací kábel, 100 m | cena mimo 8x rozsah mediánu kategórie | 10.90 € | 185.00 € | 17.0x | 11 |
-| CR-2016 |  | Panasonic CR-2016 Lítiové batérie CR2016 | cena mimo 8x rozsah mediánu kategórie | 36.00 € | 1.90 € | 1/18.9x | 9 |
+| ATT-19100 | 4007754205626 | Monacor ATT-19100 6-pásmový ovládač hlasitosti PA pre 482 mm (19") inštaláciu do | cena mimo 8x rozsah mediánu kategórie | 42.00 € | 378.00 € | 9.0x | 34 |
+| CC-142 | 4050821808435 | ORG CC-142 2-vodičová pripojovacia svorka od WAGO | cena mimo 8x rozsah mediánu kategórie | 10.50 € | 0.80 € | 1/13.1x | 11 |
+| CDMX-3 | 4007754210811 | Monacor CDMX-3 Ovládací kábel, 100 m | cena mimo 8x rozsah mediánu kategórie | 10.90 € | 185.00 € | 17.0x | 13 |
+| CR-2016 |  | Panasonic CR-2016 Lítiové batérie CR2016 | cena mimo 8x rozsah mediánu kategórie | 35.95 € | 1.90 € | 1/18.9x | 10 |
 | DM-70/SW | 4007754094039 | Monacor DM-70/SW Dynamický mikrofón | cena mimo 8x rozsah mediánu kategórie | 63.75 € | 7.90 € | 1/8.1x | 24 |
-| HF-155 | 4007754115031 | Monacor HF-155 Gumená nožička | cena mimo 8x rozsah mediánu kategórie | 11.90 € | 1.10 € | 1/10.8x | 9 |
 | LST-6 | 4007754176872 | Monacor LST-6 Pár univerzálnych držiakov | cena mimo 8x rozsah mediánu kategórie | 4.40 € | 45.50 € | 10.3x | 8 |
-| MCS-180 | 4007754166415 | Monacor MCS-180 Zásuvková lišta pre montáž do racku | cena mimo 8x rozsah mediánu kategórie | 4.30 € | 165.00 € | 38.4x | 8 |
+| MCS-180 | 4007754166415 | Monacor MCS-180 Zásuvková lišta pre montáž do racku | cena mimo 8x rozsah mediánu kategórie | 3.50 € | 165.00 € | 47.1x | 8 |
 | MKTA-10 | 4007754221978 | Monacor MKTA-10 Fóliový kondenzátor MKT, 250 V | cena mimo 8x rozsah mediánu kategórie | 5.70 € | 0.70 € | 1/8.1x | 16 |
-| MZF-8645 | 4007754072433 | Monacor MZF-8645 Sada montážnych skrutiek | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 5.30 € | 1/8.3x | 23 |
-| MZF-8648 | 4007754160581 | Monacor MZF-8648 Sada montážnych skrutiek | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 4.30 € | 1/10.2x | 23 |
-| NA-2MJTX | 4007754192490 | Neutrik NA-2MJTX NEUTRIK XLR/6.3 mm vyrovnávací adaptér/uzemňovací izolátor | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 56.00 € | 11.2x | 35 |
+| MZF-8645 | 4007754072433 | Monacor MZF-8645 Sada montážnych skrutiek | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 5.30 € | 1/8.3x | 25 |
+| MZF-8648 | 4007754160581 | Monacor MZF-8648 Sada montážnych skrutiek | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 4.30 € | 1/10.2x | 25 |
+| NA-2MJTX | 4007754192490 | Neutrik NA-2MJTX NEUTRIK XLR/6.3 mm vyrovnávací adaptér/uzemňovací izolátor | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 56.00 € | 11.2x | 31 |
+| NF-2CB2 | 7613187001109 | Neutrik NF-2CB2 Špičkové konektory RCA | cena mimo 8x rozsah mediánu kategórie | 5.05 € | 41.50 € | 8.2x | 12 |
 | PA-1120DMT | 4007754242935 | Monacor PA-1120DMT Digitálny modul pre ukladanie správ a časov | cena mimo 8x rozsah mediánu kategórie | 74.25 € | 625.00 € | 8.4x | 10 |
 | RBT-35SR | 4007754239737 | Monacor RBT-35SR Vysokokvalitné stuhové výškové reproduktory, v páre, 12 W, 7 Ω | cena mimo 8x rozsah mediánu kategórie | 34.90 € | 340.00 € | 9.7x | 27 |
 | RF-EXPLORER/3 | 4007754232738 | Monacor RF-EXPLORER/3 RF spektrum analyzér, 15-2,700 MHz | cena mimo 8x rozsah mediánu kategórie | 54.50 € | 653.00 € | 12.0x | 5 |
 | SP-39 | 4007754226379 | Monacor SP-39 Slúchadlový reproduktor, 32 Ω | cena mimo 8x rozsah mediánu kategórie | 34.50 € | 3.60 € | 1/9.6x | 10 |
-| ST-950 | 4007754025798 | Monacor ST-950 Pružinový reproduktorový terminál | cena mimo 8x rozsah mediánu kategórie | 10.05 € | 1.00 € | 1/10.1x | 22 |
+| SPS-30/SC | 4007754179392 | Monacor SPS-30/SC Sada reproduktorových hrotov (4 ks) | cena mimo 8x rozsah mediánu kategórie | 5.10 € | 66.00 € | 12.9x | 9 |
+| ST-950 | 4007754025798 | Monacor ST-950 Pružinový reproduktorový terminál | cena mimo 8x rozsah mediánu kategórie | 10.90 € | 1.00 € | 1/10.9x | 14 |
 | TXA-1000BAG | 4007754208948 | Monacor TXA-1000BAG Ochranné puzdro | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 49.00 € | 1/8.4x | 21 |
 | TXA-1015ACCU | 4007754217254 | ORG TXA-1015ACCU Nabíjateľná olovená batéria, 12 V | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 34.50 € | 1/11.9x | 21 |
 | TXA-815ACCU | 4007754210262 | ORG TXA-815ACCU Nabíjateľná olovená batéria, 12 V | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 42.00 € | 1/9.8x | 21 |
@@ -85,9 +87,8 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | UC-900 | 4007754244281 | JTS UC-900 4-cestný anténny zlučovač | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 532.00 € | 10.0x | 9 |
 | ST-5000T | 4007754256352 | JTS ST-5000T Pultový mikrofón na husom krku | cena mimo 8x rozsah mediánu kategórie | 13.00 € | 177.00 € | 13.6x | 36 |
 | USP-124 | 4007754256345 | JTS USP-124 4-cestný rozbočovač antény | cena mimo 8x rozsah mediánu kategórie | 13.00 € | 439.00 € | 33.8x | 36 |
-| ATT-300C | 4007754260083 | Monacor ATT-300C Krabica pod omietku | cena mimo 8x rozsah mediánu kategórie | 41.50 € | 4.30 € | 1/9.7x | 35 |
-| DPVEN-03 | 4007754262919 | ORG DPVEN-03 482 mm (19") ventilačný modul, 1 U, s 3 ventilátormi | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 468.00 € | 10.6x | 23 |
-| DPVEN-04 | 4007754262926 | ORG DPVEN-04 482 mm (19") ventilačný modul, 1 U, so 4 ventilátormi | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 570.00 € | 13.0x | 23 |
+| DPVEN-03 | 4007754262919 | ORG DPVEN-03 482 mm (19") ventilačný modul, 1 U, s 3 ventilátormi | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 468.00 € | 10.6x | 25 |
+| DPVEN-04 | 4007754262926 | ORG DPVEN-04 482 mm (19") ventilačný modul, 1 U, so 4 ventilátormi | cena mimo 8x rozsah mediánu kategórie | 44.00 € | 570.00 € | 13.0x | 25 |
 | CH-8 | 4007754261134 | JTS CH-8 Transportný kufrík s funkciou nabíjania | cena mimo 8x rozsah mediánu kategórie | 27.45 € | 1263.00 € | 46.0x | 14 |
 | G3CH-2 | 4007754268591 | JTS G3CH-2 Nabíjacia stanica | cena mimo 8x rozsah mediánu kategórie | 27.45 € | 234.00 € | 8.5x | 14 |
 | ATS-80EM | 4007754273793 | Monacor ATS-80EM Earphone microphone for ATS 80T | cena mimo 8x rozsah mediánu kategórie | 376.50 € | 26.50 € | 1/14.2x | 6 |
