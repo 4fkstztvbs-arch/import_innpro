@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-16 08:58 UTC.
+Kontrola z 2026-12-17 00:56 UTC.
 
-Solight pri **459** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **463** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -64,7 +64,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `V22` | Solight skúšačka, LCD, AC napätie: 12 - 230V | 10 | 500 |
 | `WZ430-1` | Solight LED žiarovka, miniglobe, 8W, E14, 4000K, 720lm, biel | 10 | 100 |
 | `1P26` | Solight viazacie nylonové pásky, 3,6 x 200mm, čierna, 100ks | 10 | 100 |
-| `P74` | Solight zástrčka priama, IP20, biela | 10 | 100 |
 | `P72` | Solight zásuvka priama, IP20, biela | 10 | 100 |
 | `P81` | Solight rozbočka, 3x 2,5A, biela | 10 | 100 |
 | `PX05` | Solight prenosný držiak na predlžovacie káble | 10 | 100 |
@@ -86,6 +85,7 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WZ509A-2` | Solight LED žiarovka, klasický tvar, 12W, E27, 6000K, 270°,  | 9 | 100 |
 | `WM91` | Solight napájací konektor pre COB LED pásy, opasok-napájacie | 9 | 200 |
 | `1P06` | Solight viazacie nylonové pásky, farba natural, 100ks, 3,6 x | 9 | 200 |
+| `P74` | Solight zástrčka priama, IP20, biela | 9 | 100 |
 | `PX02` | Solight držiak viacnásobné zásuvky, 5 - 6 zásuviek | 9 | 100 |
 | `WZ401A-1` | Solight LED žiarovka retro, sviečka 4W, E14, 3000K, 360°, 44 | 8 | 100 |
 | `WM81` | Solight prepojovací pravouhlý konektor pre LED pásy, 8mm zac | 8 | 150 |
@@ -112,6 +112,7 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WM92` | Solight prepojovací konektor flexibilný pre COB LED pásy, 15 | 7 | 200 |
 | `WZ516-2` | Solight LED žiarovka, klasický tvar, 15W, E27, 4000K, 220°,  | 7 | 100 |
 | `1P07` | Solight viazacie nylonové pásky, 3,6 x 250mm, natural, 100ks | 7 | 200 |
+| `P76H` | Solight zástrčka do vlhka s úchytom, IP44, čierna | 7 | 200 |
 | `P82` | Solight rozbočka, 4x 2,5A, biela | 7 | 100 |
 | `PF10` | Solight flexo šnúra, 2x 0,75mm2, biela, plochá, 2m | 7 | 100 |
 | `SSN1205E` | Solight anténny koaxiálny kábel, kombinované konektory, 5m,  | 7 | 50 |
@@ -145,7 +146,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WW001` | Solight káblová vodotesná spojka mini, IP68, 3-9mm, max 1,5m | 5 | 500 |
 | `5B110` | Solight vypínač Slim č. 6 striedavý - schodiskový, biely | 5 | 120 |
 | `P77` | Solight zásuvka do vlhka, priama, IP44, čierna | 5 | 100 |
-| `PZ14` | Solight viacnásobná zásuvka, 4 zásuvky, vypínač | 5 | 50 |
 | `P94` | Solight rozbočka, 3x 10A, trojuholník, biela | 5 | 100 |
 | `5B134` | Solight zásuvka Slim, biela | 5 | 100 |
 | `WZ431-3` | ECOLUX LED žiarovka Ecolux 3-pack, sviečka, 6W, E14, 3000K,  | 5 | 40 |
@@ -164,6 +164,7 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `P112` | Solight rozbočovač 4 x 16A, biely | 5 | 100 |
 | `P112B` | Solight rozbočovač 4 x 16A, čierny | 5 | 100 |
 | `WN48` | Solight LED nabíjacie vreckové svietidlo, 120lm, Li-Ion, USB | 5 | 12 |
+| `P77H` | Solight zásuvka do vlhka s úchytom, IP44, čierna | 5 | 120 |
 | `PF04` | Solight flexo šnúra, 3x 1mm2, čierna, 2m | 5 | 100 |
 | `PS02` | Solight predlžovací prívod - spojka, 1 zásuvka, 2m, 3 x 1mm2 | 5 | 50 |
 | `AV-K01` | Solight spätná klapka pre AV04/5/6/7/T | 5 | 24 |
@@ -171,7 +172,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PS03` | Solight predlžovací prívod - spojka, 1 zásuvka, 3m, 3 x 1mm2 | 5 | 50 |
 | `PF12` | Solight flexo šnúra, 2x 0,75mm2, biela, plochá, 3m | 5 | 120 |
 | `SSV0115E` | Solight SCART kábel, SCART konektor - SCART konektor, 21pin, | 5 | 100 |
-| `PF13` | Solight flexo šnúra, 2x 0,75mm2, biela, plochá, vypínač, 3m | 5 | 100 |
 | `PS01` | Solight predlžovací prívod - spojka, 1 zásuvka, 1,5m, 3 x 1m | 5 | 50 |
 | `PX04` | Solight vonkajšie ochranné puzdro na káble, IP44 | 5 | 50 |
 | `P101B` | Solight rozbočovač s podperou, 3 x 10A, matný čierny | 5 | 4 |
@@ -188,6 +188,7 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `P99` | Solight rozbočovač, 3 x 10A, biely, vypínač | 4 | 100 |
 | `PO20` | Solight prepäťová ochrana do zásuvky, 236J, 1 zásuvka, kontr | 4 | 100 |
 | `P79` | Solight zásuvka gumová do vlhka a prachu, priama, IP65, čier | 4 | 50 |
+| `PZ14` | Solight viacnásobná zásuvka, 4 zásuvky, vypínač | 4 | 50 |
 | `WZ328` | Solight LED žiarovka G9, 6,0W, 3000K, 600lm | 4 | 100 |
 | `RNP150-L` | Solight lišta pre akumulátorovú pílu RNP150 | 4 | 100 |
 | `WW002` | Solight káblová vodotesná spojka uni, IP68,4-11mm, max 2,5mm | 4 | 400 |
@@ -212,7 +213,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WN49` | Solight LED nabíjacie vreckové svietidlo so zoomom, 100lm +  | 4 | 6 |
 | `WZ6101` | Solight LED svetelný zdroj do stropných svetiel, 12W, 1200lm | 4 | 60 |
 | `1P12` | Solight viazacie nylonové pásky, 4,8 x 300mm, natural, 100ks | 4 | 100 |
-| `PP08` | Solight predlžovací prívod, 3 zásuvky, čierny, 2m | 4 | 50 |
 | `SSC1501-S` | Solight lightning kábel, USB 2.0 A konektor - Lightning kone | 4 | 100 |
 | `SSC1601-S` | Solight USB-C kábel, USB 2.0 A konektor - USB-C 3.1 konektor | 4 | 100 |
 | `WW005` | Solight káblová vodotesná spojka Fast, IP68, 5-9mm, max 2,5m | 4 | 250 |
@@ -224,11 +224,13 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `SSN12X0E` | Solight anténny koaxiálny kábel, kombinované konektory, 10m, | 4 | 50 |
 | `P68` | Solight zásuvka do vlhka, priama, IP40, čierna-oranžová | 4 | 50 |
 | `SSN12X5E` | Solight anténny koaxiálny kábel, kombinované konektory, 15m, | 4 | 50 |
+| `PF13` | Solight flexo šnúra, 2x 0,75mm2, biela, plochá, vypínač, 3m | 4 | 100 |
 | `PP40` | Solight predlžovací prívod, 5 zásuviek, biely, 1,5m | 4 | 50 |
 | `PP20` | Solight predlžovací prívod, 4 zásuvky, biely, 1,5m | 4 | 50 |
 | `SSN5500E` | Solight anténny COAX konektor priamy - typ Taliansko, 10ks,  | 4 | 500 |
 | `SSN5600E` | Solight anténny COAX zdierka priama - typ Taliansko, 10ks, s | 4 | 500 |
 | `1D41` | Solight maketa bezpečnostnej kamery, na strop, LED dióda, 3  | 3 | 30 |
+| `PA01-USA` | Solight cestovný adaptér do Spojených štátov, typ B | 3 | 100 |
 | `WN900` | Solight náhradný akumulátor typ 18650, 3,7V, Li-Ion, 2200mAh | 3 | 400 |
 | `TE09` | Solight teplomer, teplota, veľký displej, dátum, čas, biely | 3 | 40 |
 | `WM501` | Solight LED pásik pre TV, 100cm, USB, vypínač, studená biela | 3 | 50 |
@@ -248,7 +250,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `1V53-W` | Solight LED vonkajšia vianočná reťaz, 50LED, 5m, 8 funkcií,  | 3 | 20 |
 | `DC70` | Solight USB-C 20W fast charger | 3 | 100 |
 | `PP21` | Solight predlžovací prívod, 4 zásuvky, biely, 2m | 3 | 50 |
-| `PF31` | Solight flexo šnúra, 2x 1mm2, gumová, čierna, 5m | 3 | 10 |
 | `1MN01` | Solight malý naklápací držiak pre ploché TV, 26cm - 69cm (10 | 3 | 20 |
 | `5e+54` | Solight rozbočka dvojnásobná | 3 | 50 |
 | `SSV1202` | Solight HDMI kábel s Ethernetom, HDMI 1.4 A konektor - HDMI  | 3 | 100 |
@@ -275,7 +276,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `GN14` | Solight koaxiálny kábel CC120, sáčok, 20m | 3 | 20 |
 | `WT131-A` | Solight LED žiarivka lineárna T8, 18W, 2520lm, 4000K, 120cm, | 3 | 25 |
 | `WO2000-ND4` | Solight napájecí kabel pro lineární osvětlení, délka 1,5m | 3 | 100 |
-| `PS03X` | Solight predlžovací prívod 3m, 1 zásuvka, 16A/3680W, PVC, bi | 3 | 50 |
 | `WT132-A` | Solight LED žiarivka lineárna T8, 22W, 3080lm, 4000K, 150cm, | 3 | 25 |
 | `PP42` | Solight predlžovací prívod, 5 zásuviek, biely, 3m | 3 | 40 |
 | `RNP150-R` | Solight reťaz pre akumulátorovú pílu RNP150 | 3 | 100 |
@@ -292,38 +292,32 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `1V292` | Solight LED vianočná retiazka červená-biela, 20x LED, 1,5m,  | 3 | 48 |
 | `PP41` | Solight predlžovací prívod, 5 zásuviek, biely, 2m | 3 | 50 |
 | `PP28` | Solight predlžovací prívod, 4 zásuvky, čierny, 3m | 3 | 40 |
-| `PP62` | Solight predlžovací prívod, 6 zásuviek, biely, 3m | 3 | 40 |
 | `5B308` | Solight dvojzásuvka do vlhka IP54, sivá | 3 | 48 |
 | `PHR01` | Solight spájka hrotová 30W | 3 | 50 |
 | `PP30` | Solight predlžovací prívod, 4 zásuvky, biely, vypínač, 1,5m | 3 | 50 |
-| `PP52` | Solight predlžovací prívod, 5 zásuviek, biely, vypínač, 3m | 3 | 40 |
 | `WZ6103` | Solight LED svetelný zdroj do stropných svetiel, 18W, 1800lm | 3 | 40 |
+| `PP08` | Solight predlžovací prívod, 3 zásuvky, čierny, 2m | 3 | 50 |
 | `PP31` | Solight predlžovací prívod, 4 zásuvky, biely, vypínač, 2m | 3 | 50 |
 | `DT01` | Solight časový spínač, 24 h., 1 režim | 3 | 48 |
 | `SSC1502-S` | Solight lightning kábel, USB 2.0 A konektor - Lightning kone | 3 | 100 |
 | `PF41` | Solight flexo šnúra, 3x 0,75mm2, pletená, 3m | 3 | 50 |
-| `PP32` | Solight predlžovací prívod, 4 zásuvky, biely, vypínač, 3m | 3 | 40 |
 | `PP70` | Solight predlžovací prívod, 6 zásuviek, biely, vypínač, 1,5m | 3 | 50 |
 | `DT02` | Solight časový spínač, týždeň, 1 režim | 3 | 48 |
 | `DC92` | Solight fast charger do auta 30W USB-C + A | 3 | 150 |
 | `SSC1702-S` | Solight USB-C 3.1 kábel, USB-C konektor - USB-C konektor, si | 3 | 100 |
 | `SSC1901-S` | Solight USB-C/Lightning kábel, USB-C konektor - Lightning ko | 3 | 100 |
-| `PS04` | Solight predlžovací prívod - spojka, 1 zásuvka, 5m, 3 x 1mm2 | 3 | 40 |
 | `SSC1902-S` | Solight USB-C/Lightning kábel, USB-C konektor - Lightning ko | 3 | 100 |
 | `PP12` | Solight predlžovací prívod, 3 zásuvky, biely, vypínač, 3m | 3 | 40 |
-| `PP71` | Solight predlžovací prívod, 6 zásuviek, biely, vypínač, 2m | 3 | 50 |
 | `1V57-W` | Solight LED vonkajšia vianočná reťaz, 100LED, 10m, 3m prívod | 3 | 24 |
 | `SSC2001` | Solight magnetický Lightning kábel, USB 2.0 A konektor - Lig | 3 | 100 |
 | `SSC2101` | Solight magnetický USB-C 3.1 kábel, USB-C konektor - USB-C k | 3 | 100 |
 | `SSC2201` | Solight magnetický USB-C/Lightning kábel, USB-C konektor - L | 3 | 100 |
-| `PP03X` | Solight predlžovací prívod 3m, 3 zásuvky, 16A/3680W, PVC, bi | 3 | 50 |
 | `XA05` | Solight účastnícka zásuvka koncová so SAT, útlm: 3dB | 2 | 100 |
 | `PA01-ZA` | Solight cestovný adaptér pre JAR, Afriku a Stredný východ, t | 2 | 100 |
 | `DT36` | Solight digitálny časový spínač | 2 | 30 |
 | `SSV1205` | Solight HDMI kábel s Ethernetom, HDMI 1.4 A konektor - HDMI  | 2 | 40 |
 | `WM56` | Solight LED svetelný pás so svetelným a pohybovým senzorom,  | 2 | 50 |
 | `P150` | Solight vidlica priama, 5-pólová, 400v/16A, IP44 | 2 | 20 |
-| `PA01-USA` | Solight cestovný adaptér do Spojených štátov, typ B | 2 | 100 |
 | `WN31` | Solight LED nabíjacie vreckové svietidlo, 200lm, 3W, zoom, L | 2 | 40 |
 | `WM504` | Solight LED RGB pásik pre TV, 2 x 50cm, USB, vypínač, diaľko | 2 | 58 |
 | `PP34` | Solight predlžovací prívod, 4 zásuvky, biely, vypínač, 7m | 2 | 20 |
@@ -335,7 +329,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WO746-W` | Solight LED vonkajšie osvetlenie Siena, biele, 13W, 910lm, 4 | 2 | 24 |
 | `PA02` | Solight cestovný adaptér Europe pre cudzincov v SR, typ E/F | 2 | 100 |
 | `DA24` | Solight univerzálny sieťový adaptér 600mA, stabilizovaný, vý | 2 | 40 |
-| `PG01` | Solight záhradný stĺpik IP44, 2 zásuvky, gumový kábel 1,5m | 2 | 4 |
 | `PP322` | Solight predlžovací prívod IP44, 3 zásuvky, gumový kábel, vo | 2 | 20 |
 | `WH27` | Solight LED čelové svietidlo, 3W + červené svetlo, 3x AAA | 2 | 72 |
 | `CN05` | Solight anténny zdroj 300mA stab. s napájacou výhybkou | 2 | 100 |
@@ -366,15 +359,19 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `WPIR04-W` | Solight PIR senzor nástenný, vonkajší, biely | 2 | 100 |
 | `PO46` | Solight prepäťová ochrana, 150J, 4 zásuvky, 1,5m, biela | 2 | 40 |
 | `WN903` | Solight náhradný akumulátor typ 18650, 3,7 V, Li-Ion 2800mAh | 2 | 400 |
+| `1L82B` | Solight bezdrôtový zvonček, do zásuvky, 180m, čierny, learni | 2 | 24 |
+| `PA03UKPD20` | Solight cestovný adaptér s USB A+C 20W PD do Veľkej Británie | 2 | 100 |
 | `DA27` | Solight univerzálny sieťový adaptér 2000mA, stabilizovaný, v | 2 | 40 |
 | `WO745` | Solight LED vonkajšie osvetlenie guľaté, 13W, 910lm, 4000K,  | 2 | 20 |
 | `1V110-M` | Solight LED vonkajšia vánočná reťaz, 50 LED, 50m, prívod 3m, | 2 | 12 |
 | `DT27` | Solight digitálny merač spotreby el. energie, veľký displej | 2 | 24 |
+| `PF31` | Solight flexo šnúra, 2x 1mm2, gumová, čierna, 5m | 2 | 10 |
 | `PP141` | Solight predlžovací prívod, 7 zásuviek, biely, vypínač, 2m | 2 | 50 |
 | `PS15O` | Solight predlžovací prívod - spojka, 1 zásuvka, 7m, 3 x 1mm2 | 2 | 20 |
 | `WL909` | Solight nočné LED svetielko s pohybovým a svetelným sensorom | 2 | 60 |
 | `WPIR04-B` | Solight PIR senzor nástenný, vonkajší, čierny | 2 | 100 |
 | `WN904` | Solight náhradný akumulátor typ 18650, 3,7 V, Li-Ion 3350mAh | 2 | 400 |
+| `PA03USAPD20` | Solight cestovný adaptér s USB A+C 20W PD do Spojených štáto | 2 | 100 |
 | `PP32X` | Solight predlžovací prívod 3m, 4 zásuvky, vypínač, 16A/3680W | 2 | 40 |
 | `WO746` | Solight LED vonkajšie osvetlenie Siena, sivé, 13W, 910lm, 40 | 2 | 24 |
 | `WO753` | Solight LED vonkajšie osvetlenie guľaté s mriežkou, 13W, 910 | 2 | 24 |
@@ -397,18 +394,20 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PP23` | Solight predlžovací prívod, 4 zásuvky, biely, 5m | 2 | 40 |
 | `PF35` | Solight flexo šnúra, 3x 1mm2, gumová, čierna, 5m | 2 | 10 |
 | `DTY01WIFI` | Solight WIFI zásuvka s meraním spotreby | 2 | 96 |
+| `1L76` | Solight bezdrôtový zvonček, do zásuvky, 180m, biely, learnin | 2 | 24 |
 | `PP73X` | Solight predlžovací prívod 5m, 6 zásuviek, vypínač, 16A/3680 | 2 | 40 |
 | `PF36` | Solight flexo šnúra, 3x 1,5mm2, gumová, čierna, 2,5m | 2 | 20 |
 | `RNZN01-NC` | Solight náhradné čeľuste pre RNZN01 | 2 | 50 |
-| `PO57` | Solight prepäťová ochrana, 150J, 5 zásuviek, 3m, biela | 2 | 30 |
 | `P100-PD20` | Solight rozbočovač s USB A+C rychlonabíjačkou 20W PD, 2 x 10 | 2 | 100 |
+| `1L76B` | Solight bezdrôtový zvonček, do zásuvky, 180m, čierny, learni | 2 | 24 |
 | `WO203-30` | Solight LED kuchynské svietidlo T5, vypínač, 4W, 400lm, 4100 | 2 | 30 |
-| `PF37` | Solight flexo šnúra, 3x 1,5mm2, gumová, čierna, 5m | 2 | 10 |
+| `PS03X` | Solight predlžovací prívod 3m, 1 zásuvka, 16A/3680W, PVC, bi | 2 | 50 |
+| `1L77` | Solight bezdrôtový mini zvonček, do zásuvky, 180m, biely, le | 2 | 24 |
 | `PS04X` | Solight predlžovací prívod 5m, 1 zásuvka, 16A/3680W, PVC, bi | 2 | 40 |
 | `PF38` | Solight flexo šnúra, 2.5m, 3 x 2.5mm2, gumová H07RN-F3, čier | 2 | 20 |
 | `SSC1802` | Solight USB-C kábel s displejom, USB-C konektor - USB-C kone | 2 | 100 |
-| `PO62` | Solight prepäťová ochrana, 150J, 6 zásuviek, 1,5m, biela | 2 | 40 |
 | `P99B-PD20` | Solight rozbočovač s USB A+C rychlonabíjačkou 20W PD, 2 x 10 | 2 | 100 |
+| `1L77B` | Solight bezdrôtový mini zvonček, do zásuvky, 180m, čierny, l | 2 | 24 |
 | `P97-PD20` | Solight rozbočovač 2 x 16A, USB A+C rychlonabíjačka 20W PD,  | 2 | 100 |
 | `WD240-W` | Solight LED mini panel kúpeľňový 2v1, 3CCT, podhľadový / pri | 2 | 40 |
 | `PP13` | Solight predlžovací prívod, 3 zásuvky, biely, vypínač, 5m | 2 | 40 |
@@ -422,11 +421,11 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PP111PD20` | Solight predlžovací prívod 3 zásuvky, USB A+C 20W PD, 2m, 3  | 2 | 50 |
 | `TE9S-WIFI` | Solight bezdrôtový senzor k metostaniciam radu TE9xWiFi | 2 | — |
 | `PS15` | Solight predlžovací prívod - spojka, 1 zásuvka, 7m, 3 x 1mm2 | 2 | 20 |
-| `PP112PD20` | Solight predlžovací prívod 3 zásuvky, USB A+C 20W PD, 3m, 3  | 2 | 50 |
+| `P110PD20` | Solight rozbočovač kocka, 3x 16A, USB A+C 20W rýchlonabíjačk | 2 | 36 |
 | `WN36` | Solight LED čelové nabíjacie svietidlo, 3W, 150lm, zoom, Li- | 2 | 72 |
-| `PP325` | Solight predlžovací prívod kocka 3m, 3 zásuvky IP44, 3 x 1mm | 2 | 10 |
 | `P112-PD20` | Solight rozbočovač 3x 16A, USB A+C rychlonabíjačka 20W PD, b | 2 | 100 |
 | `1V255` | Solight LED vianočná hviezda, závesná, 60cm, 20x LED, časova | 2 | 12 |
+| `PP62` | Solight predlžovací prívod, 6 zásuviek, biely, 3m | 2 | 40 |
 | `PS16` | Solight predlžovací prívod - spojka, 1 zásuvka, 10m, 3 x 1mm | 2 | 20 |
 | `P112B-PD20` | Solight rozbočovač 3x 16A, USB A+C rychlonabíjačka 20W PD, č | 2 | 100 |
 | `PP43` | Solight predlžovací prívod, 5 zásuviek, biely, 5m | 2 | 40 |
@@ -434,6 +433,7 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `1V295` | Solight LED vianočná hviezda zlatá, závesná, časovač, 60cm,  | 2 | 12 |
 | `PP63` | Solight predlžovací prívod, 6 zásuviek, biely, 5m | 2 | 40 |
 | `AV05` | Solight ventilátor do kúpeľne | 2 | 24 |
+| `PP52` | Solight predlžovací prívod, 5 zásuviek, biely, vypínač, 3m | 2 | 40 |
 | `WO744-G` | Solight LED vonkajšie osvetlenie oválne, 13W, 910lm, 4000K,  | 2 | 32 |
 | `AV06` | Solight ventilátor do kúpeľne | 2 | 24 |
 | `V51` | Solight kliešťový multimeter, 20 - 200A | 2 | 50 |
@@ -442,6 +442,7 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PP53` | Solight predlžovací prívod, 5 zásuviek, biely, vypínač, 5m | 2 | 40 |
 | `TE45` | Solight teplomer | 2 | 40 |
 | `PO29` | Solight prepäťová ochrana do zásuvky, 570J, 3 zásuvky | 2 | 20 |
+| `PP32` | Solight predlžovací prívod, 4 zásuvky, biely, vypínač, 3m | 2 | 40 |
 | `PS20` | Solight 1z pohyblivý prívod - spojka, 10m, 2 x 1,5mm2, oranž | 2 | 20 |
 | `PP05` | Solight predlžovací prívod, 3 zásuvky, biely, 7m | 2 | 20 |
 | `TE8S-WIFI` | Solight bezdrôtový senzor k meteostanici TE81WIFI | 2 | 6 |
@@ -452,12 +453,14 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PP72` | Solight predlžovací prívod, 6 zásuviek, biely, vypínač, 3m | 2 | 40 |
 | `5D01` | Solight vypínač do vlhka, jednopólový, biely | 2 | 10 |
 | `P105B` | Solight rozbočovač, 2x 10A, čierny, vypínač | 2 | 24 |
+| `PS04` | Solight predlžovací prívod - spojka, 1 zásuvka, 5m, 3 x 1mm2 | 2 | 40 |
 | `P106B` | Solight rozbočovač, 3x 15A, čierny, vypínač | 2 | 10 |
 | `PP73` | Solight predlžovací prívod, 6 zásuviek, biely, vypínač, 5m | 2 | 40 |
 | `5D06` | Solight zásuvka do vlhka s viečkom, biela | 2 | 10 |
 | `DC77` | Solight USB-C + USB-A fast charger GaN 20W PD | 2 | 100 |
 | `WO822` | Solight LED osvetlenie Adrano s ochranou proti vlhkosti, IP5 | 2 | 30 |
 | `WL914` | Solight LED nabíjací RGB svetlo, diaľkový ovládač, Li-Ion, U | 2 | 50 |
+| `PP71` | Solight predlžovací prívod, 6 zásuviek, biely, vypínač, 2m | 2 | 50 |
 | `WL915` | Solight LED nabíjacia RGB lucerna, Li-Ion, USB-C | 2 | 40 |
 | `P99USBC-PD20` | Solight rozbočovač s USB A+C rychlonabíjačkou 20W PD, 2 x 10 | 2 | 100 |
 | `DT31` | Solight časový spínač, vonkajší, 24 h., 1 režim | 2 | 48 |
@@ -465,5 +468,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PA01-CH` | Solight cestovný adaptér do Švajčiarska, typ J | 2 | 100 |
 | `TE110S` | Solight senzor pre meteostanice TE110 | 2 | 50 |
 | `PA01-IT` | Solight cestovný adaptér do Talianska, typ L | 2 | 100 |
+| `PP03X` | Solight predlžovací prívod 3m, 3 zásuvky, 16A/3680W, PVC, bi | 2 | 50 |
 | `PA01-AU` | Solight cestovný adaptér do Číny a Austrálie, typ I | 2 | 100 |
 | `DT35` | Solight digitálny časový spínač | 2 | 30 |
