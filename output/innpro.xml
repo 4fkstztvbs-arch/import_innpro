@@ -9754,6 +9754,7 @@ ABS
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -50500,6 +50501,7 @@ Počet kusov
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.37</WEIGHT></LOGISTIC>
@@ -90626,10 +90628,12 @@ Hmotnosť
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>48.90</PRICE_VAT>
 <PURCHASE_PRICE>34.58</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -112138,6 +112142,7 @@ Niimbot D110/D11
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -116326,9 +116331,6 @@ Farba
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>061835</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>6976788020506</EAN>
 <CATEGORIES><CATEGORY><![CDATA[Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Puzdrá na mobilné telefóny]]></CATEGORY><CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY><CATEGORY><![CDATA[Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom]]></CATEGORY></CATEGORIES>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
@@ -122665,10 +122667,12 @@ Dancing Circle
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.60</PRICE_VAT>
 <PURCHASE_PRICE>2.52</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -126397,7 +126401,7 @@ Vďaka inteligentnej regulácii teploty sa otoskop Bebird Note 5 Pro neprehrieva
 <UNIT>ks</UNIT>
 <CODE>064473</CODE>
 <STOCK>
-  <MINIMAL_AMOUNT>3</MINIMAL_AMOUNT>
+  <MINIMAL_AMOUNT>2</MINIMAL_AMOUNT>
 </STOCK>
 <EAN>8435527816032</EAN>
 <CATEGORIES>
@@ -129256,6 +129260,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -129356,6 +129361,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
@@ -134315,6 +134321,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.19</WEIGHT></LOGISTIC>
@@ -159623,14 +159630,14 @@ Obsah balenia:
 </tbody>
 </table>
 </div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace/">Kuchynské roboty a krájače</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace-mixery-a-slahace/">Mixéry a šľahače</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[amzchef]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>069813</CODE>
 <EAN>0798038994353</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Mixéry a šľahače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
 <IMAGES>
   <IMAGE description="Šálkový mixér AMZCHEF ZM5003-GA (sivý)">https://b2b.innpro.sk/hpeciai/237d60397f393b52a57322fa10c3cce4/46534_1.jpg</IMAGE>
 </IMAGES>
@@ -169246,6 +169253,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -179146,6 +179154,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -179869,14 +179878,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73561_48996_pol_6132b894596c1c6844bb93bfeadf6feb" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/tasky-a-kufre-pre-drony/">Tašky a kufre pre drony</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ochranne-skla-a-folie-pre-kamery/">Ochranné sklá a fólie pre kamery</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>073522</CODE>
 <EAN>5907085523224</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Skladovacie vrecko Sunnylife DJI NEO">https://b2b.innpro.sk/hpeciai/6b6d25ced5585c70114bf3eee2764d0d/48996_1.jpg</IMAGE>
@@ -190277,7 +190286,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <UNIT>ks</UNIT>
 <CODE>070369</CODE>
 <STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
+  <MINIMAL_AMOUNT>2</MINIMAL_AMOUNT>
 </STOCK>
 <EAN>6976233678658</EAN>
 <CATEGORIES>
@@ -201707,6 +201716,102 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Prenosná tlačiareň štítkov Niimbot B21 Pro (biela) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Prenosná tlačiareň štítkov Niimbot B21 Pro (biela): kapacita (mah) 1500, bluetooth Tak. PremiumStore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[Prenosný SSD Lexar Professional SL400,1 TB, s rozbočovačom]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Lexar Professional SL400 1TB prenosný SSD disk + rozbočovač Lexar Professional SL400 Go Portable je prenosný SSD disk, ktorý spĺňa potreby aj tých najnáročnejších profesionálov. Vďaka rozhraniu USB…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Lexar Professional SL400 1TB prenosný SSD disk + rozbočovač</h3>
+<p>Lexar Professional SL400 Go Portable je prenosný SSD disk, ktorý spĺňa potreby aj tých najnáročnejších profesionálov. Vďaka rozhraniu USB 3.2 Gen 2 ponúka pozoruhodné rýchlosti čítania až 1050 MB/s a zápisu až 1000 MB/s. Takéto parametre zaručujú plynulé nahrávanie videa v rozlíšení 4K a rýchle zálohovanie a postprodukčné úlohy. Disk podporuje aj formát Apple ProRes, takže je ideálnou voľbou pre tvorcov videa vrátane používateľov najnovších modelov iPhone. Vďaka kapacite 1 TB poskytuje zariadenie dostatok priestoru na ukladanie veľkých multimediálnych súborov.</p>
+<p>
+<img alt="" border="0" src="https://assets.innpro.pl/13462/16555/1.jpg"/>
+</p><h3>Flexibilita v každej situácii</h3>
+<p>Prenosný disk Lexar SL400 Go sa dodáva s funkčným rozbočovačom, ktorý umožňuje flexibilné pripojenie viacerých zariadení. Rozbočovač je vybavený štyrmi portami USB typu C, čo vám dáva možnosť pripojiť príslušenstvo, ako sú mikrofóny, svetlá a powerbanky. Súčasťou súpravy sú aj adaptéry USB typu C (samec-samec a samec-samec) a kábel so studenou päticou, ktoré zabezpečujú plnú kompatibilitu s rôznymi zariadeniami. Celé je to uzavreté v kompaktnom a odolnom puzdre, ktoré má rozmery 25,5 x 43,5 x 8,25 mm, takže je praktické a odolné voči poškodeniu. Certifikácia IP65 zabezpečuje ochranu proti prachu a vode a odolnosť voči pádu z výšky až 1 metra predurčuje jednotku do náročných podmienok.</p>
+<p>
+<img alt="" border="0" src="https://assets.innpro.pl/13462/16555/2.jpg"/>
+</p>
+<h3>Priložené stránky</h3>
+<ul class="list-disc pl-5"><li>Rozbočovač so 4 portami USB typu C</li><li>Adaptéry USB typu C (samec-samec a samec-samec)</li><li>Kábel so studenou päticou</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>Lexar</td></tr><tr><th>Model</th><td>SL400</td></tr><tr><th>Kapacita</th><td>1 TB</td></tr><tr><th>Rozhranie</th><td>USB 3.2 Gen 2</td></tr><tr><th>Rýchlosť čítania</th><td>1050 MB/s</td></tr><tr><th>Rýchlosť zápisu</th><td>1000 MB/s</td></tr><tr><th>Podpora pre Apple ProRes</th><td>Podporované stránky</td></tr><tr><th>Rozmery disku</th><td>25,5 x 43,5 x 8,25 mm</td></tr><tr><th>Ochrana</th><td>Certifikát IP65 (odolnosť voči prachu a vode)</td></tr><tr><th>Odolnosť voči pádu</th><td>Áno, do výšky 1 metra</td></tr>
+</tbody>
+</table>
+</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=74288_51147_pol_b3fc8162efc4108d193da72f902008a3" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
+<p>Ďalšie produkty nájdete v kategórii <a href="/pamatove-media-2/">Disky a pamäťové médiá</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Lexar]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>076109</CODE>
+<EAN>0843367136292</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety > Disky a pamäťové médiá]]></CATEGORY>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="Lexar Professional SL400 1TB prenosný SSD disk + rozbočovač - obrázok 1">https://b2b.innpro.sk/hpeciai/767071ce4db43eaf5e1ff3979199bbca/51147_2.jpg</IMAGE>
+  <IMAGE description="Lexar Professional SL400 1TB prenosný SSD disk + rozbočovač - obrázok 2">https://b2b.innpro.sk/hpeciai/d0332c455c31062a25e04e6261bc535a/51147_1.jpg</IMAGE>
+  <IMAGE description="Lexar Professional SL400 1TB prenosný SSD disk + rozbočovač - obrázok 3">https://b2b.innpro.sk/hpeciai/61f0968fbc9d3de146a9d045f2970e16/51147_3.jpg</IMAGE>
+  <IMAGE description="Lexar Professional SL400 1TB prenosný SSD disk + rozbočovač - obrázok 4">https://b2b.innpro.sk/hpeciai/1d913cc45a457f2d1ab124ef9ebf6f21/51147_4.jpg</IMAGE>
+  <IMAGE description="Lexar Professional SL400 1TB prenosný SSD disk + rozbočovač - obrázok 5">https://b2b.innpro.sk/hpeciai/2358297af71dff03730146340e815c2a/51147_5.jpg</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Lexar]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kapacita]]></NAME>
+    <VALUE><![CDATA[1 TB]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rozhranie]]></NAME>
+    <VALUE><![CDATA[USB 3.2 Gen 2]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rýchlosť čítania]]></NAME>
+    <VALUE><![CDATA[1050 MB/s]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rýchlosť zápisu]]></NAME>
+    <VALUE><![CDATA[1000 MB/s]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Podpora pre Apple ProRes]]></NAME>
+    <VALUE><![CDATA[Podporované stránky]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rozmery disku]]></NAME>
+    <VALUE><![CDATA[25,5 x 43,5 x 8,25 mm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Ochrana]]></NAME>
+    <VALUE><![CDATA[Certifikát IP65 (odolnosť voči prachu a vode)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Odolnosť voči pádu]]></NAME>
+    <VALUE><![CDATA[Áno, do výšky 1 metra]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[24 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>351.50</PRICE_VAT>
+<PURCHASE_PRICE>248.63</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Lexar Professional SL400 1TB prenosný SSD disk +… | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Lexar Professional SL400 1TB prenosný SSD disk + rozbočovač. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Prenosný SSD Lexar Professional SL400,2 TB, s rozbočovačom]]></NAME>
@@ -213453,6 +213558,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.01</WEIGHT></LOGISTIC>
@@ -218249,6 +218355,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -237899,6 +238006,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.26</WEIGHT></LOGISTIC>
@@ -259738,9 +259846,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>080739</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
 <EAN>5907085529356</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY>
@@ -267192,10 +267297,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>75.50</PRICE_VAT>
 <PURCHASE_PRICE>53.35</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -279281,6 +279388,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
@@ -279357,6 +279465,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -295629,10 +295738,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>1</FREE_SHIPPING>
 <PRICE_VAT>186.00</PRICE_VAT>
 <PURCHASE_PRICE>131.61</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -331411,6 +331522,9 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>084240</CODE>
+<STOCK>
+  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
+</STOCK>
 <EAN>6975755960104</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
@@ -342306,6 +342420,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.76</WEIGHT></LOGISTIC>
@@ -356467,6 +356582,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.30</WEIGHT></LOGISTIC>
@@ -366462,6 +366578,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.59</WEIGHT></LOGISTIC>
@@ -366552,6 +366669,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.62</WEIGHT></LOGISTIC>
@@ -372545,6 +372663,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.33</WEIGHT></LOGISTIC>
@@ -376183,6 +376302,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>29.72</WEIGHT></LOGISTIC>
@@ -386678,6 +386798,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
@@ -415209,6 +415330,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
@@ -416382,6 +416504,9 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>086440</CODE>
+<STOCK>
+  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
+</STOCK>
 <EAN>6955974935909</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[Chovateľské potreby > Akvaristika]]></CATEGORY>
@@ -423798,7 +423923,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <UNIT>ks</UNIT>
 <CODE>086522</CODE>
 <EAN>6955974968006</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="UV-C lampa SUNSUN CUV-224">https://b2b.innpro.sk/hpeciai/9fecc4d824e46ae871a5539b64c058f3/60029_1_1.webp</IMAGE>
 </IMAGES>
@@ -429687,14 +429815,18 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=77808_60111_pol_540c4826c7850b2412dcfeb601c3956f" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zvonceky-2/">Domové a video zvončeky</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ip-kamery-3/">Wi-Fi kamery pre domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088131</CODE>
 <EAN>0810150546163</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Domové a video zvončeky]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>1899</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Inteligentný videozvonček SwitchBot - obrázok 1">https://b2b.innpro.sk/hpeciai/b4ed1d459b3cd207b30411aa53005ad8/60111_1.webp</IMAGE>
@@ -456477,6 +456609,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -458417,6 +458550,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.16</WEIGHT></LOGISTIC>
@@ -459520,6 +459654,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -459678,6 +459813,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -466827,21 +466963,19 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Petkit Crystal – stelivo pre mačky. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Petkit Natural – stelivo pre mačky]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Petkit Natural Cat Litter Petkit Natural Cat Litter je prírodná zhlukujúca sa podstielka na rastlinnej báze, ktorá spája vysokú absorpciu vlhkosti so starostlivosťou o zdravie vašej mačky a čistotu…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Petkit Natural Cat Litter</h3>
-<p>Petkit Natural Cat Litter je prírodná zhlukujúca sa podstielka na rastlinnej báze, ktorá spája vysokú absorpciu vlhkosti so starostlivosťou o zdravie vašej mačky a čistotu vášho domova. Je vyrobená z bezpečných prírodných zložiek, ako sú hrachová vláknina, kukuričný škrob, maniokový škrob a jedlá sóda, vďaka čomu je biologicky rozložiteľná a šetrná k citlivým labkám. Starostlivo vyvinutá zmes pozostávajúca z 58 % tofu steliva, 40 % častíc manioku a 2 % jedlej sódy zaisťuje až trojnásobne rýchlejšiu absorpciu tekutín, okamžité vytvorenie tvrdých, kompaktných zhlukov a účinnú neutralizáciu nepríjemných zápachov. Stelivo absorbuje tekutinu približne za 3 sekundy, nelepí sa na dno toalety a uľahčuje každodenné čistenie tým, že znižuje množstvo použitého materiálu. Vďaka päťstupňovému procesu odstraňovania prachu je 99 % bezprašný, čo podporuje zdravie dýchacích ciest mačky aj jej majiteľa. Vďaka nízkej tendencii k rozptylu sa granule nelepia na labky, čo pomáha udržiavať priestor okolo toalety čistý. Sada obsahuje 4 vrecia, každé s hmotnosťou 2,4 kg.</p>
+<NAME><![CDATA[Stelivo pre mačky Petkit Natural Cat Litter]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Petkit Natural – mačací stelivo Petkit Natural Cat Litter je prírodná, rastlinná zhlukujúca sa podstielka, ktorá spája vysokú absorpciu vlhkosti so starostlivosťou o zdravie vašej mačky a čistotu…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Petkit Natural – mačací stelivo</h3>
+<p>Petkit Natural Cat Litter je prírodná, rastlinná zhlukujúca sa podstielka, ktorá spája vysokú absorpciu vlhkosti so starostlivosťou o zdravie vašej mačky a čistotu vášho domova. Je vyrobená z bezpečných, prírodných zložiek, ako sú hrachové vlákna, kukuričný škrob, maniokový škrob a jedlá sóda, vďaka čomu je biologicky rozložiteľná a šetrná k citlivým labkám. Starostlivo vyvážená zmes pozostávajúca z 58 % tofu steliva, 40 % častíc manioku a 2 % jedlej sódy zaisťuje až trojnásobne rýchlejšiu absorpciu tekutín, okamžité vytvorenie tvrdých, kompaktných zhlukov a účinnú neutralizáciu nepríjemných zápachov. Stelivo absorbuje tekutinu približne za 3 sekundy, nelepí sa na dno toalety a uľahčuje každodenné čistenie tým, že znižuje množstvo použitého steliva. Vďaka päťstupňovému procesu redukcie prachu je stelivo na 99 % bezprašné, čo prispieva k zdraviu dýchacích ciest mačky aj jej majiteľa. Vďaka nízkej tendencii k rozptyľovaniu sa granule nelepia na labky, čo pomáha udržiavať priestor okolo mačacieho záchodu čistý.</p>
 <p>
-<img alt="Biela lopatka zdvihá zhluknutý kúsok svetlej podstielky podobnej tofu, ktorá vyplňuje celý rám obrazu" border="0" src="https://assets.innpro.pl/21832/28823/8.jpg"/>
+<img alt="Biela lopatka zdvíha zhluknutý kúsok svetlého steliva podobného tofu, ktorý vyplňuje celý rám obrazu" border="0" src="https://assets.innpro.pl/21832/28823/8.jpg"/>
 </p>
-<h3>Obsah balenia:</h3>
-<ul class="list-disc pl-5"><li>Vrecia s stelivom x4</li></ul>
 <div class="table-wrapper">
 <p> </p>
 <h3></h3>
 <table>
 <tbody>
-<tr><th>Výrobca</th><td>Petkit</td></tr><tr><th>Model</th><td>Natural Cat Litter</td></tr><tr><th>Hmotnosť vrecka</th><td>2,4 kg</td></tr><tr><th>Zloženie</th><td>Hrachové vlákno, kukuričný škrob, maniokový škrob, sóda bikarbóna</td></tr><tr><th>Kompatibilita</th><td>Všetky mačacie toalety</td></tr>
+<tr><th>Výrobca</th><td>Petkit</td></tr><tr><th>Model</th><td>Natural Cat Litter</td></tr><tr><th>Hmotnosť vrecka</th><td>2,4 kg</td></tr><tr><th>Zloženie</th><td>Hrachové vlákno, kukuričný škrob, maniokový škrob, jedlá sóda</td></tr><tr><th>Kompatibilita</th><td>Všetky mačacie toalety</td></tr>
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=78397_61253_pol_6bad0f6caa7523f005a50d6e114644b4" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
@@ -466857,9 +466991,9 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Chovateľské potreby]]></CATEGORY>
 </CATEGORIES>
 <IMAGES>
-  <IMAGE description="Petkit Natural – stelivo pre mačky - obrázok 1">https://b2b.innpro.sk/hpeciai/c99fef411fbbd48e8fd3136cf98ea906/61253_6.webp</IMAGE>
-  <IMAGE description="Petkit Natural – stelivo pre mačky - obrázok 2">https://b2b.innpro.sk/hpeciai/5c0a49d4a5e8b9591123ee66bf02fce7/61253_4.webp</IMAGE>
-  <IMAGE description="Petkit Natural – stelivo pre mačky - obrázok 3">https://b2b.innpro.sk/hpeciai/788acee916adf090e149f77f559886eb/61253_5.webp</IMAGE>
+  <IMAGE description="Stelivo pre mačky Petkit Natural Cat Litter - obrázok 1">https://b2b.innpro.sk/hpeciai/c99fef411fbbd48e8fd3136cf98ea906/61253_6.webp</IMAGE>
+  <IMAGE description="Stelivo pre mačky Petkit Natural Cat Litter - obrázok 2">https://b2b.innpro.sk/hpeciai/5c0a49d4a5e8b9591123ee66bf02fce7/61253_4.webp</IMAGE>
+  <IMAGE description="Stelivo pre mačky Petkit Natural Cat Litter - obrázok 3">https://b2b.innpro.sk/hpeciai/788acee916adf090e149f77f559886eb/61253_5.webp</IMAGE>
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
@@ -466872,7 +467006,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Zloženie]]></NAME>
-    <VALUE><![CDATA[Hrachové vlákno, kukuričný škrob, maniokový škrob, sóda bikarbóna]]></VALUE>
+    <VALUE><![CDATA[Hrachové vlákno, kukuričný škrob, maniokový škrob, jedlá sóda]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Kompatibilita]]></NAME>
@@ -466893,8 +467027,8 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE>8.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Petkit Natural – stelivo pre mačky | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Petkit Natural – stelivo pre mačky. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+<SEO_TITLE><![CDATA[Stelivo pre mačky Petkit Natural Cat Litter | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Stelivo pre mačky Petkit Natural Cat Litter. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Petkit – monitor moču v mačacom stelive]]></NAME>
@@ -481121,6 +481255,9 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>089636</CODE>
+<STOCK>
+  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
+</STOCK>
 <EAN>5905156106475</EAN>
 <CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Statívy, držiaky a upevnenie pre kamery > Držiaky a montážne úchyty pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Statívy, držiaky a upevnenie pre kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
@@ -482847,6 +482984,9 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>089662</CODE>
+<STOCK>
+  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
+</STOCK>
 <EAN>5905156106574</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY>
@@ -482966,10 +483106,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.04</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>5.30</PRICE_VAT>
 <PURCHASE_PRICE>3.75</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -494542,10 +494684,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>23.50</PRICE_VAT>
 <PURCHASE_PRICE>16.57</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -496624,10 +496768,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>42.50</PRICE_VAT>
 <PURCHASE_PRICE>30.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -498375,14 +498521,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=79594_62168_pol_4431672652bc61f25e5e158fab7298c2" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/smart-ovladace-a-panely/">Smart ovládače a panely</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/smart-domacnost/">Smart domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>090614</CODE>
 <EAN>0810150549775</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart ovládače a panely]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Klávesnica pre SwitchBot Keypad Vision Pro - obrázok 1">https://b2b.innpro.sk/hpeciai/32260ba839aa5437fcd4febd6ba6a63f/62168_1.jpg</IMAGE>
   <IMAGE description="Klávesnica pre SwitchBot Keypad Vision Pro - obrázok 2">https://b2b.innpro.sk/hpeciai/7cd60eba0c33efe8632733b843cd806d/62168_2.jpg</IMAGE>
@@ -579091,6 +579240,220 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Súprava Mova DuoCare Pet. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
+<NAME><![CDATA[Držiak na monitor HUANUO HNDMA118B-SS]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Držiak na monitor HUANUO HNDMA118B-SS Držiak na monitor HUANUO HNDMA118B-SS je určený pre monitory s uhlopriečkou od 13 do 32 palcov, s hmotnosťou od 2 do 9 kg a kompatibilné so štandardmi VESA 75 ×…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Držiak na monitor HUANUO HNDMA118B-SS</h3>
+<p>Držiak na monitor HUANUO HNDMA118B-SS je určený pre monitory s uhlopriečkou od 13 do 32 palcov, s hmotnosťou od 2 do 9 kg a kompatibilné so štandardmi VESA 75 × 75 alebo 100 × 100 mm. Nastaviteľné rameno vám umožňuje umiestniť monitor do výšky až 41,9 cm a vysunúť ho až na 47,5 cm, čo uľahčuje prispôsobenie obrazovky polohe vášho stola. Rozsah nastavenia zahŕňa naklonenie od -25° do +85°, otáčanie do strán o ±90°, otočenie obrazovky o ±90° a otáčanie ramena o 360° v spodných kĺboch. Takýto široký rozsah pohybu vám umožňuje prispôsobiť polohu monitora v závislosti od aktuálnej úlohy a lepšie využiť dostupný pracovný priestor.</p>
+<p>
+<img alt="Usmievajúci sa muž pri stole ukazuje na monitor upevnený na čiernom ramene" border="0" src="https://assets.innpro.pl/24299/31944/3-c9f5db8f-7ea2-4838-ac66-2fd70c81f53f.jpg"/>
+</p><h3>MechaSpring™ a LockSteady™ – stabilná poloha monitora</h3>
+<p>Mechanizmus MechaSpring™ zaisťuje plynulé nastavenie ramena a je navrhnutý na dlhodobé používanie. Podľa testov výrobcu systém prešiel viac ako 50 000 cyklov a po dlhodobom používaní si zachoval 98 % svojho výkonu. Konštrukcia LockSteady™ Anti-Sag zase pomáha zabrániť prehýbaniu ramena, takže správne nastavený monitor zostane v nastavenej polohe a jeho uhol je možné meniť bez nutnosti zdĺhavého nastavovania celého držiaka.</p>
+<p>
+<img alt="Čierny, nastaviteľný stolný držiak pre monitor s upevňovacím systémom VESA na svetlom pozadí" border="0" src="https://assets.innpro.pl/24299/31944/1-80241a62-3807-4101-a5ef-e9636ddda087.jpg"/>
+</p><h3>PrecisionView™ – Presné nastavenie napätia</h3>
+<p>Model HUANUO HNDMA118B-SS je vybavený systémom PrecisionView™, ktorý umožňuje vizuálne sledovanie nastavenia napätia mechanizmu. Vďaka tomu je jednoduchšie prispôsobiť silu ramena hmotnosti konkrétneho monitora, namiesto toho, aby ste sa spoliehali výlučne na metódu pokusov a omylov. Po správnom nastavení je možné obrazovku plynulo posúvať, nakláňať a otáčať, čo uľahčuje jej umiestnenie do pohodlnej výšky a pod správnym uhlom.</p>
+<p>
+<img alt="Čierny stolný držiak s počítačovým monitorom upevneným v rovnom uhle" border="0" src="https://assets.innpro.pl/24299/31944/2-94b8b1f9-a0f7-49a1-b913-a9f7f575465f.jpg"/>
+</p>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>HUANUO</td></tr><tr><th>Model</th><td>HNDMA118B-SS</td></tr><tr><th>Určené použitie</th><td>1 monitor</td></tr><tr><th>Podporovaná veľkosť monitora</th><td>13–32&quot;</td></tr><tr><th>Podporovaná hmotnosť monitora</th><td>2–9 kg</td></tr><tr><th>Štandard VESA</th><td>75 × 75 mm / 100 × 100 mm</td></tr><tr><th>Nastavenie sklonu</th><td>+85° / -25°</td></tr><tr><th>Bočné otočenie monitora</th><td>±90°</td></tr><tr><th>Otočenie monitora</th><td>±90°</td></tr><tr><th>Otočenie ramena v dolných kĺboch</th><td>360°</td></tr><tr><th>Maximálna výška</th><td>cca 41,9 cm</td></tr><tr><th>Maximálny dosah</th><td>cca 47,5 cm</td></tr><tr><th>Hrúbka stola, na ktorú sa dá namontovať</th><td>cca 1,5–9 cm</td></tr><tr><th>Spôsob montáže</th><td>C-svorkou alebo montážou cez otvor</td></tr><tr><th>Mechanizmus</th><td>MechaSpring™</td></tr><tr><th>Stabilizačný systém</th><td>LockSteady™ Anti-Sag</td></tr><tr><th>Nastavenie napätia</th><td>PrecisionView™</td></tr><tr><th>Test životnosti mechanizmu</th><td>viac ako 50 000 cyklov</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/monitory-2/">Monitory</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Huanuo]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>090307</CODE>
+<EAN>5905156108912</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie > Monitory]]></CATEGORY>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="Držiak na monitor HUANUO HNDMA118B-SS - obrázok 1">https://b2b.innpro.sk/hpeciai/10ab4a4fd4bb44d82e23b853ebd31e19/63965_1_1.webp</IMAGE>
+  <IMAGE description="Držiak na monitor HUANUO HNDMA118B-SS - obrázok 2">https://b2b.innpro.sk/hpeciai/b3c50a0e9c1eefc11f92b0d2b966d474/63965_2_1.webp</IMAGE>
+  <IMAGE description="Držiak na monitor HUANUO HNDMA118B-SS - obrázok 3">https://b2b.innpro.sk/hpeciai/c2c2e934bd7a9b59faa648cf1f428978/63965_3_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Huanuo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Určené použitie]]></NAME>
+    <VALUE><![CDATA[1 monitor]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Podporovaná veľkosť monitora]]></NAME>
+    <VALUE><![CDATA[13–32"]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Podporovaná hmotnosť monitora]]></NAME>
+    <VALUE><![CDATA[2–9 kg]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Štandard VESA]]></NAME>
+    <VALUE><![CDATA[75 × 75 mm / 100 × 100 mm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Nastavenie sklonu]]></NAME>
+    <VALUE><![CDATA[+85° / -25°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Bočné otočenie monitora]]></NAME>
+    <VALUE><![CDATA[±90°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Otočenie monitora]]></NAME>
+    <VALUE><![CDATA[±90°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Maximálna výška]]></NAME>
+    <VALUE><![CDATA[cca 41,9 cm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Maximálny dosah]]></NAME>
+    <VALUE><![CDATA[cca 47,5 cm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Spôsob montáže]]></NAME>
+    <VALUE><![CDATA[C-svorkou alebo montážou cez otvor]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[24 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>2.80</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>31.90</PRICE_VAT>
+<PURCHASE_PRICE>22.51</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Držiak na monitor HUANUO HNDMA118B-SS | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Držiak na monitor HUANUO HNDMA118B-SS. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[Držiak na monitor HUANUO HNDMA119B-DS]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Držiak na monitor HUANUO HNDMA119B-DS Držiak na monitor HUANUO HNDMA119B-DS je určený pre obrazovky s uhlopriečkou 13 až 32 palcov, s hmotnosťou 2 až 9 kg a kompatibilný so štandardom VESA 75 × 75…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Držiak na monitor HUANUO HNDMA119B-DS</h3>
+<p>Držiak na monitor HUANUO HNDMA119B-DS je určený pre obrazovky s uhlopriečkou 13 až 32 palcov, s hmotnosťou 2 až 9 kg a kompatibilný so štandardom VESA 75 × 75 alebo 100 × 100 mm. Konštrukcia ponúka široký rozsah nastavení – naklonenie od -25° do +85°, otáčanie do strán o ±90° a otočenie obrazovky o ±90° – čo vám umožňuje prispôsobiť displej pre prácu, zábavu alebo online stretnutia. Model je vybavený mechanizmom MechaSpring, stabilizačným systémom LockSteady, systémom rýchleho upevnenia InstaMount a nastavením napätia prostredníctvom okienka PrecisionView.</p>
+<p>
+<img alt="Muž sediaci za stolom s dvoma monitormi namontovanými na dvojitom stolovom držiaku" border="0" src="https://assets.innpro.pl/24300/31946/4-a5e8888f-8a6a-479f-a8fa-345ac879abd8.jpg"/>
+</p><h3>MechaSpring – stabilná podpora monitora</h3>
+<p>Mechanické rameno MechaSpring bolo navrhnuté pre časté nastavovanie polohy obrazovky a dlhodobé používanie. Podľa výrobcu mechanizmus nevykazuje žiadne známky opotrebenia ani prehýbania ani po 50 000 testovacích cyklov a môže ponúknuť až dvojnásobnú životnosť v porovnaní s bežnými držiakmi. Konštrukcia, vyrobená z 90 % z kovu profesionálnej kvality, zaisťuje dostatočnú tuhosť, zatiaľ čo systém LockSteady uľahčuje plynulý pohyb monitora a pomáha udržať ho presne v nastavenej polohe.</p>
+<p>
+<img alt="Čierny dvojitý stolový držiak pre dva monitory so svorkovým upevnením na svetlom pozadí" border="0" src="https://assets.innpro.pl/24300/31946/1-42d15bc7-6d42-43af-8b93-9b44c29938ae.jpg"/>
+</p><h3>Nastavenia prispôsobené vášmu pracovnému priestoru</h3>
+<p>HUANUO HNDMA119B-DS vám umožňuje nastaviť monitor do vhodnej výšky a upraviť jeho uhol podľa vašich aktuálnych potrieb. Obrazovku je možné nakloniť v rozmedzí od -25° do +85°, otočiť do strany o ±90° a otočiť o ±90° pre prepínanie medzi horizontálnou a vertikálnou orientáciou. Tento široký rozsah pohybu vám umožňuje umiestniť monitor bližšie k vašej prirodzenej línii pohľadu, čo prispieva k pohodlnejšej polohe tela počas dlhých hodín práce za stolom.</p>
+<p>
+<img alt="Čierny dvojitý stolový držiak pre dva monitory zobrazený pod uhlom na neutrálnom pozadí" border="0" src="https://assets.innpro.pl/24300/31946/3-a351464a-eeea-47da-baf7-f9cd586ca5df.jpg"/>
+</p><h3>Dva spôsoby upevnenia na stôl</h3>
+<p>Držiak využíva vystuženú dvojitú C-svorku na upevnenie k okraju dosky stola, čím zabezpečuje stabilnú oporu celej konštrukcie. Druhou možnosťou je inštalácia cez priechodný otvor v stole, takže spôsob upevnenia si môžete zvoliť podľa dizajnu pracovnej stanice. Obe riešenia sú určené pre drevené dosky s hrúbkou 15 až 90 mm; v prípade nepravidelných okrajov je však vhodné vopred skontrolovať, či je možné držiak riadne upevniť. Odnímateľná doska VESA InstaMount umožňuje rýchlu montáž monitora na rameno a jeho zaistenie na mieste, čím sa eliminuje potreba súčasne držať obrazovku a nastavovať celý držiak.</p>
+<p>
+<img alt="Čierny dvojitý stolový držiak pre dva monitory s dvoma nastaviteľnými ramenami a upevnením VESA" border="0" src="https://assets.innpro.pl/24300/31946/2-a1d83b60-e1cb-4fa7-a56d-55dfc12f5b39.jpg"/>
+</p>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>HUANUO</td></tr><tr><th>Model</th><td>HNDMA119B-DS</td></tr><tr><th>Typ</th><td>stolný držiak na monitor</td></tr><tr><th>Počet podporovaných monitorov</th><td>1</td></tr><tr><th>Úhlopriečka monitora</th><td>13–32&quot;</td></tr><tr><th>Podporovaná hmotnosť monitora</th><td>2–9 kg</td></tr><tr><th>Maximálne zaťaženie</th><td>9 kg</td></tr><tr><th>Štandard VESA</th><td>75 × 75 mm / 100 × 100 mm</td></tr><tr><th>Náklon obrazovky</th><td>+85° / -25°</td></tr><tr><th>Otáčanie do strán</th><td>±90°</td></tr><tr><th>Otáčanie obrazovky</th><td>±90°</td></tr><tr><th>Mechanizmus ramena</th><td>MechaSpring</td></tr><tr><th>Stabilizačný systém</th><td>LockSteady</td></tr><tr><th>Systém rýchleho upevnenia</th><td>InstaMount</td></tr><tr><th>Nastavenie napätia</th><td>PrecisionView</td></tr><tr><th>Odporúčaná hrúbka drevenej dosky stola</th><td>15–90 mm</td></tr><tr><th>Konštrukcia</th><td>90 % profesionálneho kovu</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/monitory-2/">Monitory</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Huanuo]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>090308</CODE>
+<EAN>5905156108929</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie > Monitory]]></CATEGORY>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="Držiak na monitor HUANUO HNDMA119B-DS - obrázok 1">https://b2b.innpro.sk/hpeciai/77d8484712bb818fa4d08f335bd1b549/63966_1_1.webp</IMAGE>
+  <IMAGE description="Držiak na monitor HUANUO HNDMA119B-DS - obrázok 2">https://b2b.innpro.sk/hpeciai/8375c631b742359f319d91c85101ef67/63966_2_1.webp</IMAGE>
+  <IMAGE description="Držiak na monitor HUANUO HNDMA119B-DS - obrázok 3">https://b2b.innpro.sk/hpeciai/2be156b44c0b9f7d09573cfd743c3d64/63966_3_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Huanuo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ]]></NAME>
+    <VALUE><![CDATA[stolný držiak na monitor]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Počet podporovaných monitorov]]></NAME>
+    <VALUE><![CDATA[1]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Úhlopriečka monitora]]></NAME>
+    <VALUE><![CDATA[13–32"]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Podporovaná hmotnosť monitora]]></NAME>
+    <VALUE><![CDATA[2–9 kg]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Maximálne zaťaženie]]></NAME>
+    <VALUE><![CDATA[9 kg]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Štandard VESA]]></NAME>
+    <VALUE><![CDATA[75 × 75 mm / 100 × 100 mm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Náklon obrazovky]]></NAME>
+    <VALUE><![CDATA[+85° / -25°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Otáčanie do strán]]></NAME>
+    <VALUE><![CDATA[±90°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Otáčanie obrazovky]]></NAME>
+    <VALUE><![CDATA[±90°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Mechanizmus ramena]]></NAME>
+    <VALUE><![CDATA[MechaSpring]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[24 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>5.20</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>57.90</PRICE_VAT>
+<PURCHASE_PRICE>40.80</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Držiak na monitor HUANUO HNDMA119B-DS | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Držiak na monitor HUANUO HNDMA119B-DS. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
 <NAME><![CDATA[Opierka na nohy Huanuo HNFR9]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Opierka na nohy Huanuo HNFR9 Opierka na nohy HUANUO HNFR9 je praktickým doplnkom k akejkoľvek počítačovej pracovnej stanici, navrhnutá tak, aby poskytovala pohodlnú oporu pre nohy pri práci, štúdiu…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Opierka na nohy Huanuo HNFR9</h3>
@@ -602866,6 +603229,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.12</WEIGHT></LOGISTIC>
@@ -603471,21 +603835,27 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Folia Quick Release ANYCUBIC Photon Mono M7 Max 13,6" 5 ks.. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[ANYCUBIC Photon Mono M7 Max 13,6" odlepovacia fólia]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[ANYCUBIC Photon Mono M7 Max 13,6&quot; rýchlo odnímateľná fólia, balenie po 2 kusoch Rýchlo odnímateľná fólia ANYCUBIC je spotrebný materiál určený pre 3D tlačiarne Photon Mono M7 Max s obrazovkou o…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>ANYCUBIC Photon Mono M7 Max 13,6&quot; rýchlo odnímateľná fólia, balenie po 2 kusoch</h3>
-<p>Rýchlo odnímateľná fólia ANYCUBIC je spotrebný materiál určený pre 3D tlačiarne Photon Mono M7 Max s obrazovkou o uhlopriečke 13,6&quot;. Je vyrobená z ACF fólie a je navrhnutá pre použitie s týmto konkrétnym modelom tlačiarne. Vďaka špecifickej kompatibilite je jednoduché vybrať správnu fóliu pre ANYCUBIC Photon Mono M7 Max bez nutnosti používať univerzálne riešenia. Dvojdielna sada zaručuje, že budete mať vždy po ruke náhradnú fóliu, keď bude potrebné vymeniť tú, ktorú práve používate.</p>
+<NAME><![CDATA[Prezentácia produktu ANYCUBIC Photon Mono M7 Max 13,6"]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[ANYCUBIC Photon Mono M7 Max 13,6" rýchlo odnímateľná fólia Rýchlo odnímateľná fólia ANYCUBIC je spotrebný materiál určený pre 3D tlačiareň Photon Mono M7 Max s obrazovkou o uhlopriečke 13,6". Je…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>ANYCUBIC Photon Mono M7 Max 13,6" rýchlo odnímateľná fólia</h3>
+<p>Rýchlo odnímateľná fólia ANYCUBIC je spotrebný materiál určený pre 3D tlačiareň Photon Mono M7 Max s obrazovkou o uhlopriečke 13,6". Je vyrobená z ACF fólie a je optimalizovaná pre použitie s týmto konkrétnym modelom tlačiarne. Vďaka špecifickej kompatibilite je výber správnej fólie pre ANYCUBIC Photon Mono M7 Max jednoduchý a nie je potrebné používať univerzálne riešenia.</p>
 <p>
-<img alt="Fólia ANYCUBIC Photon Mono Quick Release s obalom na modrom pozadí s farebným prechodom" border="0" src="https://assets.innpro.pl/24158/31764/1-68c06a1a-1fb8-4bee-ad56-5f3029d6bb26.jpg"/>
+<img alt="Obdĺžniková fólia z priehľadného materiálu s hladkým povrchom, umiestnená vertikálne na sivom pozadí." border="0" src="https://assets.innpro.pl/24158/31764/1-iop-6a746a87-4c96-4336-85d8-05d7382712d6.jpg"/>
 </p>
 <h3>Obsah balenia</h3>
-<ul class="list-disc pl-5"><li>Rýchlo odnímateľná ACF fólia pre ANYCUBIC Photon Mono M7 Max x 2</li></ul>
+<ul class="list-disc pl-5">
+<li>Rýchlo odnímateľná ACF fólia pre ANYCUBIC Photon Mono M7 Max × 1 ks</li>
+</ul>
 <div class="table-wrapper">
-<p> </p>
-<h3></h3>
+<p> </p>
+<h3>Špecifikácie</h3>
 <table>
 <tbody>
-<tr><th>Výrobca</th><td>Anycubic</td></tr><tr><th>Model</th><td>S020259</td></tr><tr><th>Materiál</th><td>ACF</td></tr><tr><th>Kompatibilita</th><td>ANYCUBIC Photon Mono M7 Max</td></tr><tr><th>Veľkosť obrazovky kompatibilnej tlačiarne</th><td>13,6&quot;</td></tr><tr></tr>
+<tr><th>Výrobca</th><td>ANYCUBIC</td></tr>
+<tr><th>Model</th><td>S020259</td></tr>
+<tr><th>Materiál</th><td>ACF</td></tr>
+<tr><th>Kompatibilita</th><td>ANYCUBIC Photon Mono M7 Max</td></tr>
+<tr><th>Kompatibilná veľkosť obrazovky tlačiarne</th><td>13,6"</td></tr>
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87400_64445_pol_2f1be142c2229f15119a0dfe6b57791f" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
@@ -603502,7 +603872,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
 <IMAGES>
-  <IMAGE description="ANYCUBIC Photon Mono M7 Max 13,6&quot; odlepovacia fólia">https://b2b.innpro.sk/hpeciai/42baef9dabe32bb288a3feb57d6ff168/64445_1_1.webp</IMAGE>
+  <IMAGE description="Prezentácia produktu ANYCUBIC Photon Mono M7 Max 13,6&quot;">https://b2b.innpro.sk/hpeciai/7cbb488706189eaa7720cc435b3ad96a/64445_1_1.webp</IMAGE>
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
@@ -603516,6 +603886,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <TEXT_PROPERTY>
     <NAME><![CDATA[Kompatibilita]]></NAME>
     <VALUE><![CDATA[ANYCUBIC Photon Mono M7 Max]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kompatibilná veľkosť obrazovky tlačiarne]]></NAME>
+    <VALUE><![CDATA[13,6"]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Uhlopriečka]]></NAME>
@@ -603536,8 +603910,8 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE>14.33</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[ANYCUBIC Photon Mono M7 Max 13,6" odlepovacia fólia | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[ANYCUBIC Photon Mono M7 Max 13,6" odlepovacia fólia. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+<SEO_TITLE><![CDATA[Prezentácia produktu ANYCUBIC Photon Mono M7 Max… | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Prezentácia produktu ANYCUBIC Photon Mono M7 Max 13,6". Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Ochranná fólia ANYCUBIC Photon Mono M7 Max, balenie po 5 kusoch]]></NAME>
@@ -620334,14 +620708,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87897_64814_pol_24ad3eefdfd9e4458b86ab5cd5d1eacd" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/detektory/">Detektory a lokátory</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/outdoor/">Turistika a outdoor</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[GARRETT]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>093318</CODE>
 <EAN>0786156007598</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Detektory a lokátory]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 1">https://b2b.innpro.sk/hpeciai/f177506e358e8ba9d52ced99d614d344/64814_1_1.webp</IMAGE>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 2">https://b2b.innpro.sk/hpeciai/ad6c696968907fc4cc7a65260ff6287f/64814_2_1.webp</IMAGE>
@@ -636848,129 +637225,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Klávesnica ATTACK SHARK R85HE (fialová) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Klávesnica ATTACK SHARK R85HE (fialová). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Klávesnica ATTACK SHARK R85HE (moonlight)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Mechanická klávesnica ATTACK SHARK R85HE (čierna a biela) Každá zlomková sekunda sa počíta, a práve preto klávesnica ATTACK SHARK R85HE spája výnimočnú rýchlosť s presnosťou a rozsiahlymi možnosťami…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Mechanická klávesnica ATTACK SHARK R85HE (čierna a biela)</h3>
-<p>Každá zlomková sekunda sa počíta, a práve preto klávesnica ATTACK SHARK R85HE spája výnimočnú rýchlosť s presnosťou a rozsiahlymi možnosťami prispôsobenia. Magnetické spínače s Hallovým efektom, nastaviteľné body stlačenia a technológie Rapid Trigger a Snap Tap zaručujú dokonalú kontrolu aj pri tých najnáročnejších hrách. Frekvencia odozvy 8 000 Hz a extrémne nízka latencia 0,08 ms zabezpečujú, že klávesnica reaguje na príkazy okamžite. Kompaktné rozloženie 75 %, nastaviteľné nožičky a päťvrstvová konštrukcia tlmiaca hluk zaručujú pohodlie pri používaní, zatiaľ čo výrazný ľahký rám a RGB podsvietenie na každej klávesy dodávajú vašej zostave jedinečný vzhľad. Klávesnica je tiež vybavená špecializovaným softvérom, internou pamäťou a praktickým otočným ovládačom hlasitosti.</p>
-<p>
-<img alt="Dve mechanické klávesnice Attack Shark, čierna a biela, na pozadí modro-fialových svetelných čiar." border="0" src="https://assets.innpro.pl/26384/34759/1-6dd65f64-deaf-4af8-838a-f3511c7ebbdd.jpg"/>
-</p><h3>Presnosť na najvyššej úrovni</h3>
-<p>Klávesnica je vybavená magnetickými spínačmi s Hallovým efektom, ktoré zabezpečujú presné snímanie pohybu klávesov. Bod stlačenia môžete pre každú klávesu individuálne nastaviť v rozmedzí od 0,1 do 3,3 mm, čím prispôsobíte citlivosť svojmu hernému štýlu. Technológia Rapid Trigger (RT) s presnosťou 0,005 mm umožňuje dynamickú aktiváciu a resetovanie klávesov, čím zabezpečuje plynulý pohyb, rýchle zastavenie postavy a plnú kontrolu nad vašimi akciami. Funkcia Snap Tap ďalej zefektívňuje okamžité zmeny smeru tým, že uprednostňuje posledný stlačený kláves z nakonfigurovanej dvojice. Táto kombinácia technológií funguje perfektne v rytmických hrách a FPS tituloch, kde je rýchlosť reakcie a konzistentná presnosť obzvlášť dôležitá.</p>
-<p>
-<img alt="Čierno-sivá mechanická klávesnica Attack Shark so žltým pruhom na tmavom pozadí modrých a fialových svetiel." border="0" src="https://assets.innpro.pl/26384/34759/2-6c57dca5-8fe1-4151-9b4f-bead480d9869.jpg"/>
-</p><h3>Rýchlosť na úrovni e-športu</h3>
-<p>S frekvenciou odosielania údajov 8 000 Hz posiela ATTACK SHARK R85HE údaje do počítača až 8 000-krát za sekundu. V kombinácii so skenovacou frekvenciou až 256 kHz a latenciou len 0,08 ms to zaručuje plynulé registrovanie príkazov. Káblové vyhotovenie zabezpečuje stabilnú komunikáciu s počítačom, čo je obzvlášť dôležité počas intenzívnych rebríčkových zápasov. Či už ide o presné manévrovanie v FPS hrách, vykonávanie zložitých komb v MOBA hrách alebo súťaženie v iných rýchlych tituloch, táto myš drží krok aj s tými najnáročnejšími hráčmi.</p>
-<p>
-<img alt="Zadný okraj bielej klávesnice s RGB podsvietením umiestnenej na sivom puzdre s nápisom „Attack Shark“." border="0" src="https://assets.innpro.pl/26384/34759/3-b4ca941b-7c57-4ae6-8e53-24def8a2e6f3.jpg"/>
-</p><h3>Kompaktná a pohodlná</h3>
-<p>Rozloženie 75 % predstavuje dokonalú rovnováhu medzi funkčnosťou klávesnice v plnej veľkosti a úsporou miesta na stole. Zachováva rad funkčných klávesov aj šípky, čím poskytuje pohodlný prístup k najdôležitejším príkazom bez obetovania kompaktných rozmerov. Menší dizajn uľahčuje prenášanie a ponecháva viac priestoru na pohodlné pohyby myši. Dvojstupňovo nastaviteľné nožičky ponúkajú tri uhly naklonenia, vďaka čomu si môžete polohu klávesnice prispôsobiť podľa svojich individuálnych preferencií. Premyslený ergonomický dizajn zaručuje pohodlie počas dlhých herných sedení, ako aj pri každodennej práci alebo písaní.</p>
-<p>
-<img alt="Mechanická klávesnica s čiastočne odstránenými klávesmi, viditeľnými spínačmi a kovovou konzolou vedľa nej." border="0" src="https://assets.innpro.pl/26384/34759/6-e6b6adad-a2d3-46b6-b7ac-2f4cf66755b3.jpg"/>
-</p><h3>Zvuk, ktorý robí rozdiel</h3>
-<p>Klávesnica ATTACK SHARK R85HE je vybavená konštrukciou typu „Top Mount“ – kde je doska klávesnice umiestnená na hornej strane – v kombinácii s piatimi vrstvami akustickej peny. Toto riešenie účinne redukuje nežiaduce rezonancie, duté zvuky a vibrácie spôsobené stlačením klávesov. Výsledkom je charakteristický, hlboký a príjemne tlmený zvuk známy ako „thock“, ktorý si cenia nadšenci mechanických klávesníc. Viacvrstvová konštrukcia tiež vylepšuje hmatovú odozvu pri stlačení klávesov, čím zvyšuje uspokojenie z každého stlačenia. Je to ideálne riešenie pre tých, ktorí hľadajú klávesnicu s vylepšenou akustikou, relatívne tichou prevádzkou a vysokým komfortom pri písaní.</p>
-<p>
-<img alt="Pohľad zozadu na mechanickú klávesnicu so širokým pásom RGB podsvietenia a žltou visačkou na tmavom povrchu stola." border="0" src="https://assets.innpro.pl/26384/34759/8-f903c315-a236-4924-8fda-2ba2e061b123.jpg"/>
-</p><h3>Úplná sloboda prispôsobenia</h3>
-<p>Pôsobivý RGB Lightbox s piatimi prednastavenými efektmi a individuálnym RGB podsvietením pre každú klávesu otvára širokú škálu možností na prispôsobenie vášho pracovného priestoru. Farby a svetelné efekty môžete zladiť so zvyškom vašej zostavy a vytvoriť tak ucelený, vizuálne atraktívny priestor na hranie hier alebo prácu. Pomocou ovládača, ku ktorému máte prístup cez webový prehliadač alebo stiahnuteľný softvér, môžete v reálnom čase upravovať podsvietenie, body stlačenia klávesov a nastavenia funkcie Rapid Trigger. Vstavané otočné koliesko umožňuje okamžité a intuitívne ovládanie hlasitosti bez prerušenia hry. Všetky nakonfigurované nastavenia sa ukladajú do internej pamäte klávesnice, čím odpadá potreba ich opätovného zadávania.</p>
-<p>
-<img alt="Zväčšený záber pravého horného rohu mechanickej klávesnice s otočným ovládačom, logom žraloka a viacfarebným RGB podsvietením." border="0" src="https://assets.innpro.pl/26384/34759/11-6731781c-5fd1-485e-8558-eab2b0546a4f.jpg"/>
-</p>
-<h3>Súčasť balenia</h3>
-<ul class="list-disc pl-5"><li>Mechanická klávesnica ATTACK SHARK R85HE</li><li>ochranný kryt proti prachu</li><li>nástroj na vyberanie klávesov</li><li>Kábel USB-C</li><li>popruh na prenášanie klávesnice</li><li>nálepky</li><li>užívateľská príručka</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Attack Shark</td></tr><tr><th>Model</th><td>R85HE</td></tr><tr><th>Farba</th><td>Čierna a biela</td></tr><tr><th>Počet klávesov</th><td>79 klávesov</td></tr><tr><th>Pripojenie</th><td>Káblové cez USB-C</td></tr><tr><th>Bod stlačenia</th><td>0,1 mm až 3,3 mm</td></tr><tr><th>Presnosť RT</th><td>0,005 mm</td></tr><tr><th>Frekvencia odberu údajov</th><td>8 000 Hz</td></tr><tr><th>Frekvencia snímania</th><td>256 kHz</td></tr><tr><th>Podporované funkcie</th><td>Rapid Trigger (RT), Snap Tap, Dynamic Keystrokes (DKS), Mod-Tap (MT), Toggle Key (TGL)</td></tr><tr><th>Podsvietenie</th><td>16 miliónov farieb RGB, smerom nadol</td></tr><tr><th>Typ spínačov</th><td>Magnetické spínače (lineárne)</td></tr><tr><th>Životnosť klávesnice</th><td>Až 100 miliónov stlačení klávesov</td></tr><tr><th>Možnosť výmeny za chodu</th><td>Áno, kompatibilná s N-pólovými magnetickými spínačmi orientovanými smerom nadol</td></tr><tr><th>Materiál klávesov</th><td>Klávesy z PBT s dvojitou vrstvou</td></tr><tr><th>Podporované zariadenia</th><td>PC, Mac</td></tr><tr><th>Online ovládač</th><td>qmk.top</td></tr><tr><th>Materiál puzdra</th><td>ABS</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/herne-prislusenstvo-3/">Herné príslušenstvo pre PC</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Attack Shark]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>094361</CODE>
-<EAN>6972792472553</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Klávesnica ATTACK SHARK R85HE (moonlight) - obrázok 1">https://b2b.innpro.sk/hpeciai/960fe10d36a5e3cfccdf8dabf25029d1/65170_1_1.webp</IMAGE>
-  <IMAGE description="Klávesnica ATTACK SHARK R85HE (moonlight) - obrázok 2">https://b2b.innpro.sk/hpeciai/fb2fe797ca80273dfa6df32909cb5092/65170_2_1.webp</IMAGE>
-  <IMAGE description="Klávesnica ATTACK SHARK R85HE (moonlight) - obrázok 3">https://b2b.innpro.sk/hpeciai/cd09dd9e526c3bec8a656bc32a1f3e34/65170_3_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Attack Shark]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[čierna a biela]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet klávesov]]></NAME>
-    <VALUE><![CDATA[79 klávesov]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pripojenie]]></NAME>
-    <VALUE><![CDATA[Káblové cez USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Bod stlačenia]]></NAME>
-    <VALUE><![CDATA[0,1 mm až 3,3 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Presnosť RT]]></NAME>
-    <VALUE><![CDATA[0,005 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Frekvencia odberu údajov]]></NAME>
-    <VALUE><![CDATA[8 000 Hz]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Frekvencia snímania]]></NAME>
-    <VALUE><![CDATA[256 kHz]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Podsvietenie]]></NAME>
-    <VALUE><![CDATA[16 miliónov farieb RGB, smerom nadol]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ spínačov]]></NAME>
-    <VALUE><![CDATA[Magnetické spínače (lineárne)]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Životnosť klávesnice]]></NAME>
-    <VALUE><![CDATA[Až 100 miliónov stlačení klávesov]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[12 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.13</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>57.90</PRICE_VAT>
-<PURCHASE_PRICE>40.81</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Klávesnica ATTACK SHARK R85HE (moonlight) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Klávesnica ATTACK SHARK R85HE (moonlight). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Klávesnica ATTACK SHARK R98HE (ink)]]></NAME>
@@ -662716,6 +662970,216 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Prijímač systému GODOX X | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Prijímač systému GODOX X. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[Stojan na monitor HUANUO HNSS6 (čierny)]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Držiak na stôl pre monitor HUANUO HNSS6 Držiak na stôl HUANUO HNSS6 je určený pre monitory s uhlopriečkou obrazovky od 13 do 32 palcov a hmotnosťou do 9 kg. Umožňuje otáčanie ramena o 360°,…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Držiak na stôl pre monitor HUANUO HNSS6</h3>
+<p>Držiak na stôl HUANUO HNSS6 je určený pre monitory s uhlopriečkou obrazovky od 13 do 32 palcov a hmotnosťou do 9 kg. Umožňuje otáčanie ramena o 360°, nastavenie orientácie obrazovky, nastavenie uhla naklonenia, otáčanie zo strany na stranu v rozsahu ±90° a nastavenie výšky až do 40 cm. Dve možnosti upevnenia vám umožňujú prispôsobiť držiak dizajnu vášho stola a vďaka jeho premyslenej konštrukcii je jednoduché usporiadať si počítačové pracovisko. Tento model je ideálny pre domáce kancelárie aj pracoviská.</p>
+<p>
+<img alt="Čierny stolový držiak Huanuo pripevnený k stolu, na ktorom je umiestnený veľký zakrivený monitor nad notebookom." border="0" src="https://assets.innpro.pl/26352/34719/1-52ab9ae0-d456-4c8c-8d8d-4a6ed238894e.jpg"/>
+</p><h3>Nastavte obrazovku presne tak, ako vám to vyhovuje</h3>
+<p>Otáčanie ramena o 360° poskytuje veľkú voľnosť pri umiestňovaní monitora. Držiak VESA, ktorý sa otáča o 180°, vám umožňuje prepínať orientáciu obrazovky z horizontálnej na vertikálnu – ideálne pre úlohy, ako je programovanie, prehliadanie webu alebo úprava textových dokumentov. Nastavenie sklonu uľahčuje prispôsobenie uhla pohľadu, zatiaľ čo otáčanie do strán v rozsahu ±90° vám umožňuje pohodlne zdieľať obrazovku s osobou sediacou vedľa vás.</p>
+<p>
+<img alt="Čierny stolný držiak Huanuo s nastaviteľným ramenom pripevnený k zadnej strane monitora." border="0" src="https://assets.innpro.pl/26352/34719/2-1ea6d19d-fced-4687-8c24-4016001e0d57.jpg"/>
+</p><h3>Ergonomická poloha pri práci</h3>
+<p>Nastavenie výšky až do 40 cm vám umožňuje prispôsobiť polohu monitora výške používateľa a výške stola. Horný okraj obrazovky môžete umiestniť do výšky očí, čím sa zníži potreba nakláňať alebo zdvíhať hlavu. Toto nastavenie podporuje prirodzené držanie tela a pomáha znižovať namáhanie krku a chrbta počas dlhých pracovných relácií.</p>
+<p>
+<img alt="Muž nastavujúci polohu vertikálneho monitora namontovaného na čiernom stolnom ramene." border="0" src="https://assets.innpro.pl/26352/34719/3-890c6611-27d6-47a1-a67b-88b206d1c190.jpg"/>
+</p><h3>Dve možnosti upevnenia</h3>
+<p>Držiak môžete pripevniť k okraju stola pomocou svorky alebo ho namontovať priamo cez otvor v doske stola. Svorka je vhodná pre dosky s hrúbkou od 1,5 do 9 cm. Súprava obsahuje skrutky, montážny materiál, distančné puzdrá a imbusové kľúče s rozmermi 3, 4 a 5 mm, ktoré uľahčujú inštaláciu svojpomocne.</p>
+<p>
+<img alt="Pripevňovanie čierneho držiaka monitora k okraju stola pomocou nastaviteľnej svorky." border="0" src="https://assets.innpro.pl/26352/34719/5-ffe34293-9e0b-4007-aeee-f6cf21628f67.jpg"/>
+</p>
+<h3>Súčasťou sady</h3>
+<ul class="list-disc pl-5"><li>Základňa držiaka</li><li>Držiak na upínanie k stolu</li><li>Upínací svorka</li><li>Spodný segment ramena</li><li>Horný segment ramena s držiakom VESA</li><li>Skrutka M6 × 12 mm × 3</li><li>Skrutka na montáž cez otvor</li><li>Krídlová matica</li><li>Montážna doska</li><li>Imbusový kľúč 4 mm</li><li>Imbusový kľúč 3 mm</li><li>Imbusový kľúč 5 mm</li><li>Skrutky M4 × 12 mm × 4</li><li>Skrutky M4 × 30 mm × 4</li><li>Distančné podložky 13 mm × 4</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>HUANUO</td></tr><tr><th>Model</th><td>HNSS6</td></tr><tr><th>Farba</th><td>čierna</td></tr><tr><th>Počet podporovaných monitorov</th><td>1</td></tr><tr><th>Kompatibilná veľkosť obrazovky</th><td>13–32″</td></tr><tr><th>Maximálne zaťaženie</th><td>cca 9 kg</td></tr><tr><th>Otáčanie ramena</th><td>360°</td></tr><tr><th>Otáčanie držiaka VESA</th><td>180°</td></tr><tr><th>Otáčanie do strán</th><td>±90°</td></tr><tr><th>Nastavenie sklonu</th><td>áno</td></tr><tr><th>Nastavenie výšky</th><td>až 40 cm</td></tr><tr><th>Spôsob montáže</th><td>upínací alebo priechodný</td></tr><tr><th>Kompatibilná hrúbka stola pre upínací držiak</th><td>1,5–9 cm</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/pc-periferie-2/">PC periférie</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Huanuo]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>094867</CODE>
+<EAN>0840478892963</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie > PC periférie]]></CATEGORY>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="Stojan na monitor HUANUO HNSS6 (čierny)">https://b2b.innpro.sk/hpeciai/6dcf6295933bdc34dc5b0c1e2878d71e/66019_1_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Huanuo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Farba]]></NAME>
+    <VALUE><![CDATA[čierna]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Počet podporovaných monitorov]]></NAME>
+    <VALUE><![CDATA[1]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kompatibilná veľkosť obrazovky]]></NAME>
+    <VALUE><![CDATA[13–32″]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Maximálne zaťaženie]]></NAME>
+    <VALUE><![CDATA[cca 9 kg]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Otáčanie ramena]]></NAME>
+    <VALUE><![CDATA[360°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Otáčanie držiaka VESA]]></NAME>
+    <VALUE><![CDATA[180°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Otáčanie do strán]]></NAME>
+    <VALUE><![CDATA[±90°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Nastavenie výšky]]></NAME>
+    <VALUE><![CDATA[až 40 cm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Spôsob montáže]]></NAME>
+    <VALUE><![CDATA[upínací alebo priechodný]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[24 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>2.70</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>34.50</PRICE_VAT>
+<PURCHASE_PRICE>24.25</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Stojan na monitor HUANUO HNSS6 (čierny) | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Stojan na monitor HUANUO HNSS6 (čierny). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[Stojan na monitor HUANUO HNSS6 (biely)]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Držiak na stôl HUANUO HNSS6 Držiak na stôl HUANUO HNSS6 je určený pre monitory s uhlopriečkou od 13 do 32 palcov a hmotnosťou do 9 kg. Umožňuje otáčanie ramena o 360°, nastavenie orientácie…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Držiak na stôl HUANUO HNSS6</h3>
+<p>Držiak na stôl HUANUO HNSS6 je určený pre monitory s uhlopriečkou od 13 do 32 palcov a hmotnosťou do 9 kg. Umožňuje otáčanie ramena o 360°, nastavenie orientácie obrazovky, nastavenie uhla naklonenia, otočenie do strán o ±90° a nastavenie výšky až do 40 cm. Dve možnosti upevnenia vám umožňujú prispôsobiť držiak dizajnu vášho stola a vďaka jeho premyslenej konštrukcii je organizácia vašej počítačovej pracovnej stanice hračkou. Tento model je ideálny ako pre domáce kancelárie, tak aj pre pracoviská.</p>
+<p>
+<img alt="Biely stolový držiak Huanuo pripevnený k stolu, na ktorom je umiestnený veľký zakrivený monitor nad notebookom." border="0" src="https://assets.innpro.pl/26353/34720/1-db5f101a-acb9-4d61-bace-5ccafa410113.jpg"/>
+</p><h3>Nastavte obrazovku presne tak, ako vám to vyhovuje</h3>
+<p>Otáčanie ramena o 360° poskytuje veľkú voľnosť pri umiestňovaní monitora. Držiak VESA, ktorý sa otáča o 180°, vám umožňuje prepínať orientáciu obrazovky z horizontálnej do vertikálnej, čo je užitočné pri úlohách, ako je programovanie, prehliadanie webu alebo úprava textových dokumentov. Nastavenie sklonu uľahčuje prispôsobenie uhla pohľadu, zatiaľ čo otáčanie do strán v rozsahu ±90° vám umožňuje pohodlne zdieľať obrazovku s osobou sediacou vedľa vás.</p>
+<p>
+<img alt="Biely stolný držiak Huanuo s nastaviteľným ramenom pripevnený k zadnej strane monitora." border="0" src="https://assets.innpro.pl/26353/34720/3-3ae5f79e-a018-474d-8b04-6ea9e60aa191.jpg"/>
+</p><h3>Ergonomická poloha pri práci</h3>
+<p>Nastavenie výšky až o 40 cm vám umožňuje prispôsobiť polohu monitora výške používateľa a výške stola. Horný okraj obrazovky môžete umiestniť do výšky očí, čím sa zníži potreba nakláňať alebo zdvíhať hlavu. Toto nastavenie podporuje prirodzené držanie tela a pomáha znižovať namáhanie krku a chrbta počas dlhých pracovných relácií.</p>
+<p>
+<img alt="Muž nastavujúci polohu vertikálneho monitora namontovaného na bielom stolnom ramene." border="0" src="https://assets.innpro.pl/26353/34720/2-2e3d3c07-e481-4f4d-9240-af65b2073a88.jpg"/>
+</p><h3>Dve možnosti montáže</h3>
+<p>Držiak môžete pripevniť k okraju stola pomocou svorky alebo ho namontovať priamo cez otvor v doske stola. Svorka je vhodná pre dosky s hrúbkou od 1,5 do 9 cm. Súprava obsahuje skrutky, montážny materiál, distančné puzdrá a imbusové kľúče s rozmermi 3, 4 a 5 mm, ktoré uľahčujú inštaláciu svojpomocne.</p>
+<p>
+<img alt="Pripevňovanie bieleho držiaka monitora k okraju stola pomocou nastaviteľnej svorky." border="0" src="https://assets.innpro.pl/26353/34720/4-7b4f1617-7035-4bb2-880c-fc7f25649725.jpg"/>
+</p>
+<h3>Súčasťou sady</h3>
+<ul class="list-disc pl-5"><li>Základňa držiaka</li><li>Držiak na upínanie k stolu</li><li>Upínací svorka</li><li>Spodný segment ramena</li><li>Horný segment ramena s držiakom VESA</li><li>Skrutka M6 × 12 mm × 3</li><li>Skrutka na montáž cez otvor</li><li>Krídlová matica</li><li>Montážna doska</li><li>Imbusový kľúč 4 mm</li><li>Imbusový kľúč 3 mm</li><li>Imbusový kľúč 5 mm</li><li>Skrutky M4 × 12 mm × 4</li><li>Skrutky M4 × 30 mm × 4</li><li>Distančné podložky 13 mm × 4</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>HUANUO</td></tr><tr><th>Model</th><td>HNSS6</td></tr><tr><th>Farba</th><td>biela</td></tr><tr><th>Počet podporovaných monitorov</th><td>1</td></tr><tr><th>Kompatibilná veľkosť obrazovky</th><td>13–32″</td></tr><tr><th>Maximálne zaťaženie</th><td>cca 9 kg</td></tr><tr><th>Otáčanie ramena</th><td>360°</td></tr><tr><th>Otáčanie držiaka VESA</th><td>180°</td></tr><tr><th>Otáčanie do strán</th><td>±90°</td></tr><tr><th>Nastavenie sklonu</th><td>áno</td></tr><tr><th>Nastavenie výšky</th><td>až 40 cm</td></tr><tr><th>Spôsob montáže</th><td>upínací alebo priechodný</td></tr><tr><th>Kompatibilná hrúbka stola pre upínací držiak</th><td>1,5–9 cm</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/pc-periferie-2/">PC periférie</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Huanuo]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>094868</CODE>
+<EAN>0840478892970</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie > PC periférie]]></CATEGORY>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
+  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="Stojan na monitor HUANUO HNSS6 (biely)">https://b2b.innpro.sk/hpeciai/799bfdb951502131c917c8d5ece9e07b/66020_1_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Huanuo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Farba]]></NAME>
+    <VALUE><![CDATA[biela]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Počet podporovaných monitorov]]></NAME>
+    <VALUE><![CDATA[1]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kompatibilná veľkosť obrazovky]]></NAME>
+    <VALUE><![CDATA[13–32″]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Maximálne zaťaženie]]></NAME>
+    <VALUE><![CDATA[cca 9 kg]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Otáčanie ramena]]></NAME>
+    <VALUE><![CDATA[360°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Otáčanie držiaka VESA]]></NAME>
+    <VALUE><![CDATA[180°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Otáčanie do strán]]></NAME>
+    <VALUE><![CDATA[±90°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Nastavenie výšky]]></NAME>
+    <VALUE><![CDATA[až 40 cm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Spôsob montáže]]></NAME>
+    <VALUE><![CDATA[upínací alebo priechodný]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[24 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>2.80</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>37.90</PRICE_VAT>
+<PURCHASE_PRICE>26.80</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Stojan na monitor HUANUO HNSS6 (biely) | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Stojan na monitor HUANUO HNSS6 (biely). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Robotický vysávač ULTENIC T20 PRO]]></NAME>
@@ -690366,10 +690830,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>34.00</PRICE_VAT>
 <PURCHASE_PRICE>24.17</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -698086,7 +698552,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>Meross MRS200MA-EU – Wi-Fi navíjací mechanizmus na rolety</SEO_TITLE><META_DESCRIPTION>Inteligentný navíjací mechanizmus Meross MRS200MA-EU na rolety s Wi-Fi. Overte si kompatibilitu, napájanie a podmienky montáže.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>087765</CODE>
     <EAN>6942349202094</EAN>
@@ -698296,7 +698762,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>MINIS FORUM X1 Pro-370 – mini PC s Ryzen AI 9 HX370</SEO_TITLE><META_DESCRIPTION>MINIS FORUM X1 Pro-370 s Ryzen AI 9 HX370 v základnej zostave. Overte si presnú konfiguráciu, možnosti rozšírenia a dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>088360</CODE>
     <EAN>4897118837217</EAN>
@@ -700631,6 +701097,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>094360</CODE>
     <EAN>6972792472539</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>094361</CODE>
+    <EAN>6972792472553</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>

@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-16
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-17
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -157,22 +157,22 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096761 | 5905156115330 | Power Station ABOK ARK3600 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096600 | 5905156114944 | Digitálny mikroskop INSKAM 307-B | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096599 | 5905156114982 | Inšpekčná kamera INSKAM 5003B-2 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096588 | 5905156115231 | Otoscope with screen INSKAM Q10 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096588 | 5905156115231 | Otoskop s displejom INSKAM Q10 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096587 | 5905156115224 | Hunting Camera INSKAM D300 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096586 | 5905156115194 | Detský mikroskop INSKAM 372 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096584 | 5905156115187 | Inšpekčná kamera INSKAM G101 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096583 | 5905156115217 | Detský ďalekohľad INSKAM 390 (modrý) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096582 | 5905156115170 | Inšpekčná kamera INSKAM C30-M 8,5 mm, 5 m, s jedným objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096581 | 5905156115163 | Irigátor uší INSKAM E80-C | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096580 | 5905156115156 | Fishing Endoscope INSKAM F101 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096580 | 5905156115156 | Rybársky endoskop INSKAM F101 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096579 | 5905156115149 | Inšpekčná kamera INSKAM W300 7,9 mm, 3 m, s jedným objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096578 | 5905156115132 | Inšpekčná kamera INSKAM 113-B-2, 8 mm, 5 m, s dvojitým objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096576 | 5905156115095 | Kamera na kontrolu bleskov INSKAM W400-B 8 mm, 5 m pre iPhone | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096575 | 5905156115118 | Inšpekčná kamera s displejom INSKAM G30-M 10 m | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096573 | 5905156115064 | WiFi Inspection camera INSKAM W300 7.9mm 3m dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096568 | 5905156114937 | Microscope INSKAM 370 (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096566 | 5905156115040 | Microscope with screen INSKAM 306 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096565 | 5905156115033 | Kids microscope INSKAM 355 (pink) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096573 | 5905156115064 | Inšpekčná kamera s WiFi INSKAM W300, 7,9 mm, 3 m, s dvojitým objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096568 | 5905156114937 | Detský mikroskop INSKAM 370 (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096566 | 5905156115040 | Mikroskop s obrazovkou INSKAM 306 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096565 | 5905156115033 | Detský mikroskop INSKAM 355 (ružový) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096564 | 5905156115026 | Microscope with screen INSKAM 330H | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096563 | 5905156115019 | Inspection camera INSKAM S10 6mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096562 | 5905156115002 | Inspection camera with screen INSKAM 112B-1 3.9mm 1m | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -189,7 +189,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096734 | 6978414651986 | Magnetic keyboard AKKO RAY68-HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096735 | 6978414651993 | Magnetic keyboard AKKO RAY68-HE (green) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096736 | 6978414657735 | Wireless keyboard AKKO MOD68-TMR 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096737 | 6978414652648 | Wireless keyboard AKKO MOD68-TMR 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096738 | 6978414659524 | Magnetic keyboard AKKO MOD68-HE The Legend of Hei (white-green) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096739 | 6927388500578 | mechanical keyboard AKKO 5075 V5-HE RSG RGB 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096816 | 6978414651405 | Magnetic keyboard AKKO MOD007 V5 HE (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -253,7 +252,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096845 | 6937120321248 | 3D Printer FLASHFORGE Adventurer 5M | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096846 | 6937120307525 | 3D Printer FLASHFORGE Adventurer 5M Pro | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096847 | 6937120323860 | 3D Printer FLASHFORGE AD5X | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096567 | 5905156115057 | Inspection camera INSKAM S50 6mm 1m single lens | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096567 | 5905156115057 | Inšpekčná kamera INSKAM S50 6 mm, 1 m, s jedným objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096832 | 6973137271688 | Letecký ovládač MOZA RACING AIRBUS MA3F | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096833 | 6973137271657 | Simulačný volant MOZA RACING Mustang GTD RS114 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097118 | 6974657419925 | Thermal label printer XPRINTER XP-410B, USB + LAN (black) | nulová/neplatná cena |  | 0.00 € |  |  |
