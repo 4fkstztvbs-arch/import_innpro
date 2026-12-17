@@ -6,7 +6,7 @@
   "experiment": null,
   "system": "shoptet",
   "schvalenie": "bez-schvalenia (povolene zapisy do eshopu; pravidlo Martin 1. 12. - ziadna cestina)",
-  "zhrnutie": "Preklad z češtiny do slovenčiny a prepis do AI formy: 3 držiaky hasiaceho prístroja Sixtol CAR FIRE 2/3/4. Dávka 2 (11:10): Geti 12V/20Ah, Xtreme 12V/7Ah, Xtreme 12V/40Ah preložené z češtiny. Dávka 3 (13:10): Geti LiFePO4 314Ah a 200Ah. Dávka 4 (15:10): Geti LiFePO4 25,6V/100Ah a EVOLVEO batéria RoboTrex H9.",
+  "zhrnutie": "Preklad z češtiny do slovenčiny a prepis do AI formy: 3 držiaky hasiaceho prístroja Sixtol CAR FIRE 2/3/4. Dávka 2 (11:10): Geti 12V/20Ah, Xtreme 12V/7Ah, Xtreme 12V/40Ah preložené z češtiny. Dávka 3 (13:10): Geti LiFePO4 314Ah a 200Ah. Dávka 4 (15:10): Geti LiFePO4 25,6V/100Ah a EVOLVEO batéria RoboTrex H9. Dávka 5 (17:10): Midland PB-X6 a Kemot PROsinus 700W + 55Ah.",
   "polozky": [
     {
       "typ": "produkt",
@@ -265,6 +265,62 @@
       "kod": "KB_100002204643",
       "guid": "8b39a300-deed-11f1-91da-bc2411e8af0e",
       "model": "KB_100002204643",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "KB_100002074064",
+      "guid": "8486ec68-f1c9-11f1-94e8-bc2411833e01",
+      "model": "KB_100002074064",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_VB-URZ3410-55",
+      "guid": "3d00ed4c-dfd8-11f1-8bca-bc2411e8af0e",
+      "model": "AT_VB-URZ3410-55",
       "polia": {
         "name": {
           "pred": "český text",
