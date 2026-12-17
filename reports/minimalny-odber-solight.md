@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-17 00:56 UTC.
+Kontrola z 2026-12-17 22:48 UTC.
 
-Solight pri **463** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **462** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -424,7 +424,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `P110PD20` | Solight rozbočovač kocka, 3x 16A, USB A+C 20W rýchlonabíjačk | 2 | 36 |
 | `WN36` | Solight LED čelové nabíjacie svietidlo, 3W, 150lm, zoom, Li- | 2 | 72 |
 | `P112-PD20` | Solight rozbočovač 3x 16A, USB A+C rychlonabíjačka 20W PD, b | 2 | 100 |
-| `1V255` | Solight LED vianočná hviezda, závesná, 60cm, 20x LED, časova | 2 | 12 |
 | `PP62` | Solight predlžovací prívod, 6 zásuviek, biely, 3m | 2 | 40 |
 | `PS16` | Solight predlžovací prívod - spojka, 1 zásuvka, 10m, 3 x 1mm | 2 | 20 |
 | `P112B-PD20` | Solight rozbočovač 3x 16A, USB A+C rychlonabíjačka 20W PD, č | 2 | 100 |
