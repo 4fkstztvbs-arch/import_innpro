@@ -77,11 +77,11 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | SP-39 | 4007754226379 | Monacor SP-39 Slúchadlový reproduktor, 32 Ω | cena mimo 8x rozsah mediánu kategórie | 34.50 € | 3.60 € | 1/9.6x | 10 |
 | SPS-30/SC | 4007754179392 | Monacor SPS-30/SC Sada reproduktorových hrotov (4 ks) | cena mimo 8x rozsah mediánu kategórie | 5.10 € | 66.00 € | 12.9x | 9 |
 | ST-950 | 4007754025798 | Monacor ST-950 Pružinový reproduktorový terminál | cena mimo 8x rozsah mediánu kategórie | 10.90 € | 1.00 € | 1/10.9x | 14 |
-| TXA-1000BAG | 4007754208948 | Monacor TXA-1000BAG Ochranné puzdro | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 49.00 € | 1/8.4x | 21 |
-| TXA-1015ACCU | 4007754217254 | ORG TXA-1015ACCU Nabíjateľná olovená batéria, 12 V | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 34.50 € | 1/11.9x | 21 |
-| TXA-815ACCU | 4007754210262 | ORG TXA-815ACCU Nabíjateľná olovená batéria, 12 V | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 42.00 € | 1/9.8x | 21 |
+| TXA-1000BAG | 4007754208948 | Monacor TXA-1000BAG Ochranné puzdro | cena mimo 8x rozsah mediánu kategórie | 438.50 € | 49.00 € | 1/8.9x | 20 |
+| TXA-1015ACCU | 4007754217254 | ORG TXA-1015ACCU Nabíjateľná olovená batéria, 12 V | cena mimo 8x rozsah mediánu kategórie | 438.50 € | 34.50 € | 1/12.7x | 20 |
+| TXA-815ACCU | 4007754210262 | ORG TXA-815ACCU Nabíjateľná olovená batéria, 12 V | cena mimo 8x rozsah mediánu kategórie | 438.50 € | 42.00 € | 1/10.4x | 20 |
 | ZM-100 | 4007754183399 | Monacor ZM-100 Merač impedancie | cena mimo 8x rozsah mediánu kategórie | 54.50 € | 1148.00 € | 21.1x | 5 |
-| SPEECH-500/GR | 4007754256161 | Monacor SPEECH-500/GR Profesionálny pultík s elektrickým nastavením výšky a inte | cena mimo 8x rozsah mediánu kategórie | 410.00 € | 5829.00 € | 14.2x | 21 |
+| SPEECH-500/GR | 4007754256161 | Monacor SPEECH-500/GR Profesionálny pultík s elektrickým nastavením výšky a inte | cena mimo 8x rozsah mediánu kategórie | 438.50 € | 5829.00 € | 13.3x | 20 |
 | CM-235IF | 4007754248098 | JTS CM-235IF Elektretový náhlavový mikrofón | cena mimo 8x rozsah mediánu kategórie | 30.50 € | 247.00 € | 8.1x | 5 |
 | UA-960 | 4007754248890 | JTS UA-960 Aktívny anténny rozbočovač | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 798.00 € | 15.1x | 9 |
 | UC-900 | 4007754244281 | JTS UC-900 4-cestný anténny zlučovač | cena mimo 8x rozsah mediánu kategórie | 53.00 € | 532.00 € | 10.0x | 9 |

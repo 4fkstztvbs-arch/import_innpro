@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "activeItemCount": 1888,
+  "activeItemCount": 1887,
   "activeProducts": [
     {
       "key": "code:AES-7",
@@ -1291,11 +1291,6 @@
       "key": "ean:3700752717474",
       "code": "MPA480Z",
       "ean": "3700752717474"
-    },
-    {
-      "key": "ean:3700752717481",
-      "code": "GOSOUND800",
-      "ean": "3700752717481"
     },
     {
       "key": "ean:3700752717498",
@@ -9453,6 +9448,11 @@
       "key": "ean:3700752706911",
       "code": "BOBHP15MM20M0",
       "ean": "3700752706911"
+    },
+    {
+      "key": "ean:3700752717481",
+      "code": "GOSOUND800",
+      "ean": "3700752717481"
     },
     {
       "key": "ean:4007754000214",
