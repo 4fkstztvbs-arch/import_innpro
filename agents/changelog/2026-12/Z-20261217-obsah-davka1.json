@@ -6,7 +6,7 @@
   "experiment": null,
   "system": "shoptet",
   "schvalenie": "bez-schvalenia (povolene zapisy do eshopu; pravidlo Martin 1. 12. - ziadna cestina)",
-  "zhrnutie": "Preklad z češtiny do slovenčiny a prepis do AI formy: 3 držiaky hasiaceho prístroja Sixtol CAR FIRE 2/3/4.",
+  "zhrnutie": "Preklad z češtiny do slovenčiny a prepis do AI formy: 3 držiaky hasiaceho prístroja Sixtol CAR FIRE 2/3/4. Dávka 2 (11:10): Geti 12V/20Ah, Xtreme 12V/7Ah, Xtreme 12V/40Ah preložené z češtiny.",
   "polozky": [
     {
       "typ": "produkt",
@@ -69,6 +69,90 @@
       "kod": "AT_TOC-SX1398",
       "guid": "6742acc0-f834-11f1-b30b-bc24110eff41",
       "model": "CAR FIRE 4",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_TIP-04250384",
+      "guid": "dd83988a-de45-11f1-b757-bc2411e8af0e",
+      "model": "batéria AT_TIP-04250384",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_BL-82-211",
+      "guid": "4a53b46c-e946-11f1-91e4-bc2411833e01",
+      "model": "batéria AT_BL-82-211",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_BL-82-227",
+      "guid": "399557fc-e946-11f1-84e4-bc2411833e01",
+      "model": "batéria AT_BL-82-227",
       "polia": {
         "name": {
           "pred": "český text",
