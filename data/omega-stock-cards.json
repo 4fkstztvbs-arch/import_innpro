@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601043,
+    "nextCardNumber": 202601058,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6254,6 +6254,96 @@
         "nazov": "FIXED kabel USB-C/C 2 m FIXDBP2-",
         "dodavatel": "kb",
         "code": "100002204851"
+      },
+      "8425988904607": {
+        "kod": "202601043",
+        "nazov": "Zes. Alcad CA-210 (FM/VHF/DAB-UHF,2xvýst.G24/25d,reg.,24V)",
+        "dodavatel": "atos",
+        "code": "ALCA210"
+      },
+      "5412810281848": {
+        "kod": "202601044",
+        "nazov": "Kabel pp TV účastnická šnůra stíněná 1,5 m | KPO2735F-1.5",
+        "dodavatel": "atos",
+        "code": "NED-CSGP40000WT15"
+      },
+      "4025221401289": {
+        "kod": "202601045",
+        "nazov": "Svorkovnice rozbočovací HLAK 25 1/6 M2 1010283 hnědá, na DIN, 100A, 1pól., AL/CU",
+        "dodavatel": "atos",
+        "code": "ELE-1010283"
+      },
+      "4025221401265": {
+        "kod": "202601046",
+        "nazov": "Svorkovnice rozbočovací HLAK 25 1/6 M2 1001231 modrá na DIN, 100A, 1pól., AL/CU",
+        "dodavatel": "atos",
+        "code": "ELE-1001231"
+      },
+      "4025221401272": {
+        "kod": "202601047",
+        "nazov": "Svorkovnice rozbočovací HLAK 25 1/6 M2 1001232 zelená, na DIN, 100A, 1pól., AL/CU",
+        "dodavatel": "atos",
+        "code": "ELE-1001232"
+      },
+      "4025221401296": {
+        "kod": "202601048",
+        "nazov": "Svorkovnice rozbočovací HLAK 25 1/6 M2 1010284 černá na DIN, 100A, 1pól., AL/CU,",
+        "dodavatel": "atos",
+        "code": "ELE-1010284"
+      },
+      "5901890132640": {
+        "kod": "202601049",
+        "nazov": "Rádio KRUGER & MATZ KM0837 SOS FM AM AUX, powerbanka 10000mAh, svítilna,",
+        "dodavatel": "atos",
+        "code": "LEC-KM0837"
+      },
+      "5904576552848": {
+        "kod": "202601050",
+        "nazov": "Masážní podložka pod záda Trizand 22059",
+        "dodavatel": "atos",
+        "code": "ITR-00016814"
+      },
+      "5904576554248": {
+        "kod": "202601051",
+        "nazov": "Aroma difuzer Zortiva 28221 150ml se světelným efektem krbu",
+        "dodavatel": "atos",
+        "code": "ITR-00019571"
+      },
+      "5902560320169": {
+        "kod": "202601052",
+        "nazov": "Měřič spotřeby elektrické energie wattmetr ORNO OR-WAT-419",
+        "dodavatel": "atos",
+        "code": "SPR-2KZWAT419"
+      },
+      "8592920138724": {
+        "kod": "202601053",
+        "nazov": "Dávkovač krmiva s kamerou EMOS H6006 GoSmart, 6 l, černý, Wi-Fi",
+        "dodavatel": "atos",
+        "code": "ATO-2631600600"
+      },
+      "5901890025072": {
+        "kod": "202601054",
+        "nazov": "Sendvičovač TEESA TSA3221 3v1",
+        "dodavatel": "atos",
+        "code": "TIP-06421844"
+      },
+      "5901890138642": {
+        "kod": "202601055",
+        "nazov": "Autorádio Kruger&Matz KM2019 CarPlay / AndroidAuto 1 DIN",
+        "dodavatel": "atos",
+        "code": "LEC-KM2019"
+      },
+      "5906083054631": {
+        "kod": "202601056",
+        "nazov": "Baterie nástěnná s ohřevem vody FALA 75922 KATLA-2 3kW",
+        "dodavatel": "atos",
+        "code": "CMP-TO-75922"
+      },
+      "5901890133586": {
+        "kod": "202601057",
+        "nazov": "Pelíšek REBEL ANIMALS RA-1104-L 90x50x8 pro psy a kočky matrace",
+        "dodavatel": "atos",
+        "code": "LEC-RA-1104-L"
       }
     }
   },
