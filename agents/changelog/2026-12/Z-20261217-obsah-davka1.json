@@ -6,7 +6,7 @@
   "experiment": null,
   "system": "shoptet",
   "schvalenie": "bez-schvalenia (povolene zapisy do eshopu; pravidlo Martin 1. 12. - ziadna cestina)",
-  "zhrnutie": "Preklad z češtiny do slovenčiny a prepis do AI formy: 3 držiaky hasiaceho prístroja Sixtol CAR FIRE 2/3/4. Dávka 2 (11:10): Geti 12V/20Ah, Xtreme 12V/7Ah, Xtreme 12V/40Ah preložené z češtiny.",
+  "zhrnutie": "Preklad z češtiny do slovenčiny a prepis do AI formy: 3 držiaky hasiaceho prístroja Sixtol CAR FIRE 2/3/4. Dávka 2 (11:10): Geti 12V/20Ah, Xtreme 12V/7Ah, Xtreme 12V/40Ah preložené z češtiny. Dávka 3 (13:10): Geti LiFePO4 314Ah a 200Ah.",
   "polozky": [
     {
       "typ": "produkt",
@@ -153,6 +153,62 @@
       "kod": "AT_BL-82-227",
       "guid": "399557fc-e946-11f1-84e4-bc2411833e01",
       "model": "batéria AT_BL-82-227",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_ATO-04250967",
+      "guid": "4b2314f0-e946-11f1-a2e2-bc2411833e01",
+      "model": "Geti LiFePO4 AT_ATO-04250967",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_ATO-04250965",
+      "guid": "c20c3344-f058-11f1-8e1e-bc2411e8af0e",
+      "model": "Geti LiFePO4 AT_ATO-04250965",
       "polia": {
         "name": {
           "pred": "český text",
