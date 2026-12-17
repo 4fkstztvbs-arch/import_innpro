@@ -168884,48 +168884,7 @@
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 </SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[TP-Link Tapo P300]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[chytrý prodlužovací kabel; •individuální kontrola – ovládejte samostatně 3 chytré zásuvky prostřednictvím aplikace nebo hlasových příkazů, •18W rychlé nabíjení]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[chytrý prodlužovací kabel; •individuální kontrola – ovládejte samostatně 3 chytré zásuvky prostřednictvím aplikace nebo hlasových příkazů, •18W rychlé nabíjení
-<p>Ďalšie produkty nájdete v kategórii <a href="/smart-domacnost/">Smart domácnosť</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[TP-Link]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>100001952556</CODE>
-<EAN>4897098680162</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="TP-Link Tapo P300">https://img.b2b.k-b.cz/fotocache/mid/images/orig/TP-Link/100001952556-202.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[TP-Link]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[3-5 ks skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[3-5 ks skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>47.50</PRICE_VAT>
-<PURCHASE_PRICE>34.78</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<RECYCLING_FEE_CATEGORY><![CDATA[RP SK19 - SEWA 5.8.1]]></RECYCLING_FEE_CATEGORY>
-<RECYCLING_FEE_PRICE>0.02</RECYCLING_FEE_PRICE>
-<RECYCLING_FEE_CURRENCY>EUR</RECYCLING_FEE_CURRENCY>
-<RECYCLING_FEE_TYPE>1</RECYCLING_FEE_TYPE>
-</SHOPITEM>
+
 <SHOPITEM>
 <NAME><![CDATA[Salente OVS BODYFIT-BK]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Diagnostická váha Salente BodyFit měří 15 tělesných parametrů včetně hmotnosti, BMI a podílu tuku, vody, svalů a kostí. Přes Bluetooth přenáší výsledky do aplikace MovingLife, která ukládá historii a grafy pro až 10 uživatelů. Váha má barevný displej, nos]]></SHORT_DESCRIPTION>
