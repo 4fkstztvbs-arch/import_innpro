@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-17 22:48 UTC.
+Kontrola z 2026-12-18 22:46 UTC.
 
-Solight pri **462** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **461** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -395,7 +395,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PF35` | Solight flexo šnúra, 3x 1mm2, gumová, čierna, 5m | 2 | 10 |
 | `DTY01WIFI` | Solight WIFI zásuvka s meraním spotreby | 2 | 96 |
 | `1L76` | Solight bezdrôtový zvonček, do zásuvky, 180m, biely, learnin | 2 | 24 |
-| `PP73X` | Solight predlžovací prívod 5m, 6 zásuviek, vypínač, 16A/3680 | 2 | 40 |
 | `PF36` | Solight flexo šnúra, 3x 1,5mm2, gumová, čierna, 2,5m | 2 | 20 |
 | `RNZN01-NC` | Solight náhradné čeľuste pre RNZN01 | 2 | 50 |
 | `P100-PD20` | Solight rozbočovač s USB A+C rychlonabíjačkou 20W PD, 2 x 10 | 2 | 100 |
