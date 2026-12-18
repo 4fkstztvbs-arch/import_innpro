@@ -9719,6 +9719,7 @@ ABS
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -49721,6 +49722,7 @@ Počet kusov
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.37</WEIGHT></LOGISTIC>
@@ -89217,10 +89219,12 @@ Hmotnosť
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>48.90</PRICE_VAT>
 <PURCHASE_PRICE>34.58</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -110405,6 +110409,7 @@ Niimbot D110/D11
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -120928,10 +120933,12 @@ Dancing Circle
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.60</PRICE_VAT>
 <PURCHASE_PRICE>2.52</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -127157,6 +127164,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -127257,6 +127265,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
@@ -131961,6 +131970,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.19</WEIGHT></LOGISTIC>
@@ -156720,14 +156730,14 @@ Obsah balenia:
 </tbody>
 </table>
 </div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace/">Kuchynské roboty a krájače</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace-mixery-a-slahace/">Mixéry a šľahače</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[amzchef]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>069813</CODE>
 <EAN>0798038994353</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Mixéry a šľahače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
 <IMAGES>
   <IMAGE description="Šálkový mixér AMZCHEF ZM5003-GA (sivý)">https://b2b.innpro.sk/hpeciai/237d60397f393b52a57322fa10c3cce4/46534_1.jpg</IMAGE>
 </IMAGES>
@@ -165963,6 +165973,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -175664,6 +175675,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -176386,14 +176398,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73561_48996_pol_6132b894596c1c6844bb93bfeadf6feb" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/tasky-a-kufre-pre-drony/">Tašky a kufre pre drony</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ochranne-skla-a-folie-pre-kamery/">Ochranné sklá a fólie pre kamery</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>073522</CODE>
 <EAN>5907085523224</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Skladovacie vrecko Sunnylife DJI NEO">https://b2b.innpro.sk/hpeciai/6b6d25ced5585c70114bf3eee2764d0d/48996_1.jpg</IMAGE>
@@ -209129,6 +209141,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.01</WEIGHT></LOGISTIC>
@@ -213991,6 +214004,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -233275,6 +233289,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.26</WEIGHT></LOGISTIC>
@@ -241234,6 +241249,88 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[ELEGOO štvornásobná montážna doska tlačovej hlavy… | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[ELEGOO štvornásobná montážna doska tlačovej hlavy pre OrangeStorm Giga. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V (sivá)]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V (sivá) Fanttik E1 Max 3,7 V je presný elektrický skrutkovač určený na prácu s jemnými súčiastkami, ako sú telefóny, hodinky, fotoaparáty atď.…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V (sivá)</h3>
+<p>Fanttik E1 Max 3,7 V je presný elektrický skrutkovač určený na prácu s jemnými súčiastkami, ako sú telefóny, hodinky, fotoaparáty atď. Kombinuje kompaktný dizajn s vysokou presnosťou krútiaceho momentu, čím poskytuje bezpečné a kontrolované uťahovanie malých skrutiek. Nie je určený na montáž stolových počítačov.</p>
+<p>
+<img alt="Muž sedí za stolom a opravuje počítačovú myš pomocou presného skrutkovača." border="0" src="https://assets.innpro.pl/17806/23631/6.jpg"/>
+</p><h3>Presné nastavenie krútiaceho momentu</h3>
+<p>Zariadenie ponúka tri prevádzkové režimy: vysoký krútiaci moment 0,2 Nm, nízky krútiaci moment 0,05 Nm a manuálny 3 Nm. Takéto parametre umožňujú nastaviť silu podľa typu vykonávanej práce, čo chráni komponenty pred poškodením a umožňuje presné uťahovanie.</p>
+<p>
+<img alt="Muž opravuje zariadenie pomocou presného skrutkovača." border="0" src="https://assets.innpro.pl/17806/23631/1.jpg"/>
+</p><h3>S2 sada 50 bitov</h3>
+<p>Súprava obsahuje 50 bitov v 9 typoch, ktoré sú vyrobené z kalenej ocele S2, čo zvyšuje ich životnosť a odolnosť voči opotrebovaniu. Bohatý výber bitov umožňuje v jednej súprave vykonať širokú škálu opráv.</p>
+<p>
+<img alt="Súprava bitov, pinzeta a nástroj na zdvihák na čiernom pozadí." border="0" src="https://assets.innpro.pl/17806/23631/4.jpg"/>
+</p><h3>Magnetické puzdro</h3>
+<p>Zabudované magnetické puzdro udržiava poriadok a zabraňuje strate bitov, zatiaľ čo vysúvací mechanizmus puzdra poskytuje rýchly prístup k náradiu. Magnetický držiak a bity poskytujú stabilné držanie pri práci.</p>
+<p>
+<img alt="Ručný elektrický skrutkovač v puzdre Fanttik." border="0" src="https://assets.innpro.pl/17806/23631/3.jpg"/>
+</p><h3>Výkonná batéria a rýchle nabíjanie</h3>
+<p>Batéria s dlhou životnosťou umožňuje na jedno nabitie vŕtať až 400 skrutiek. Port USB-C poskytuje rýchle a pohodlné nabíjanie a motor s rýchlosťou až 200 otáčok za minútu vám umožní efektívne dokončiť úlohy, ktoré si vyžadujú intenzívnejšiu prácu.</p>
+<p>
+<img alt="Elektrický skrutkovač v puzdre Fanttik pripojený k USB káblu." border="0" src="https://assets.innpro.pl/17806/23631/7.jpg"/>
+</p><h3>Osvetlenie LED</h3>
+<p>Štyri zabudované LED diódy osvetľujú pracovnú plochu, čím eliminujú tiene a uľahčujú prácu v zle osvetlených oblastiach. Intuitívne ovládanie - tlačidlo na prednej strane na skrutkovanie a na zadnej strane na odskrutkovanie - umožňuje pohodlné ovládanie jednou rukou.</p>
+<p>
+<img alt="3 elektrické skrutkovače usporiadané v striebornom a sivom puzdre ležia na čiernych plošinách." border="0" src="https://assets.innpro.pl/17806/23631/2.jpg"/>
+</p>
+<h3>Súčasťou balenia je</h3>
+<ul class="list-disc pl-5"><li>Pinzeta</li><li>Kábel USB-A na USB-C</li><li>návod na použitie</li><li>nástroj na podkopávanie</li><li>elektrický presný skrutkovač</li><li>magnetické puzdro na uloženie bitov</li><li>x50 bitov</li><li>puzdro z hliníkovej zliatiny</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>Fanttik</td></tr><tr><th>Model</th><td>E1 Max</td></tr><tr><th>Farba</th><td>šedá</td></tr><tr><th>Krútiaci moment</th><td>2 úrovne 0,05 / 0,2 N.m</td></tr><tr><th>Účel</th><td>drobné opravy, napr. fotoaparátu alebo hodiniek</td></tr><tr><th>Magnetické bity S2</th><td>50 kusov</td></tr><tr><th>Rýchlosť otáčania</th><td>200 otáčok za minútu</td></tr><tr><th>Kapacita batérie</th><td>350 mAh</td></tr><tr><th>LED osvetlenie</th><td>Áno</td></tr><tr><th>Hmotnosť</th><td>421 g</td></tr><tr><th>Rozmery skrutkovača</th><td>159 x 16,4 mm</td></tr><tr><th>Čas nabíjania</th><td>160-200 min</td></tr><tr><th>Maximálny krútiaci moment - nízka úroveň (L)</th><td>0,05 Nm</td></tr><tr><th>Maximálny krútiaci moment - vysoká úroveň (H)</th><td>0,2 Nm</td></tr><tr><th>Maximálny krútiaci moment v manuálnom režime</th><td>3 Nm</td></tr><tr><th>Nabíjací výkon</th><td>5 V ⎓ 0,14 A</td></tr><tr><th>Menovité napätie</th><td>3,7 V</td></tr><tr><th>Nabíjateľná batéria</th><td>Lítiová, 350 mAh</td></tr><tr><th>Rýchlosť (bez zaťaženia)</th><td>200 otáčok za minútu</td></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/skrutkovace-a-bity/">Skrutkovače, bity a imbusy</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Fanttik]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>079783</CODE>
+<EAN>0652726293794</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie > Skrutkovače, bity a imbusy]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Ručné a elektrické náradie]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V (sivá)">https://b2b.innpro.sk/hpeciai/b5366b725e119a5ebb29db8dcfec9083/54432_1.jpg</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Pojemność akumulatora]]></NAME>
+    <VALUE><![CDATA[350]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ]]></NAME>
+    <VALUE><![CDATA[Plochý]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Sada]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.48</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>43.90</PRICE_VAT>
+<PURCHASE_PRICE>31.07</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V… | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V (sivá): pojemność akumulatora 350, typ Plochý, sada Áno. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Dvojslotová čítačka pamäťových kariet SD/microSD Lexar, USB-C]]></NAME>
@@ -261877,10 +261974,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>75.50</PRICE_VAT>
 <PURCHASE_PRICE>53.35</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -273677,6 +273776,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
@@ -273753,6 +273853,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -289882,10 +289983,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>1</FREE_SHIPPING>
 <PRICE_VAT>186.00</PRICE_VAT>
 <PURCHASE_PRICE>131.61</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -331838,6 +331941,138 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Dvojkanálová nabíjačka lítiových batérií SkyRC PC1080neo. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
+<NAME><![CDATA[Inteligentná nabíjačka SkyRC B6neo+]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Inteligentná nabíjačka SkyRC B6neo Inteligentná nabíjačka SkyRC B6neo+ je kompaktné zariadenie určené na nabíjanie a údržbu mnohých typov batérií používaných v RC modeloch a spotrebnej elektronike,…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Inteligentná nabíjačka SkyRC B6neo</h3>
+<p>Inteligentná nabíjačka SkyRC B6neo+ je kompaktné zariadenie určené na nabíjanie a údržbu mnohých typov batérií používaných v RC modeloch a spotrebnej elektronike, okrem iného. Vďaka malým rozmerom, vysokému nabíjacímu výkonu a prehľadnému farebnému displeju je vhodná na použitie doma aj v teréne. Nabíjačka podporuje populárne typy batérií, aktualizácie softvéru a má prehľadné rozhranie, vďaka čomu je možné ľahko prispôsobiť nastavenia vašim potrebám.</p>
+<p>
+<img alt="Inteligentná nabíjačka SkyRC B6neo+ osvetlená farebnými svetlami na čiernom pozadí." border="0" src="https://assets.innpro.pl/20154/26837/1.jpg"/>
+</p><h3>Kompaktný dizajn a vysoký výkon</h3>
+<p>SkyRC B6neo+ je navrhnutá s ohľadom na mobilitu. Plastové puzdro PC-ABS V0 je ľahké a odolné a vďaka svojim malým rozmerom sa ľahko zmestí do tašky na modely alebo batohu. Napriek svojim kompaktným rozmerom ponúka nabíjačka nabíjací výkon až 240 W s napájaním DC a až 126 W s napájaním Power Delivery, čo umožňuje efektívne nabíjanie rôznych batériových modulov.</p>
+<p>
+<img alt="Inteligentná nabíjačka SkyRC B6neo+ na pozadí modrých laserov smerujúcich jedným smerom." border="0" src="https://assets.innpro.pl/20154/26837/2.jpg"/>
+</p><h3>Podpora viacerých typov batérií</h3>
+<p>Nabíjačka je navrhnutá tak, aby fungovala s širokou škálou batérií, ako sú LiPo, LiFe, LiIon, LiHV, NiMH, NiCd a Pb. To umožňuje, aby jedno zariadenie zvládlo viacero aplikácií, od modelových balíkov po batérie používané v rôznych elektronických zariadeniach. Schopnosť nabíjať balíky s až 6 článkami v prípade lítiových batérií vám poskytuje veľkú flexibilitu pri konfigurácii vašej súpravy.</p>
+<p>
+<img alt="Inteligentná nabíjačka SkyRC B6neo+ pripojená k smartfónu pomocou kábla" border="0" src="https://assets.innpro.pl/20154/26837/3.jpg"/>
+</p><h3>Prehľadný farebný displej</h3>
+<p>Zariadenie je vybavené 1,77-palcovým TN displejom s rozlíšením 128 × 160 pixelov. Displej podporuje viac ako 260 000 farieb, vďaka čomu sú všetky informácie prehľadné a čitateľné. Rozhranie ColorX využíva moderný dizajn a intuitívne ikony, vďaka čomu je navigácia v nastaveniach jednoduchá a nabíjanie sa spustí rýchlo.</p>
+<p>
+<img alt="Inteligentná nabíjačka SkyRC B6neo+ s ImaxB6v2 v pozadí" border="0" src="https://assets.innpro.pl/20154/26837/4.jpg"/>
+</p><h3>Aktualizácie a pohodlná obsluha</h3>
+<p>B6neo+ vám umožňuje aktualizovať softvér cez port USB-C pomocou aplikácie Charger Master. To vám umožňuje ľahko pridávať nové funkcie a opravy na zlepšenie kompatibility a stability. Rozhranie podporuje niekoľko jazykov, vrátane<a href="http://m.in">angličtiny</a>angličtiny, francúzštiny, holandčiny, čínštiny a japončiny, čo uľahčuje používanie zariadenia v rôznych regiónoch.</p>
+<p>
+<img alt="Inteligentná nabíjačka SkyRC B6neo+ s portmi na pripojenie káblov." border="0" src="https://assets.innpro.pl/20154/26837/5.jpg"/>
+</p><h3>Vstavaný tester batérií</h3>
+<p>Pri pripojení k portu vyvažovača môže nabíjačka fungovať aj ako tester batérií. Zariadenie zobrazuje napätie celého balíka a napätie jednotlivých článkov, čo uľahčuje kontrolu stavu batérie a posúdenie, či je potrebné ju vyvážiť alebo nabiť. Toto riešenie pomáha zabezpečiť bezpečnosť a predĺžiť životnosť batérie.</p>
+<p>
+<img alt="Inteligentná nabíjačka SkyRC B6neo+ s portmi na pripojenie káblov, zobrazená zhora." border="0" src="https://assets.innpro.pl/20154/26837/6.jpg"/>
+</p><h3>Tichá prevádzka a stabilné chladenie</h3>
+<p>Nabíjačka je vybavená ventilátorovým chladiacim systémom, ktorý generuje maximálny hluk približne 48 dB aj pri plnom zaťažení. To umožňuje, aby zariadenie bežalo na pozadí počas nabíjania, bez toho, aby rušilo vašu prácu alebo odpočinok.</p>
+<p>
+<img alt="Inteligentná nabíjačka SkyRC B6neo+ vedľa vizualizácie čipu." border="0" src="https://assets.innpro.pl/20154/26837/7.jpg"/>
+</p><h3>Efektívny systém napájania</h3>
+<p>Zariadenie používa proprietárny usmerňovací systém, ktorý efektívne premieňa jednosmerný prúd na stabilné napätie potrebné na nabíjanie batérií. Presné riadenie procesu pomocou vstavaného mikrokontroléra znižuje straty energie a udržiava vysokú účinnosť, pričom zariadenie zostáva malé.</p>
+<p>
+<img alt="Inteligentná nabíjačka SkyRC B6neo+ na čiernom pozadí." border="0" src="https://assets.innpro.pl/20154/26837/8.jpg"/>
+</p>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>SkyRC</td></tr><tr><th>Model</th><td>B6neo+</td></tr><tr><th>Puzdro</th><td>PC-ABS V0</td></tr><tr><th>Rozmery</th><td>70 × 50 × 31 mm</td></tr><tr><th>Hmotnosť</th><td>82 g</td></tr><tr><th>Typ displeja</th><td>TN; 1,77 palca</td></tr><tr><th>Aktívna plocha displeja</th><td>28,03 × 35,04 mm</td></tr><tr><th>Rozlíšenie displeja</th><td>128 × 160 px</td></tr><tr><th>Počet farieb</th><td>262K</td></tr><tr><th>Napájanie</th><td>DC: 5–30 V, PD3.0 / PD3.1: 5–28 V</td></tr><tr><th>Nabíjací výkon</th><td>DC: až 240 W, PD: až 126 W</td></tr><tr><th>Výkon vybíjania</th><td>max. 16 W (pre 6S 4,2 V/S balík)</td></tr><tr><th>Podporované batérie</th><td>LiPo / LiFe / LiIon / LiHV: 1–6S, NiMH / NiCd: 2–15S, Pb: 3S / 6S / 12S</td></tr><tr><th>Nabíjací prúd</th><td>0,3–10,0 A</td></tr><tr><th>Vybíjací prúd</th><td>až 0,6 A</td></tr><tr><th>Vyrovnávací prúd</th><td>max. 600 mA</td></tr>
+</tbody>
+</table>
+</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=76956_57434_pol_0b0c4144679830c6ea27fa98ee905009" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
+<p>Ďalšie produkty nájdete v kategórii <a href="/nabijacky-pre-drony-a-rc-modely/">Nabíjačky pre drony a RC modely</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[SkyRC]]></MANUFACTURER>
+<WARRANTY>12</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>084511</CODE>
+<EAN>6930460008527</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Nabíjačky pre drony a RC modely]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
+<HEUREKA_CATEGORY_ID>6308</HEUREKA_CATEGORY_ID>
+<IMAGES>
+  <IMAGE description="Inteligentná nabíjačka SkyRC B6neo+ - obrázok 1">https://b2b.innpro.sk/hpeciai/a1893db76dfd1d93e102acd94a1d82d2/57434_2.jpg</IMAGE>
+  <IMAGE description="Inteligentná nabíjačka SkyRC B6neo+ - obrázok 2">https://b2b.innpro.sk/hpeciai/125e908e26184a47e89add1d8fda8f20/57434_1.jpg</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[SkyRC]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Puzdro]]></NAME>
+    <VALUE><![CDATA[PC-ABS V0]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rozmery]]></NAME>
+    <VALUE><![CDATA[70 × 50 × 31 mm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Hmotnosť]]></NAME>
+    <VALUE><![CDATA[82 g]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ displeja]]></NAME>
+    <VALUE><![CDATA[TN; 1,77 palca]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Aktívna plocha displeja]]></NAME>
+    <VALUE><![CDATA[28,03 × 35,04 mm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rozlíšenie displeja]]></NAME>
+    <VALUE><![CDATA[128 × 160 px]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Počet farieb]]></NAME>
+    <VALUE><![CDATA[262K]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Napájanie]]></NAME>
+    <VALUE><![CDATA[DC: 5–30 V, PD3.0 / PD3.1: 5–28 V]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Nabíjací výkon]]></NAME>
+    <VALUE><![CDATA[DC: až 240 W, PD: až 126 W]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Podporované batérie]]></NAME>
+    <VALUE><![CDATA[LiPo / LiFe / LiIon / LiHV: 1–6S, NiMH / NiCd: 2–15S, Pb: 3S / 6S / 12S]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Výkon]]></NAME>
+    <VALUE><![CDATA[240 W]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Konektivita]]></NAME>
+    <VALUE><![CDATA[USB-C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[12 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>38.50</PRICE_VAT>
+<PURCHASE_PRICE>27.05</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Inteligentná nabíjačka SkyRC B6neo+ | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Inteligentná nabíjačka SkyRC B6neo+. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
 <NAME><![CDATA[SkyRC Q100neo AC/DC multifunkčná inteligentná nabíjačka]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Multifunkčná inteligentná nabíjačka AC/DC Nabíjačka SkyRC Q100neo je kompaktné, ale vysoko funkčné zariadenie určené pre používateľov RC modelov, dronov a iných zariadení, ktoré používajú modelové…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Multifunkčná inteligentná nabíjačka AC/DC</h3>
@@ -334920,6 +335155,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.76</WEIGHT></LOGISTIC>
@@ -349814,70 +350050,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Filament Sunlu PLA+ (zelený): druh PLA. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[SUNLU PLA+ filament, béžový]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Filament Sunlu PLA+ (béžový) Filament Sunlu PLA+ je vynikajúcou voľbou pre tých, ktorí od svojich 3D výtlačkov očakávajú nielen estetický výsledok, ale aj vysokú odolnosť. Tento materiál vyniká…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Filament Sunlu PLA+ (béžový)</h3>
-<p>Filament Sunlu PLA+ je vynikajúcou voľbou pre tých, ktorí od svojich 3D výtlačkov očakávajú nielen estetický výsledok, ale aj vysokú odolnosť. Tento materiál vyniká vynikajúcimi mechanickými vlastnosťami, s odolnosťou proti nárazu až 8 kJ/m², čo je až trojnásobne lepšie ako u mnohých štandardných filamentov PLA a PLA+ dostupných na trhu. Vďaka tomu sú výtlačky odolnejšie voči poškodeniu a zároveň si zachovávajú svoju intenzívnu, hlbokú farbu. Je to vynikajúca voľba pre funkčné projekty aj modely, kde je nevyhnutná odolnosť a estetický vzhľad.</p>
-<p>
-<img alt="Rad farebných vlákien, pred ktorými stoja figúrky modrého vojaka, červeného auta a rakety." border="0" src="https://assets.innpro.pl/20571/27374/9.jpg"/>
-</p><h3>Hladká a presná tlač</h3>
-<p>Sunlu PLA+ s priemerom 1,75 mm je navrhnutý pre stabilnú a bezproblémovú prevádzku. Vysoká rozmerová presnosť ±0,02 mm a rovnomerný priemer zabezpečujú plynulé podávanie materiálu a konzistentné výsledky. Filament sa vyznačuje nízkou zmrštiteľnosťou, dobrou priľnavosťou medzi vrstvami a jednoduchým používaním, čo vám pomáha dosiahnuť esteticky príjemné a konzistentné výtlačky bez zbytočných komplikácií. Ďalšou výhodou je zníženie typických problémov pri tlači – materiál bol navrhnutý tak, aby minimalizoval riziko upchania trysky, vzduchových bublín, zamotávania, deformácie alebo nadmerného vytvárania vlákien.</p>
-<p>
-<img alt="Farebné cievky navinuté modrým, žltým a fialovým vláknom plávajúce na svetlo modrom pozadí." border="0" src="https://assets.innpro.pl/20571/27374/3.jpg"/>
-</p><h3>Rovnomerne navinutý filament pre väčšiu jednoduchosť použitia</h3>
-<p>Jednou z najväčších výhod filamentu Sunlu PLA+ je jeho starostlivé, 100 % rovnomerné navíjanie. Vďaka pokročilej technológii patentovanej spoločnosťou Sunlu je materiál na cievke usporiadaný systematicky, čo znižuje riziko uzlov, zamotania a problémov s odvíjaním počas používania. To priamo prispieva k väčšej efektivite tlače a jednoduchosti použitia, najmä pri dlhších a náročnejších projektoch. Či už tlačíte ako hobbyista alebo pracujete na pokročilejších modeloch, môžete sa spoľahnúť na stabilný výkon a väčšiu jednoduchosť použitia.</p>
-<p>
-<img alt="Červené, biele, béžové a ružové cievky tlačového vlákna vedľa hračkárskeho terénneho auta a balónikov." border="0" src="https://assets.innpro.pl/20571/27374/1.jpg"/>
-</p><h3>Široká kompatibilita a flexibilné nastavenia tlače</h3>
-<p>Filament Sunlu PLA+ je kompatibilný prakticky so všetkými 3D tlačiarňami FDM, ktoré podporujú filament s priemerom 1,75 mm, čo ho robí ideálnym pre použitie so zariadeniami značiek ako Bambu Lab, Creality, Prusa a Anycubic. Tlač sa odporúča pri rýchlosti 50–100 mm/s pri teplote 195–205 °C alebo 100–300 mm/s pri 205–220 °C, čo ponúka veľkú flexibilitu pri prispôsobovaní parametrov konkrétnemu modelu a tlačiarni. Toto vlákno kombinuje pevnosť, presnosť a spoľahlivosť, čím vám pomáha dosahovať skvelé výsledky v širokej škále aplikácií.</p>
-<p>
-<img alt="Moderná tlačiareň s farebnými vláknami v hornej časti a hotový model malého domčeka stojaceho na drevenej doske." border="0" src="https://assets.innpro.pl/20571/27374/4.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Sunlu</td></tr><tr><th>Model</th><td>PLA+ Be</td></tr><tr><th>Farba</th><td>Béžová</td></tr><tr><th>Hustota</th><td>1,23 g/cm³</td></tr><tr><th>Teplota zmäkčenia podľa Vicata</th><td>54 °C</td></tr><tr><th>Teplota tepelnej deformácie (HDT)</th><td>53 °C</td></tr><tr><th>Teplota topenia</th><td>164 °C</td></tr><tr><th>Rýchlosť toku taveniny</th><td>6,3 g/10 min</td></tr><tr><th>Pevnosť v ťahu</th><td>64 MPa</td></tr><tr><th>Predĺženie pri zlome</th><td>17 %</td></tr><tr><th>Pevnosť v ohybe</th><td>86 MPa</td></tr><tr><th>Modul pružnosti v ohybe</th><td>2907 MPa</td></tr><tr><th>Rázová pevnosť IZOD (X-Y)</th><td>3,5 kJ/m²</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/pla-filamenty/">PLA filamenty</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Sunlu]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>085140</CODE>
-<EAN>6933582315412</EAN>
-<CATEGORIES><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna > PLA filamenty]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna]]></CATEGORY></CATEGORIES>
-<HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Filament Sunlu PLA+ (béžový) - obrázok 1">https://b2b.innpro.sk/hpeciai/2e4bc2b81cfc3e5d00054ba687b80bbb/58002_1.jpg</IMAGE>
-  <IMAGE description="Filament Sunlu PLA+ (béžový) - obrázok 2">https://b2b.innpro.sk/hpeciai/3dacdcb862c62d35e74fe1bf427033de/58002_2.jpg</IMAGE>
-  <IMAGE description="Filament Sunlu PLA+ (béžový) - obrázok 3">https://b2b.innpro.sk/hpeciai/e9cc9bcd1ee6df6f473d93c837bb0550/58002_3.jpg</IMAGE>
-  <IMAGE description="Filament Sunlu PLA+ (béžový) - obrázok 4">https://b2b.innpro.sk/hpeciai/287e5f7d549142eef118ecb8ed301380/58002_4.jpg</IMAGE>
-  <IMAGE description="Filament Sunlu PLA+ (béžový) - obrázok 5">https://b2b.innpro.sk/hpeciai/ad0d36c590b7081f1081d1fd75a621f6/58002_5.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[PLA]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.30</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>11.00</PRICE_VAT>
-<PURCHASE_PRICE>7.95</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Filament Sunlu PLA+ (béžový) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Filament Sunlu PLA+ (béžový): druh PLA. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Filament Sunlu PLA+ (slonovinový)]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Filament Sunlu PLA+ (slonovinová farba) Filament Sunlu PLA+ je vynikajúcou voľbou pre tých, ktorí od svojich 3D výtlačkov očakávajú nielen estetický výsledok, ale aj vysokú odolnosť. Tento materiál…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Filament Sunlu PLA+ (slonovinová farba)</h3>
@@ -350699,6 +350871,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.30</WEIGHT></LOGISTIC>
@@ -360411,6 +360584,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.59</WEIGHT></LOGISTIC>
@@ -360501,6 +360675,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.62</WEIGHT></LOGISTIC>
@@ -366366,6 +366541,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.33</WEIGHT></LOGISTIC>
@@ -370006,6 +370182,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>29.72</WEIGHT></LOGISTIC>
@@ -380078,6 +380255,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
@@ -390675,6 +390853,380 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
 </SHOPITEM>
 <SHOPITEM>
+<NAME><![CDATA[GOOLOO GT4000 74 Wh štartér]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Štartér GT4000 Štartér GOOLOO GT4000 s kapacitou 74 Wh je pokročilý štartovací zdroj s kapacitou 74 Wh (5000 mAh, 14,8 V), ktorý poskytuje štartovací prúd 800 A a špičkový prúd až 4000 A. Vďaka tomu…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Štartér GT4000</h3>
+<p>Štartér GOOLOO GT4000 s kapacitou 74 Wh je pokročilý štartovací zdroj s kapacitou 74 Wh (5000 mAh, 14,8 V), ktorý poskytuje štartovací prúd 800 A a špičkový prúd až 4000 A. Vďaka tomu podporuje benzínové motory s objemom až 12,0 l a dieselové motory s objemom až 10,0 l, čím sa odlišuje od mnohých kompaktných zariadení. Okrem funkcie štartovacieho zariadenia slúži aj ako powerbanka s rýchlym nabíjaním USB-C PD až do 100 W, ďalšími USB portmi a výstupom 150 W DC. Zariadenie umožňuje až 60 štartov na jedno nabitie, disponuje prehľadným 3,2-palcovým LED displejom, stupňom krytia IP65 a životnosťou batérie presahujúcou 1 000 cyklov.</p>
+<p>
+<img alt="Zväčšený pohľad na displej štartéra zobrazujúci 95 %, 100 W a teplotu 88 °C" border="0" src="https://assets.innpro.pl/20896/27744/5.jpg"/>
+</p><h3>Vysoký výkon a široká kompatibilita</h3>
+<p>Vysoký štartovací výkon sa prejavuje v reálnej efektivite. GT4000 ľahko zvládne menšie autá aj veľké motory, vrátane dieselových motorov s objemom až 10,0 l. To znamená, že jedno zariadenie môže slúžiť pre rôzne vozidlá – od osobných automobilov cez SUV až po úžitkové vozidlá. Schopnosť vykonať až 60 štartov na jedno nabitie ďalej zvyšuje jeho praktickosť a poskytuje väčšiu nezávislosť na ceste.</p>
+<p>
+<img alt="Štartér ležiaci na mokrom povrchu počas dažďa" border="0" src="https://assets.innpro.pl/20896/27744/1.jpg"/>
+</p><h3>Technológia predohrevu – spoľahlivý štart v zime</h3>
+<p>Použitá technológia predohrevu batérie umožňuje naštartovať vozidlo aj pri extrémnych teplotách až do -40 °C. V praxi to znamená, že zariadenie pripraví batériu na prevádzku pred štartom, čo výrazne zlepšuje výkon v chladnom počasí. To je obzvlášť dôležité pre vodičov, ktorí v zime nechávajú svoje autá vonku alebo cestujú v náročných podmienkach.</p>
+<p>
+<img alt="Štartér pripojený k zásuvke zapaľovača v aute s displejom zobrazujúcim 65 %" border="0" src="https://assets.innpro.pl/20896/27744/2.jpg"/>
+</p><h3>Rýchle nabíjanie a funkcia powerbanky</h3>
+<p>Port USB-C s podporou Power Delivery až do 100 W umožňuje rýchle nabíjanie notebookov, smartfónov a iných zariadení. Ďalšie USB porty a DC výstup zvyšujú všestrannosť zariadenia, vďaka čomu môže nahradiť niekoľko rôznych nabíjačiek. V dôsledku toho GT4000 funguje nielen ako núdzové zariadenie, ale aj ako zdroj energie na každodenné použitie.</p>
+<p>
+<img alt="Štartér pripojený svorkami k batérii v motorovom priestore" border="0" src="https://assets.innpro.pl/20896/27744/3.jpg"/>
+</p><h3>Prehľadný displej a užívateľsky prívetivé ovládanie</h3>
+<p>Veľký 3,2-palcový LED displej zobrazuje úroveň nabitia, výstupný výkon a prevádzkovú teplotu. To vám poskytuje plnú kontrolu nad zariadením a informuje vás, kedy je pripravené na použitie. Prehľadné informácie uľahčujú obsluhu, najmä v núdzových situáciách, kde je rýchla reakcia kľúčová. Plné nabitie zariadenia pomocou 100 W (PD) sieťovej nabíjačky trvá približne 1,2 hodiny. V praxi to znamená, že pri nabíjačkách s nižším výkonom bude doba nabíjania dlhšia, ale zostáva na prijateľnej úrovni. Toto riešenie vám umožňuje rýchlo pripraviť zariadenie na prevádzku a minimalizovať prestoje.</p>
+<p>
+<img alt="Štartér pripojený k notebooku na stole, používaný ako zdroj napájania" border="0" src="https://assets.innpro.pl/20896/27744/4.jpg"/>
+</p><h3>Odolnosť voči poveternostným vplyvom a robustná konštrukcia</h3>
+<p>Puzdro s krytím IP65 chráni zariadenie pred prachom a striekajúcou vodou. V kombinácii s robustnou konštrukciou to znamená, že GT4000 možno používať v rôznych podmienkach – od dažďa až po zasnežené prostredie. To zvyšuje jeho spoľahlivosť v teréne aj počas cestovania.</p>
+<p>
+<img alt="Štartér na snehu s viditeľnou teplotou -40 °C na displeji" border="0" src="https://assets.innpro.pl/20896/27744/6.jpg"/>
+</p><h3>Bezpečnostné funkcie</h3>
+<p>Zariadenie je vybavené ochranou proti prebitiu a nadmernému vybití, poistkovou ochranou a ochranou proti prepólovaniu. To zaručuje, že používanie štartéra je bezpečné ako pre používateľa, tak aj pre elektrický systém vozidla.</p>
+<p>
+<img alt="Štartér s červenými a čiernymi svorkami pripojenými na bielom pozadí" border="0" src="https://assets.innpro.pl/20896/27744/7.jpg"/>
+</p>
+<h3>Obsah balenia</h3>
+<ul class="list-disc pl-5"><li>Štartér GOOLOO GT4000</li><li>Prenosné puzdro</li><li>Kábel USB-A na USB-C</li><li>Kábel USB-C na USB-C</li><li>Štartovacie káble</li><li>100 W nabíjačka do auta</li><li>Adaptér do zapaľovača</li><li>Návod na použitie</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>GOOLOO</td></tr><tr><th>Model</th><td>GT4000</td></tr><tr><th>Kapacita</th><td>74 Wh (5000 mAh, 14,8 V)</td></tr><tr><th>Štartovací prúd</th><td>800 A</td></tr><tr><th>Špičkový prúd</th><td>4000 A</td></tr><tr><th>Podporované motory</th><td>do 12,0 l benzín / do 10,0 l nafta</td></tr><tr><th>Displej</th><td>3,2” LED</td></tr><tr><th>Stupeň ochrany</th><td>IP65</td></tr><tr><th>Rozsah prevádzkových teplôt</th><td>do -40 °C (s technológiou predohrevu) až do 60 °C</td></tr><tr><th>Doba nabíjania</th><td>cca 1,2 hodiny (s 100 W PD nabíjačkou)</td></tr>
+</tbody>
+</table>
+</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=86603_59542_pol_70d65fc0d16b86e10150a29deb237a38" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
+<p>Ďalšie produkty nájdete v kategórii <a href="/autobaterie-nabijacky-a-startovacie-boxy/">Autobatérie, nabíjačky a štartovacie boxy</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Gooloo]]></MANUFACTURER>
+<WARRANTY>12</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>087302</CODE>
+<EAN>6979127740493</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Auto-moto > Autobatérie, nabíjačky a štartovacie boxy]]></CATEGORY>
+  <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
+</CATEGORIES>
+<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
+<IMAGES>
+  <IMAGE description="GOOLOO GT4000 74 Wh štartér - obrázok 1">https://b2b.innpro.sk/hpeciai/aa7549161bd178390c2ab6393525f420/59542_3.webp</IMAGE>
+  <IMAGE description="GOOLOO GT4000 74 Wh štartér - obrázok 2">https://b2b.innpro.sk/hpeciai/9a87f1912ed2d84ef1cac4a6294172a9/59542_1.webp</IMAGE>
+  <IMAGE description="GOOLOO GT4000 74 Wh štartér - obrázok 3">https://b2b.innpro.sk/hpeciai/0ff2cb26728c8da904e04158aa1d92ff/59542_2.webp</IMAGE>
+  <IMAGE description="GOOLOO GT4000 74 Wh štartér - obrázok 4">https://b2b.innpro.sk/hpeciai/e9177ae0450ba882475fa5af5efc9243/59542_4.webp</IMAGE>
+  <IMAGE description="GOOLOO GT4000 74 Wh štartér - obrázok 5">https://b2b.innpro.sk/hpeciai/352f70d299e2f978735605ef02659a25/59542_5_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Gooloo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kapacita]]></NAME>
+    <VALUE><![CDATA[74 Wh (5000 mAh, 14,8 V)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Štartovací prúd]]></NAME>
+    <VALUE><![CDATA[800 A]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Špičkový prúd]]></NAME>
+    <VALUE><![CDATA[4000 A]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Podporované motory]]></NAME>
+    <VALUE><![CDATA[do 12,0 l benzín / do 10,0 l nafta]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Displej]]></NAME>
+    <VALUE><![CDATA[3,2” LED]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
+    <VALUE><![CDATA[IP65]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rozsah prevádzkových teplôt]]></NAME>
+    <VALUE><![CDATA[do -40 °C (s technológiou predohrevu) až do 60 °C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Doba nabíjania]]></NAME>
+    <VALUE><![CDATA[cca 1,2 hodiny (s 100 W PD nabíjačkou)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Uhlopriečka]]></NAME>
+    <VALUE><![CDATA[3,2"]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Konektivita]]></NAME>
+    <VALUE><![CDATA[USB-C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[12 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>1.88</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>117.50</PRICE_VAT>
+<PURCHASE_PRICE>83.09</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[GOOLOO GT4000 74 Wh štartér | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[GOOLOO GT4000 74 Wh štartér. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[GOOLOO GP4000 74 Wh štartér]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[GOOLOO GP4000 74 Wh štartér GOOLOO GP4000 74Wh je prenosný štartér pre vozidlá s napätím 12 V, vybavený batériou s kapacitou 74 Wh, štartovacím prúdom 800 A a špičkovým prúdom 4000 A. Model je…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>GOOLOO GP4000 74 Wh štartér</h3>
+<p>GOOLOO GP4000 74Wh je prenosný štartér pre vozidlá s napätím 12 V, vybavený batériou s kapacitou 74 Wh, štartovacím prúdom 800 A a špičkovým prúdom 4000 A. Model je navrhnutý na štartovanie väčšiny vozidiel s benzínovým pohonom a dieselových motorov s objemom do 10,0 l a na jedno plné nabitie dokáže vykonať až 60 štartov. Okrem funkcie štartovania ponúka aj rýchle nabíjanie cez USB porty, 15 V/10 A DC výstup na napájanie vybraných automobilových zariadení a vstavanú LED baterku s režimami Normal, Strobe a SOS, ktorá môže fungovať až 96 hodín. To všetko je umiestnené v kompaktnom puzdre, vďaka čomu je zariadenie ideálne ako núdzové vybavenie do auta aj ako praktický zdroj energie na cestách.</p>
+<p>
+<img alt="Autostartér s ochranným puzdrom stojacim vedľa neho na svetlom pozadí" border="0" src="https://assets.innpro.pl/20904/27756/1.jpg"/>
+</p><h3>Vysoký štartovací výkon pre každodenné aj núdzové situácie</h3>
+<p>Hlavnou funkciou zariadenia GOOLOO GP4000 je poskytnúť rýchlu pomoc pri vybitej batérii. Štartovací prúd 800 A a maximálny prúd 4000 A znamenajú skutočnú pomoc, keď auto nenaštartuje ráno, po dlhšom období nečinnosti alebo počas cesty. Zariadenie je kompatibilné s vozidlami s napätím 12 V a je navrhnuté tak, aby podporovalo väčšinu benzínových a naftových motorov s objemom do 10 litrov. Vďaka tomuto rozsahu je užitočné nielen pre bežné osobné automobily, ale aj pre väčšie vozidlá používané na dennej báze.</p>
+<p>
+<img alt="Autostartér pripojený k batérii v motorovom priestore" border="0" src="https://assets.innpro.pl/20904/27756/2.jpg"/>
+</p><h3>Porty, ktoré rozširujú funkčnosť zariadenia</h3>
+<p>GOOLOO GP4000 dokáže viac než len naštartovať vaše vozidlo. Zariadenie disponuje 15 W USB-C vstupom a niekoľkými praktickými výstupmi, vďaka čomu môže slúžiť ako zdroj energie aj mimo núdzových situácií. Je vybavené 15 W portom USB-C, 5 V/2,1 A USB výstupom, portom Quick Charge podporujúcim štandardy 5 V/3 A, 9 V/2 A a 12 V/1,5 A, ako aj 15 V/10 A DC výstupom. To vám umožňuje nabíjať smartfóny a iné kompatibilné mobilné zariadenia, ako aj napájať vybrané automobilové príslušenstvo vyžadujúce 15 V/10 A, ako sú kompresory, automobilové vysávače alebo iné zariadenia kompatibilné s touto špecifikáciou. Práve táto rozmanitosť portov robí zariadenie užitočným aj vtedy, keď nepotrebujete naštartovať auto.</p>
+<p>
+<img alt="Súprava štartéra s puzdrom, káblami a príslušenstvom na stole vedľa lampy" border="0" src="https://assets.innpro.pl/20904/27756/5.jpg"/>
+</p><h3>Funkcia BOOST pre náročnejšie situácie pri štartovaní</h3>
+<p>Modul štartovacích káblov je vybavený tlačidlom BOOST, ktoré pomáha pri štartovaní vozidla v náročnejších situáciách. Ide o praktické riešenie, keď sa štandardný režim štartovania ukáže ako nedostatočný. Prítomnosť takéhoto modulu zvyšuje jednoduchosť používania a poskytuje používateľovi dodatočnú podporu, keď je nevyhnutná rýchla reakcia a ľahký prístup k kľúčovým funkciám.</p>
+<p>
+<img alt="Osoba pracujúca na motore auta osvetlená štartérom so zapnutou baterkou" border="0" src="https://assets.innpro.pl/20904/27756/3.jpg"/>
+</p><h3>Medené svorky pre lepšiu vodivosť</h3>
+<p>V špecifikáciách výrobku výrobca zdôrazňuje použitie medi v kábloch a svorkách. Pre štartovacie zariadenie je to dôležité, pretože dobrá elektrická vodivosť zlepšuje výkon a znižuje straty energie pri štarte motora. V praxi to znamená bezpečnejšie pripojenie k batérii a väčšiu spoľahlivosť, keď zariadenie musí plniť svoju najkritickejšiu úlohu. Robustné kovové svorky sú tiež jednoducho pohodlnejšie na používanie a lepšie vydržia, keď sa pravidelne prepravujú v aute.</p>
+<p>
+<img alt="Porovnanie svoriek štartéra označených „OURS“ a „OTHERS“ s viditeľným medeným materiálom" border="0" src="https://assets.innpro.pl/20904/27756/4.jpg"/>
+</p><h3>LED svietidlo, ktoré sa hodí nielen v okolí auta</h3>
+<p>Vstavané LED svietidlo je jednou z tých funkcií, ktoré sa rýchlo ukážu ako skutočne užitočné. Uľahčuje pripájanie káblov po zotmení, kontrolu komponentov pod kapotou alebo osvetlenie okolia zaparkovaného auta. Môžete si vybrať z režimov Normal, Strobe a SOS, takže zariadenie môže slúžiť nielen ako pracovné svetlo, ale aj ako dodatočná pomôcka v núdzových situáciách. Výrobca uvádza, že batéria vydrží až 96 hodín, čo zvyšuje praktickosť zariadenia počas cestovania, kempovania a neočakávaných udalostí na ceste.</p>
+<p>
+<img alt="Štartér s pripojenými svorkami na svetlom pozadí s rozmazaným pozadím" border="0" src="https://assets.innpro.pl/20904/27756/6.jpg"/>
+</p><h3>Kompaktný dizajn, ktorý sa ľahko nosí so sebou</h3>
+<p>Zariadenie má rozmery 22,81 × 9,96 × 3,81 cm a váži 821 g, takže sa dá ľahko uložiť do kufra, odkladacieho priestoru alebo puzdra. Vďaka týmto rozmerom nezaberá GP4000 veľa miesta, no zároveň je ľahko dostupný, keď ho skutočne potrebujete. To je dôležité, pretože núdzové vybavenie by malo byť nielen účinné, ale aj pohodlné na uskladnenie a prepravu. GOOLOO GP4000 môže pracovať pri teplotách od -20 °C do 60 °C. Ide o kľúčovú vlastnosť pre automobilové zariadenie, keďže prevádzkové podmienky sa môžu výrazne líšiť v závislosti od ročného obdobia.</p>
+<p>
+<img alt="Prenosný štartér s pripojenými svorkami na čiernom pozadí" border="0" src="https://assets.innpro.pl/20904/27756/7.jpg"/>
+</p>
+<h3>Súčasťou balenia</h3>
+<ul class="list-disc pl-5"><li>Štartér GOOLOO GP4000</li><li>Puzdro na prenášanie</li><li>Kábel USB-A na USB-C</li><li>Štartovacie káble</li><li>100 W nabíjačka do auta</li><li>Adaptér do zapaľovača</li><li>Návod na použitie</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>GOOLOO</td></tr><tr><th>Model</th><td>GP4000</td></tr><tr><th>Kapacita</th><td>5000 mAh, 14,8 V (74 Wh)</td></tr><tr><th>Štartovací prúd</th><td>800 A</td></tr><tr><th>Špičkový prúd</th><td>4000 A</td></tr><tr><th>Podporované vozidlá</th><td>väčšina 12 V vozidiel</td></tr><tr><th>Benzínové motory</th><td>všetky</td></tr><tr><th>Dieselové motory</th><td>do 10,0 l</td></tr><tr><th>LED svietidlo</th><td>Áno</td></tr><tr><th>Režimy svietidla</th><td>Normálny, Stroboskopický, SOS</td></tr><tr><th>Prevádzková teplota</th><td>-20 °C až 60 °C</td></tr><tr><th>Rozmery</th><td>22,81 × 9,96 × 3,81 cm</td></tr><tr><th>Hmotnosť</th><td>821 g</td></tr>
+</tbody>
+</table>
+</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=86608_59544_pol_362d75e1717e07c9d5abfd8a699777d8" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
+<p>Ďalšie produkty nájdete v kategórii <a href="/autobaterie-nabijacky-a-startovacie-boxy/">Autobatérie, nabíjačky a štartovacie boxy</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Gooloo]]></MANUFACTURER>
+<WARRANTY>12</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>087304</CODE>
+<EAN>6979127740509</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Auto-moto > Autobatérie, nabíjačky a štartovacie boxy]]></CATEGORY>
+  <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
+</CATEGORIES>
+<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
+<IMAGES>
+  <IMAGE description="GOOLOO GP4000 74 Wh štartér">https://b2b.innpro.sk/hpeciai/f51bd2c1ef3d0ce882c78eec3cfa82e9/59544_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Gooloo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kapacita]]></NAME>
+    <VALUE><![CDATA[5000 mAh, 14,8 V (74 Wh)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Štartovací prúd]]></NAME>
+    <VALUE><![CDATA[800 A]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Špičkový prúd]]></NAME>
+    <VALUE><![CDATA[4000 A]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Podporované vozidlá]]></NAME>
+    <VALUE><![CDATA[väčšina 12 V vozidiel]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Benzínové motory]]></NAME>
+    <VALUE><![CDATA[všetky]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Dieselové motory]]></NAME>
+    <VALUE><![CDATA[do 10,0 l]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Režimy svietidla]]></NAME>
+    <VALUE><![CDATA[Normálny, Stroboskopický, SOS]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Prevádzková teplota]]></NAME>
+    <VALUE><![CDATA[-20 °C až 60 °C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rozmery]]></NAME>
+    <VALUE><![CDATA[22,81 × 9,96 × 3,81 cm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Hmotnosť]]></NAME>
+    <VALUE><![CDATA[821 g]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Konektivita]]></NAME>
+    <VALUE><![CDATA[USB-C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[12 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>1.52</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>88.00</PRICE_VAT>
+<PURCHASE_PRICE>62.33</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[GOOLOO GP4000 74 Wh štartér | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[GOOLOO GP4000 74 Wh štartér. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[GOOLOO A7 88,8 Wh štartér s vzduchovou pumpou]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[GOOLOO A7 88,8 Wh štartér s kompresorom GOOLOO A7 je multifunkčné zariadenie typu 3 v 1, ktoré v sebe spája štartér s výkonom 6000 A, kompresor s tlakom 160 PSI a systém rýchleho nafukovania Air…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>GOOLOO A7 88,8 Wh štartér s kompresorom</h3>
+<p>GOOLOO A7 je multifunkčné zariadenie typu 3 v 1, ktoré v sebe spája štartér s výkonom 6000 A, kompresor s tlakom 160 PSI a systém rýchleho nafukovania Air Injection s prietokom až 350 l/min. Vďaka batérii s kapacitou 88,8 Wh (6000 mAh pri 14,8 V) dokáže zariadenie naštartovať všetky benzínové a naftové motory s objemom do 10,0 l, ako aj nahustiť pneumatiky a veľkoobjemové predmety, ako sú matrace a nafukovacie člny. Okrem toho porty USB-C PD s výkonom 30 W a USB-A s výkonom 18 W umožňujú nabíjať elektronické zariadenia a baterka s výkonom 500 lm zvyšuje funkčnosť v núdzových situáciách.</p>
+<p>
+<img alt="Štartér pripojený k autobatérii s viditeľnými káblami a displejom" border="0" src="https://assets.innpro.pl/20947/27811/1.jpg"/>
+</p><h3>Spoľahlivé štartovanie aj s úplne vybitou batériou</h3>
+<p>Špičkový prúd 6000 A umožňuje štartovať osobné aj väčšie vozidlá. V praxi to znamená, že sa nemusíte spoliehať na štartovacie káble ani na pomoc iných vodičov. Funkcia Force Start navyše umožňuje nútené štartovanie aj pri takmer nulovom napätí batérie, čím rieši problém v situáciách, keď štandardné štartovacie zariadenia zlyhajú.</p>
+<p>
+<img alt="Prenosný štartér s displejom na pozadí púšte s nápismi „nafúknuť“ a „vypustiť“" border="0" src="https://assets.innpro.pl/20947/27811/3.jpg"/>
+</p><h3>Dual-Mode Air Flow – dva prevádzkové režimy, viac možností</h3>
+<p>Zariadenie ponúka dva nezávislé prevádzkové režimy vzduchu, vďaka čomu sa lepšie prispôsobí rôznym aplikáciám. Vysokotlakový kompresor s rozsahom 4–160 PSI a kapacitou až 150 l/min je ideálny na nafukovanie pneumatík alebo lôpt. Režim Air Injection s prietokom až 350 l/min zase umožňuje rýchlo nafúknuť alebo vyfúknuť väčšie predmety, ako sú matrace, nafukovacie člny alebo vákuové vrecia. To znamená, že jedno zariadenie nahrádza kompresor aj objemové čerpadlo.</p>
+<p>
+<img alt="Štartovacie káble pripojené k zariadeniu umiestnenému nad nimi" border="0" src="https://assets.innpro.pl/20947/27811/5.jpg"/>
+</p><h3>Batéria s vysokou kapacitou a funkcia powerbanky</h3>
+<p>Batéria s kapacitou 88,8 Wh poskytuje dostatok energie nielen na spustenie zariadenia, ale aj na nabíjanie mobilných zariadení. Vďaka USB-C PD 30 W môžete rýchlo nabiť telefón alebo tablet, zatiaľ čo USB-A 18 W funguje dobre s ďalším príslušenstvom. To je obzvlášť užitočné na cestách, kde je prístup k napájaniu často obmedzený.</p>
+<p>
+<img alt="Záber zblízka na ovládací panel zariadenia s displejom a tlačidlami" border="0" src="https://assets.innpro.pl/20947/27811/6.jpg"/>
+</p><h3>Bezpečnosť a vylepšené káble</h3>
+<p>Bezpečnostný systém chráni pred prebitím, skratom, nesprávnym zapojením a prehriatím, čím znižuje riziko chýb počas používania. Zosilnené káble a pevné svorky zlepšujú kontakt s batériou, vďaka čomu je proces štartovania stabilnejší a predvídateľnejší.</p>
+<p>
+<img alt="Schéma automobilových pneumatík s informáciami o čase nafúknutia a parametroch tlaku" border="0" src="https://assets.innpro.pl/20947/27811/2.jpg"/>
+</p><h3>LED svietidlo s výkonom 500 lúmenov – pomoc po zotmení</h3>
+<p>Vstavané osvetlenie s tromi režimami (trvalé, SOS, stroboskopické) uľahčuje prácu po zotmení a zvyšuje viditeľnosť v núdzových situáciách. Vďaka tomu je zariadenie ideálnou súčasťou núdzovej výbavy vášho auta.</p>
+<p>
+<img alt="Zariadenie so zapnutou baterkou, stojace pred terénnym vozidlom za súmraku" border="0" src="https://assets.innpro.pl/20947/27811/4.jpg"/>
+</p>
+<h3>Súčasťou sady</h3>
+<ul class="list-disc pl-5"><li>Štartér GOOLOO A7</li><li>Štartovacie káble</li><li>Hadica na hustenie pneumatík</li><li>Hadica na hustenie vzduchu</li><li>Sada hustiacich dýz</li><li>Náustky pre režim s vysokým prietokom</li><li>Kábel USB-A na USB-C</li><li>Návod na použitie</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>GOOLOO</td></tr><tr><th>Model</th><td>A7 (JS-558)</td></tr><tr><th>Kapacita batérie</th><td>88,8 Wh (6000 mAh / 14,8 V)</td></tr><tr><th>Štartovací prúd</th><td>800 A</td></tr><tr><th>Špičkový prúd</th><td>6000 A</td></tr><tr><th>Podporované motory</th><td>Benzínové a naftové do 10,0 l</td></tr><tr><th>Funkcia Force Start</th><td>Áno (štartovanie pri veľmi nízkom napätí)</td></tr><tr><th>Rozsah tlaku kompresora</th><td>4–160 PSI</td></tr><tr><th>Výkon kompresora</th><td>až 150 l/min</td></tr><tr><th>Režim vstrekovania vzduchu (vysoký prietok)</th><td>až 350 l/min</td></tr><tr><th>Funkcia nafukovania a vyfukovania</th><td>áno (Dual-Mode)</td></tr><tr><th>Port USB-C</th><td>PD 30 W (vstup/výstup)</td></tr><tr><th>Port USB-A</th><td>Rýchle nabíjanie 18 W</td></tr><tr><th>LED svietidlo</th><td>500 lm (režimy: nepretržité, SOS, stroboskop)</td></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/autobaterie-nabijacky-a-startovacie-boxy/">Autobatérie, nabíjačky a štartovacie boxy</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Gooloo]]></MANUFACTURER>
+<WARRANTY>12</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>087308</CODE>
+<EAN>6979127740141</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Auto-moto > Autobatérie, nabíjačky a štartovacie boxy]]></CATEGORY>
+  <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="GOOLOO A7 88,8 Wh štartér s vzduchovou pumpou">https://b2b.innpro.sk/hpeciai/6d26648af04afeac5e6e368017df8626/59548_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Gooloo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kapacita batérie]]></NAME>
+    <VALUE><![CDATA[88,8 Wh (6000 mAh / 14,8 V)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Štartovací prúd]]></NAME>
+    <VALUE><![CDATA[800 A]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Špičkový prúd]]></NAME>
+    <VALUE><![CDATA[6000 A]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Podporované motory]]></NAME>
+    <VALUE><![CDATA[Benzínové a naftové do 10,0 l]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Funkcia Force Start]]></NAME>
+    <VALUE><![CDATA[Áno (štartovanie pri veľmi nízkom napätí)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rozsah tlaku kompresora]]></NAME>
+    <VALUE><![CDATA[4–160 PSI]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Výkon kompresora]]></NAME>
+    <VALUE><![CDATA[až 150 l/min]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Funkcia nafukovania a vyfukovania]]></NAME>
+    <VALUE><![CDATA[áno (Dual-Mode)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Port USB-C]]></NAME>
+    <VALUE><![CDATA[PD 30 W (vstup/výstup)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Port USB-A]]></NAME>
+    <VALUE><![CDATA[Rýchle nabíjanie 18 W]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Výkon]]></NAME>
+    <VALUE><![CDATA[30 W]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Konektivita]]></NAME>
+    <VALUE><![CDATA[USB-C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[12 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>2.93</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>115.90</PRICE_VAT>
+<PURCHASE_PRICE>81.89</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[GOOLOO A7 88,8 Wh štartér s vzduchovou pumpou | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[GOOLOO A7 88,8 Wh štartér s vzduchovou pumpou. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
 <NAME><![CDATA[GOOLOO A3 – štartér 2 v 1 s kompresorom]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Štartér GOOLOO A3 Štartér GOOLOO A3 2 v 1 s vzduchovým kompresorom je praktickým riešením pre vodičov, ktorí chcú mať po ruke zálohu v prípade vybitia batérie alebo nízkeho tlaku v pneumatikách.…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Štartér GOOLOO A3</h3>
@@ -390791,6 +391343,111 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[GOOLOO A3 – štartér 2 v 1 s kompresorom | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[GOOLOO A3 – štartér 2 v 1 s kompresorom. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[GOOLOO GT160 Dvojitý automobilový kompresor]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Dvojitý automobilový kompresor GOOLOO GT160 Dvojitý automobilový kompresor GOOLOO GT160 je kompaktné zariadenie typu 2 v 1, ktoré spája funkcie vysokovýkonného kompresora na pneumatiky s powerbankou…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Dvojitý automobilový kompresor GOOLOO GT160</h3>
+<p>Dvojitý automobilový kompresor GOOLOO GT160 je kompaktné zariadenie typu 2 v 1, ktoré spája funkcie vysokovýkonného kompresora na pneumatiky s powerbankou s kapacitou 37 Wh. Vďaka dvojvalcovej konštrukcii nafúkne pneumatiky až 4-krát rýchlejšie a dosahuje maximálny tlak 160 PSI. Funkcia automatického vypnutia vám umožňuje nastaviť cieľový tlak a zastaviť čerpanie bez rizika prehustenia, zatiaľ čo prehľadný LED displej a prednastavené režimy uľahčujú používanie v rôznych situáciách.</p>
+<p>
+<img alt="Prenosný kompresor GOOLOO pripojený hadicou k ventilu automobilovej pneumatiky" border="0" src="https://assets.innpro.pl/20966/27834/1.jpg"/>
+</p><h3>Rýchle a efektívne hustenie</h3>
+<p>Dvojvalec zaisťuje výrazne vyšší výkon, čo sa prejavuje kratšími časmi hustenia pneumatík. Vďaka tomu je zariadenie ideálne nielen pre núdzové situácie, ale aj pre pravidelné kontroly tlaku. Prevádzkový rozsah až do 160 PSI umožňuje jeho použitie na autá, motocykle, bicykle aj športové vybavenie.</p>
+<p>
+<img alt="Prenosný kompresor GOOLOO stojací na ceste s viditeľným ovládacím panelom" border="0" src="https://assets.innpro.pl/20966/27834/6.jpg"/>
+</p><h3>Automatické vypnutie pre väčšiu kontrolu</h3>
+<p>Po nastavení cieľového tlaku sa kompresor automaticky zastaví v správnom momente. Táto funkcia znižuje riziko chýb a eliminuje potrebu neustáleho sledovania zariadenia, čo je obzvlášť praktické pri cestovaní.</p>
+<p>
+<img alt="Ruky vyberajúce batériu z prenosného kompresora GOOLOO na pozadí hôr" border="0" src="https://assets.innpro.pl/20966/27834/4.jpg"/>
+</p><h3>Prehľadný displej a režimy prispôsobené konkrétnym aplikáciám</h3>
+<p>LED displej zostáva jasne viditeľný aj v jasnom prostredí, čo uľahčuje používanie vonku. Vstavané režimy pre autá, motocykle, bicykle a lopty urýchľujú nastavenie vhodných parametrov, zatiaľ čo manuálny režim ponúka plnú kontrolu.</p>
+<p>
+<img alt="Prenosný kompresor GOOLOO na pozadí ikony batérie a štyroch pneumatík" border="0" src="https://assets.innpro.pl/20966/27834/5.jpg"/>
+</p><h3>Funkcia powerbanky a LED osvetlenie</h3>
+<p>Batéria s kapacitou 37 Wh vám umožňuje nielen nahustiť pneumatiky, ale aj nabíjať mobilné zariadenia cez USB port. Ide o praktické riešenie na cestách, kde je prístup k elektrickej energii obmedzený. Okrem toho vstavaná LED baterka so štandardným a SOS režimom zvyšuje viditeľnosť po zotmení.</p>
+<p>
+<img alt="Prenosný kompresor GOOLOO osvetľujúci kovové logo GOOLOO baterkou" border="0" src="https://assets.innpro.pl/20966/27834/3.jpg"/>
+</p><h3>Kompaktné puzdro a premyslený dizajn</h3>
+<p>Zariadenie má rozmery 19,5 × 8 × 6,5 cm, vďaka čomu sa ľahko zmestí do kufra alebo odkladacieho priestoru a zároveň je pohodlné na používanie. Vstavaný úložný priestor na nástavce udržuje nevyhnutné príslušenstvo po ruke, čím sa znižuje riziko ich straty.</p>
+<p>
+<img alt="Prenosný kompresor GOOLOO nabíjajúci smartfón cez USB kábel na drevenom stole" border="0" src="https://assets.innpro.pl/20966/27834/2.jpg"/>
+</p>
+<h3>Súčasť balenia</h3>
+<ul class="list-disc pl-5"><li>Dvojitý kompresor do auta GOOLOO GT160</li><li>Flexibilná hadica na nafukovanie</li><li>Sada dýz (5 ks)</li><li>USB nabíjací kábel</li><li>Puzdro na uloženie</li><li>Návod na použitie</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>GOOLOO</td></tr><tr><th>Model</th><td>GT160</td></tr><tr><th>Kapacita batérie</th><td>37 Wh</td></tr><tr><th>Vstup USB-C</th><td>5 V⎓2 A, 9 V⎓2 A</td></tr><tr><th>Výstup USB-A</th><td>5 V⎓2 A</td></tr><tr><th>Rozsah tlaku</th><td>4–160 PSI</td></tr><tr><th>Presnosť merania</th><td>±1 PSI</td></tr><tr><th>Rozmery</th><td>19,5 × 8 × 6,5 cm</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/garaz--dielna--servis/">Garáž, dielňa, servis</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Gooloo]]></MANUFACTURER>
+<WARRANTY>12</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>087311</CODE>
+<EAN>6979127740202</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Auto-moto > Garáž, dielňa, servis]]></CATEGORY>
+  <CATEGORY><![CDATA[Auto-moto]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="GOOLOO GT160 Dvojitý automobilový kompresor - obrázok 1">https://b2b.innpro.sk/hpeciai/49d6d7b2ed585ac5ddd710c005ff9952/59551_2.webp</IMAGE>
+  <IMAGE description="GOOLOO GT160 Dvojitý automobilový kompresor - obrázok 2">https://b2b.innpro.sk/hpeciai/915962700312eadb84471a34574dadec/59551_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Gooloo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kapacita batérie]]></NAME>
+    <VALUE><![CDATA[37 Wh]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Vstup USB-C]]></NAME>
+    <VALUE><![CDATA[5 V⎓2 A, 9 V⎓2 A]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Výstup USB-A]]></NAME>
+    <VALUE><![CDATA[5 V⎓2 A]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rozsah tlaku]]></NAME>
+    <VALUE><![CDATA[4–160 PSI]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Presnosť merania]]></NAME>
+    <VALUE><![CDATA[±1 PSI]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rozmery]]></NAME>
+    <VALUE><![CDATA[19,5 × 8 × 6,5 cm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Konektivita]]></NAME>
+    <VALUE><![CDATA[USB-C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[12 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>1.29</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>55.00</PRICE_VAT>
+<PURCHASE_PRICE>39.00</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[GOOLOO GT160 Dvojitý automobilový kompresor | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[GOOLOO GT160 Dvojitý automobilový kompresor. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Vzduchový kompresor GOOLOO A6 Gear]]></NAME>
@@ -400004,62 +400661,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Filament Anycubic PETG (biely) 1 kg: druh PETG. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Filament Anycubic PETG (sivý), 1 kg]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Filament Anycubic PETG (sivý) 1 kg Filament Anycubic PETG spája jednoduchosť tlače typickú pre PLA s pevnosťou podobnou ABS, čím ponúka odolné a pružné modely pre každodenné aj náročnejšie použitie.…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Filament Anycubic PETG (sivý) 1 kg</h3>
-<p>Filament Anycubic PETG spája jednoduchosť tlače typickú pre PLA s pevnosťou podobnou ABS, čím ponúka odolné a pružné modely pre každodenné aj náročnejšie použitie. Vyznačuje sa odolnosťou proti nárazu 45 kJ/m² (X-Y), vďaka čomu si výtlačky zachovávajú svoju celistvosť aj pri páde alebo namáhaní. Okrem toho je materiál odolný voči vode, poveternostným podmienkam a mnohým chemikáliám, vďaka čomu je vhodný na vonkajšie použitie.</p>
-<p>
-<img alt="Sivé vlákno Anycubic na sivom pozadí" border="0" src="https://assets.innpro.pl/21149/28044/8.jpg"/>
-</p><h3>Trvanlivosť a univerzálnosť</h3>
-<p>PETG si zachováva svoj vzhľad a štruktúru v priebehu času, bez straty lesku alebo vlastností pri vystavení vlhkosti alebo vonkajším faktorom. Je odolný voči látkam, ako sú benzín, čistiace prostriedky, parfumy a zubná pasta, čo zvyšuje jeho univerzálnosť. Vďaka týmto vlastnostiam je materiál vhodný na výrobu hračiek, krytov, konštrukčných komponentov a mechanických prototypov.</p>
-<p>
-<img alt="Farebný strom s ozdobami na bielom stole" border="0" src="https://assets.innpro.pl/21149/28044/2.jpg"/>
-</p><h3>Inteligentné riešenia a pohodlné používanie</h3>
-<p>Filament je vybavený identifikačným čipom, ktorý spolupracuje s tlačiarňou Anycubic ACE Pro a automaticky rozpoznáva nastavenia tlače. Opätovne použiteľná cievka so závitovým upevňovacím systémom znižuje riziko zamotania a rozsypania a jej odolnosť voči teplotám až do 80 °C zvyšuje trvácnosť. Pred tlačou by mal byť materiál vysušený a skladovaný v prostredí s kontrolovanou vlhkosťou, aby sa zabránilo vzniku vzduchových bublín a zabezpečil stabilný proces tlače.</p>
-<p>
-<img alt="Svetlé vlákno Anycubic na svetlom pozadí" border="0" src="https://assets.innpro.pl/21149/28044/6.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Anycubic</td></tr><tr><th>Kód produktu</th><td>IPHPEGE-102</td></tr><tr><th>Farba</th><td>sivá</td></tr><tr><th>Hmotnosť</th><td>1 kg</td></tr><tr><th>Sušenie</th><td>Odporúčané</td></tr><tr><th>Podmienky sušenia</th><td>55–65 °C, 8–10 h</td></tr><tr><th>Kompatibilita s ACE Pro Multicolor Filament Box</th><td>Áno</td></tr><tr><th>Odporúčaný priemer trysky</th><td>0,2 mm alebo väčší</td></tr><tr><th>Teplota trysky</th><td>230–250 °C</td></tr><tr><th>Teplota tlačovej dosky</th><td>60–70 °C</td></tr><tr><th>Odporúčaná rýchlosť tlače</th><td>50–250 mm/s</td></tr><tr><th>Maximálny objem tlače</th><td>12 mm³/s</td></tr><tr><th>Hustota</th><td>1,23 g/cm³</td></tr><tr><th>Prúdenie materiálu</th><td>25±3 g/10 min</td></tr><tr><th>Teplota topenia</th><td>130 °C</td></tr><tr><th>Teplota tepelnej deformácie</th><td>72 °C</td></tr><tr><th>Odolnosť proti deformácii</th><td>69 °C</td></tr><tr><th>Absorpcia vlhkosti</th><td>0,40 %</td></tr><tr><th>Tuhosť materiálu</th><td>1850±100 MPa</td></tr><tr><th>Pevnosť v ťahu</th><td>52±1 MPa</td></tr><tr><th>Predĺženie pri zlome</th><td>13±1 %</td></tr><tr><th>Ohybová tuhosť</th><td>2000±50 MPa</td></tr><tr><th>Ohybová pevnosť</th><td>80±2 MPa</td></tr><tr><th>Odolnosť proti nárazu (X-Y)</th><td>45±2 kJ/m²</td></tr><tr><th>Pevnosť v ťahu (os Z)</th><td>31±3 MPa</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=78064_59695_pol_d3adac5bbf10dc0ccbd3447abd30a2d7" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/petg-filamenty/">PETG filamenty</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[ANYCUBIC]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>086695</CODE>
-<EAN>6974662352774</EAN>
-<CATEGORIES><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna > PETG filamenty]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna]]></CATEGORY></CATEGORIES>
-<HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Filament Anycubic PETG (sivý) 1 kg">https://b2b.innpro.sk/hpeciai/5623f4a572eb11a73f557bb8dd21b4ad/59695_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[PETG]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.34</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>11.90</PRICE_VAT>
-<PURCHASE_PRICE>8.41</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Filament Anycubic PETG (sivý) 1 kg | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Filament Anycubic PETG (sivý) 1 kg: druh PETG. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[3-zónový WiFi ovládač zavlažovania RainPoint]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[3-zónový WiFi zavlažovací ovládač RainPoint 3-zónový WiFi zavlažovací ovládač RainPoint vám umožňuje pohodlne riadiť zavlažovanie vašej záhrady, trávnika alebo kvetinových záhonov priamo z mobilnej…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>3-zónový WiFi zavlažovací ovládač RainPoint</h3>
@@ -407882,6 +408483,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
@@ -416579,7 +417181,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <UNIT>ks</UNIT>
 <CODE>086522</CODE>
 <EAN>6955974968006</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="UV-C lampa SUNSUN CUV-224">https://b2b.innpro.sk/hpeciai/9fecc4d824e46ae871a5539b64c058f3/60029_1_1.webp</IMAGE>
 </IMAGES>
@@ -422797,14 +423402,18 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=77808_60111_pol_540c4826c7850b2412dcfeb601c3956f" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zvonceky-2/">Domové a video zvončeky</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ip-kamery-3/">Wi-Fi kamery pre domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088131</CODE>
 <EAN>0810150546163</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Domové a video zvončeky]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>1899</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Inteligentný videozvonček SwitchBot - obrázok 1">https://b2b.innpro.sk/hpeciai/b4ed1d459b3cd207b30411aa53005ad8/60111_1.webp</IMAGE>
@@ -449525,6 +450134,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -451465,6 +452075,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.16</WEIGHT></LOGISTIC>
@@ -452497,6 +453108,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -452655,6 +453267,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -457463,122 +458076,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Ovládač GameSir T4n Nova Lite (žltý) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Ovládač GameSir T4n Nova Lite (žltý). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Ovládač GameSir T4n Nova Lite (ružový)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Ovládač GameSir T4n Nova Lite (ružový) Ružová verzia ovládača GameSir Nova Lite je moderný ovládač určený pre hráčov, ktorí očakávajú pohodlné ovládanie, stabilné pripojenie a vysokú presnosť…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Ovládač GameSir T4n Nova Lite (ružový)</h3>
-<p>Ružová verzia ovládača GameSir Nova Lite je moderný ovládač určený pre hráčov, ktorí očakávajú pohodlné ovládanie, stabilné pripojenie a vysokú presnosť ovládania. Model podporuje PC, Steam, Android, iOS a Nintendo Switch, vďaka čomu je ideálny pre domáce aj mobilné hranie. Ovládač ponúka tri režimy pripojenia – Bluetooth, bezdrôtový adaptér 2,4 GHz a káblové pripojenie USB-C – čo vám umožňuje ľahko ho prispôsobiť vašej aktuálnej platforme. Okrem toho joysticky s Hallovým efektom minimalizujú drift, zatiaľ čo funkcia Turbo a multifunkčné tlačidlo M poskytujú rýchlejšie a pohodlnejšie ovládanie počas hrania.</p>
-<p>
-<img alt="Ružový herný ovládač na svetlosivom pozadí" border="0" src="https://assets.innpro.pl/21986/28989/7.jpg"/>
-</p><h3>Joysticky s Hallovým efektom odolné proti driftu</h3>
-<p>Ovládač je vybavený analógovými joystickmi GameSir™ s Hallovým efektom, ktoré využívajú bezkontaktnú technológiu snímania pohybu. To znižuje riziko driftu – keď sa postava alebo kamera pohybuje sama od seba bez dotyku analógových joystickov. Toto riešenie tiež zvyšuje odolnosť mechanizmu, čo je obzvlášť dôležité pri intenzívnych a každodenných herných seansách. Výrobca uvádza životnosť až 5 miliónov cyklov, vďaka čomu je ovládač vhodný aj pre tých najnáročnejších používateľov.</p>
-<p>
-<img alt="Dva herné ovládače v čiernej a bielej farbe umiestnené vedľa seba na podsvietenom pozadí" border="0" src="https://assets.innpro.pl/21986/28989/1.jpg"/>
-</p><h3>Pripojiteľnosť prispôsobená rôznym zariadeniam</h3>
-<p>GameSir Nova Lite ponúka tri spôsoby pripojenia, čo zvyšuje pohodlie pri používaní ovládača v rôznych situáciách. Bluetooth je ideálny pre hranie na smartfónoch a tabletoch, bezdrôtový adaptér zabezpečuje stabilné pripojenie k počítaču a kábel USB-C umožňuje používať ovládač bez nutnosti nabíjania batérie. Tento dizajn ponúka väčšiu flexibilitu a eliminuje potrebu nákupu ďalšieho príslušenstva pre rôzne platformy. Vstavaná batéria s kapacitou 600 mAh umožňuje pohodlné hranie bez neustáleho pripájania kábla.</p>
-<p>
-<img alt="Záber zblízka na analógový joystick herného ovládača s oranžovým krúžkom" border="0" src="https://assets.innpro.pl/21986/28989/2.jpg"/>
-</p><h3>Pohodlné ovládanie a rýchla odozva</h3>
-<p>Ovládač je vybavený funkciou Turbo, ktorá umožňuje rýchlejšie vykonávanie opakovaných akcií v hrách. Ide o praktické riešenie, najmä v rýchlych tituloch, kde je dôležitá reakčná doba a plynulé ovládanie. Navyše multifunkčné tlačidlo M vám umožňuje rýchlo meniť nastavenia, upravovať intenzitu vibrácií alebo prepínať režimy bez opustenia hry. Výrobca tiež zabezpečil možnosť preprogramovania tlačidiel ABXY, čo uľahčuje prispôsobenie rozloženia ovládacích prvkov podľa vašich preferencií.</p>
-<p>
-<img alt="Priehľadný pohľad na herný ovládač zobrazujúci vibračné mechanizmy v rukovätiach" border="0" src="https://assets.innpro.pl/21986/28989/3.jpg"/>
-</p><h3>Pohodlie počas dlhších herných sedení</h3>
-<p>Konštrukcia ovládača zaisťuje, že pohodlne sedí v rukách aj počas hodín hrania. S hmotnosťou 205 gramov zostáva zariadenie pohodlné a nezaťažuje nadmerne vaše ruky. Analógové spúšte umožňujú presnejšie ovládanie pohybu vozidla alebo tlaku v závodných a akčných hrách, zatiaľ čo dva vibračné motory zvyšujú ponorenie do hry. Membránové tlačidlá ABXY sú ľahké a citlivé, čo zvyšuje pohodlie pri každodennom používaní.</p>
-<p>
-<img alt="Čierny herný ovládač ležiaci na stole vedľa klávesnice, telefónu a konzoly Nintendo Switch" border="0" src="https://assets.innpro.pl/21986/28989/4.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>GameSir</td></tr><tr><th>Model</th><td>Nova Lite</td></tr><tr><th>Farba</th><td>Ružová</td></tr><tr><th>Kompatibilita</th><td>PC, Steam, Android, iOS, Nintendo Switch</td></tr><tr><th>Pripojenie</th><td>Bluetooth, bezdrôtové pripojenie 2,4 GHz, káblové pripojenie USB-C</td></tr><tr><th>Batéria</th><td>600 mAh</td></tr><tr><th>Analógové páčky</th><td>Hallov efekt</td></tr><tr><th>Spúšte</th><td>analógové</td></tr><tr><th>Tlačidlá ABXY</th><td>membránové</td></tr><tr><th>Funkcia Turbo</th><td>áno</td></tr><tr><th>Vibrácie</th><td>áno, dva motory v rukovätiach</td></tr><tr><th>Bezdrôtový adaptér v balení</th><td>áno</td></tr><tr><th>Rozmery ovládača</th><td>155 × 104 × 61 mm</td></tr><tr><th>Čistá hmotnosť</th><td>205 g</td></tr><tr><th>Rozmery balenia</th><td>157 × 108 × 61 mm</td></tr><tr></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=78377_61192_pol_a0a0107fef816185f8eb3ba2c5ab9fe0" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/herne-podlozky/">Herné podložky a mikrofóny</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[GameSir]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>086663</CODE>
-<EAN>6936685221734</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC > Herné podložky a mikrofóny]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Ovládač GameSir T4n Nova Lite (ružový)">https://b2b.innpro.sk/hpeciai/6b257e314ae48bffcc4d1b66c4992933/61192_1_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[GameSir]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[ružová]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[PC, Steam, Android, iOS, Nintendo Switch]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pripojenie]]></NAME>
-    <VALUE><![CDATA[Bluetooth, bezdrôtové pripojenie 2,4 GHz, káblové pripojenie USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Batéria]]></NAME>
-    <VALUE><![CDATA[600 mAh]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Analógové páčky]]></NAME>
-    <VALUE><![CDATA[Hallov efekt]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Spúšte]]></NAME>
-    <VALUE><![CDATA[analógové]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Tlačidlá ABXY]]></NAME>
-    <VALUE><![CDATA[membránové]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Vibrácie]]></NAME>
-    <VALUE><![CDATA[áno, dva motory v rukovätiach]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozmery ovládača]]></NAME>
-    <VALUE><![CDATA[155 × 104 × 61 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Čistá hmotnosť]]></NAME>
-    <VALUE><![CDATA[205 g]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[Bluetooth, USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[12 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.32</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>22.90</PRICE_VAT>
-<PURCHASE_PRICE>16.19</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Ovládač GameSir T4n Nova Lite (ružový) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Ovládač GameSir T4n Nova Lite (ružový). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[GameSir T7 Pro – ovládač pre Xbox/PC]]></NAME>
@@ -475836,10 +476333,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.04</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>5.30</PRICE_VAT>
 <PURCHASE_PRICE>3.75</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -487330,10 +487829,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>23.50</PRICE_VAT>
 <PURCHASE_PRICE>16.57</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -489412,10 +489913,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>42.50</PRICE_VAT>
 <PURCHASE_PRICE>30.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -490910,14 +491413,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=79594_62168_pol_4431672652bc61f25e5e158fab7298c2" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/smart-ovladace-a-panely/">Smart ovládače a panely</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/smart-domacnost/">Smart domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>090614</CODE>
 <EAN>0810150549775</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart ovládače a panely]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Klávesnica pre SwitchBot Keypad Vision Pro - obrázok 1">https://b2b.innpro.sk/hpeciai/32260ba839aa5437fcd4febd6ba6a63f/62168_1.jpg</IMAGE>
   <IMAGE description="Klávesnica pre SwitchBot Keypad Vision Pro - obrázok 2">https://b2b.innpro.sk/hpeciai/7cd60eba0c33efe8632733b843cd806d/62168_2.jpg</IMAGE>
@@ -534666,6 +535172,106 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Bezdrôtový adaptér CARLINKIT Mini Ultra 6 pre CarPlay a Android Auto. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
+<NAME><![CDATA[Sun Filament PLA-Wood 1,75 mm 1 kg (dub)]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Filament eSun PLA-Wood (1,75 mm, 1 kg, dub) Vďaka filamentu eSun PLA-Wood dodáte svojim 3D výtlačkom prirodzený vzhľad dreva. Tento materiál kombinuje PLA s časticami recyklovaného dreva, čím vzniká…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Filament eSun PLA-Wood (1,75 mm, 1 kg, dub)</h3>
+<p>Vďaka filamentu eSun PLA-Wood dodáte svojim 3D výtlačkom prirodzený vzhľad dreva. Tento materiál kombinuje PLA s časticami recyklovaného dreva, čím vzniká charakteristická textúra a jemný matný povrch, ktorý účinne zakrýva viditeľnosť jednotlivých vrstiev výtlačku. Je ideálny na výrobu dekorácií, váz, sôch, figúrok, hračiek, remeselných potrieb, krytov a každodenných doplnkov. Filament je vyrobený z rastlinných surovín odvodených zo škrobu; je biologicky rozložiteľný, netoxický a počas tlače vydáva len minimálny zápach.</p>
+<p>
+<img alt="Kartónová cievka s filamentom eSUN Wood leží na stole vedľa malého modelu stoličky s textúrou drevených vlákien" border="0" src="https://assets.innpro.pl/26051/34408/7-iop-a529e0bd-48d0-49ac-b77d-1b5e76fbe09f.jpg"/>
+</p><h3>Presné výtlačky bez zbytočných komplikácií</h3>
+<p>eSun PLA-Wood vyniká vysokou rozmerovou stabilitou a nízkou náchylnosťou k deformácii, čo vedie k presným, opakovateľným výtlačkom s esteticky príjemným povrchom. Materiál poskytuje dobrú priľnavosť medzi vrstvami, plynulo sa taví a minimalizuje tvorbu vlákien a vzduchových bublín. Starostlivo kontrolovaný priemer 1,75 mm a rovnomerné navíjanie vlákna na cievku minimalizujú riziko zamotania a zabraňujú upchatiu trysky extrudéra. To vám umožňuje realizovať aj detailnejšie projekty bez zbytočných prerušení alebo problémov s podávaním materiálu.</p>
+<p>
+<img alt="Svetlo béžový, vrstvený model domu so šikmou strechou a oknami, umiestnený na svetlom kruhu so sivým prechodom" border="0" src="https://assets.innpro.pl/26048/34404/2-74e39711-6578-42c3-a27a-4f5086a095f7.jpg"/>
+</p><h3>Široká kompatibilita a pohodlné skladovanie</h3>
+<p>Filament eSun PLA-Wood je kompatibilný s 99 % modelov 3D tlačiarní, vrátane zariadení značiek Creality, Prusa, Raise3D a Voron. Je vhodný ako pre tlačiarne s priamym podávaním, tak aj pre modely využívajúce systém diaľkového podávania. Odporúčaná teplota extrudéra je 210–230 °C a teplota tlačovej dosky 45–60 °C. Odporúčaná rýchlosť tlače je 40–100 mm/s pri 100 % rýchlosti ventilátora. Filament sa dodáva vo vzduchotesnom vákuovo uzatvorenom obale s vysúšadlom, ktoré pomáha udržiavať správne podmienky skladovania a chráni materiál pred prachom a nečistotami pred otvorením.</p>
+<p>
+<img alt="Čierna 3D tlačiareň Ender so svetlo béžovým modelom truhlice na pracovnom stole na bielom pozadí" border="0" src="https://assets.innpro.pl/26048/34404/3-daafd485-afeb-4dee-8db4-0dcbad047d09.jpg"/>
+</p>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>eSun</td></tr><tr><th>Kód výrobcu</th><td>PLA-Wood175O-OK1P1</td></tr><tr><th>Materiál</th><td>PLA s recyklovanými drevenými časticami</td></tr><tr><th>Priemer</th><td>1,75 mm</td></tr><tr><th>Čistá hmotnosť</th><td>1 kg</td></tr><tr><th>Povrchová úprava</th><td>Matná, pripomínajúca drevo</td></tr><tr><th>Teplota extrudéra</th><td>210–230 °C</td></tr><tr><th>Teplota tlačovej dosky</th><td>45–60 °C</td></tr><tr><th>Odporúčaná rýchlosť tlače</th><td>40–100 mm/s</td></tr><tr><th>Rýchlosť ventilátora</th><td>100 %</td></tr><tr><th>Index toku taveniny (190 °C / 2,16 kg)</th><td>10,4</td></tr><tr><th>Hustota</th><td>1,1 g/cm³</td></tr><tr><th>Pevnosť v ťahu</th><td>40,74 MPa</td></tr><tr><th>Izodova rázová pevnosť s vrubom</th><td>10,55 kJ/m²</td></tr><tr><th>Predĺženie pri zlome</th><td>76,85 %</td></tr><tr><th>Pevnosť v ohybe</th><td>61,62 MPa</td></tr><tr><th>Modul pružnosti v ohybe</th><td>2570,75 MPa</td></tr><tr><th>Teplota tepelnej deformácie</th><td>50,4 °C</td></tr><tr><th>Kompatibilita</th><td>3D tlačiarne s priamym aj diaľkovým podávaním filamentu</td></tr><tr><th>Balenie</th><td>Vákuovo uzatvorené, s vysúšadlom</td></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/pla-filamenty/">PLA filamenty</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[eSun]]></MANUFACTURER>
+<WARRANTY>12</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>091993</CODE>
+<EAN>6922572225329</EAN>
+<CATEGORIES><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna > PLA filamenty]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna]]></CATEGORY></CATEGORIES>
+<HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
+<IMAGES>
+  <IMAGE description="Sun Filament PLA-Wood 1,75 mm 1 kg (dub)">https://b2b.innpro.sk/hpeciai/d619a8b931da25725aaef24d8c60ac7e/63256_1_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[eSun]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kód výrobcu]]></NAME>
+    <VALUE><![CDATA[PLA-Wood175O-OK1P1]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Materiál]]></NAME>
+    <VALUE><![CDATA[PLA s recyklovanými drevenými časticami]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Priemer]]></NAME>
+    <VALUE><![CDATA[1,75 mm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Čistá hmotnosť]]></NAME>
+    <VALUE><![CDATA[1 kg]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Povrchová úprava]]></NAME>
+    <VALUE><![CDATA[Matná, pripomínajúca drevo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Teplota extrudéra]]></NAME>
+    <VALUE><![CDATA[210–230 °C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Teplota tlačovej dosky]]></NAME>
+    <VALUE><![CDATA[45–60 °C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Odporúčaná rýchlosť tlače]]></NAME>
+    <VALUE><![CDATA[40–100 mm/s]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rýchlosť ventilátora]]></NAME>
+    <VALUE><![CDATA[100 %]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Hustota]]></NAME>
+    <VALUE><![CDATA[1,1 g/cm³]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[12 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>1.36</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>17.90</PRICE_VAT>
+<PURCHASE_PRICE>12.62</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Sun Filament PLA-Wood 1,75 mm 1 kg (dub) – eSun | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Sun Filament PLA-Wood 1,75 mm 1 kg (dub) od eSun. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
 <NAME><![CDATA[Vlákno eSun PLA-Clear Rainbow 1,75 mm]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Filament eSun PLA-Clear Rainbow (1,75 mm, 1 kg, priehľadná modro-biela farba) Filament eSun PLA-Clear Rainbow vám umožňuje vytvárať 3D výtlačky so zaujímavým vzhľadom, ktoré sa vyznačujú…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Filament eSun PLA-Clear Rainbow (1,75 mm, 1 kg, priehľadná modro-biela farba)</h3>
@@ -571027,98 +571633,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Kávovar DREAME Ecceluxe Master Coffee (sivý): dedykowane pomieszczenie Kuchnia. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Štandardná živica ELEGOO 1.0 (béžová)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[ELEGOO Standard Resin 1.0 (béžová) ELEGOO Standard Resin 1.0 v béžovej farbe je fotopolymérny materiál určený na 3D tlač, kompatibilný s tlačiarňami využívajúcimi technológie LCD a DLP. Zloženie sa…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>ELEGOO Standard Resin 1.0 (béžová)</h3>
-<p>ELEGOO Standard Resin 1.0 v béžovej farbe je fotopolymérny materiál určený na 3D tlač, kompatibilný s tlačiarňami využívajúcimi technológie LCD a DLP. Zloženie sa vyznačuje dobrou tekutosťou, rýchlym vytvrdzovaním, vysokou presnosťou a nízkym zmrštením, čo umožňuje presnú reprodukciu tvarov a jemných detailov dizajnu. Táto živica je ideálna na tlač figúrok, dekoratívnych modelov, hobby projektov a iných dizajnov, kde je kľúčová kvalita detailov a stabilita tlače.</p>
-<p>
-<img alt="Fľaša béžovej fotopolymerovej živice Standard Resin stojaca vedľa vytlačenej busty sochy" border="0" src="https://assets.innpro.pl/24082/31602/7-a5becbd3-178d-4229-acab-892fb7c0385c.jpg"/>
-</p><h3>Vysoká presnosť a nízke zmrštenie</h3>
-<p>Vlastnosti živice umožňujú presné reprodukovanie jemných detailov, textúr a zložitejších tvarov. Nízka zmršťovateľnosť počas vytvrdzovania pomáha zachovať geometriu pripraveného návrhu, čo je obzvlášť dôležité pri modeloch obsahujúcich veľa malých prvkov. Po vytvrdnutí poskytuje materiál tiež dobrú tvrdosť a stabilitu, vďaka čomu je hotový model menej náchylný na deformáciu.</p>
-<p>
-<img alt="Šedá figúrka stromového monštra od Labyrinth Models vyrobená z 3D živice, s detailným záberom na bradu pokrytú lístím" border="0" src="https://assets.innpro.pl/24082/31602/1-794c0c45-fea0-42ea-8d74-1f5a0bd20264.jpg"/>
-</p><h3>Dobrá tekutosť a stabilná tlač</h3>
-<p>Dobrá tekutosť zabezpečuje, že sa živica rýchlo rozprestrie v zásobníku a medzi jednotlivými vrstvami sa efektívne vracia do tlačovej oblasti. V kombinácii s rýchlym vytvrdzovaním to môže zefektívniť proces vytvárania modelu a prispieť k dosiahnutiu konzistentných výsledkov. Materiál tiež dobre priľne k tlačovej doske, čo pomáha udržať výtlačok na mieste počas prevádzky tlačiarne a zvyšuje pravdepodobnosť úspešného dokončenia projektu.</p>
-<p>
-<img alt="Odstraňovanie vytlačených sivých 3D modelov z tlačovej dosky špachtľou na čiernom pozadí" border="0" src="https://assets.innpro.pl/24082/31602/2-e97483fa-9491-40a4-b4f3-870821b55c3c.jpg"/>
-</p><h3>Ľahké čistenie a odstránenie modelu z tlačovej dosky</h3>
-<p>Po dokončení tlače vlastnosti živice uľahčujú čistenie výtlačku a odstránenie modelu z tlačovej dosky. To je obzvlášť užitočné pri modeloch s veľkým počtom opôr, ktoré si po dokončení tlače vyžadujú ďalšiu úpravu.</p>
-<p>
-<img alt="Nalievanie sivej živice z hnedej fľaše do zásobníka 3D tlačiarne s indikátorom hladiny MAX" border="0" src="https://assets.innpro.pl/24082/31602/4-561caa4d-77e0-4e04-a0f4-5b5ce639df57.jpg"/>
-</p><h3>Príprava a bezpečné používanie</h3>
-<p>Živica sa pred použitím musí dôkladne premiešať a výrobca odporúča počas tlače teplotu okolia 20–25 °C. Referenčné nastavenia sú 35 sekúnd expozície pre spodné vrstvy a 3,5 sekundy štandardnej expozície – tieto hodnoty môže byť potrebné prispôsobiť konkrétnej tlačiarni a parametrom tlače. Pri manipulácii s nevytvrdenou živicou noste ochranné rukavice, vyhýbajte sa priamemu kontaktu s pokožkou a produkt uchovávajte mimo dosahu detí a priameho slnečného žiarenia.</p>
-<p>
-<img alt="Rad 3D tlačiarní Elegoo Saturn 3 a Saturn 3 Ultra vystavených na svetlom, neutrálnom pozadí" border="0" src="https://assets.innpro.pl/24082/31602/5-e1a5c172-a90d-403c-bd39-e4ab8d97897d.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>ELEGOO</td></tr><tr><th>Model</th><td>Standard Resin 1.0</td></tr><tr><th>Typ</th><td>UV fotopolymérna živica pre 3D tlač</td></tr><tr><th>Farba</th><td>béžová</td></tr><tr><th>Kompatibilita</th><td>3D tlačiarne typu LCD a DLP</td></tr><tr><th>Odporúčaná prevádzková teplota</th><td>20–25 °C</td></tr><tr><th>Referenčná doba expozície pre spodné vrstvy</th><td>35 s</td></tr><tr><th>Štandardná referenčná doba expozície</th><td>3,5 s</td></tr><tr></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zivice-pre-3d-tlac/">Živice pre 3D tlač</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[ELEGOO]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>089481</CODE>
-<EAN>6976021764136</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Živice pre 3D tlač]]></CATEGORY>
-  <CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY>
-  <CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="ELEGOO Standard Resin 1.0 (béžová)">https://b2b.innpro.sk/hpeciai/081bb377cd2fb8f82ad9ba5e0b59a091/63855_1_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[ELEGOO]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[UV fotopolymérna živica pre 3D tlač]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[béžová]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[3D tlačiarne typu LCD a DLP]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Odporúčaná prevádzková teplota]]></NAME>
-    <VALUE><![CDATA[20–25 °C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Štandardná referenčná doba expozície]]></NAME>
-    <VALUE><![CDATA[3,5 s]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[12 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.18</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>15.50</PRICE_VAT>
-<PURCHASE_PRICE>10.88</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[ELEGOO Standard Resin 1.0 (béžová) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[ELEGOO Standard Resin 1.0 (béžová). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Živica ELEGOO Standard 1.0 (polopriehľadná)]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[ELEGOO Standard Resin 1.0 ELEGOO Standard Resin 1.0 je fotopolymerný materiál určený na 3D tlač, kompatibilný s tlačiarňami využívajúcimi technológie LCD a DLP. Zloženie sa vyznačuje dobrou…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>ELEGOO Standard Resin 1.0</h3>
@@ -598724,6 +599238,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.12</WEIGHT></LOGISTIC>
@@ -616019,14 +616534,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87897_64814_pol_24ad3eefdfd9e4458b86ab5cd5d1eacd" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/detektory/">Detektory a lokátory</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/outdoor/">Turistika a outdoor</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[GARRETT]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>093318</CODE>
 <EAN>0786156007598</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Detektory a lokátory]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 1">https://b2b.innpro.sk/hpeciai/f177506e358e8ba9d52ced99d614d344/64814_1_1.webp</IMAGE>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 2">https://b2b.innpro.sk/hpeciai/ad6c696968907fc4cc7a65260ff6287f/64814_2_1.webp</IMAGE>
@@ -666500,6 +667018,380 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Interaktívny stolný robot ENERGIZE LAB Eilik (ružový). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
+<NAME><![CDATA[Interaktívny stolný robot ENERGIZE LAB Eilik DQ]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Interaktívny robot ENERGIZE LAB Eilik DQ Interaktívny robot ENERGIZE LAB Eilik DQ je malý, charakteristický robot s dizajnom inšpirovaným púšťou, ktorý reaguje na dotyk, vyjadruje emócie a prekvapuje…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Interaktívny robot ENERGIZE LAB Eilik DQ</h3>
+<p>Interaktívny robot ENERGIZE LAB Eilik DQ je malý, charakteristický robot s dizajnom inšpirovaným púšťou, ktorý reaguje na dotyk, vyjadruje emócie a prekvapuje zábavnými animáciami. Má oranžovo-žlté telo, štyri príslušenstvá pre výskumníkov a špeciálnu úvodnú animáciu vytvorenú exkluzívne pre túto verziu. Bonusom je arkádová hra Monster Shooter, v ktorej sa stretnete s bossom Antmeowom. Robot funguje samostatne, ale môže tiež komunikovať s inými robotmi Eilik. Nevyžaduje zložité nastavenie, takže môžete ihneď začať skúmať jeho reakcie a objavovať nové možnosti.</p>
+<p>
+<img alt="Oranžový robot Eilik DQ držiaci príslušenstvo na pozadí púštnej krajiny s pieskom a kopcami." border="0" src="https://assets.innpro.pl/25568/33814/1-a04bc822-5778-4e18-b8b1-06ec93754a1b.jpg"/>
+</p><h3>Reaguje na dotyk a prejavuje emócie</h3>
+<p>Eilik DQ ožíva, keď s vami komunikuje, a prejavuje rôzne mimické výrazy, animácie a hravé správanie. Stačí sa ho dotknúť a uvidíte, ako reaguje na vašu prítomnosť. Vďaka jeho výrazným mimickým prejavom a meniacim sa náladám je ťažké predvídať jeho ďalšiu reakciu. Môžete pozorovať jeho správanie, spoznávať osobnosť tohto malého dobrodruha a tešiť sa z krátkych, zábavných interakcií počas celého dňa.</p>
+<p>
+<img alt="Skupina žltých robotov Eilik DQ v púštnom prostredí, na ktorých obrazovkách sa zobrazujú rôzne výrazy a emócie." border="0" src="https://assets.innpro.pl/25568/33814/2-c0317c98-e507-40e8-8104-51f6fd5eebbe.jpg"/>
+</p><h3>Púštny dobrodruh so svojím vlastným príbehom</h3>
+<p>Desert Quester je postava inšpirovaná púštnymi krajinami a svetom dobrodružstiev. Oranžovo-žltá farebná schéma, detaily dizajnu figúrky a štyri doplnky cestovateľa zdôrazňujú jeho dobrodružnú povahu. DQ má tiež špeciálnu úvodnú animáciu, ktorá ho odlišuje od ostatných postáv Eilik. Podľa príbehu hry je Desert Quester súčasťou deväťčlennej skupiny Eilik, v ktorej má každý člen inú osobnosť a vzhľad. Tím spája spoluprácu, vynaliezavosť a zmysel pre humor, čím vytvára príbehové pozadie pre dobrodružstvá tohto malého robota.</p>
+<p>
+<img alt="Robot Eilik Desert Quester s príslušenstvom na pozadí púšte spolu s detailnými zábermi na časti tela." border="0" src="https://assets.innpro.pl/25568/33814/3-1bcf149c-139a-4e8a-99e7-a45baee502c5.jpg"/>
+</p><h3>Monster Shooter – Zmerajte si sily s bossom Antmeow</h3>
+<p>Prijmite výzvu v špeciálnej hre Monster Shooter, kde je vaším súperom Antmeow. Boss sa objavuje v dvoch podobách, rozpúta sériu útokov a kladie vám do cesty prekážky. Ak ho chcete poraziť, musíte sa vyhýbať hrozbám a presne vystreľovať svoje projektily. Ako postupujete cez úrovne, hra sa stáva čoraz náročnejšou a preveruje vaše reflexy a presnosť. Meniace sa správanie súpera znamená, že budete musieť prispôsobiť svoju stratégiu situácii a pozorne sledovať jeho pohyby.</p>
+<p>
+<img alt="Zábery zblízka na žltého robota Eilik DQ so zbraňovými modulmi a príslušenstvom na boj s bossom." border="0" src="https://assets.innpro.pl/25568/33814/4-1b0f4c66-edc8-477f-be61-c322c9f2a7c6.jpg"/>
+</p><h3>Hranie spolu s inými robotmi Eilik</h3>
+<p>Eilik DQ môže interagovať s inými robotmi Eilik. Keď ich umiestnite vedľa seba, môžete sledovať ich vzájomné reakcie, vtipné správanie a neočakávané situácie. Každá postava má svoju vlastnú osobnosť, takže keď sa roboty stretnú, prináša to do zábavy rozmanitosť a umožňuje vám objavovať nové scény. Na interakciu robotov je potrebný aspoň jeden ďalší robot Eilik (predáva sa samostatne). DQ môže byť tiež súčasťou širšieho sveta Eilik, ktorý zahŕňa AI Station – doplnkové zariadenie umožňujúce konverzácie s umelou inteligenciou – a Panxer, ktorý výrobca prezentuje ako ďalší prvok dobrodružstiev. Tieto produkty nie sú súčasťou sady.</p>
+<p>
+<img alt="Tri zábery zobrazujúce rôzne animácie očí a výrazy robota Eilik počas hry." border="0" src="https://assets.innpro.pl/25568/33814/5-b952377d-432d-4990-8a8d-fa52c3eb7920.jpg"/>
+</p><h3>Nové dobrodružstvá a ďalšie prekvapenia</h3>
+<p>Svet Eilik sa s každou aktualizáciou vyvíja. Tieto aktualizácie prinášajú nové animácie, hry a prekvapenia, vďaka čomu robot poteší aj po dlhšom používaní. Eilik DQ je skvelým darčekom pre deti, rodinu, priateľov a fanúšikov interaktívnych gadgetov. Jeho vtipné reakcie a priateľský vzhľad z neho robia perfektného každodenného spoločníka doma alebo na pracovnom stole, a možnosť prepojiť ho s inými postavičkami vás povzbudzuje k rozširovaniu vašej zbierky.</p>
+<p>
+<img alt="Oranžový robot Eilik DQ na pozadí púšte spolu so súpravou špeciálneho žltého príslušenstva." border="0" src="https://assets.innpro.pl/25568/33814/6-89f1d82d-feb5-4d60-bd43-271105ea9a23.jpg"/>
+</p>
+<h3>Obsah balenia</h3>
+<ul class="list-disc pl-5"><li>Interaktívny robot ENERGIZE LAB Eilik DQ</li><li>Príslušenstvo Explorer x 4</li><li>Snack Toys – hračky s magnetmi a nálepkami x 5</li><li>Kábel USB-C</li><li>Návod na použitie</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>ENERGIZE LAB</td></tr><tr><th>Model</th><td>Eilik DQ (Desert Quester)</td></tr><tr><th>Typ</th><td>Interaktívny robot</td></tr><tr><th>Dizajn</th><td>Inšpirovaný púšťou</td></tr><tr><th>Farebná schéma</th><td>Oranžová a žltá</td></tr><tr><th>Interakcie</th><td>Reakcie na dotyk, animácie a výrazné mimické výrazy</td></tr><tr><th>Charakterové vlastnosti</th><td>púštny prieskumník s jedinečnou osobnosťou</td></tr><tr><th>Úvodná animácia</th><td>exkluzívne pre verziu Desert Quester</td></tr><tr><th>Hra</th><td>Monster Shooter</td></tr><tr><th>Súper v hre</th><td>Antmeow, boss, ktorý sa objavuje v dvoch podobách</td></tr><tr><th>Náročnosť hry</th><td>stúpa s postupom v hre</td></tr><tr><th>Interakcie s inými robotmi Eilik</th><td>áno, vyžaduje sa aspoň jeden ďalší robot</td></tr><tr><th>Rozširovateľnosť sveta Eilik</th><td>AI Station, Panxer</td></tr><tr><th>Aktualizácie</th><td>nové animácie, hry a ďalší obsah</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/hracky/">Hračky</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Energize Lab]]></MANUFACTURER>
+<WARRANTY>12</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>096148</CODE>
+<EAN>6975240500020</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Hračky]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
+<HEUREKA_CATEGORY_ID>1306</HEUREKA_CATEGORY_ID>
+<IMAGES>
+  <IMAGE description="Interaktívny stolný robot ENERGIZE LAB Eilik DQ">https://b2b.innpro.sk/hpeciai/c63873a5f6246f2c7a1aecdb7b2fdca3/66472_1_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Energize Lab]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ]]></NAME>
+    <VALUE><![CDATA[Interaktívny robot]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Dizajn]]></NAME>
+    <VALUE><![CDATA[Inšpirovaný púšťou]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Farebná schéma]]></NAME>
+    <VALUE><![CDATA[Oranžová a žltá]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Interakcie]]></NAME>
+    <VALUE><![CDATA[Reakcie na dotyk, animácie a výrazné mimické výrazy]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Charakterové vlastnosti]]></NAME>
+    <VALUE><![CDATA[púštny prieskumník s jedinečnou osobnosťou]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Úvodná animácia]]></NAME>
+    <VALUE><![CDATA[exkluzívne pre verziu Desert Quester]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Hra]]></NAME>
+    <VALUE><![CDATA[Monster Shooter]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Súper v hre]]></NAME>
+    <VALUE><![CDATA[Antmeow, boss, ktorý sa objavuje v dvoch podobách]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Náročnosť hry]]></NAME>
+    <VALUE><![CDATA[stúpa s postupom v hre]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rozširovateľnosť sveta Eilik]]></NAME>
+    <VALUE><![CDATA[AI Station, Panxer]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Konektivita]]></NAME>
+    <VALUE><![CDATA[USB-C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[12 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.74</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>209.50</PRICE_VAT>
+<PURCHASE_PRICE>148.07</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Interaktívny stolný robot ENERGIZE LAB Eilik DQ | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Interaktívny stolný robot ENERGIZE LAB Eilik DQ. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[Mini interaktívna súprava ENERGIZE LAB Eiliko (modrá)]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[ENERGIZE LAB Eiliko – interaktívny minirobot (modrý) ENERGIZE LAB Eiliko je malý robot, ktorý reaguje na dotyk a vstavané hlasové príkazy a na svojom 1,28-palcovom displeji zobrazuje animácie…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>ENERGIZE LAB Eiliko – interaktívny minirobot (modrý)</h3>
+<p>ENERGIZE LAB Eiliko je malý robot, ktorý reaguje na dotyk a vstavané hlasové príkazy a na svojom 1,28-palcovom displeji zobrazuje animácie znázorňujúce päť nálad. Vďaka pripojeniu k Wi-Fi sieti s frekvenciou 2,4 GHz a aplikácii Energize Lab umožňuje aj konverzácie s využitím umelej inteligencie (AI). Vstavané infračervené senzory mu umožňujú detekovať iné roboty Eiliko v okolí. Zariadenie váži len 70 g, má ABS puzdro a na jedno nabitie ponúka až približne 150 minút nepretržitej prevádzky. Vďaka priloženému šnúrku na krk si ho môžete ľahko vziať so sebou. Je to zaujímavý elektronický spoločník pre deti od 3 rokov, ako aj pre dospelých.</p>
+<p>
+<img alt="Bielo-svetlomodrý mini robot Eiliko zavesený na šnúrke s reťazou na pozadí s modrým prechodom." border="0" src="https://assets.innpro.pl/25569/33816/12-e50d6277-397a-44d7-b2d0-2c633e257d24.jpg"/>
+</p><h3>Päť nálad a animované emócie</h3>
+<p>Eiliko dokáže vyjadriť päť nálad prostredníctvom animácií zobrazených na jeho obrazovke. Zobrazené mimické výrazy a emócie mu dodávajú jedinečnú osobnosť a zároveň mu umožňujú hravým spôsobom odrážať náladu používateľa. Vďaka tomu sa robot môže stať malým spoločníkom pri každodenných činnostiach a spôsobom, ako vyjadriť emócie bez použitia slov.</p>
+<p>
+<img alt="Dva miniatúrne roboty Eiliko na šnúrkach pripevnené ako prívesky na kľúče k pútku na nohaviciach." border="0" src="https://assets.innpro.pl/25569/33816/1-a71388a7-0aa8-4ac7-bfa3-e8dd2a7ec336.jpg"/>
+</p><h3>Reaguje na dotyk a hlasové príkazy</h3>
+<p>Vďaka vstavanému dotykovému senzoru Eiliko reaguje na dotyk alebo pohladkanie po hlave zobrazením príslušných animácií a emócií. Robot tiež podporuje sadu vstavaných hlasových príkazov, ktoré spúšťajú konkrétne reakcie. To vám umožňuje hrať sa s ním bez nutnosti používať ďalšie tlačidlá alebo ovládač.</p>
+<p>
+<img alt="Dva malé roboty Eiliko v slávnostných kostýmoch sobov a Santa Clausa pripevnené ako prívesky na kľúče k bordovej kabelke." border="0" src="https://assets.innpro.pl/25569/33816/4-dbcc1de9-d70a-4d3f-aed3-2c18daa27d1f.jpg"/>
+</p><h3>Konverzácie s využitím umelej inteligencie</h3>
+<p>Eiliko dokáže viesť konverzácie vďaka umelej inteligencii. Ak chcete túto funkciu aktivovať, pripojte robota k Wi-Fi sieti 2,4 GHz prostredníctvom aplikácie Energize Lab. Schopnosť viesť konverzácie dopĺňa štandardné reakcie a animácie a poskytuje ďalší spôsob interakcie so zariadením. Používanie tejto funkcie vyžaduje správne sieťové pripojenie a konfiguráciu v aplikácii.</p>
+<p>
+<img alt="Usmievajúci sa pár drží v rukách malé interaktívne roboty Eiliko s animovanými tvárami." border="0" src="https://assets.innpro.pl/25569/33816/7-7807f319-13b4-434f-a2a9-8adb3ffd1c90.jpg"/>
+</p><h3>Detekcia ďalších robotov Eiliko</h3>
+<p>Dva vstavané infračervené senzory umožňujú detekciu ďalších robotov Eiliko v blízkosti. Vďaka tomu môžu zariadenia navzájom komunikovať. Každý robot Eiliko je možné spárovať len raz, čím je toto prepojenie jedinečné. Ide o doplnkovú funkciu pre tých, ktorí vlastnia viac ako jedného robota Eiliko. Na využívanie interakcií medzi robotmi je potrebný druhý robot Eiliko, ktorý sa predáva samostatne.</p>
+<p>
+<img alt="Dvaja ľudia držia v rukách malé interaktívne roboty Eiliko s ružovými a modrými detailmi." border="0" src="https://assets.innpro.pl/25569/33816/8-a97b4f02-01db-47fe-8a26-e4c2f3a35f65.jpg"/>
+</p><h3>Vezmite si ho so sebou</h3>
+<p>S rozmermi 68 × 56 × 84 mm sa Eiliko ľahko zmestí do batohu alebo tašky. Vďaka nízkej hmotnosti nebude predstavovať žiadnu dodatočnú záťaž pri cestovaní ani pri každodenných výletoch. Súčasťou balenia je šnúrka na krk, vďaka ktorej môžete robota pohodlne nosiť a mať ho v rôznych situáciách vždy po ruke.</p>
+<p>
+<img alt="Žena nesie hnedú kabelku, na ktorej sú pripevnené miniatúrne roboty v farebných kostýmoch." border="0" src="https://assets.innpro.pl/25569/33816/6-4d6c02de-b593-4345-8268-2e61acf7dddc.jpg"/>
+</p><h3>Až približne 150 minút prevádzky na jedno nabitie</h3>
+<p>Vstavaná batéria s kapacitou 400 mAh poskytuje pri plnom nabití až približne 150 minút nepretržitého používania. Nabíjanie prebieha cez port USB-C a úplné nabitie z 0 na 100 % trvá pri teplote 25 °C približne 40 minút. Vďaka tomu sa robot môže rýchlo vrátiť do prevádzky. Súčasťou balenia je USB nabíjací kábel; napájací adaptér však nie je súčasťou balenia.</p>
+<p>
+<img alt="Dve ruky držia malé roboty Eiliko Mini s modrými a ružovými akcentmi a digitálnymi výrazmi." border="0" src="https://assets.innpro.pl/25569/33816/9-4c1fa307-25f3-4590-a45d-7f8d49d18542.jpg"/>
+</p>
+<h3>Obsah balenia</h3>
+<ul class="list-disc pl-5"><li>Interaktívny minirobot ENERGIZE LAB Eiliko (modrý)</li><li>Šnúrka na krk</li><li>USB nabíjací kábel</li><li>Návod na použitie</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>ENERGIZE LAB</td></tr><tr><th>Model</th><td>CP.RT.WJ0000007.01</td></tr><tr><th>Typ produktu</th><td>interaktívny minirobot</td></tr><tr><th>Farba</th><td>modrá</td></tr><tr><th>Odporúčaný vek</th><td>od 3 rokov</td></tr><tr><th>Displej</th><td>1,28 palca</td></tr><tr><th>Senzory</th><td>1 × dotykový senzor, 2 × infračervené senzory</td></tr><tr><th>Reproduktor</th><td>0,5 W</td></tr><tr><th>Funkcie</th><td>5 nálad, animované emócie, reakcie na dotyk, vstavané hlasové príkazy, konverzácie s umelou inteligenciou, detekcia iných robotov Eiliko</td></tr><tr><th>Pripojenie</th><td>Wi-Fi 2,4 GHz (pre funkcie umelej inteligencie)</td></tr><tr><th>Aplikácia</th><td>Energize Lab</td></tr><tr><th>Materiál krytu</th><td>ABS</td></tr><tr><th>Kapacita batérie</th><td>400 mAh</td></tr><tr><th>Napätie batérie</th><td>3,7 V</td></tr><tr><th>Prevádzková doba</th><td>až približne 150 minút</td></tr><tr><th>Doba nabíjania</th><td>približne 40 minút (od 0 do 100 %, pri 25 °C)</td></tr><tr><th>Nabíjací port</th><td>USB-C</td></tr><tr><th>Špecifikácie napájania</th><td>5 V / 600 mA</td></tr><tr><th>Rozmery robota</th><td>68 × 56 × 84 mm</td></tr><tr><th>Hmotnosť robota</th><td>približne 70 g</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/hracky/">Hračky</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Energize Lab]]></MANUFACTURER>
+<WARRANTY>12</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>096149</CODE>
+<EAN>6975240500174</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Hračky]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
+<HEUREKA_CATEGORY_ID>1306</HEUREKA_CATEGORY_ID>
+<IMAGES>
+  <IMAGE description="Mini interaktívna súprava ENERGIZE LAB Eiliko (modrá) - obrázok 1">https://b2b.innpro.sk/hpeciai/2fde9aedafcaef0e3f9af1fb1efa8671/66479_1_1.webp</IMAGE>
+  <IMAGE description="Mini interaktívna súprava ENERGIZE LAB Eiliko (modrá) - obrázok 2">https://b2b.innpro.sk/hpeciai/265b2884a7e7611e640578f6ba7bf746/66479_2_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Energize Lab]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ produktu]]></NAME>
+    <VALUE><![CDATA[interaktívny minirobot]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Farba]]></NAME>
+    <VALUE><![CDATA[modrá]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Odporúčaný vek]]></NAME>
+    <VALUE><![CDATA[od 3 rokov]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Displej]]></NAME>
+    <VALUE><![CDATA[1,28 palca]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Senzory]]></NAME>
+    <VALUE><![CDATA[1 × dotykový senzor, 2 × infračervené senzory]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Reproduktor]]></NAME>
+    <VALUE><![CDATA[0,5 W]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Pripojenie]]></NAME>
+    <VALUE><![CDATA[Wi-Fi 2,4 GHz (pre funkcie umelej inteligencie)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Aplikácia]]></NAME>
+    <VALUE><![CDATA[Energize Lab]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Materiál krytu]]></NAME>
+    <VALUE><![CDATA[ABS]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kapacita batérie]]></NAME>
+    <VALUE><![CDATA[400 mAh]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Konektivita]]></NAME>
+    <VALUE><![CDATA[Wi-Fi, USB-C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[12 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.19</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>79.00</PRICE_VAT>
+<PURCHASE_PRICE>55.83</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Mini interaktívna súprava ENERGIZE LAB Eiliko… | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Mini interaktívna súprava ENERGIZE LAB Eiliko (modrá). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[Mini interaktívna súprava ENERGIZE LAB Eiliko (ružová)]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[ENERGIZE LAB Eiliko – interaktívny minirobot (ružový) ENERGIZE LAB Eiliko je malý robot, ktorý reaguje na dotyk a vstavané hlasové príkazy a na svojom 1,28-palcovom displeji zobrazuje animácie…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>ENERGIZE LAB Eiliko – interaktívny minirobot (ružový)</h3>
+<p>ENERGIZE LAB Eiliko je malý robot, ktorý reaguje na dotyk a vstavané hlasové príkazy a na svojom 1,28-palcovom displeji zobrazuje animácie znázorňujúce päť nálad. Vďaka pripojeniu k Wi-Fi sieti s frekvenciou 2,4 GHz a aplikácii Energize Lab umožňuje aj konverzácie s využitím umelej inteligencie (AI). Vstavané infračervené senzory mu umožňujú detekovať iné roboty Eiliko v okolí. Zariadenie váži len 70 g, má ABS puzdro a na jedno nabitie ponúka až približne 150 minút nepretržitej prevádzky. Vďaka priloženému šnúrku na krk si ho môžete ľahko vziať so sebou. Je to zaujímavý elektronický spoločník pre deti od 3 rokov aj pre dospelých.</p>
+<p>
+<img alt="Bielo-svetlomodrý mini robot Eiliko zavesený na šnúrke s reťazou na pozadí s modrým prechodom." border="0" src="https://assets.innpro.pl/25570/33817/16-3fe6f7df-2abf-40e7-8382-638b6fffc74c.jpg"/>
+</p><h3>Päť nálad a animované emócie</h3>
+<p>Eiliko dokáže vyjadriť päť nálad prostredníctvom animácií zobrazených na jeho obrazovke. Zobrazené mimické výrazy a emócie mu dodávajú jedinečnú osobnosť a zároveň mu umožňujú hravým spôsobom odrážať náladu používateľa. Vďaka tomu sa robot môže stať malým spoločníkom pri každodenných činnostiach a spôsobom, ako vyjadriť emócie bez použitia slov.</p>
+<p>
+<img alt="Žena s veľkou hnedou kabelkou, na ktorej je pripevnený bielo-ružový prívesok na kľúče v podobe mini robota Eiliko." border="0" src="https://assets.innpro.pl/25570/33817/2-839c6e69-2b9e-47b4-b006-265e74d6c053.jpg"/>
+</p><h3>Reaguje na dotyk a hlasové príkazy</h3>
+<p>Vďaka vstavanému dotykovému senzoru Eiliko reaguje na dotyk alebo pohladkanie po hlave zobrazením príslušných animácií a emócií. Robot tiež podporuje sadu vstavaných hlasových príkazov, ktoré spúšťajú konkrétne reakcie. To vám umožňuje hrať sa s ním bez nutnosti používať ďalšie tlačidlá alebo ovládač.</p>
+<p>
+<img alt="Bielo-ružový prívesok na kľúče v podobe mini robota Eiliko pripevnený k veľkej hnedej kabelke, ktorú nesie žena." border="0" src="https://assets.innpro.pl/25570/33817/3-f62c9f91-5b54-4b3e-be0b-a405bf02cb9d.jpg"/>
+</p><h3>Konverzácie s využitím umelej inteligencie</h3>
+<p>Eiliko dokáže viesť konverzácie vďaka umelej inteligencii. Ak chcete túto funkciu aktivovať, pripojte robota k Wi-Fi sieti 2,4 GHz prostredníctvom aplikácie Energize Lab. Schopnosť viesť konverzácie dopĺňa štandardné reakcie a animácie a poskytuje ďalší spôsob interakcie so zariadením. Používanie tejto funkcie vyžaduje správne sieťové pripojenie a konfiguráciu v rámci aplikácie.</p>
+<p>
+<img alt="Mini roboty slúžiace ako ozdobné prívesky na kľúče, visiace zo žltej a hnedej kabelky." border="0" src="https://assets.innpro.pl/25570/33817/9-70440d4e-c78d-4171-a416-e7a4be754164.jpg"/>
+</p><h3>Detekuje ostatné roboty Eiliko</h3>
+<p>Dva vstavané infračervené senzory umožňujú detekciu ostatných robotov Eiliko v blízkosti. Vďaka tomu môžu zariadenia navzájom komunikovať. Každý robot Eiliko je možné spárovať len raz, čím je toto prepojenie jedinečné. Ide o dodatočnú funkciu pre tých, ktorí vlastnia viac ako jeden robot Eiliko. Na využívanie interakcií medzi robotmi je potrebný druhý robot Eiliko, ktorý sa predáva samostatne.</p>
+<p>
+<img alt="Usmievajúca sa žena držiaca v ruke malého robota Eiliko, oblečená v plášti a držiaca trojzubec." border="0" src="https://assets.innpro.pl/25570/33817/13-1ad52a8d-9327-492d-a2f7-0e9b2d101747.jpg"/>
+</p><h3>Vezmite si ho so sebou</h3>
+<p>S rozmermi 68 × 56 × 84 mm sa Eiliko ľahko zmestí do batohu alebo tašky. Vďaka nízkej hmotnosti nebude predstavovať žiadnu dodatočnú záťaž pri cestovaní ani pri každodenných výletoch. Vďaka priloženému šnúrku na krk môžete robota pohodlne nosiť a mať ho v rôznych situáciách vždy po ruke.</p>
+<p>
+<img alt="Prívesok v tvare malého robota Eiliko pripevnený k čiernej kabelke, ktorú drží v ruke." border="0" src="https://assets.innpro.pl/25570/33817/11-0fafac15-3bba-4e43-844b-9cffb6d90370.jpg"/>
+</p><h3>Až 150 minút prevádzky na jedno nabitie</h3>
+<p>Vstavaná batéria s kapacitou 400 mAh poskytuje pri plnom nabití až 150 minút nepretržitej prevádzky. Nabíjanie prebieha cez port USB-C a úplné nabitie z 0 na 100 % trvá pri teplote 25 °C približne 40 minút. Vďaka tomu sa robot môže rýchlo vrátiť do prevádzky. Súčasťou sady je USB nabíjací kábel; napájací adaptér však nie je súčasťou balenia.</p>
+<p>
+<img alt="Kompaktný bielo-ružový robot Eiliko s digitálnym displejom, ktorý drží používateľ v rukách." border="0" src="https://assets.innpro.pl/25570/33817/14-d3d54e60-7723-4123-a77c-fc1fdc9c6d3b.jpg"/>
+</p>
+<h3>Obsah balenia</h3>
+<ul class="list-disc pl-5"><li>Interaktívny mini robot ENERGIZE LAB Eiliko (ružový)</li><li>Šnúrka na krk</li><li>USB nabíjací kábel</li><li>Návod na použitie</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>ENERGIZE LAB</td></tr><tr><th>Model</th><td>CP.RT.WJ0000011.01</td></tr><tr><th>Typ produktu</th><td>interaktívny mini robot</td></tr><tr><th>Farba</th><td>ružová</td></tr><tr><th>Odporúčaný vek</th><td>od 3 rokov</td></tr><tr><th>Displej</th><td>1,28 palca</td></tr><tr><th>Senzory</th><td>1 × dotykový senzor, 2 × infračervené senzory</td></tr><tr><th>Reproduktor</th><td>0,5 W</td></tr><tr><th>Funkcie</th><td>5 nálad, animované emócie, reakcie na dotyk, vstavané hlasové príkazy, konverzácie s umelou inteligenciou, detekcia iných robotov Eiliko</td></tr><tr><th>Pripojenie</th><td>Wi-Fi 2,4 GHz (pre funkcie umelej inteligencie)</td></tr><tr><th>Aplikácia</th><td>Energize Lab</td></tr><tr><th>Materiál krytu</th><td>ABS</td></tr><tr><th>Kapacita batérie</th><td>400 mAh</td></tr><tr><th>Napätie batérie</th><td>3,7 V</td></tr><tr><th>Doba prevádzky</th><td>až približne 150 minút</td></tr><tr><th>Doba nabíjania</th><td>približne 40 minút (0 až 100 %, pri 25 °C)</td></tr><tr><th>Nabíjací port</th><td>USB-C</td></tr><tr><th>Špecifikácie napájania</th><td>5 V / 600 mA</td></tr><tr><th>Rozmery robota</th><td>68 × 56 × 84 mm</td></tr><tr><th>Hmotnosť robota</th><td>približne 70 g</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/hracky/">Hračky</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Energize Lab]]></MANUFACTURER>
+<WARRANTY>12</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>096150</CODE>
+<EAN>6975240500198</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Hračky]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
+<HEUREKA_CATEGORY_ID>1306</HEUREKA_CATEGORY_ID>
+<IMAGES>
+  <IMAGE description="Mini interaktívna súprava ENERGIZE LAB Eiliko (ružová) - obrázok 1">https://b2b.innpro.sk/hpeciai/e8edfd0b7b17dad7f6d24780efaa81a0/66480_1_1.webp</IMAGE>
+  <IMAGE description="Mini interaktívna súprava ENERGIZE LAB Eiliko (ružová) - obrázok 2">https://b2b.innpro.sk/hpeciai/4f4a402cee23fec646b835e659e5dcd7/66480_2_1.webp</IMAGE>
+  <IMAGE description="Mini interaktívna súprava ENERGIZE LAB Eiliko (ružová) - obrázok 3">https://b2b.innpro.sk/hpeciai/d024aa47894c9dab95d88d919efb9c4f/66480_3_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Energize Lab]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ produktu]]></NAME>
+    <VALUE><![CDATA[interaktívny mini robot]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Farba]]></NAME>
+    <VALUE><![CDATA[ružová]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Odporúčaný vek]]></NAME>
+    <VALUE><![CDATA[od 3 rokov]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Displej]]></NAME>
+    <VALUE><![CDATA[1,28 palca]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Senzory]]></NAME>
+    <VALUE><![CDATA[1 × dotykový senzor, 2 × infračervené senzory]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Reproduktor]]></NAME>
+    <VALUE><![CDATA[0,5 W]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Pripojenie]]></NAME>
+    <VALUE><![CDATA[Wi-Fi 2,4 GHz (pre funkcie umelej inteligencie)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Aplikácia]]></NAME>
+    <VALUE><![CDATA[Energize Lab]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Materiál krytu]]></NAME>
+    <VALUE><![CDATA[ABS]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kapacita batérie]]></NAME>
+    <VALUE><![CDATA[400 mAh]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Konektivita]]></NAME>
+    <VALUE><![CDATA[Wi-Fi, USB-C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[12 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>79.00</PRICE_VAT>
+<PURCHASE_PRICE>55.83</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Mini interaktívna súprava ENERGIZE LAB Eiliko… | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Mini interaktívna súprava ENERGIZE LAB Eiliko (ružová). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
 <NAME><![CDATA[Pamäťová karta DDPAI 64GB microSD U3]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Pamäťová karta DDPAI 64 GB microSD U3 Pamäťová karta DDPAI 64 GB microSD U3 ponúka 64 GB úložného priestoru na ukladanie a uchovávanie súborov, čím poskytuje priestor pre rozsiahlu knižnicu nahrávok…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Pamäťová karta DDPAI 64 GB microSD U3</h3>
@@ -684943,10 +685835,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>34.00</PRICE_VAT>
 <PURCHASE_PRICE>24.17</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -690131,13 +691025,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>079783</CODE>
-    <EAN>0652726293794</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <CODE>079801</CODE>
     <EAN>6971636408833</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -691832,13 +692719,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>084511</CODE>
-    <EAN>6930460008527</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <CODE>084602</CODE>
     <EAN>0744581222917</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -692289,6 +693169,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>085120</CODE>
     <EAN>6933582315290</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>085140</CODE>
+    <EAN>6933582315412</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -692833,8 +693720,22 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>086663</CODE>
+    <EAN>6936685221734</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>086693</CODE>
     <EAN>6974662352750</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>086695</CODE>
+    <EAN>6974662352774</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -693008,22 +693909,8 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>087302</CODE>
-    <EAN>6979127740493</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <CODE>087303</CODE>
     <EAN>6979127740646</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <CODE>087304</CODE>
-    <EAN>6979127740509</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -693050,22 +693937,8 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>087308</CODE>
-    <EAN>6979127740141</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <CODE>087309</CODE>
     <EAN>6979127740158</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <CODE>087311</CODE>
-    <EAN>6979127740202</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -693237,7 +694110,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>Meross MRS200MA-EU – Wi-Fi navíjací mechanizmus na rolety</SEO_TITLE><META_DESCRIPTION>Inteligentný navíjací mechanizmus Meross MRS200MA-EU na rolety s Wi-Fi. Overte si kompatibilitu, napájanie a podmienky montáže.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>087765</CODE>
     <EAN>6942349202094</EAN>
@@ -693447,7 +694320,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>MINIS FORUM X1 Pro-370 – mini PC s Ryzen AI 9 HX370</SEO_TITLE><META_DESCRIPTION>MINIS FORUM X1 Pro-370 s Ryzen AI 9 HX370 v základnej zostave. Overte si presnú konfiguráciu, možnosti rozšírenia a dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>088360</CODE>
     <EAN>4897118837217</EAN>
@@ -694095,6 +694968,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>089466</CODE>
     <EAN>6928819525474</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>089481</CODE>
+    <EAN>6976021764136</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -694998,13 +695878,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>091992</CODE>
     <EAN>6922572224698</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <CODE>091993</CODE>
-    <EAN>6922572225329</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -696496,27 +697369,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>096145</CODE>
     <EAN>6976037363439</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <CODE>096148</CODE>
-    <EAN>6975240500020</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <CODE>096149</CODE>
-    <EAN>6975240500174</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <CODE>096150</CODE>
-    <EAN>6975240500198</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
