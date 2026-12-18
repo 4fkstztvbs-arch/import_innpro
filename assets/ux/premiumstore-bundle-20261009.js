@@ -4074,7 +4074,7 @@ try {
    v pätičke Shoptetu. Pozri assets/ux/dorucenie-lista.md */
 (function () {
   var ENABLED = true;
-  var TEXT = 'Predvianočné doručenie je predĺžené na 4 až 7 dní. Objednávky s doručením do Vianoc prijímame do 18. 12.';
+  var TEXT = 'Doručenie do Vianoc už nie je z dôvodu vyťaženosti kuriérskych služieb a skladov garantované. Objednávky odosielame aj medzi sviatkami, doručenie trvá 4 až 7 dní.';
   if (!ENABLED || !document.body || document.getElementById('ps-dorucenie-lista')) return;
   var st = document.createElement('style');
   st.id = 'ps-dorucenie-lista-css';
