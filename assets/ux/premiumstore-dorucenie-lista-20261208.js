@@ -6,7 +6,11 @@
    v pätičke Shoptetu. Pozri assets/ux/dorucenie-lista.md */
 (function () {
   var ENABLED = true;
+  /* Automatické vypnutie: od tohto dňa (vrátane, miestny čas návštevníka) sa lišta nezobrazí. Formát RRRR-MM-DD. */
+  var HIDE_FROM = '2027-01-07';
   var TEXT = 'Doručenie do Vianoc už nie je z dôvodu vyťaženosti kuriérskych služieb a skladov garantované. Objednávky odosielame aj medzi sviatkami, doručenie trvá 4 až 7 dní.';
+  var d = new Date(), today = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  if (today >= HIDE_FROM) return;
   if (!ENABLED || !document.body || document.getElementById('ps-dorucenie-lista')) return;
   var st = document.createElement('style');
   st.id = 'ps-dorucenie-lista-css';
