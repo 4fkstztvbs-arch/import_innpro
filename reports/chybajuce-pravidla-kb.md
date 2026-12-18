@@ -1,6 +1,6 @@
 # Chýbajúce pravidlá zaradenia — kb
 
-Kontrola z 2026-12-18 15:10 UTC.
+Kontrola z 2026-12-18 19:55 UTC.
 
 **5 ciest bez pravidla, 7 produktov bez kategórie.**
 
@@ -9,8 +9,8 @@ stromu. Stačí pravidlo na spoločnom prefixe, platí pre celú vetvu pod ním.
 
 | Cesta z feedu | Produktov | Príklady |
 |---|---|---|
-| `Dům a Byt` | 3 | GLOX Sprchová hadice silik. 180 cm bílá; GLOX Sprchová hadice siliko. 180 cm šedá; GLOX Sprchová hadice silik. 180 cm černá |
+| `Dům a Byt` | 3 | GLOX Sprchová hadice silik. 180 cm černá; GLOX Sprchová hadice silik. 180 cm bílá; GLOX Sprchová hadice siliko. 180 cm šedá |
 | `Dílna a zahrada > Zahrada > Lapače, odpuzovače hmyzu a škůdců` | 1 | Beper BEP-P206ZAN200 |
-| `Dům a Byt > Kuchyňské potřeby > Fondue` | 1 | Black&Decker BXFC1000E |
-| `Dům a Byt > Kuchyňské potřeby > Louskáčky` | 1 | Drosselmeyer NCGP03 |
 | `Dům a Byt > Školní potřeby` | 1 | Colop COL-MICRO0101 Razítková poduška |
+| `Dům a Byt > Kuchyňské potřeby > Louskáčky` | 1 | Drosselmeyer NCGP03 |
+| `Dům a Byt > Kuchyňské potřeby > Fondue` | 1 | Black&Decker BXFC1000E |
