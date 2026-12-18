@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601058,
+    "nextCardNumber": 202601064,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6344,6 +6344,42 @@
         "nazov": "Pelíšek REBEL ANIMALS RA-1104-L 90x50x8 pro psy a kočky matrace",
         "dodavatel": "atos",
         "code": "LEC-RA-1104-L"
+      },
+      "6920075777123": {
+        "kod": "202601058",
+        "nazov": "ZB Bridge-P (with battery)",
+        "dodavatel": "innpro",
+        "code": "035190"
+      },
+      "6937267000457": {
+        "kod": "202601059",
+        "nazov": "BOBOVR D3 Charging Dock",
+        "dodavatel": "innpro",
+        "code": "072339"
+      },
+      "6975515776037": {
+        "kod": "202601060",
+        "nazov": "TH04-U flashlight, black",
+        "dodavatel": "innpro",
+        "code": "081948"
+      },
+      "6979127740653": {
+        "kod": "202601061",
+        "nazov": "Air Duster GOOLOO F3",
+        "dodavatel": "innpro",
+        "code": "087313"
+      },
+      "6975116292820": {
+        "kod": "202601062",
+        "nazov": "Rojeco P3 Electric Pet Nail",
+        "dodavatel": "innpro",
+        "code": "089086"
+      },
+      "5905156108615": {
+        "kod": "202601063",
+        "nazov": "Mirror Dashcam Wolfbox",
+        "dodavatel": "innpro",
+        "code": "089404"
       }
     }
   },
