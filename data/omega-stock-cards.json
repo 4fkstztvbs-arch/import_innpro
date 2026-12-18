@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601067,
+    "nextCardNumber": 202601071,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6398,6 +6398,30 @@
         "nazov": "Jump Starter UTRAI JS Mini",
         "dodavatel": "innpro",
         "code": "087163"
+      },
+      "5901560518835": {
+        "kod": "202601067",
+        "nazov": "Ventilátor DOSPEL STYL 100 WC 1020069",
+        "dodavatel": "atos",
+        "code": "ELE-1020069"
+      },
+      "5905440093849": {
+        "kod": "202601068",
+        "nazov": "Jistič DC 20A/C 2P VCX XYDB7-20A, DC500V, na DIN lištu",
+        "dodavatel": "atos",
+        "code": "XYDB72PDCC20A"
+      },
+      "8591686071634": {
+        "kod": "202601069",
+        "nazov": "Powerbanka COMPASS 07163 s funkcí JUMP STARTER 10.000mAh 600A",
+        "dodavatel": "atos",
+        "code": "CMP-07163"
+      },
+      "8590109033631": {
+        "kod": "202601070",
+        "nazov": "Slučovač Ivo I017-P hybridní 1-69.kanál (2x DC průchozí)",
+        "dodavatel": "atos",
+        "code": "IVI017PF"
       }
     }
   },
