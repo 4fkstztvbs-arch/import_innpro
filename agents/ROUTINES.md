@@ -8,7 +8,7 @@ Zdroj pravdy je `agents/config.json`, časť `beh`. Tabuľka je jej opis.
 |---|---|---|---|---|
 | meranie | denne 05:20 | Haiku 5.5 | medium | Rutinný zber čísel a kontroly podľa pevného postupu, výpočty robí skript |
 | hlavny-agent | denne 07:05 | Sonnet 5.5 | low | Malý objem, ale rozhoduje o prioritách a píše report |
-| seo | po, st, pi 09:10 | Sonnet 5.5 | medium | Dáta z vyhľadávania sa menia pomaly; texty idú naživo do e-shopu |
+| seo | po–pi každú hodinu 08:10 až 17:10 (od 18. 12., Martin) | Sonnet 5.5 | medium | Dáta z vyhľadávania sa menia pomaly; texty idú naživo do e-shopu |
 | obsah | denne 10:10, 12:10, 14:10, 16:10, 18:10 | Sonnet 5.5 | medium | Kvalita textov rozhoduje, tu sa nešetrí na modeli, ale na veľkosti dávky |
 | ux-cro | po–pi 9:40, 13:40, 17:40 | Sonnet 5.5 | medium | Správanie sa hodnotí po dňoch; zmeny šablóny sú rizikové |
 | reklama | po, št 12:40 | Sonnet 5.5 | low | Reklama sa hodnotí na 14 dňoch dát a bez schválenia nič nemení |
