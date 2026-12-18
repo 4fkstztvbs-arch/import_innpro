@@ -1,8 +1,8 @@
 # Minimálny odber — InnPro
 
-Kontrola z 2026-12-17 22:57 UTC.
+Kontrola z 2026-12-18 10:10 UTC.
 
-InnPro pri **356** produktoch uvádza minimálny odber väčší než 1 kus.
+InnPro pri **360** produktoch uvádza minimálny odber väčší než 1 kus.
 Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 
 | Kód | Produkt | Maloobchodné | Veľkoobchodné |
@@ -85,7 +85,6 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `057079` | Kryt objektívu/gimbalu Sunnylife pre DJI Mavic 3 Pro (M3P-G5 | — | 5 |
 | `055655` | Vodotesné puzdro Sonoff R2 BOX | — | 5 |
 | `058840` | Ochranné sklo PULUZ pre objektív a obrazovku DJI OSMO Pocket | — | 5 |
-| `056359` | Štítky do termotlačiarne Niimbot pre B21, 50 mm x 30 mm, 230 | — | 5 |
 | `056360` | Termálne etikety Niimbot 12x22 mm, 260 ks | — | 5 |
 | `056365` | Nalepovacie termoštítky Niimbot 25 x 60 mm, 110 ks (biele) | — | 5 |
 | `056143` | Teleso na bradu motocyklovej prilby + držiak J-Hook pre špor | — | 5 |
@@ -119,11 +118,12 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `061862` | Joyroom PN-14F4 Starry Case pre iPhone 14 Pro (zelené) | — | 5 |
 | `063754` | Rozširujúci ochranný adaptér PULUZ pre OSMO Pocket 3 | — | 5 |
 | `063492` | Adaptér OTG USB-C na Lightning Puluz PU649B | — | 5 |
-| `064473` | Rolax InnovaGoods self-massaging roller V0103075 | — | 2 |
+| `064473` | Rolax InnovaGoods self-massaging roller V0103075 | — | 3 |
 | `065622` | Storage Bag Sunnylife for Insta360 X4 / X5 | — | 5 |
 | `065401` | 2 sets Tempered Glass Film Sunnylife for Insta360 X4 / X5 | — | 5 |
 | `065855` | Phone case Joyroom Dancing Circle PN-15L2 Iphone 15 Pro (pur | — | 5 |
 | `065860` | Phone case Joyroom Dancing Circle PN-15L2 Iphone 15 Pro (blu | — | 2 |
+| `063741` | NFC Tag Sonoff | — | 5 |
 | `066305` | Tempered Glass PULUZ  for Insta360 X4 / X5 | — | 5 |
 | `066417` | Silicone protective case PULUZ for Insta360 X4 (black) | — | 5 |
 | `066397` | Magnetic Quick Release Mount PULUZ For DJI Osmo Action 5 Pro | — | 5 |
@@ -151,9 +151,10 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `070385` | Puluz headband with sports camera mount (including Osmo Acti | — | 4 |
 | `070758` | Thermal labels Niimbot stickers 40x30 mm - 900 pcs. White | — | 5 |
 | `070767` | Thermal Labels Niimbot stickers 50x30 mm - 225 pcs Silver | — | 5 |
-| `070768` | Thermal labels Niimbot stickers 50x70 mm - 100 pcs. White | — | 5 |
 | `070769` | Thermal labels Niimbot stickers 60x40 mm - 690 pcs. White | — | 5 |
+| `069477` | Tempered glass film for Insta360 X4/X5 | — | 5 |
 | `069478` | EVA protective case for Insta360 X4 / X5 | — | 5 |
+| `071318` | TV mount 24-55'' Perlegear PGMT7 | — | 5 |
 | `071368` | Filter HEPA vysávača Deerma DEM-T20W/T30W | — | 5 |
 | `071040` | WAUDOG natural leather dog leash 20 mm wide, 122 cm long pin | — | 4 |
 | `071018` | Počítačový ventilátor Darkflash DM20 (biely) | — | 5 |
@@ -166,10 +167,11 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `071867` | Sunnylife protective case for 3 batteries for DJI Neo | — | 5 |
 | `071892` | Sunnylife overlay for DJI Neo | — | 5 |
 | `071893` | Sunnylife tempered glass for DJI Action 5 Pro | — | 5 |
-| `072407` | Puzdro Vention KUHB0-20 pre iPhone 16 Plus MagSafe (čierne) | — | 5 |
 | `072565` | Etui Vention KUHM0-40 pre iPhone 16 Pro Max MagSafe (Záložný | — | 5 |
 | `072588` | Puzdro Vention KUHG0-20 pre iPhone 16 Plus MagSafe (zelené) | — | 5 |
+| `069348` | Decorative cover / cap for T5 SONOFF Cartoon 1C touch switch | — | 5 |
 | `069349` | Decorative cover / cap for T5 SONOFF Cartoon 2C touch switch | — | 5 |
+| `069350` | Decorative cover / cap for T5 SONOFF Cartoon 3C touch switch | — | 5 |
 | `069351` | Decorative cover / cap for T5 SONOFF Star 1C touch switch | — | 5 |
 | `069352` | Decorative cover / cap for T5 SONOFF Star 2C touch switch | — | 5 |
 | `069353` | Decorative cover / cap for T5 SONOFF Star 3C touch switch | — | 5 |
@@ -226,6 +228,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `081526` | Puzdro na batérie Sunnylife pre Mini 5 Pro (pre 1 batériu) | — | 5 |
 | `081527` | Etui na batérii Sunnylife Mini 5 Pro (na 2 batérie) | — | 5 |
 | `081528` | Etui na batérii Sunnylife Mini 5 Pro (na 3 batérie) | — | 5 |
+| `081549` | Sunnylife G031 plastový kryt objektívu pre OSMO 360 | — | 5 |
 | `081550` | Silikónový kryt šošoviek Sunnylife SG034 pre OSMO 360 | — | 5 |
 | `081553` | Sunnylife SN027 polootvorené plastové ochranné puzdro (čiern | — | 5 |
 | `081555` | Silikónový ochranný kryt kompatibilný so Sunnylife SG034 | — | 5 |
@@ -358,8 +361,9 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `093578` | Malý statív SJCAM | — | 5 |
 | `093581` | SJCAM Floaty Bobber – držiak na zvýšenie vztlaku | — | 2 |
 | `093715` | SJCAM C400 Mini Light | — | 5 |
-| `093705` | Držiak na rám SJCAM C200 Pro | — | 5 |
+| `093705` | Držiak na rám SJCAM C200 Pro | — | 2 |
 | `093701` | SJCAM C110+ Zadná lišta | — | 3 |
+| `093704` | Držiak na rám pre SJCAM C110 Plus | — | 2 |
 | `093816` | Ochranná fólia TELESIN pre Pocket3/4 | — | 5 |
 | `093815` | Ochranná fólia TELESIN pre Luna | — | 5 |
 | `093797` | Silikónové puzdro a kryt objektívu TELESIN pre OSMO Action 6 | — | 2 |

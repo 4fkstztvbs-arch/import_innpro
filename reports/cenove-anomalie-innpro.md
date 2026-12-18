@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-17
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-18
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -16,6 +16,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 084223 | 6975755962559 | Flextail Portable Evo Lantern 2in1 (orange) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 084220 | 6975755965949 | Flextail Tiny Repeller S 2in1 (sand) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 090813 | 6937224164406 | DJI Osmo Pocket 4P – doplnkové osvetlenie | nulová/neplatná cena |  | 0.00 € |  |  |
+| 090632 | 6974944464669 | Telesin SE2.0 Rukoväť | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091062 | 6952344219331 | Lítium-iónová batéria GODOX WB300P AD300PRO | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091007 | 6952344221327 | Batéria GODOX WB100 pre AD100Pro | nulová/neplatná cena |  | 0.00 € |  |  |
 | 091008 | 6952344216590 | Batéria GODOX WB400P pre AD400Pro | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -98,6 +99,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 093470 | 6975274260457 | Solárny panel Allpowers SP039 600 W, monokryštalický, prenosný | nulová/neplatná cena |  | 0.00 € |  |  |
 | 094052 | 6975828005206 | Nabíjacia stanica Wallbox dé  11 kW s 5 m káblom | nulová/neplatná cena |  | 0.00 € |  |  |
 | 089264 | 6937452751379 | Rukoväť s batériou PGY | nulová/neplatná cena |  | 0.00 € |  |  |
+| 089292 | 6937452752260 | Adaptér na filter PGYTECH RetroVa 67 mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095355 | 6952344243183 | Dvojfarebné LED svietidlo GODOX Litemons LA300Bi | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095356 | 6952344239315 | Plnofarebné LED svietidlo Godox Litemons LA200R | nulová/neplatná cena |  | 0.00 € |  |  |
 | 095374 | 6952344242377 | Súprava farebných LED svetiel GODOX Litemons LA150R K2 | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -173,15 +175,15 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096568 | 5905156114937 | Detský mikroskop INSKAM 370 (čierny) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096566 | 5905156115040 | Mikroskop s obrazovkou INSKAM 306 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096565 | 5905156115033 | Detský mikroskop INSKAM 355 (ružový) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096564 | 5905156115026 | Microscope with screen INSKAM 330H | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096563 | 5905156115019 | Inspection camera INSKAM S10 6mm | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096564 | 5905156115026 | Mikroskop s obrazovkou INSKAM 330H | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096563 | 5905156115019 | Inšpekčná kamera INSKAM S10 6 mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096562 | 5905156115002 | Inspection camera with screen INSKAM 112B-1 3.9mm 1m | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096561 | 5905156114920 | Dash camera INSKAM X121 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096550 | 5905156115255 | WiFi Endoscope INSKAM W600 7.9mm 5m dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096548 | 5905156115248 | Inspection camera INSKAM S10 3.9mm 1m single lens | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096547 | 5905156114951 | Inspection camera INSKAM S23 6mm dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096548 | 5905156115248 | Inšpekčná kamera INSKAM S10 3,9 mm, 1 m, s jedným objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096547 | 5905156114951 | Inšpekčná kamera INSKAM S23 s dvojitým objektívom 6 mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096549 | 5905156114968 | Inspection camera with screen INSKAM G10 8mm 5m dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096560 | 5905156114999 | Inspection camera INSKAM S23 8.5mm dual lens | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096560 | 5905156114999 | Inšpekčná kamera INSKAM S23 s dvojitým objektívom 8,5 mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096730 | 6978414651849 | Magnetic keyboard AKKO RAY68-HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096731 | 6978414651856 | Magnetic keyboard AKKO RAY68-HE (pink) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096732 | 6978414651962 | Magnetic keyboard AKKO RAY68-HE (purple) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -276,9 +278,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097935 | 6975179766016 | Frame for perscription lens INMO for GO3 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097936 | 6975179762438 | Magnetic sunglass clip INMO for GO3 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097937 | 6975179763732 | Puzdro na okuliare INMO pre GO3 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097945 | 6975240500181 | AI Station ENERGIZE LAB pre roboty Eilik | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097946 | 6975240500150 | Diaľkovo ovládané vozidlo ENERGIZE LAB Panxer pre roboty Eilik (modré) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097947 | 6975240500259 | Diaľkovo ovládané vozidlo ENERGIZE LAB Panxer pre roboty Eilik (ružové) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098216 | 6979469752550 | Termokamera pre smartfóny HIKMICRO MiniK | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098217 | 6979469752574 | Termokamera pre smartfóny HIKMICRO MINI2 V3 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098227 | 6974004642426 | Termokamera pre smartfón HIKMICRO Mini2Plus V2 | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -300,5 +299,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 098362 | 6977390121100 | Glasses chain EVEN REALITIES G2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098363 | 6977390121124 | Clip-on sunglasses EVEN REALITIES G2 A (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098364 | 6977390121131 | Clip-on sunglasses EVEN REALITIES for G2 B (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
+| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |
