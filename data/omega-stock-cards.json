@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601064,
+    "nextCardNumber": 202601067,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6380,6 +6380,24 @@
         "nazov": "Mirror Dashcam Wolfbox",
         "dodavatel": "innpro",
         "code": "089404"
+      },
+      "6972470561487": {
+        "kod": "202601064",
+        "nazov": "ONIKUMA MP006 RGB",
+        "dodavatel": "innpro",
+        "code": "063056"
+      },
+      "6936685222533": {
+        "kod": "202601065",
+        "nazov": "GameSir-N2 Lite WT Nova 2",
+        "dodavatel": "innpro",
+        "code": "079045"
+      },
+      "6970076588549": {
+        "kod": "202601066",
+        "nazov": "Jump Starter UTRAI JS Mini",
+        "dodavatel": "innpro",
+        "code": "087163"
       }
     }
   },
