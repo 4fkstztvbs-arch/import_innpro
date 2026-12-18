@@ -1,0 +1,55 @@
+{
+  "id": "Z-20261218-obsah-davka3",
+  "datum": "2026-12-18",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "bez-schvalenia (povolene zapisy do eshopu; pravidlo Martin 1. 12. - ziadna cestina)",
+  "zhrnutie": "Preklad českých popisov do slovenčiny a AI štýl: Kemot PROsinus URZ3408 a URZ3407.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_TIP-08840228",
+      "guid": "1b04a744-93dc-11f1-aa31-bc2411833e01",
+      "model": "URZ3408",
+      "polia": {
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LP-URZ3407",
+      "guid": "bc6515ac-93db-11f1-93f1-bc2411833e01",
+      "model": "URZ3407",
+      "polia": {
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvale",
+  "navrat": "nie je potrebný"
+}
