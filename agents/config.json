@@ -58,7 +58,7 @@
     "obsah": {
       "model": "claude-sonnet-5-5",
       "effort": "medium",
-      "cron": "CRON_TZ=Europe/Bratislava 10 10,12,14,16,18 * * *",
+      "cron": "CRON_TZ=Europe/Bratislava 25 8,9,10,11,12,13,14,15,16,17 * * *",
       "dni": [
         0,
         1,
@@ -73,7 +73,7 @@
     "ux-cro": {
       "model": "claude-sonnet-5-5",
       "effort": "medium",
-      "cron": "CRON_TZ=Europe/Bratislava 40 9,13,17 * * 1-5",
+      "cron": "CRON_TZ=Europe/Bratislava 40 8,10,12,14,16,18 * * 1-5",
       "dni": [
         1,
         2,
