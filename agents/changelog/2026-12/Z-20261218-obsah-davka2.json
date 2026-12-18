@@ -1,0 +1,39 @@
+{
+  "id": "Z-20261218-obsah-davka2",
+  "datum": "2026-12-18",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "bez-schvalenia (povolene zapisy do eshopu; pravidlo Martin 1. 12. - ziadna cestina)",
+  "zhrnutie": "Preklad českého dlhého popisu do slovenčiny a AI štýl: Kemot PROsinus URZ3405.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_LP-URZ3405",
+      "guid": "7b800c2c-93db-11f1-9c32-bc2411833e01",
+      "model": "URZ3405",
+      "polia": {
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvale",
+  "navrat": "nie je potrebný"
+}
