@@ -6,7 +6,7 @@
   "experiment": null,
   "system": "shoptet",
   "schvalenie": "bez-schvalenia (povolene zapisy do eshopu; pravidlo Martin 1. 12. - ziadna cestina)",
-  "zhrnutie": "Preklad z češtiny do slovenčiny a prepis do AI formy: MHPower MPL-300-12 UPS a GP ZA312 batérie do načúvadiel.",
+  "zhrnutie": "Preklad z češtiny do slovenčiny a prepis do AI formy: MHPower MPL-300-12 UPS a GP ZA312 batérie do načúvadiel. Dávka 2 (11:10): MHPower MPU-500-12 a GP ZA10.",
   "polozky": [
     {
       "typ": "produkt",
@@ -41,6 +41,62 @@
       "kod": "AT_EMO1044031206",
       "guid": "9ca68de6-ead8-11f1-a0a3-bc24110eff41",
       "model": "AT_EMO1044031206",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_VB-MPU-500",
+      "guid": "ba6f6250-f058-11f1-ab75-bc2411e8af0e",
+      "model": "AT_VB-MPU-500",
+      "polia": {
+        "name": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaTitle": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "metaDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_EMO1044001026",
+      "guid": "8bc52ee2-ead8-11f1-9c25-bc24110eff41",
+      "model": "AT_EMO1044001026",
       "polia": {
         "name": {
           "pred": "český text",
