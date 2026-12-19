@@ -1,0 +1,17 @@
+{
+  "id": "Z-20261219-obsah-davka9",
+  "datum": "2026-12-19",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (zápis popisov)",
+  "zhrnutie": "Preklad českého krátkeho a dlhého popisu stabilizátorov Kemot SER-1000-S a SER-1000-W do slovenčiny v AI štýle.",
+  "polozky": [
+    {"typ": "produkt", "kod": "AT_LEC-URZ3438-1000-S", "guid": "8a59e288-9460-11f1-bd15-bc2411e8af0e", "model": "Kemot SER-1000-S", "polia": {"shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}},
+    {"typ": "produkt", "kod": "AT_LEC-URZ3439-1000-W", "guid": "c5fb0e08-9784-11f1-bb46-bc2411e8af0e", "model": "Kemot SER-1000-W", "polia": {"shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}}
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalá zmena",
+  "navrat": "pôvodný text v zdroji dodávateľa Atos Elektro"
+}
