@@ -1,0 +1,17 @@
+{
+  "id": "Z-20261219-obsah-davka4",
+  "datum": "2026-12-19",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (zápis popisov)",
+  "zhrnutie": "Preklad českého dlhého popisu (a krátkeho pri URZ3427) do slovenčiny v AI štýle; odstránené obrázky atoselektro, kalkulačka a ČSN upozornenie.",
+  "polozky": [
+    {"typ": "produkt", "kod": "AT_LEC-URZ3407-LFP4", "guid": "be141140-93dc-11f1-9c8e-bc2411833e01", "model": "Kemot PROsinus 2000 URZ3407-LFP4", "polia": {"description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle (h2, odpoveď, vlastnosti, tabuľka, FAQ)"}}},
+    {"typ": "produkt", "kod": "AT_LP-URZ3427", "guid": "a332a40a-93db-11f1-a328-bc2411833e01", "model": "Kemot PROsinus 1500/24 URZ3427", "polia": {"shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}}
+  ],
+  "overenie": "product_update vrátil updatedFields; kontrola na webe nasleduje v ďalšom behu",
+  "trvanlivost": "trvalá zmena",
+  "navrat": "pôvodný text nie je zálohovaný v repozitári; v zdroji dodávateľa Atos Elektro"
+}
