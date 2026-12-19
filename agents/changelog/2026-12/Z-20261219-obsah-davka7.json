@@ -1,0 +1,17 @@
+{
+  "id": "Z-20261219-obsah-davka7",
+  "datum": "2026-12-19",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (zápis popisov)",
+  "zhrnutie": "Preklad českého krátkeho a dlhého popisu trojfázových stabilizátorov Kemot PROavr-10k a PROavr-15k do slovenčiny v AI štýle; odstránená veta o dodacej lehote 7 – 10 dní (agenti nesmú sľubovať dobu doručenia).",
+  "polozky": [
+    {"typ": "produkt", "kod": "AT_LEC-URZ3437", "guid": "a0fb3bf2-93db-11f1-a236-bc2411833e01", "model": "Kemot PROavr-10k URZ3437", "polia": {"shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}},
+    {"typ": "produkt", "kod": "AT_LEC-URZ3437-15", "guid": "b402e722-93db-11f1-95eb-bc2411833e01", "model": "Kemot PROavr-15k URZ3437-15", "polia": {"shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}}
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalá zmena",
+  "navrat": "pôvodný text v zdroji dodávateľa Atos Elektro"
+}
