@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "activeItemCount": 1163,
+  "activeItemCount": 1164,
   "activeProducts": [
     {
       "key": "ean:5906194002545",
@@ -5181,6 +5181,11 @@
       "key": "ean:8592718052645",
       "code": "SSC2502-S",
       "ean": "8592718052645"
+    },
+    {
+      "key": "ean:8592718052669",
+      "code": "1D49",
+      "ean": "8592718052669"
     },
     {
       "key": "ean:8592718052744",
