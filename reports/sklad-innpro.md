@@ -1,9 +1,9 @@
 # Sklad — InnPro
 
-Kontrola z 2026-12-19 19:25 UTC.
+Kontrola z 2026-12-19 22:26 UTC.
 
-Produktov v full.xml: **7990**, z toho 6398 má záznam aj v light.xml.
-Dostupnosť: Skladom 6380, ostatné 1610 (tie sa do XML nezapisujú, INNPRO_EXCLUDE_UNAVAILABLE=1).
+Produktov v full.xml: **7990**, z toho 6397 má záznam aj v light.xml.
+Dostupnosť: Skladom 6379, ostatné 1611 (tie sa do XML nezapisujú, INNPRO_EXCLUDE_UNAVAILABLE=1).
 
 ## quantity="-1" — 0 produktov
 
@@ -35,7 +35,7 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `019511` | LED lampa Puluz pre fotoaparát 860 lúmenov | Skladom | 60 | 22.12.2026 |
 | `019954` | Príslušenstvo Puluz Ultimate Combo Kits pre športové ka | Skladom | 98 | 22.12.2026 |
 | `019957` | Sada 20 kusov príslušenstva Puluz pre športové kamery ( | Skladom | 16 | 22.12.2026 |
-| `020510` | Nočné svetlo so senzorom Yeelight Sensor Plug-in | Skladom | 6248 | 11.03.2027 |
+| `020510` | Nočné svetlo so senzorom Yeelight Sensor Plug-in | Skladom | 6244 | 11.03.2027 |
 | `020292` | Príslušenstvo Puluz Ultimate Combo Kits pre športové ka | Skladom | 19 | 21.01.2027 |
 | `022727` | Fotografický beztienový svetelný panel Puluz PU5138 100 | Skladom | 88 | 22.12.2026 |
 | `022737` | Mikrofón Puluz PU425 1,5 m USB-C / Type-C | Skladom | 76 | 01.02.2027 |
@@ -52,15 +52,15 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `025651` | Baterka Superfire C8-H – 1200 lm, USB, 250 m, 5 režimov | Skladom | 2 | 23.02.2027 |
 | `025929` | Klipový mikrofón Jack Puluz s konektorom PU424, 1,5 m,  | Skladom | 94 | 01.02.2027 |
 | `025923` | Fotoateliér Puluz PU5025B LED 25cm | Skladom | 581 | 23.02.2027 |
-| `025922` | Panoramatický fotografický stojan Puluz 360 15cm PU3048 | Skladom | 32 | 21.01.2027 |
+| `025922` | Panoramatický fotografický stojan Puluz 360 15cm PU3048 | Skladom | 31 | 21.01.2027 |
 | `026083` | Digitálny anemometer Habotest HT625A | Skladom | 116 | 26.03.2027 |
 | `026080` | Mini detektor úniku plynu Habotest HT61 | Skladom | 388 | 27.01.2027 |
 | `026079` | Digitálny laserový pyrometer Habotest HT651D, merač vlh | Skladom | 298 | 23.02.2027 |
 | `026078` | Bezkontaktný laserový teplomer Habotest HT650B | Skladom | 151 | 26.03.2027 |
-| `026076` | Detektor plynu Habotest HT601A s alarmom | Skladom | 1714 | 27.01.2027 |
+| `026076` | Detektor plynu Habotest HT601A s alarmom | Skladom | 1713 | 27.01.2027 |
 | `026074` | Digitálny univerzálny multimeter True RMS Habotest HT11 | Dostupné od 23.02.2027 | null | 23.02.2027 |
 | `026072` | Digitálny kliešťový merač Habotest HT206D True RMS , NC | Skladom | 45 | 26.03.2027 |
-| `026071` | Habotest HT206A Digitálny kliešťový merač | Skladom | 106 | 26.03.2027 |
+| `026071` | Habotest HT206A Digitálny kliešťový merač | Skladom | 105 | 26.03.2027 |
 | `026070` | Skúšačka zásuviek s digitálnym displejom Habotest HT106 | Skladom | 126 | 26.03.2027 |
 | `026069` | Digitálny multimeter so svietidlom Habotest HT118A, Tru | Skladom | 225 | 12.04.2027 |
 | `026068` | Digitálny multimeter so svietidlom Habotest HT118C, Tru | Skladom | 93 | 22.12.2026 |
@@ -77,7 +77,7 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `026650` | Vodotesné puzdro Telesin pre GoPro Hero 9 / Hero 10 / H | Skladom | 118 | 24.12.2026 |
 | `026660` | Držiak na batoh Telesin s klipom pre športové kamery (G | Skladom | 8 | 24.12.2026 |
 | `025329` | Vysielač / prijímač BlitzWolf BW-BL2, Bluetooth 5.0 | Skladom | 368 | 02.02.2027 |
-| `026478` | Súprava príslušenstva Puluz pre športové kamery PKT39 5 | Skladom | 115 | 21.01.2027 |
+| `026478` | Súprava príslušenstva Puluz pre športové kamery PKT39 5 | Skladom | 114 | 21.01.2027 |
 | `027612` | Inteligentný spínač WiFi Sonoff Dual R3 | Skladom | 3169 | 23.04.2027 |
 | `026428` | Štúdiová súprava Puluz softbox 50x70 cm, statív, LED ži | Dostupné od 21.01.2027 | null | 21.01.2027 |
 | `026429` | Štúdiová súprava Puluz softbox 50x70cm, statív, LED žia | Dostupné od 22.12.2026 | null | 22.12.2026 |
@@ -86,11 +86,11 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `026433` | Podpora pozadia pre fotoštúdio Puluz 200x200cm DCA0975 | Skladom | 88 | 01.02.2027 |
 | `026434` | Podpera pozadia pre fotoštúdio Puluz 2x2m + pozadia 3 k | Skladom | 117 | 01.02.2027 |
 | `026435` | Súprava na upevnenie fotografického pozadia Puluz 2x3 m | Dostupné od 22.12.2026 | null | 22.12.2026 |
-| `027671` | Yeelight Svetlo do skrine strieborné 20 cm 2700K | Skladom | 162 | 29.12.2026 |
+| `027671` | Yeelight Svetlo do skrine strieborné 20 cm 2700K | Skladom | 161 | 29.12.2026 |
 | `027672` | Yeelight Svetlo do skrine 40 cm (strieborné) 2700K | Skladom | 474 | 29.12.2026 |
 | `027673` | Yeelight Svetlo do skrine strieborné 60 cm | Skladom | 478 | 11.03.2027 |
-| `027674` | Yeelight Svetlo do skrine čierne 20 cm 2700K | Skladom | 245 | 29.12.2026 |
-| `027675` | Yeelight Svetlo do skrine čierne 40 cm 2700K | Skladom | 70 | 29.12.2026 |
+| `027674` | Yeelight Svetlo do skrine čierne 20 cm 2700K | Skladom | 243 | 29.12.2026 |
+| `027675` | Yeelight Svetlo do skrine čierne 40 cm 2700K | Skladom | 69 | 29.12.2026 |
 | `027676` | Yeelight Svetlo do skrine čierne 60 cm 2700K | Skladom | 209 | 29.12.2026 |
 | `028421` | Reproduktory Edifier R1280DBs 2.0 (čierne) | Skladom | 9 | 29.12.2026 |
 | `028422` | Reproduktory Edifier R1280DBs 2.0 (hnedé) | Dostupné od 29.12.2026 | null | 29.12.2026 |
@@ -129,12 +129,12 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `019001` | Inteligentné Wi-Fi okolité svetlo Meross MSL430 (HomeKi | Skladom | 30 | 24.12.2026 |
 | `031192` | Petoneer Two-Meal Feeder: Inteligentný podávač krmiva s | Dostupné od 04.03.2027 | null | 04.03.2027 |
 | `030294` | Tester zásuviek s digitálnym displejom Habotest HT107D | Skladom | 29 | 27.01.2027 |
-| `030293` | Habotest HT126A Digitálny univerzálny multimeter | Skladom | 23 | 22.12.2026 |
+| `030293` | Habotest HT126A Digitálny univerzálny multimeter | Skladom | 22 | 22.12.2026 |
 | `030292` | Habotest HT2302 Digitálny tester zemného odporu | Skladom | 24 | 23.02.2027 |
 | `030473` | Baterka Superfire L6-H, 900 lm, 15 W, USB-C, 5 režimov | Skladom | 90 | 28.12.2026 |
 | `030533` | Reproduktory Edifier MR4 2.0 (čierne) | Dostupné od 29.01.2027 | null | 29.01.2027 |
 | `030534` | Reproduktory Edifier MR4 2.0 (biele) | Dostupné od 08.01.2027 | null | 08.01.2027 |
-| `031745` | Inteligentný nástenný vypínač Sonoff NSPanel | Skladom | 500 | 23.04.2027 |
+| `031745` | Inteligentný nástenný vypínač Sonoff NSPanel | Skladom | 499 | 23.04.2027 |
 | `029281` | Baterka Superfire GT60 – 2600 lm, 2 režimy, USB-C | Dostupné od 28.12.2026 | null | 28.12.2026 |
 | `035591` | Funkcjonalny klucz sprzętowy Sonoff ZigBee 3.0 USB Dong | Dostupné od 23.04.2027 | null | 23.04.2027 |
 | `032606` | Dozownik karmy PETKIT Fresh Element SOLO 3L | Skladom | 111 | 29.12.2026 |
@@ -150,7 +150,7 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `033593` | Pretekársky volant  PXN-V3 (PC / PS3 / PS4 / XBOX ONE / | Dostupné od 18.01.2027 | null | 18.01.2027 |
 | `033594` | Nastaviteľný stojan na herný volant PXN-A9 (čierny) | Skladom | 228 | 05.01.2027 |
 | `033601` | Joystick PXN-2113 PRO Ovládanie letu PC | Skladom | 214 | 18.01.2027 |
-| `034114` | Yeelight Senzorové svetlo do skrine 20 cm - čierne 4000 | Skladom | 219 | 23.02.2027 |
+| `034114` | Yeelight Senzorové svetlo do skrine 20 cm - čierne 4000 | Skladom | 218 | 23.02.2027 |
 | `034115` | Yeelight Svetlo so senzorom do šatníka 40 cm - čierne 4 | Skladom | 172 | 23.02.2027 |
 | `034116` | Yeelight Svetlo so senzorom do šatníka 60 cm - čierne 4 | Skladom | 291 | 23.02.2027 |
 | `033133` | Reproduktory Edifier HECATE G2000 2.0 (biele) | Skladom | 47 | 29.12.2026 |
@@ -169,19 +169,19 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `034594` | Tester sieťových káblov Habotest HT812A RJ45/RJ14/RJ12/ | Skladom | 728 | 27.01.2027 |
 | `034595` | Habotest HT122, bezkontaktný tester napätia / tester di | Skladom | 29 | 23.02.2027 |
 | `033479` | Držiak na sáčky pre psa PetKit | Skladom | 63 | 23.02.2027 |
-| `036280` | Ultrazvukový čistič pokožky ANLAN ALCPJ07-02 (biely) | Skladom | 295 | 05.01.2027 |
+| `036280` | Ultrazvukový čistič pokožky ANLAN ALCPJ07-02 (biely) | Skladom | 293 | 05.01.2027 |
 | `036521` | Smart plug WiFi Gosund EP8 16A Tuya | Dostupné od 02.02.2027 | null | 02.02.2027 |
 | `037132` | Inteligentná zástrčka WiFi Gosund SP111 3680W 16A, Tuya | Skladom | 224 | 02.02.2027 |
 | `036062` | UV baterka Superfire Z01, 365NM, USB | Skladom | 12 | 25.01.2027 |
 | `036073` | Čelovka Superfire HL58 – 350 lm, USB, 3 režimy, 200 m | Dostupné od 28.12.2026 | null | 28.12.2026 |
 | `036077` | Čelovka Superfire HL23 – 220 lm, USB-C, powerbanka | Skladom | 61 | 25.01.2027 |
 | `036059` | Baterka Superfire L6-U – 1480 lm, 330 m, 5 režimov, 20W | Skladom | 10 | 23.02.2027 |
-| `035184` | Misky pre psy a mačky Petkit Fresh Nano | Skladom | 560 | 23.02.2027 |
+| `035184` | Misky pre psy a mačky Petkit Fresh Nano | Skladom | 559 | 23.02.2027 |
 | `037393` | Pristávacia podložka Sunnylife pre drony 75 cm (DJI-TJP | Skladom | 260 | 29.12.2026 |
 | `037394` | Pristávacia podložka Sunnylife pre drony 50 cm geografi | Skladom | 152 | 19.01.2027 |
-| `037396` | Pristávacia podložka pre drony Sunnylife 55 cm šesťhran | Skladom | 19 | 29.12.2026 |
+| `037396` | Pristávacia podložka pre drony Sunnylife 55 cm šesťhran | Skladom | 16 | 29.12.2026 |
 | `037421` | Hliníkové paličky na ovládače Sunnylife pre  DJI RC / D | Skladom | 152 | 29.12.2026 |
-| `038333` | ZigBee 3.0 Gateway Plus-E SONOFF ZBDongle-E Dongle (Hom | Skladom | 1763 | 22.12.2026 |
+| `038333` | ZigBee 3.0 Gateway Plus-E SONOFF ZBDongle-E Dongle (Hom | Skladom | 1762 | 22.12.2026 |
 | `038339` | Inteligentný WiFi spínač na monitorovanie teploty a vlh | Dostupné od 23.04.2027 | null | 23.04.2027 |
 | `038341` | Inteligentný WiFi spínač na monitorovanie teploty a vlh | Dostupné od 23.04.2027 | null | 23.04.2027 |
 | `038489` | Inteligentný spínač/merač spotreby WiFi Sonoff POWR316D | Skladom | 190 | 24.04.2027 |
@@ -212,7 +212,7 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `041284` | Merač teploty a vlhkosti Habotest HT607 | Skladom | 177 | 23.02.2027 |
 | `041285` | Digitálny merač svetla Habotest HT603 | Skladom | 37 | 26.03.2027 |
 | `041286` | Merač hladiny zvuku Habotest HT602B | Skladom | 165 | 27.01.2027 |
-| `041287` | Digitálny anemometer Habotest HT605 | Skladom | 107 | 27.01.2027 |
+| `041287` | Digitálny anemometer Habotest HT605 | Skladom | 106 | 27.01.2027 |
 | `041288` | Merač vlhkosti dreva Habotest HT633 | Dostupné od 27.01.2027 | null | 27.01.2027 |
 | `040244` | Elektrický otočný stojan Puluz 30 cm USB (čierny) | Skladom | 223 | 22.12.2026 |
 | `040245` | Elektrický otočný stôl Puluz 30 cm USB (biely) | Skladom | 260 | 01.02.2027 |
@@ -251,7 +251,7 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `045426` | Slúchadlá Oneodio Pro10 (modré) | Dostupné od 21.01.2027 | null | 21.01.2027 |
 | `045425` | Slúchadlá Oneodio Pro10 (čierne) | Dostupné od 21.01.2027 | null | 21.01.2027 |
 | `044652` | Vysielač/prijímač Bluetooth 5.2 BlitzMax BT05, aptX | Skladom | 501 | 29.12.2026 |
-| `046683` | Vodotesné puzdro pre relé Sonoff IP66 | Skladom | 2448 | 23.04.2027 |
+| `046683` | Vodotesné puzdro pre relé Sonoff IP66 | Skladom | 2447 | 23.04.2027 |
 | `047116` | Súprava na starostlivosť o srsť domácich zvierat Petkit | Skladom | 36 | 23.02.2027 |
 | `048114` | Filter 1-5 stop Freewell Sherpa True Color VND pre iPho | Skladom | 6 | 26.12.2026 |
 | `048115` | Filter CP Freewell Sherpa pre iPhone 13 / iPhone 14 | Dostupné od 26.12.2026 | null | 26.12.2026 |
@@ -268,9 +268,9 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `047973` | Inteligentný spínací modul ZigBee Avatto ZWSM16-W2 TUYA | Skladom | 206 | 04.01.2027 |
 | `047975` | Inteligentný spínací modul ZigBee Avatto ZWSM16-W4 TUYA | Skladom | 66 | 04.01.2027 |
 | `047993` | Univerzálny diaľkový ovládač IR WiFi Avatto S16 TUYA | Skladom | 157 | 25.02.2027 |
-| `047994` | Univerzálny diaľkový ovládač IR WiFi RF 433 MHz Avatto  | Skladom | 203 | 11.05.2027 |
-| `048551` | Slúchadlá Oneodio Pro10 (sivé) | Skladom | 119 | 21.01.2027 |
-| `048550` | Bezdrôtové slúchadlá Oneodio Pro10 (ružovo-zlaté) | Skladom | 142 | 04.02.2027 |
+| `047994` | Univerzálny diaľkový ovládač IR WiFi RF 433 MHz Avatto  | Skladom | 202 | 11.05.2027 |
+| `048551` | Slúchadlá Oneodio Pro10 (sivé) | Skladom | 118 | 21.01.2027 |
+| `048550` | Bezdrôtové slúchadlá Oneodio Pro10 (ružovo-zlaté) | Skladom | 141 | 04.02.2027 |
 | `049135` | Zariadenie na zoštíhlenie tela ANLAN 02-AXTY31-02A | Skladom | 85 | 05.01.2027 |
 | `049133` | Masážny prístroj na okolie očí a pier EMS ANLAN 08-AMYY | Skladom | 102 | 05.01.2027 |
 | `047621` | Inteligentný mini spínač WiFi Sonoff MINIR4 | Skladom | 3439 | 23.04.2027 |
@@ -292,7 +292,7 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `052617` | Hlavný kefový nástavec pre robotické vysávače Dreame zo | Dostupné od 21.01.2027 | null | 21.01.2027 |
 | `053904` | Bezdrôtový adaptér Carlinkit CP2A | Skladom | 229 | 29.12.2026 |
 | `053939` | Herné slúchadlá ONIKUMA K10 (čierne) | Skladom | 33 | 29.12.2026 |
-| `053941` | Herné slúchadlá ONIKUMA X15Pro Pink Cat's Ears | Skladom | 94 | 19.01.2027 |
+| `053941` | Herné slúchadlá ONIKUMA X15Pro Pink Cat's Ears | Skladom | 93 | 19.01.2027 |
 | `053948` | Stojan na slúchadlá ONIKUMA ST-2 čierny | Dostupné od 19.01.2027 | null | 19.01.2027 |
 | `053951` | Herná myš ONIKUMA CW905 čierna | Skladom | 256 | 19.01.2027 |
 | `053965` | Herná myš ONIKUMA CW905 ružová | Skladom | 376 | 29.12.2026 |
@@ -301,7 +301,7 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `052267` | Pristávacia podložka pre drony Sunnylife 80 cm šesťuhol | Skladom | 135 | 29.12.2026 |
 | `054631` | Náhradná batéria BOBOVR B2 | Skladom | 339 | 10.02.2027 |
 | `053647` | PetKit 2v1 PRO Pet Trimmer | Skladom | 59 | 29.12.2026 |
-| `054638` | Batéria pre BOBOVR M2 Pro + nabíjacia stanica | Skladom | 132 | 29.12.2026 |
+| `054638` | Batéria pre BOBOVR M2 Pro + nabíjacia stanica | Skladom | 131 | 29.12.2026 |
 | `054840` | Nalepovacie termoetikety Niimbot / 40x40 mm / 180 ks (b | Dostupné od 25.12.2026 | null | 25.12.2026 |
 | `054844` | Nalepovacie termoetikety Niimbot / 50x30 mm / 230 ks (v | Skladom | 95 | 25.12.2026 |
 | `055034` | Selfie tyč Puluz pre Insta360 One RS / X2 / X3 / X4 / X | Skladom | 253 | 01.02.2027 |
@@ -310,7 +310,7 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `055419` | Držiak Puluz pre športové kamery a telefóny (DJI, GoPro | Skladom | 175 | 23.02.2027 |
 | `055429` | Namiot bezcieniowy Puluz 20cm LED PU5029 | Skladom | 82 | 01.02.2027 |
 | `055287` | Bezdrôtový adaptér Carlinkit CCPA Apple Carplay/Android | Skladom | 598 | 29.12.2026 |
-| `053415` | Odparovací zvlhčovač vzduchu Smartmi 3 | Skladom | 567 | 23.12.2026 |
+| `053415` | Odparovací zvlhčovač vzduchu Smartmi 3 | Skladom | 566 | 23.12.2026 |
 | `054078` | Statív PULUZ - flexibilný držiak s diaľkovým ovládaním  | Skladom | 85 | 23.02.2027 |
 | `054085` | Bezdrôtový mikrofón PULUZ PU647B | Skladom | 372 | 21.01.2027 |
 | `054086` | Bezdrôtový klopový mikrofón PULUZ PU648B s rozhraním US | Skladom | 199 | 21.01.2027 |
