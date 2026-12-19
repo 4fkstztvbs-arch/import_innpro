@@ -1,0 +1,17 @@
+{
+  "id": "Z-20261219-obsah-davka8",
+  "datum": "2026-12-19",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (zápis popisov)",
+  "zhrnutie": "Preklad českého krátkeho a dlhého popisu stabilizátorov Kemot PROavr-20k a SER-1000 do slovenčiny v AI štýle; vynechaná veta o dodacej lehote.",
+  "polozky": [
+    {"typ": "produkt", "kod": "AT_LEC-URZ3437-20", "guid": "4f5bad9e-93dc-11f1-9783-bc2411833e01", "model": "Kemot PROavr-20k URZ3437-20", "polia": {"shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}},
+    {"typ": "produkt", "kod": "AT_LP-URZ3412", "guid": "edab829e-93dc-11f1-bbd7-bc2411833e01", "model": "Kemot SER-1000 URZ3412", "polia": {"shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}}
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalá zmena",
+  "navrat": "pôvodný text v zdroji dodávateľa Atos Elektro"
+}
