@@ -89224,6 +89224,7 @@ Hmotnosť
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>48.90</PRICE_VAT>
 <PURCHASE_PRICE>34.58</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -120937,6 +120938,7 @@ Dancing Circle
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.60</PRICE_VAT>
 <PURCHASE_PRICE>2.52</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -156728,14 +156730,14 @@ Obsah balenia:
 </tbody>
 </table>
 </div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace/">Kuchynské roboty a krájače</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace-mixery-a-slahace/">Mixéry a šľahače</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[amzchef]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>069813</CODE>
 <EAN>0798038994353</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Mixéry a šľahače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
 <IMAGES>
   <IMAGE description="Šálkový mixér AMZCHEF ZM5003-GA (sivý)">https://b2b.innpro.sk/hpeciai/237d60397f393b52a57322fa10c3cce4/46534_1.jpg</IMAGE>
 </IMAGES>
@@ -176396,14 +176398,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73561_48996_pol_6132b894596c1c6844bb93bfeadf6feb" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/tasky-a-kufre-pre-drony/">Tašky a kufre pre drony</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ochranne-skla-a-folie-pre-kamery/">Ochranné sklá a fólie pre kamery</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>073522</CODE>
 <EAN>5907085523224</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Skladovacie vrecko Sunnylife DJI NEO">https://b2b.innpro.sk/hpeciai/6b6d25ced5585c70114bf3eee2764d0d/48996_1.jpg</IMAGE>
@@ -261747,6 +261749,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>75.50</PRICE_VAT>
 <PURCHASE_PRICE>53.35</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -289619,6 +289622,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>1</FREE_SHIPPING>
 <PRICE_VAT>186.00</PRICE_VAT>
 <PURCHASE_PRICE>131.61</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -416183,7 +416187,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <UNIT>ks</UNIT>
 <CODE>086522</CODE>
 <EAN>6955974968006</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="UV-C lampa SUNSUN CUV-224">https://b2b.innpro.sk/hpeciai/9fecc4d824e46ae871a5539b64c058f3/60029_1_1.webp</IMAGE>
 </IMAGES>
@@ -422401,14 +422408,18 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=77808_60111_pol_540c4826c7850b2412dcfeb601c3956f" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zvonceky-2/">Domové a video zvončeky</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ip-kamery-3/">Wi-Fi kamery pre domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088131</CODE>
 <EAN>0810150546163</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Domové a video zvončeky]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>1899</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Inteligentný videozvonček SwitchBot - obrázok 1">https://b2b.innpro.sk/hpeciai/b4ed1d459b3cd207b30411aa53005ad8/60111_1.webp</IMAGE>
@@ -459804,122 +459815,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Sušička pre domáce zvieratá Rojeco X70. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Výcvikový obojok Rojeco PD511]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Výcvikový obojok Rojeco PD511 Model Rojeco PD511 kombinuje funkciu diaľkového výcviku s automatickým režimom na obmedzenie nadmerného štekania. Vstavaný systém umelej inteligencie rozpoznáva štekanie…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Výcvikový obojok Rojeco PD511</h3>
-<p>Model Rojeco PD511 kombinuje funkciu diaľkového výcviku s automatickým režimom na obmedzenie nadmerného štekania. Vstavaný systém umelej inteligencie rozpoznáva štekanie psa a ignoruje okolité zvuky, ako napríklad vysávač, televíziu, rozhovory alebo štekanie iných psov, čím sa znižuje počet náhodných aktivácií. Diaľkové ovládanie umožňuje ovládanie zo vzdialenosti až 1 000 m a ponúka tri výcvikové režimy: zvukový signál s 9 úrovňami, vibrácie s 16 úrovňami a statickú stimuláciu s 99 úrovňami. Jedno diaľkové ovládanie môže ovládať až tri obojky a prehľadný farebný LED displej zobrazuje aktuálny režim, úroveň intenzity a stav batérie.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/24819/32595/1-279420e5-8aa1-4354-b939-a1c5b880c34a.jpg"/>
-</p><h3>Automatická kontrola štekania a diaľkový výcvik</h3>
-<p>Režim AI Stop-Bark funguje automaticky, čo mu umožňuje reagovať na nadmerné štekanie aj vtedy, keď nie ste nablízku. Systém rozpoznávania je navrhnutý tak, aby rozlišoval štekanie psa od iných okolných zvukov, čo pomáha minimalizovať falošné spustenia. Počas prechádzok môžete prejsť na diaľkové ovládanie a reagovať na správanie, ako je zatúlanie sa, ignorovanie povelu na návrat alebo zdvíhanie nájdených predmetov. Tri typy signálov a široký rozsah nastavení vám umožňujú prispôsobiť nastavenia konkrétnej situácii.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/24819/32595/7-0c33abfc-a6b0-4326-84f4-b618b406ca13.jpg"/>
-</p><h3>Dosah až 1 000 m</h3>
-<p>Dosah až 1 000 m poskytuje slobodu pri výcviku na väčších plochách. Jedno diaľkové ovládanie možno spárovať s až tromi prijímačmi a tlačidlo výberu kanála vám umožňuje rýchlo prepínať medzi jednotlivými obojkami. Každý prijímač reaguje na pridelený signál, takže pri práci s viacerými psami nemusíte používať niekoľko samostatných vysielačov.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/24819/32595/2-7136264e-c178-4bec-bb58-6c5abbd476a7.jpg"/>
-</p><h3>Prehľadný displej a dobrá viditeľnosť po zotmení</h3>
-<p>Diaľkové ovládanie je vybavené farebným LED displejom navrhnutým tak, aby minimalizoval odlesky. Displej v reálnom čase zobrazuje zvolený režim, úroveň intenzity a zostávajúcu výdrž batérie, vďaka čomu je ľahké skontrolovať najdôležitejšie nastavenia. Prijímač má tiež LED svetlo, ktoré vám pomôže rýchlo nájsť vášho psa po zotmení, a reflexné prvky na obojku zvyšujú jeho viditeľnosť počas večerných prechádzok.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/24819/32595/6-b8e24f10-5720-4a7e-8bb7-f1346a5e4b49.jpg"/>
-</p><h3>Dlhá výdrž batérie a pohodlné nabíjanie</h3>
-<p>Plné nabitie trvá približne 2 hodiny. Diaľkové ovládanie vydrží v prevádzke až približne 180 dní, zatiaľ čo prijímač na obojku má výdrž batérie približne 25–40 dní. Môžete ho nabíjať pomocou počítača, notebooku, napájacieho adaptéra alebo powerbanky, vďaka čomu je nabíjanie jednoduché doma aj na cestách.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/24819/32595/5-a7483764-7ace-4b12-b771-5c3694383964.jpg"/>
-</p><h3>Vodotesný prijímač a nastaviteľný dizajn</h3>
-<p>Prijímač spĺňa normy IPX7 a môže byť ponorený do hĺbky 1 m až na 30 minút bez toho, aby do zariadenia vnikla voda. To znamená, že ho môžete používať v daždi, pri hre vo vode alebo pri kúpaní vášho psa; samotný diaľkový ovládač však nie je vodotesný. Silikónové kryty na vodivých prvkoch obmedzujú priamy kontakt medzi tvrdými časťami a kožou a mäkký, opletený nylonový popruh je odolný a je vybavený pevnou prackou s nastaviteľnou dĺžkou. Obojok je určený pre psov s hmotnosťou približne 6,8 až 45,4 kg a nemal by sa nechať nasadený dlhšie ako 12 hodín.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/24819/32595/4-2274d64d-6813-4615-bd89-4e676765bbd7.jpg"/>
-</p>
-<h3>Súčasťou balenia</h3>
-<ul class="list-disc pl-5"><li>Diaľkové ovládanie</li><li>Nylonový obojok</li><li>Prijímač</li><li>Gumené vodivé kontakty</li><li>Kovové vodivé kontakty</li><li>LED svetlo</li><li>Nabíjací kábel</li><li>Návod na použitie</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Rojeco</td></tr><tr><th>Model</th><td>PD511</td></tr><tr><th>Dosah diaľkového ovládača</th><td>1 000 m</td></tr><tr><th>Prevádzkové režimy</th><td>Zvukový signál / vibrácie / elektrická stimulácia</td></tr><tr><th>Úrovne intenzity</th><td>9 / 16 / 99</td></tr><tr><th>Kapacita batérie diaľkového ovládača</th><td>300 mAh</td></tr><tr><th>Kapacita batérie prijímača</th><td>300 mAh</td></tr><tr><th>Doba prevádzky diaľkového ovládača</th><td>Až 180 dní</td></tr><tr><th>Doba prevádzky prijímača</th><td>25–40 dní</td></tr><tr><th>Počet podporovaných kanálov</th><td>Až 3</td></tr><tr><th>Stupeň odolnosti proti vode</th><td>IPX7</td></tr><tr><th>Materiál</th><td>ABS + nylon</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=78407_61263_pol_51ba6ec7222f6c21987b11740bd1ea5c" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/vencenie-a-transport/">Venčenie a transport</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Rojeco]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>089081</CODE>
-<EAN>6975116296118</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Chovateľské potreby > Venčenie a transport]]></CATEGORY>
-  <CATEGORY><![CDATA[Chovateľské potreby]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Výcvikový obojok Rojeco PD511">https://b2b.innpro.sk/hpeciai/a4b26c46af932798c24e831e54a19daf/61263_1_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Rojeco]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Dosah diaľkového ovládača]]></NAME>
-    <VALUE><![CDATA[1 000 m]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Prevádzkové režimy]]></NAME>
-    <VALUE><![CDATA[Zvukový signál / vibrácie / elektrická stimulácia]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Úrovne intenzity]]></NAME>
-    <VALUE><![CDATA[9 / 16 / 99]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita batérie diaľkového ovládača]]></NAME>
-    <VALUE><![CDATA[300 mAh]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita batérie prijímača]]></NAME>
-    <VALUE><![CDATA[300 mAh]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Doba prevádzky diaľkového ovládača]]></NAME>
-    <VALUE><![CDATA[Až 180 dní]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Doba prevádzky prijímača]]></NAME>
-    <VALUE><![CDATA[25–40 dní]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet podporovaných kanálov]]></NAME>
-    <VALUE><![CDATA[Až 3]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Stupeň odolnosti proti vode]]></NAME>
-    <VALUE><![CDATA[IPX7]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál]]></NAME>
-    <VALUE><![CDATA[ABS + nylon]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[12 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.32</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>32.00</PRICE_VAT>
-<PURCHASE_PRICE>22.67</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Výcvikový obojok Rojeco PD511 | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Výcvikový obojok Rojeco PD511. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Kŕmidlo pre domáce zvieratá Rojeco Smart Pet Feeder – video v rozlíšení 1080p]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Inteligentný kŕmidlo pre domáce zvieratá Rojeco s kamerou 1080p Inteligentné kŕmidlo pre domáce zvieratá Rojeco s kamerou 1080p nielenže automaticky dávkuje krmivo, ale umožňuje vám aj sledovať vaše…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Inteligentný kŕmidlo pre domáce zvieratá Rojeco s kamerou 1080p</h3>
@@ -475333,6 +475228,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.04</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>5.30</PRICE_VAT>
 <PURCHASE_PRICE>3.75</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -486828,6 +486724,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>23.50</PRICE_VAT>
 <PURCHASE_PRICE>16.57</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -488911,6 +488808,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>42.50</PRICE_VAT>
 <PURCHASE_PRICE>30.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -490405,14 +490303,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=79594_62168_pol_4431672652bc61f25e5e158fab7298c2" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/smart-ovladace-a-panely/">Smart ovládače a panely</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/smart-domacnost/">Smart domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>090614</CODE>
 <EAN>0810150549775</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart ovládače a panely]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Klávesnica pre SwitchBot Keypad Vision Pro - obrázok 1">https://b2b.innpro.sk/hpeciai/32260ba839aa5437fcd4febd6ba6a63f/62168_1.jpg</IMAGE>
   <IMAGE description="Klávesnica pre SwitchBot Keypad Vision Pro - obrázok 2">https://b2b.innpro.sk/hpeciai/7cd60eba0c33efe8632733b843cd806d/62168_2.jpg</IMAGE>
@@ -615283,14 +615184,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87897_64814_pol_24ad3eefdfd9e4458b86ab5cd5d1eacd" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/detektory/">Detektory a lokátory</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/outdoor/">Turistika a outdoor</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[GARRETT]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>093318</CODE>
 <EAN>0786156007598</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Detektory a lokátory]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 1">https://b2b.innpro.sk/hpeciai/f177506e358e8ba9d52ced99d614d344/64814_1_1.webp</IMAGE>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 2">https://b2b.innpro.sk/hpeciai/ad6c696968907fc4cc7a65260ff6287f/64814_2_1.webp</IMAGE>
@@ -624759,163 +624663,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Meradlo spotreby energie SONOFF MINI PM Wi-Fi. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Snímač teploty a vlhkosti SONOFF AirGuard SNZB-02M]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Senzor teploty a vlhkosti SONOFF AirGuard SNZB-02M Zlepšite podmienky vo svojom prostredí pomocou inteligentného senzora SONOFF AirGuard SNZB-02M, ktorý monitoruje teplotu, vlhkosť a tlak vzduchu.…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Senzor teploty a vlhkosti SONOFF AirGuard SNZB-02M</h3>
-<p>Zlepšite podmienky vo svojom prostredí pomocou inteligentného senzora SONOFF AirGuard SNZB-02M, ktorý monitoruje teplotu, vlhkosť a tlak vzduchu. Zariadenie ponúka meranie 5 v 1, vrátane výpočtov rosného bodu a VPD, čím poskytuje podrobné informácie o aktuálnom vnútornom klíme. Komunikácia Zigbee 3.0 vám umožňuje integrovať senzor do vášho systému inteligentnej domácnosti a vytvárať automatizované scenáre, ktoré reagujú na zmeny podmienok prostredia.</p>
-<p>
-<img alt="Kruhový senzor Sonoff s oranžovým akcentom a symbolom teplomera na sivom pozadí." border="0" src="https://assets.innpro.pl/24615/32355/8-aebdfb56-705a-420f-956f-8eb52ff07159.jpg"/>
-</p>
-<h3>Komplexné monitorovanie podmienok prostredia</h3>
-<p>SONOFF AirGuard SNZB-02M vám umožňuje monitorovať kľúčové parametre prostredia v reálnom čase. Senzor meria teplotu, vlhkosť a atmosférický tlak a navyše vypočítava hodnoty rosného bodu a VPD, čím poskytuje ucelenejší obraz o podmienkach vo vnútorných priestoroch. Monitorovanie atmosférického tlaku vám tiež umožňuje sledovať zmeny, ktoré môžu naznačovať zmeny poveternostných podmienok.</p>
-<p>
-<img alt="Biely senzor teploty a vlhkosti Sonoff videný z prednej strany na svetlom pozadí." border="0" src="https://assets.innpro.pl/24615/32355/2-3ab20fe3-49eb-45fa-b2f7-282f4dd0b049.jpg"/>
-</p>
-<h3>Presné merania a rýchle upozornenia</h3>
-<p>Vysoká presnosť merania vám umožňuje zaznamenať aj nepatrné zmeny v prostredí. Senzor meria teplotu s presnosťou ±0,2 °C, vlhkosť s presnosťou ±2 % RH a tlak s presnosťou ±0,1 hPa. Používatelia si môžu nastaviť preferované rozsahy teploty, vlhkosti a tlaku a v aplikácii dostávať okamžité upozornenia pri prekročení týchto limitov, čo im umožňuje rýchlo reagovať na meniace sa podmienky.</p>
-<p>
-<img alt="Kompaktný, kruhový senzor Sonoff s otvormi, videný z uhla." border="0" src="https://assets.innpro.pl/24615/32355/3-70d1f38f-cea9-4195-bbc8-d0dfa89b03a7.jpg"/>
-</p>
-<h3>Inteligentná automatizácia cez Zigbee</h3>
-<p>Podpora štandardu Zigbee 3.0 umožňuje senzoru pripojiť sa k iným zariadeniam inteligentnej domácnosti prostredníctvom rozbočovača Zigbee. Na základe aktuálnych nameraných hodnôt môžete vytvárať automatizované scenáre, ako je zapnutie ventilátora, zvlhčovača, klimatizácie alebo otvárača okien pri zistení špecifických podmienok. Toto riešenie vám umožňuje automaticky prispôsobiť prostredie vašim aktuálnym potrebám.</p>
-<p>
-<img alt="Senzor Sonoff namontovaný na stene v svetlej, modernej obývačke." border="0" src="https://assets.innpro.pl/24615/32355/9-b5f2f88b-4fc1-4076-9023-008552fa021f.jpg"/>
-</p>
-<h3>Stabilná komunikácia a dlhá výdrž batérie</h3>
-<p>Bezdrôtová komunikácia Zigbee 3.0 zaisťuje stabilnú prevádzku s kompatibilnými zariadeniami a umožňuje flexibilné umiestnenie senzora na akékoľvek požadované miesto. Napájaný jednou batériou typu CR2477 poskytuje prevádzku po dobu viac ako 2 rokov, takže zariadenie nevyžaduje častú výmenu batérie. Absencia káblov umožňuje inštaláciu na rôznych miestach, napríklad na policiach, v rohoch, v blízkosti okien alebo na stropoch.</p>
-<p>
-<img alt="Senzor Sonoff zobrazený vedľa oranžovej krabice." border="0" src="https://assets.innpro.pl/24615/32355/6-5d13f7b0-f556-46a0-a7b0-5d7ad3c4dbf3.jpg"/>
-</p>
-<h3>Široké spektrum využitia v rôznych miestnostiach</h3>
-<p>SONOFF AirGuard SNZB-02M je ideálny pre akékoľvek prostredie, kde je dôležité monitorovanie podmienok vnútorného prostredia. Môže sa používať v obývacej izbe, detskej izbe, kúpeľni alebo v skleníku, kde pomáha udržiavať primeranú teplotu a vlhkosť. Vďaka svojim automatizačným funkciám môže tiež podporovať riadenie zariadení zodpovedných za vetranie, kúrenie alebo reguláciu vlhkosti.</p>
-<p>
-<img alt="Kruhový senzor Sonoff s QR kódom umiestnený na svetlomodrom povrchu." border="0" src="https://assets.innpro.pl/24615/32355/7-d3121b7e-c6cd-42a1-b30f-8a8bb532eccf.jpg"/>
-</p>
-<h3>Kompaktný dizajn a jednoduchá inštalácia</h3>
-<p>Malé puzdro s rozmermi 45 × 45 × 17,6 mm umožňuje umiestniť senzor na mnohých miestach bez toho, aby zaberal veľa priestoru. Zariadenie váži 27,3 g vrátane batérie a je vyrobené z PC plastu. Súčasťou sady je montážne príslušenstvo, ako napríklad kovová montážna doska, obojstranná lepiaca páska 3M a montážny skrutka, vďaka čomu si môžete spôsob inštalácie prispôsobiť zvolenému miestu.</p>
-<p>
-<img alt="Zadná strana puzdra senzora Sonoff s technickými špecifikáciami a označeniami." border="0" src="https://assets.innpro.pl/24615/32355/5-68808f58-d6bf-4af6-bf37-2f8ea1f8d5fc.jpg"/>
-</p>
-<h3>Obsah balenia</h3>
-<ul class="list-disc pl-5">
-<li>Senzor teploty a vlhkosti SONOFF</li>
-<li>Batéria CR2477</li>
-<li>Kovová montážna doska</li>
-<li>Obojstranná lepiaca páska 3M</li>
-<li>Upevňovací skrutka</li>
-<li>Kľúč</li>
-<li>Návod na použitie</li>
-</ul>
-<div class="table-wrapper">
-<p> </p>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>SONOFF</td></tr>
-<tr><th>Séria produktov</th><td>Séria AirGuard</td></tr>
-<tr><th>Model</th><td>SNZB-02M</td></tr>
-<tr><th>Bezdrôtová konektivita</th><td>Zigbee 3.0 IEEE 802.15.4</td></tr>
-<tr><th>Potrebné príslušenstvo</th><td>Zigbee hub</td></tr>
-<tr><th>Batéria</th><td>CR2477</td></tr>
-<tr><th>Napájacie napätie</th><td>3,0 V ⎓</td></tr>
-<tr><th>Čistá hmotnosť</th><td>27,3 g (s batériou)</td></tr>
-<tr><th>Materiál puzdra</th><td>PC</td></tr>
-<tr><th>Farba</th><td>Biela</td></tr>
-<tr><th>Rozmery</th><td>45 × 45 × 17,6 mm</td></tr>
-<tr><th>Presnosť merania teploty</th><td>±0,2 °C</td></tr>
-<tr><th>Presnosť merania vlhkosti</th><td>±2 % RH</td></tr>
-<tr><th>Presnosť merania tlaku</th><td>±0,1 hPa</td></tr>
-<tr><th>Rozsah prevádzkového tlaku</th><td>700–1100 hPa</td></tr>
-<tr><th>Prevádzková teplota</th><td>-20 °C až 60 °C</td></tr>
-<tr><th>Prevádzková vlhkosť</th><td>5–95 % RH, bez kondenzácie</td></tr>
-<tr><th>Prevádzkové prostredie</th><td>Vnútorné priestory</td></tr>
-<tr><th>Certifikáty</th><td>CE / FCC / RoHS</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87747_65056_pol_b6ea861f8e7043f878935b79f01370aa" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/senzory-teploty-a-vlhkosti/">Senzory teploty a vlhkosti</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Sonoff]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>094215</CODE>
-<EAN>6979033600706</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart senzory > Senzory teploty a vlhkosti]]></CATEGORY>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart senzory]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Snímač teploty a vlhkosti SONOFF AirGuard SNZB-02M - obrázok 1">https://b2b.innpro.sk/hpeciai/b01c28d00f453b4cfdc2db18f0442e84/65056_1_1.webp</IMAGE>
-  <IMAGE description="Snímač teploty a vlhkosti SONOFF AirGuard SNZB-02M - obrázok 2">https://b2b.innpro.sk/hpeciai/4f045c0eae23385ca0895b8168b03e32/65056_2_1.webp</IMAGE>
-  <IMAGE description="Snímač teploty a vlhkosti SONOFF AirGuard SNZB-02M - obrázok 3">https://b2b.innpro.sk/hpeciai/040e11d85622b807f59f01f0ac743c6d/65056_3_1.webp</IMAGE>
-  <IMAGE description="Snímač teploty a vlhkosti SONOFF AirGuard SNZB-02M - obrázok 4">https://b2b.innpro.sk/hpeciai/f18a746a218a830df91bcf84c24d9f55/65056_4_1.webp</IMAGE>
-  <IMAGE description="Snímač teploty a vlhkosti SONOFF AirGuard SNZB-02M - obrázok 5">https://b2b.innpro.sk/hpeciai/1c1e99a130402d6de35c1dea321ab519/65056_5_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Sonoff]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Séria produktov]]></NAME>
-    <VALUE><![CDATA[Séria AirGuard]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Bezdrôtová konektivita]]></NAME>
-    <VALUE><![CDATA[Zigbee 3.0 IEEE 802.15.4]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Potrebné príslušenstvo]]></NAME>
-    <VALUE><![CDATA[Zigbee hub]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Batéria]]></NAME>
-    <VALUE><![CDATA[CR2477]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Napájacie napätie]]></NAME>
-    <VALUE><![CDATA[3,0 V ⎓]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Čistá hmotnosť]]></NAME>
-    <VALUE><![CDATA[27,3 g (s batériou)]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál puzdra]]></NAME>
-    <VALUE><![CDATA[PC]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[biela]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozmery]]></NAME>
-    <VALUE><![CDATA[45 × 45 × 17,6 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Presnosť merania teploty]]></NAME>
-    <VALUE><![CDATA[±0,2 °C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[12 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.05</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>22.00</PRICE_VAT>
-<PURCHASE_PRICE>15.65</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Snímač teploty a vlhkosti SONOFF AirGuard SNZB-02M | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Snímač teploty a vlhkosti SONOFF AirGuard SNZB-02M. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Mostík pre inteligentnú domácnosť SONOFF Bridge Max]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Inteligentná domáca brána SONOFF Bridge Max Pomocou brány SONOFF Bridge Max prepojte rôzne zariadenia inteligentnej domácnosti do jedného uceleného systému. Toto zariadenie funguje ako most Matter a…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Inteligentná domáca brána SONOFF Bridge Max</h3>
@@ -632012,135 +631759,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Myš ATTACK SHARK V3PRO (biela). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Myš ATTACK SHARK V3PRO s 3 režimami (čierna)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Myš ATTACK SHARK V3PRO s 3 režimami (čierna) Dynamické pohyby, presné mierenie a istý úchop aj počas hodinových herných sedení – myš ATTACK SHARK V3PRO vám umožní udržať si kontrolu aj v náročných…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Myš ATTACK SHARK V3PRO s 3 režimami (čierna)</h3>
-<p>Dynamické pohyby, presné mierenie a istý úchop aj počas hodinových herných sedení – myš ATTACK SHARK V3PRO vám umožní udržať si kontrolu aj v náročných situáciách. Myš váži približne 65 g a vyznačuje sa ergonomickým dizajnom prispôsobeným pre pravákov. Optický senzor PixArt PAW3311 ponúka rozlíšenie až 25 000 DPI a frekvencia snímania 1 000 Hz zaisťuje plynulé sledovanie pohybu. Zariadenie je tiež vybavené mechanickými mikrospínačmi Omron s životnosťou viac ako 100 miliónov kliknutí, batériou s kapacitou 500 mAh a tromi režimami pripojenia. Magnetická nabíjacia dokovacia stanica s RGB podsvietením zaisťuje pohodlné dobíjanie.</p>
-<p>
-<img alt="Čierna počítačová myš Attack Shark, zobrazená z profilu, umiestnená na podložke pod myšou na stole vedľa klávesnice." border="0" src="https://assets.innpro.pl/26441/34819/6-72955321-7924-4d51-8d01-62031ef6bf4d.jpg"/>
-</p><h3>Prirodzené usadenie v ruke</h3>
-<p>Asymetrický dizajn myši ATTACK SHARK V3PRO bol vyvinutý s ohľadom na pravákov so stredne veľkými až veľkými rukami. Správne tvarované drážky na prsty, vypuklá opierka na dlaň a zaoblená zadná časť krytu podporujú prirodzenú polohu ruky. Napriek pevnému, neperforovanému krytu váži zariadenie len približne 65 g a komponenty Mega-Glide HyperSkate zabezpečujú plynulý pohyb myši.</p>
-<p>
-<img alt="Bočný pohľad na čiernu bezdrôtovú myš Attack Shark s viditeľnými bočnými tlačidlami a rolovacím kolieskom." border="0" src="https://assets.innpro.pl/26441/34819/5-f602c08d-1b82-46d4-ac64-67039c137638.jpg"/>
-</p><h3>Presnosť pri 25 000 DPI</h3>
-<p>Optický senzor PixArt PAW3311 umožňuje presné sledovanie pohybu a ponúka maximálne zrýchlenie 40 G a rýchlosť sledovania až 400 IPS. Šesťstupňové nastavenie rozlíšenia v rozmedzí od 800 do 25 000 DPI vám umožňuje prispôsobiť citlivosť myši charakteru vášho hrania, dizajnérskej práce alebo každodenného používania počítača. Senzor sa vyznačuje aj nízkou spotrebou energie, čo prispieva k predĺženiu výdrže batérie. Špeciálny riadiaci čip BK52820 ďalej zabezpečuje stabilné pripojenie a plynulú prevádzku zariadenia.</p>
-<p>
-<img alt="Čierna bezdrôtová myš Attack Shark V3PRO na podložke na stole vedľa podsvietenej klávesnice." border="0" src="https://assets.innpro.pl/26441/34819/4-bd4f6c32-88fa-4ef7-b556-dc984427be55.jpg"/>
-</p><h3>Rýchle kliknutia a výnimočná odolnosť</h3>
-<p>Mechanické mikrospínače Omron sa pýšia životnosťou presahujúcou 100 miliónov kliknutí. Ich konštrukcia bola optimalizovaná s cieľom znížiť silu potrebnú na aktiváciu a implementované riešenia umožňujú dvojnásobne rýchlejšiu odozvu. Vylepšený mechanizmus predpätia tlačidiel znižuje mŕtvy zdvih, čím zabezpečuje kratšie a rozhodnejšie kliknutia. Myš je tiež vybavená enkodérom F-Switch, ktorý ovláda rolovacie koliesko.</p>
-<p>
-<img alt="Čierna herná myš Attack Shark V3PRO s ergonomickým profilom, vybavená rolovacím kolieskom a bočnými tlačidlami." border="0" src="https://assets.innpro.pl/26441/34819/3-44ee32e4-3acd-4dec-81f5-800d2968d926.jpg"/>
-</p><h3>Tri režimy pripojenia a frekvencia aktualizácie 1000 Hz</h3>
-<p>Bezdrôtové pripojenie 2,4 GHz je ideálne pre intenzívne herné seansy, Bluetooth uľahčuje pripojenie k rôznym zariadeniam počas práce a káblové pripojenie USB-C poskytuje dodatočnú flexibilitu. Vlastná technológia SMART SPEED WIRELESS zaisťuje stabilný prenos a plynulé sledovanie pohybov myši. V káblovom aj bezdrôtovom režime 2,4 GHz je k dispozícii štvorstupňové nastavenie frekvencie až do 1 000 Hz, pričom pri najvyššom nastavení je frekvencia odosielania 1 ms. V prípade potreby môžete vynútiť opätovné spárovanie v režime Bluetooth alebo 2,4 GHz podržaním ľavého, stredného a pravého tlačidla po dobu 3 sekúnd.</p>
-<p>
-<img alt="Čierna bezdrôtová herná myš Attack Shark umiestnená na podsvietenej dokovacej stanici na stole." border="0" src="https://assets.innpro.pl/26441/34819/2-75e7b0fe-d905-455c-b59f-0f37e90c66e3.jpg"/>
-</p><h3>Magnetické nabíjanie a inteligentné riadenie spotreby</h3>
-<p>Lítium-iónová batéria s kapacitou 500 mAh spolupracuje s inteligentným systémom riadenia spotreby, ktorý minimalizuje spotrebu energie v rôznych scenároch používania. Na dobitie stačí umiestniť myš na magnetickú nabíjacú dokovaciu stanicu, ktorá je vybavená nabíjacími kontaktmi, portom USB-C a konektorom pre prijímač. Dokovacia stanica je vybavená aj nápadným RGB svetelným prstencom, ktorý ponúka niekoľko svetelných efektov, medzi ktorými môžete prepínať jediným tlačidlom. Je to pohodlný spôsob nabíjania myši a zároveň atraktívny doplnok k vašej počítačovej zostave.</p>
-<p>
-<img alt="Čierna bezdrôtová herná myš Attack Shark umiestnená nad dokovacou stanicou s RGB osvetlením." border="0" src="https://assets.innpro.pl/26441/34819/1-cb18a96e-fc45-4105-bb36-09a4a4697e03.jpg"/>
-</p><h3>Prispôsobte si nastavenia bez sťahovania softvéru</h3>
-<p>Myš ATTACK SHARK V3PRO je možné konfigurovať buď pomocou klasického softvéru nainštalovaného v počítači, alebo pomocou odľahčeného ovládača dostupného priamo vo webovom prehliadači. Na zmenu rozlíšenia DPI, frekvencie odosielania údajov alebo nastavení turnajového režimu nemusíte sťahovať žiadne ďalšie programy. Tlačidlám môžete tiež priradiť vlastné funkcie a nahrávať makrá na zefektívnenie opakovaných úloh. Na tele myši nájdete päť funkčných tlačidiel, tlačidlo na nastavenie DPI, prepínač režimov pripojenia a praktický úložný priestor pre USB prijímač.</p>
-<p>
-<img alt="Čierna bezdrôtová myš Attack Shark V3 Pro zobrazená zhora a z ľavej strany." border="0" src="https://assets.innpro.pl/26441/34819/8-iop-5f433859-57f6-4de5-8f3e-523325767320.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>ATTACK SHARK</td></tr><tr><th>Model</th><td>V3 PRO</td></tr><tr><th>Typ myši</th><td>Herná, ľahká, s podporou makier</td></tr><tr><th>Rozmery</th><td>128 × 70 × 43 mm</td></tr><tr><th>Hmotnosť</th><td>65 ± 3 g</td></tr><tr><th>Pripojenie</th><td>Káblové / 2,4 GHz / Bluetooth</td></tr><tr><th>Senzor</th><td>PAW3311</td></tr><tr><th>Rozsah rozlíšenia</th><td>800–25 000 DPI</td></tr><tr><th>Frekvencia prenosu údajov</th><td>1 000 Hz (káblové aj bezdrôtové pripojenie)</td></tr><tr><th>Mikrospínače</th><td>Omron</td></tr><tr><th>Životnosť mikrospínačov</th><td>100 miliónov kliknutí</td></tr><tr><th>Nabíjací port</th><td>USB-C</td></tr><tr><th>Maximálne zrýchlenie</th><td>40 G</td></tr><tr><th>Maximálna rýchlosť sledovania</th><td>400 IPS</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/herne-prislusenstvo-3/">Herné príslušenstvo pre PC</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Attack Shark]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>094373</CODE>
-<EAN>6972792472577</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Myš ATTACK SHARK V3PRO s 3 režimami (čierna) - obrázok 1">https://b2b.innpro.sk/hpeciai/b4dff0e97c401d9bafbdb40f7290a8d8/65180_1_1.webp</IMAGE>
-  <IMAGE description="Myš ATTACK SHARK V3PRO s 3 režimami (čierna) - obrázok 2">https://b2b.innpro.sk/hpeciai/548bc44499d52256bcdcf0dc43bd54c3/65180_2_1.webp</IMAGE>
-  <IMAGE description="Myš ATTACK SHARK V3PRO s 3 režimami (čierna) - obrázok 3">https://b2b.innpro.sk/hpeciai/fade94fbdd7f241b214f81c4d97614f2/65180_3_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Attack Shark]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ myši]]></NAME>
-    <VALUE><![CDATA[Herná, ľahká, s podporou makier]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozmery]]></NAME>
-    <VALUE><![CDATA[128 × 70 × 43 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hmotnosť]]></NAME>
-    <VALUE><![CDATA[65 ± 3 g]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pripojenie]]></NAME>
-    <VALUE><![CDATA[Káblové / 2,4 GHz / Bluetooth]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Senzor]]></NAME>
-    <VALUE><![CDATA[PAW3311]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozsah rozlíšenia]]></NAME>
-    <VALUE><![CDATA[800–25 000 DPI]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Frekvencia prenosu údajov]]></NAME>
-    <VALUE><![CDATA[1 000 Hz (káblové aj bezdrôtové pripojenie)]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Mikrospínače]]></NAME>
-    <VALUE><![CDATA[Omron]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Životnosť mikrospínačov]]></NAME>
-    <VALUE><![CDATA[100 miliónov kliknutí]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjací port]]></NAME>
-    <VALUE><![CDATA[USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[čierna]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[Bluetooth, USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[12 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.25</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>25.50</PRICE_VAT>
-<PURCHASE_PRICE>18.10</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Myš ATTACK SHARK V3PRO s 3 režimami (čierna) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Myš ATTACK SHARK V3PRO s 3 režimami (čierna). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Myš ATTACK SHARK V5 (biela)]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Myš ATTACK SHARK V5 (biela) Myš ATTACK SHARK V5 spája vysokú presnosť sledovania s mimoriadne ľahkou konštrukciou, pričom váži len 53 g (±3 g). Senzor PixArt PAW3950MAX s rozlíšením až 42 000 DPI,…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Myš ATTACK SHARK V5 (biela)</h3>
@@ -633739,120 +633357,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Klávesnica ATTACK SHARK X65 PRO HE (čierna a žltá). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Klávesnica ATTACK SHARK X68 HE (moonglith n)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Mechanická klávesnica ATTACK SHARK X68 HE (čierna a sivá) Získajte plnú kontrolu nad hrou a reagujte na ťahy súperov s mimoriadnou presnosťou vďaka klávesnici ATTACK SHARK X68 HE. Magnetické spínače…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Mechanická klávesnica ATTACK SHARK X68 HE (čierna a sivá)</h3>
-<p>Získajte plnú kontrolu nad hrou a reagujte na ťahy súperov s mimoriadnou presnosťou vďaka klávesnici ATTACK SHARK X68 HE. Magnetické spínače s Hallovým efektom, frekvencia snímania 8 000 Hz a technológia Rapid Trigger s citlivosťou 0,01 mm zaručujú rýchlosť a presnosť potrebnú počas náročných súbojov. Možnosť individuálneho prispôsobenia nastavení pre každú klávesu a podpora technológie hot-swap ponúkajú rozsiahle možnosti personalizácie vášho nastavenia. Za zmienku stoja aj odolné klávesy z PBT, pútavé podsvietenie a minimalistický dizajn, ktorý dokonale dopĺňa akúkoľvek hernú zostavu.</p>
-<p>
-<img alt="Čierna káblová klávesnica s fialovým podsvietením v spodnej časti, vedľa čiernej myši a tmavých, svietiacich blokov" border="0" src="https://assets.innpro.pl/26315/34680/4-fe2182bd-dde9-498d-a017-e7952681ab6a.jpg"/>
-</p><h3>Rýchlosť, ktorá vám dáva náskok</h3>
-<p>Frekvencia odozvy 8 000 Hz znamená teoretickú dobu odozvy len 0,125 ms, čím sa minimalizujú oneskorenia pri odosielaní príkazov do počítača. Technológia Rapid Trigger umožňuje dynamickú aktiváciu a deaktiváciu klávesov pri ich pohybe, bez nutnosti dosiahnuť pevný bod aktivácie alebo resetovať kláves. Vďaka citlivosti 0,01 mm stačí takmer nepostrehnuteľný pohyb prsta, aby klávesnica zaregistrovala príkaz. Toto riešenie je obzvlášť efektívne pri FPS hrách, kde sú kľúčové presné úpravy pohybu postavy a bleskové zmeny smeru. Či už vykonávate jemné manévre alebo zložité kombinácie klávesov, klávesnica X68 HE s vami udrží krok.</p>
-<p>
-<img alt="Detail čiernej klávesnice so žltým pruhom na boku a pripojeným káblom s fialovým svetelným efektom." border="0" src="https://assets.innpro.pl/26315/34680/7-6ed59948-e7af-4fb7-ba25-b2243ad260de.jpg"/>
-</p><h3>Sila magnetickej technológie</h3>
-<p>Spínače použité v klávesnici využívajú magnetickú interakciu a Hallov efekt na presné snímanie polohy klávesov, čím zabezpečujú plynulú a presnú prevádzku. Vyznačujú sa lineárnou odozvou, aktivačnou silou 40 ± 5 gf a nastaviteľným bodom aktivácie v rozmedzí od 0,1 do 3,4 mm. Magnetická indukcia v počiatočnej polohe je 95 ± 15 Gs, zatiaľ čo pri úplnom stlačení dosahuje 580 ± 50 Gs. Pôsobivá životnosť až 100 miliónov stlačení dokazuje, že tieto spínače sú navrhnuté pre intenzívne používanie. Okrem toho technológia hot-swap umožňuje ich výmenu za iné magnetické spínače, ako sú Magnetic Jade alebo Magnetic Jade Pro, za predpokladu, že sú uvedené ako kompatibilné modely v špecializovanom softvéri.</p>
-<p>
-<img alt="Čierna mechanická klávesnica Attack Shark s odstráneným spínačom a klávesovou krytkou na tmavom, svietiacom pozadí." border="0" src="https://assets.innpro.pl/26315/34680/3-96dece10-74b2-42aa-a9e3-eed2a9522d7a.jpg"/>
-</p><h3>Nastavte si vlastné pravidlá</h3>
-<p>Prispôsobte si fungovanie klávesnice tak, aby vyhovovala vášmu hernému štýlu, pomocou intuitívneho softvéru dostupného priamo z webového prehliadača. Tento nástroj je navrhnutý s ohľadom na začiatočníkov aj pokročilých používateľov a ponúka rozsiahle možnosti konfigurácie nastavení zariadenia. V interaktívnom náhľade klávesnice môžete individuálne nastaviť citlivosť a nastavenia funkcie Rapid Trigger pre každú klávesu a zároveň sledovať zmeny v reálnom čase. Vďaka tomu je jednoduché prispôsobiť reakciu klávesov používaných na navigáciu, vykonávanie zručností alebo používanie skratiek. Pre tých, ktorí uprednostňujú konfiguráciu klávesnice bez pripojenia k internetu, výrobca poskytol aj verziu softvéru na stiahnutie.</p>
-<p>
-<img alt="Zväčšený záber rohu čiernej mechanickej klávesnice Attack Shark s bielym a fialovým podsvietením pod klávesmi." border="0" src="https://assets.innpro.pl/26315/34680/1-fc1a30b7-69ce-4f87-8d7f-640463ccfc6c.jpg"/>
-</p><h3>Štýl a odolnosť</h3>
-<p>Klávesy sú vyrobené z odolného PBT plastu pomocou pokročilej technológie vstrekovania Double Shot. Táto metóda zaručuje živé a trvácne označenia, ktoré zostávajú čitateľné a odolné voči opotrebeniu aj pri intenzívnom používaní. Šedo-čierna farebná schéma a minimalistický dizajn dodávajú klávesnici moderný vzhľad, ktorý sa dokonale hodí k rôznym herným zostavám. K dispozícii máte tiež viac ako 20 režimov podsvietenia a 9 farieb, ktoré si môžete voľne nastaviť pomocou špecializovaného softvéru. Vyberte si jemné osvetlenie alebo dynamické svetelné efekty a vytvorte atmosféru, ktorá vyhovuje vašim preferenciám.</p>
-<p>
-<img alt="Dve čierne klávesnice Attack Shark so žltými pruhmi na pozadí tmavých, svietiacich skál a mesiaca na nočnej oblohe." border="0" src="https://assets.innpro.pl/26315/34680/8-0b7b1072-71bd-460e-83c9-f8d680c289fb.jpg"/>
-</p>
-<h3>Súčasť balenia</h3>
-<ul class="list-disc pl-5"><li>Magnetická klávesnica ATTACK SHARK X68 HE</li><li>popruh na prenášanie klávesnice</li><li>užívateľská príručka</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Attack Shark</td></tr><tr><th>Model</th><td>H68 HE</td></tr><tr><th>Farba</th><td>Šedo-čierna</td></tr><tr><th>Typ pripojenia</th><td>Káblové</td></tr><tr><th>Podsvietenie</th><td>RGB 16 miliónov farieb, smerujúce nadol</td></tr><tr><th>Materiál polohovacej dosky</th><td>Hliníková zliatina</td></tr><tr><th>Tlmenie hluku</th><td>Hliníková doska + pena PORON + spodná pena PORON</td></tr><tr><th>Dizajn</th><td>TOP</td></tr><tr><th>Frekvencia snímania</th><td>128K</td></tr><tr><th>Oneskorenie</th><td>0,125 ms</td></tr><tr><th>Frekvencia opytovania</th><td>8000 Hz</td></tr><tr><th>Snímač</th><td>Presný Hallov snímač</td></tr><tr><th>Rozsah nastavenia Rapid Trigger</th><td>0,01–3,4 mm</td></tr><tr><th>Presnosť nastavenia</th><td>0,01 mm</td></tr><tr><th>Celková aktivačná vzdialenosť</th><td>0,1–3,4 mm</td></tr><tr><th>Materiál klávesov</th><td>PBT</td></tr><tr><th>Profil klávesov</th><td>OEM/originálny</td></tr><tr><th>Spínače</th><td>Presné magnetické spínače</td></tr><tr><th>Životnosť klávesov</th><td>100 miliónov stlačení</td></tr><tr><th>Stabilizátory</th><td>Presne vyladené satelitné stabilizátory s demagnetizovaným oceľovým drôtom</td></tr><tr><th>Displej</th><td>Nie</td></tr><tr><th>Multimediálny ovládač</th><td>Nie</td></tr><tr><th>Hot-swap</th><td>Áno</td></tr><tr><th>Rozloženie klávesnice</th><td>66 klávesov</td></tr><tr><th>Softvér</th><td>Webový konfigurátor a stolný softvér</td></tr><tr><th>Materiál</th><td>ABS</td></tr><tr><th>Rozmery</th><td>32,5 x 11,8 x 4 cm</td></tr><tr><th>Hmotnosť</th><td>855 g</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/herne-prislusenstvo-3/">Herné príslušenstvo pre PC</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Attack Shark]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>094411</CODE>
-<EAN>6972792471037</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Klávesnica ATTACK SHARK X68 HE (moonglith n) - obrázok 1">https://b2b.innpro.sk/hpeciai/eca23de5f3fba11e4a6b56d6c1a31417/65217_1_1.webp</IMAGE>
-  <IMAGE description="Klávesnica ATTACK SHARK X68 HE (moonglith n) - obrázok 2">https://b2b.innpro.sk/hpeciai/d30e8a2ba00203802bb6af30e29a0145/65217_2_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Attack Shark]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[sivo-čierna]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ pripojenia]]></NAME>
-    <VALUE><![CDATA[Káblové]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Podsvietenie]]></NAME>
-    <VALUE><![CDATA[RGB 16 miliónov farieb, smerujúce nadol]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál polohovacej dosky]]></NAME>
-    <VALUE><![CDATA[Hliníková zliatina]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Tlmenie hluku]]></NAME>
-    <VALUE><![CDATA[Hliníková doska + pena PORON + spodná pena PORON]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Dizajn]]></NAME>
-    <VALUE><![CDATA[TOP]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Frekvencia snímania]]></NAME>
-    <VALUE><![CDATA[128K]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Oneskorenie]]></NAME>
-    <VALUE><![CDATA[0,125 ms]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Frekvencia opytovania]]></NAME>
-    <VALUE><![CDATA[8000 Hz]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Snímač]]></NAME>
-    <VALUE><![CDATA[Presný Hallov snímač]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[12 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.90</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>47.50</PRICE_VAT>
-<PURCHASE_PRICE>33.58</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Klávesnica ATTACK SHARK X68 HE (moonglith n) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Klávesnica ATTACK SHARK X68 HE (moonglith n). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Klávesnica ATTACK SHARK X82 PRO HE (čierna)]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Bezdrôtová klávesnica ATTACK SHARK X82 PRO HE (čierna) Získajte prevahu v rýchlych hrách a vychutnajte si presný výkon s bezdrôtovou klávesnicou ATTACK SHARK X82 PRO HE. Magnetické spínače s Hallovým…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Bezdrôtová klávesnica ATTACK SHARK X82 PRO HE (čierna)</h3>
@@ -634354,132 +633858,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Bezdrôtová klávesnica ATTACK SHARK X85 Tri-mode… | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Bezdrôtová klávesnica ATTACK SHARK X85 Tri-mode (čisto biela). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Klávesnica ATTACK SHARK X85PRO (biely rám)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Bezdrôtová klávesnica ATTACK SHARK X85PRO (biela) Pohodlie pri dlhých hodinách práce, presnosť pri hraní hier a voľnosť pri prispôsobovaní – klávesnica ATTACK SHARK X85PRO spája všetky tieto výhody v…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Bezdrôtová klávesnica ATTACK SHARK X85PRO (biela)</h3>
-<p>Pohodlie pri dlhých hodinách práce, presnosť pri hraní hier a voľnosť pri prispôsobovaní – klávesnica ATTACK SHARK X85PRO spája všetky tieto výhody v kompaktnom dizajne s rozložením klávesov 75 % ANSI. Viacvrstvová akustická výplň v kombinácii s továrensky namazanými lineárnymi spínačmi Blueberry zaisťuje plynulé písanie a príjemný zvuk pri každom stlačení klávesy. Farebný TFT displej a multifunkčný otočný ovládač uľahčujú správu nastavení, zatiaľ čo tri režimy pripojenia a batéria s kapacitou 4000 mAh zaisťujú veľkú flexibilitu použitia. Konštrukcia Hot Swap, pokročilá doska PCB a dvojfarebné klávesy z PBT s RGB podsvietením poskytujú pevný základ pre vytvorenie personalizovanej konfigurácie. Balík dopĺňa špecializovaný softvér, ktorý vám umožní prispôsobiť správanie klávesnice podľa vašich preferencií.</p>
-<p>
-<img alt="Dve biele mechanické klávesnice na modrých podstavcoch: jedna s RGB podsvietením zhora, druhá zospodu s nožičkami." border="0" src="https://assets.innpro.pl/26420/34796/1-60de9cd1-12f9-4937-aa2a-6176e7b2cd41.jpg"/>
-</p><h3>Pohodlie pri každom stlačení klávesy</h3>
-<p>Populárne rozloženie 75 % ANSI zachováva najdôležitejšie funkčné klávesy a zároveň ponecháva viac miesta na vašom stole, vďaka čomu je ideálna ako na prácu, tak aj na rýchle hranie hier. Vnútro klávesnice je vybavené až piatimi vrstvami materiálov pohlcujúcich zvuk. Konštrukcia sa skladá z vrstvy materiálu PORON, ôsmich podložiek pod spínače z materiálu IXPE, zvukovo izolačnej peny PET, peny vyplňujúcej telo klávesnice a spodnej silikónovej podložky. Táto konštrukcia účinne redukuje nežiaduci hluk a rezonanciu spôsobenú stlačením klávesov. Výsledkom je jemný, čistý zvuk a plynulý, pohodlný zážitok z písania.</p>
-<p>
-<img alt="Záber zblízka na bielu klávesnicu s niekoľkými odstránenými klávesovými krytmi, spolu s tromi spínačmi a bielymi klávesovými krytmi ležiacimi vedľa nej." border="0" src="https://assets.innpro.pl/26420/34796/5-47171e30-4943-4619-a956-f59f9f868437.jpg"/>
-</p><h3>Nastavenia klávesov na dosah ruky</h3>
-<p>Vstavaný farebný TFT displej poskytuje rýchly prístup k informáciám o aktuálnom režime pripojenia, zvolenom operačnom systéme (Windows alebo macOS), stave batérie, podsvietení a hlasitosti. Displej tiež podporuje personalizované GIF animácie, ktoré klávesnici dodávajú jedinečný charakter. Mechanický otočný ovládač uľahčuje nastavenie hlasitosti, prepínanie režimov a správu nastavení displeja. Intuitívne ovládanie každej funkcie znamená, že môžete upravovať nastavenia bez prerušenia práce alebo hrania.</p>
-<p>
-<img alt="Záber zblízka na bielu mechanickú klávesnicu so strieborným gombíkom a malým displejom zobrazujúcim čas, dátum a stav batérie." border="0" src="https://assets.innpro.pl/26420/34796/3-70947e02-418f-49ea-b5df-089479e5775f.jpg"/>
-</p><h3>Tri spôsoby pripojenia</h3>
-<p>ATTACK SHARK X85PRO podporuje tri režimy pripojenia: Bluetooth 5.1, bezdrôtový prenos na frekvencii 2,4 GHz a káblové pripojenie cez USB-C. Technológia Bluetooth 5.1 zaisťuje plynulú komunikáciu s nižšou spotrebou energie v porovnaní so staršími generáciami tohto štandardu. Možnosť rýchleho prepínania medzi režimami podporuje efektívnu multitaskingovú prácu a uľahčuje prispôsobenie klávesnice rôznym scenárom použitia. Vstavaná batéria s kapacitou 4000 mAh zaručuje dlhú výdrž bez potreby častého nabíjania. Model je kompatibilný s operačnými systémami Windows aj macOS.</p>
-<p>
-<img alt="Biela klávesnica s RGB podsvietením pred notebookom, monitorom a smartfónom na stojane; v rohu detailný záber USB prijímača." border="0" src="https://assets.innpro.pl/26420/34796/2-64360c0f-8022-44c3-a68c-a34519c51b9c.jpg"/>
-</p><h3>Mechanické klávesnice podľa vašich predstáv</h3>
-<p>Doska s hrúbkou 1,2 mm je vyrobená technológiou ENIG, ktorá zahŕňa povrchovú úpravu niklom a zlatom. Konštrukcia typu Hot Swap podporuje 3-pinové a 5-pinové spínače, ktoré môžete vymeniť bez spájkovania. Lineárne spínače Blueberry, namazané už z výroby, sa vyznačujú plynulým pohybom a príjemným zážitkom z písania. Špeciálna konštrukcia dosky s plošnými spojmi s individuálnymi výrezmi pre každú klávesu zvyšuje stabilitu a presnosť pri stlačení klávesov. Toto riešenie zlepšuje komfort písania, znižuje nežiaduce odskakovanie klávesov a podporuje rýchly a citlivý výkon klávesnice.</p>
-<p>
-<img alt="Biela klávesnica s RGB podsvietením a biela myš na podložke pred monitorom so spusteným softvérom; vedľa nich sú rastliny a kniha." border="0" src="https://assets.innpro.pl/26420/34796/6-b80eb209-febf-4f80-951f-8178cffda5c5.jpg"/>
-</p><h3>Svetlo s charakterom</h3>
-<p>Všetky RGB LED diódy použité v klávesnici sú orientované smerom nadol (South-Facing LED), čo umožňuje efektívne rozptýlenie svetla medzi klávesami. Dvojfarebné klávesové kryty vyrobené z PBT technológiou vstrekovania zdôrazňujú estetiku čierno-sivého dizajnu. Máte k dispozícii až 20 prednastavených režimov podsvietenia, medzi ktorými môžete prepínať pomocou kombinácie klávesov FN + |. Tí, ktorí hľadajú väčšiu tvorivú slobodu, si môžu navrhnúť aj vlastné svetelné efekty pomocou kompatibilného softvéru. Či už ide o tlmené osvetlenie pri práci alebo dynamické animácie počas hrania – vzhľad klávesnice sa môže meniť v závislosti od účelu vášho nastavenia.</p>
-<p>
-<img alt="Biela mechanická klávesnica s RGB podsvietením na podložke pod myš s grafickým motívom ciferníka hodín a ikonou batérie; vedľa nej je myš a hodinky." border="0" src="https://assets.innpro.pl/26420/34796/7-6cb9fb6f-fa9c-4e67-97c3-a08eec839324.jpg"/>
-</p><h3>Personalizácia bez kompromisov</h3>
-<p>Podpora online konfigurátora QMK a špecializovaného softvéru Pro otvára širokú škálu možností na prispôsobenie klávesnice. Pomocou príslušného softvéru môžete konfigurovať RGB efekty, vytvárať makrá na zefektívnenie opakovaných úloh a spravovať GIF animácie zobrazované na TFT displeji. Ide o obzvlášť užitočné riešenie pre hráčov, nadšencov mechanických klávesníc a každého, kto denne používa zložité kombinácie klávesov. Kompatibilita so systémami Windows a macOS zvyšuje všestrannosť zariadenia a široká škála nastavení uľahčuje prispôsobenie jeho funkčnosti vášmu individuálnemu štýlu práce a zábavy.</p>
-<p>
-<img alt="Biela mechanická klávesnica s čiernym vzorom čiar na klávesoch, USB prijímač, dva prepínače, rukoväť, kábel a návod na použitie." border="0" src="https://assets.innpro.pl/26420/34796/8-8629cb3e-cdc3-4fda-96ba-949e7cde8019.jpg"/>
-</p>
-<h3>Súčasťou balenia</h3>
-<ul class="list-disc pl-5"><li>Bezdrôtová klávesnica ATTACK SHARK X85PRO</li><li>Nabíjací kábel USB-C</li><li>Prijímač 2,4 GHz</li><li>Nástroje na montáž klávesnice</li><li>Návod na použitie</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Attack Shark</td></tr><tr><th>Model</th><td>X85PRO</td></tr><tr><th>Farba</th><td>Biela</td></tr><tr><th>Rozloženie</th><td>75 % ANSI</td></tr><tr><th>Počet klávesov</th><td>81 klávesov + 1 otočný ovládač</td></tr><tr><th>Displej</th><td>0,85-palcový inteligentný TFT displej</td></tr><tr><th>Pripojenie</th><td>Bezdrôtové 2,4 GHz / Bluetooth 5.0 / Káblové USB-C</td></tr><tr><th>Funkcia Hot-Swap</th><td>Kompatibilné 3/5-pinové spínače</td></tr><tr><th>Podsvietenie</th><td>1,6 milióna farieb RGB</td></tr><tr><th>Typ spínača</th><td>Lineárny spínač Blueberry</td></tr><tr><th>Typ upevnenia</th><td>Vylepšené tesnenie</td></tr><tr><th>Pena tlmiaca hluk</th><td>5-vrstvové polstrovanie, plne vybavená vnútorná výplňová štruktúra</td></tr><tr><th>Konštrukcia dosky plošných spojov</th><td>Výrez pre jednotlivé klávesy, doska PCB s hrúbkou 1,2 mm, prémiová technológia ENIG</td></tr><tr><th>Kapacita batérie</th><td>4000 mAh lítiová</td></tr><tr><th>Klávesové kryty</th><td>Klávesové kryty z PBT s profilom OEM</td></tr><tr><th>Kompatibilita</th><td>PC, Mac, smartfón, tablet</td></tr><tr><th>Rozmery</th><td>327 x 136 x 40 mm</td></tr><tr><th>Hmotnosť</th><td>1,05 kg</td></tr><tr><th>Firmware</th><td>Podpora QMK</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/herne-prislusenstvo-3/">Herné príslušenstvo pre PC</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Attack Shark]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>094434</CODE>
-<EAN>6972792471129</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Klávesnica ATTACK SHARK X85PRO (biely rám) - obrázok 1">https://b2b.innpro.sk/hpeciai/1106c96526c0e20617a18568b6be9b27/65240_1_1.webp</IMAGE>
-  <IMAGE description="Klávesnica ATTACK SHARK X85PRO (biely rám) - obrázok 2">https://b2b.innpro.sk/hpeciai/ba368a14b093804eaaeafa20212b86b6/65240_2_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Attack Shark]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[biela]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozloženie]]></NAME>
-    <VALUE><![CDATA[75 % ANSI]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet klávesov]]></NAME>
-    <VALUE><![CDATA[81 klávesov + 1 otočný ovládač]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Displej]]></NAME>
-    <VALUE><![CDATA[0,85-palcový inteligentný TFT displej]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pripojenie]]></NAME>
-    <VALUE><![CDATA[Bezdrôtové 2,4 GHz / Bluetooth 5.0 / Káblové USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia Hot-Swap]]></NAME>
-    <VALUE><![CDATA[Kompatibilné 3/5-pinové spínače]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Podsvietenie]]></NAME>
-    <VALUE><![CDATA[1,6 milióna farieb RGB]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ spínača]]></NAME>
-    <VALUE><![CDATA[Lineárny spínač Blueberry]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ upevnenia]]></NAME>
-    <VALUE><![CDATA[Vylepšené tesnenie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pena tlmiaca hluk]]></NAME>
-    <VALUE><![CDATA[5-vrstvové polstrovanie, plne vybavená vnútorná výplňová štruktúra]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[Bluetooth, USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[12 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.05</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>60.00</PRICE_VAT>
-<PURCHASE_PRICE>42.39</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Klávesnica ATTACK SHARK X85PRO (biely rám) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Klávesnica ATTACK SHARK X85PRO (biely rám). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Bezdrôtová klávesnica ATTACK SHARK X85PRO s 3 režimami (čierna s hviezdami)]]></NAME>
@@ -684296,6 +683674,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>34.00</PRICE_VAT>
 <PURCHASE_PRICE>24.17</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -692628,7 +692007,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>Meross MRS200MA-EU – Wi-Fi navíjací mechanizmus na rolety</SEO_TITLE><META_DESCRIPTION>Inteligentný navíjací mechanizmus Meross MRS200MA-EU na rolety s Wi-Fi. Overte si kompatibilitu, napájanie a podmienky montáže.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>087765</CODE>
     <EAN>6942349202094</EAN>
@@ -692838,7 +692217,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>MINIS FORUM X1 Pro-370 – mini PC s Ryzen AI 9 HX370</SEO_TITLE><META_DESCRIPTION>MINIS FORUM X1 Pro-370 s Ryzen AI 9 HX370 v základnej zostave. Overte si presnú konfiguráciu, možnosti rozšírenia a dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>088360</CODE>
     <EAN>4897118837217</EAN>
@@ -693269,6 +692648,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>089080</CODE>
     <EAN>6975116296040</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>089081</CODE>
+    <EAN>6975116296118</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -695220,6 +694606,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>094215</CODE>
+    <EAN>6979033600706</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>094261</CODE>
     <EAN>6980051300691</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -695395,6 +694788,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>094373</CODE>
+    <EAN>6972792472577</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>094375</CODE>
     <EAN>6972792471709</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -695535,6 +694935,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>094411</CODE>
+    <EAN>6972792471037</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>094412</CODE>
     <EAN>6972792471044</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -695642,6 +695049,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>094432</CODE>
     <EAN>6972792471594</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>094434</CODE>
+    <EAN>6972792471129</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
