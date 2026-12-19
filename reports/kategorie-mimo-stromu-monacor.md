@@ -1,5 +1,5 @@
 # Kategórie mimo stromu — monacor
 
-Kontrola z 2026-12-19 14:30 UTC.
+Kontrola z 2026-12-19 15:16 UTC.
 
 Žiadne — všetky kategórie v tomto feede existujú v našom strome.
