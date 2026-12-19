@@ -1,0 +1,47 @@
+{
+  "id": "Z-20261219-obsah-davka2",
+  "datum": "2026-12-19",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "bez-schvalenia (povolene zapisy do eshopu; pravidlo Martin 1. 12. - ziadna cestina)",
+  "zhrnutie": "Preklad českých popisov do slovenčiny a AI štýl: Kemot URZ3409 a URZ3405 súpravy s batériou 40 Ah.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_VB-URZ3409",
+      "guid": "dc68797a-93db-11f1-b9d8-bc2411833e01",
+      "model": "URZ3409",
+      "polia": {
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_VB-URZ3405",
+      "guid": "f7598d32-93db-11f1-bbc0-bc2411833e01",
+      "model": "URZ3405+40Ah",
+      "polia": {
+        "shortDescription": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        },
+        "description": {
+          "pred": "český text",
+          "po": "slovenčina, AI štýl"
+        }
+      }
+    }
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvale",
+  "navrat": "nie je potrebný"
+}
