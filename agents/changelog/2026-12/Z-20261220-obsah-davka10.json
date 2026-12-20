@@ -1,0 +1,75 @@
+{
+ "id": "Z-20261220-obsah-davka10",
+ "datum": "2026-12-20",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad českých textov filtra ZD-153 a hrotov W5-1, W4-1 do slovenčiny",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06540175",
+   "guid": "de35a5d4-93db-11f1-9904-bc2411833e01",
+   "model": "ZD-153",
+   "polia": {
+    "name": {
+     "pred": "české/nevhodné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české/nevhodné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české/nevhodné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české/nevhodné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/nevhodné znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06540220",
+   "guid": "a8bb2c08-93db-11f1-b123-bc2411833e01",
+   "model": "W5-1",
+   "polia": {
+    "shortDescription": {
+     "pred": "české/nevhodné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/nevhodné znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06540183",
+   "guid": "062dc4f4-93dc-11f1-b96e-bc2411833e01",
+   "model": "W4-1",
+   "polia": {
+    "shortDescription": {
+     "pred": "české/nevhodné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/nevhodné znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodné texty v histórii Shoptetu"
+}
