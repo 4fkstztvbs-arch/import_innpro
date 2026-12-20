@@ -1,0 +1,17 @@
+{
+  "id": "Z-20261220-obsah-davka1",
+  "datum": "2026-12-20",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (zápis popisov)",
+  "zhrnutie": "Preklad českého dlhého popisu stabilizátorov Kemot SER-2000-W a SER-5000-S do slovenčiny v AI štýle (krátke popisy boli už slovenské).",
+  "polozky": [
+    {"typ": "produkt", "kod": "AT_LEC-URZ3439-2000-W", "guid": "7c85775a-b173-11f1-bb05-bc2411833e01", "model": "Kemot SER-2000-W", "polia": {"description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}},
+    {"typ": "produkt", "kod": "AT_LEC-URZ3438-5000-S", "guid": "55f34c06-a805-11f1-a2b3-bc2411e8af0e", "model": "Kemot SER-5000-S", "polia": {"description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}}
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalá zmena",
+  "navrat": "pôvodný text v zdroji dodávateľa Atos Elektro"
+}
