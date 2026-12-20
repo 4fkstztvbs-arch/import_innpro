@@ -1,0 +1,17 @@
+{
+  "id": "Z-20261220-obsah-davka6",
+  "datum": "2026-12-20",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (zápis popisov a názvov, URL sa nemení)",
+  "zhrnutie": "Preklad českého názvu, meta údajov, krátkeho a dlhého popisu spájkovacej pištole Atos ZD-555 a odsávača výparov ZD-153A do slovenčiny v AI štýle.",
+  "polozky": [
+    {"typ": "produkt", "kod": "AT_TIP-06530099", "guid": "9398e6c6-93db-11f1-8a95-bc2411833e01", "model": "Atos ZD-555", "polia": {"name": {"pred": "Spájkovačka Atos Pájka ZD-555", "po": "Spájkovacia pištoľ Atos ZD-555 s podávačom drôtu, 30/60 W"}, "metaTitle": {"pred": "Spájkovačka Atos Pájka ZD-555", "po": "Spájkovacia pištoľ Atos ZD-555 s podávačom drôtu, 30/60 W"}, "metaDescription": {"pred": "mix SK/CZ šablóna", "po": "slovenská meta description"}, "shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}},
+    {"typ": "produkt", "kod": "AT_TIP-06530061", "guid": "7f787c1a-93db-11f1-b204-bc2411833e01", "model": "Atos ZD-153A", "polia": {"name": {"pred": "Spájkovačka Odsávač pájecích zplodin ZD-153 A, antistatické provedenia", "po": "Odsávač spájkovacích výparov ZD-153 A, antistatické prevedenie"}, "metaTitle": {"pred": "Spájkovačka Odsávač pájecích zplodin ZD-153 A, antistatické", "po": "Odsávač spájkovacích výparov ZD-153 A, antistatický"}, "metaDescription": {"pred": "mix SK/CZ šablóna", "po": "slovenská meta description"}, "shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}}
+  ],
+  "overenie": "product_update vrátil updatedFields; URL (indexName) nezmenená",
+  "trvanlivost": "trvalá zmena",
+  "navrat": "pôvodný text v zdroji dodávateľa Atos Elektro"
+}
