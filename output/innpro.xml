@@ -9457,6 +9457,7 @@ ABS
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -49459,6 +49460,7 @@ Počet kusov
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.37</WEIGHT></LOGISTIC>
@@ -88955,10 +88957,12 @@ Hmotnosť
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>48.90</PRICE_VAT>
 <PURCHASE_PRICE>34.58</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -110143,6 +110147,7 @@ Niimbot D110/D11
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -120666,10 +120671,12 @@ Dancing Circle
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.60</PRICE_VAT>
 <PURCHASE_PRICE>2.52</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -126895,6 +126902,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -126995,6 +127003,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
@@ -131699,6 +131708,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.19</WEIGHT></LOGISTIC>
@@ -139704,119 +139714,6 @@ Obsah balenia
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[BlitzWolf BW-VS4 120" projection screen. | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[BlitzWolf BW-VS4 120" projection screen.. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Dreame Z30 cordless upright vacuum cleaner]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Dreame Z30 cordless upright vacuum cleaner With Dreame, cleaning is no longer an onerous chore. The Z30 cordless upright vacuum cleaner provides suction power of 28,000 Pa and effectively filters…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Dreame Z30 cordless upright vacuum cleaner</h3>
-<p>With Dreame, cleaning is no longer an onerous chore. The Z30 cordless upright vacuum cleaner provides suction power of 28,000 Pa and effectively filters even the finest dust particles. Thanks to intelligent sensors and automatic adjustment of suction power, the device adjusts its performance to different surfaces. One charge guarantees up to 90 minutes of uninterrupted operation. The LCD display allows convenient access to relevant information. The kit comes with practical accessories, such as multifunctional brushes and a pet hair removal tool. Maintenance of the various components will not be difficult for you.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/6924/8064/3.jpg"/>
-</p><h3>Surprising performance</h3>
-<p>With its powerful brushless motor and impressive suction power of up to 28,000 Pa, the Dreame Z30 upright vacuum sets new standards of efficiency. The device precisely removes all debris, ensuring pristine cleanliness in every nook and cranny. In addition, the 3,200 mAh battery, which consists of 8 cells, allows for up to 90 minutes of uninterrupted operation - from now on you will clean your entire house with precision. The time it takes for the battery to renew its energy is about 4 hours.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/6924/8064/9.jpg"/>
-</p><h3>Effective filtration</h3>
-<p>Take care of the clean air in your home. The Dreame Z30 cordless upright vacuum cleaner effectively eliminates dust, dirt and bacteria, providing a filtration efficiency of 99.99%. The HEPA filter precisely absorbs particles larger than 0.1 micrometers in diameter. Finally, you can breathe a sigh of relief!</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/6924/8064/8.jpg"/>
-</p><h3>Modern technologies</h3>
-<p>The Dreame Z30 vacuum cleaner uses an advanced automatic particle size detection system that intelligently adjusts suction power for optimal and efficient cleaning. Thanks to internal infrared sensors, the device identifies particles as small as 10 micrometers and automatically adjusts the power according to their size. Cleaning results are continuously displayed on the LCD screen, which allows you to monitor the vacuum cleaner's performance.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/6924/8064/4.jpg"/>
-</p><h3>Two main brushes</h3>
-<p>The Z30 guarantees comprehensive cleaning thanks to two interchangeable main brushes with LED illumination. The blue-green LEDs effectively increase visibility in poorly lit areas and make it easier to eliminate dirt. The multi-function brush performs well on both carpets and hard floors. The accessory easily removes dirt and is resistant to hair entanglement. Its adjustable design allows you to effectively clean even very fluffy carpets. The soft brush, on the other hand, is ideal for hard floors and reduces the distance from the wall to just 7 mm, enabling thorough cleaning at edges and corners.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/6924/8064/14.jpg"/>
-</p><h3>Practical accessories included</h3>
-<p>A set of various attachments makes the Dreame Z30 ready to tackle any task. The pet hair removal tool allows you to eliminate lingering pet fur. The rotating soft brush provides gentle and thorough cleaning, making it ideal for delicate surfaces such as car dashboards and computer keyboards. The motorized mini brush prevents hair from becoming entangled and effectively removes hair, dust and debris from furniture. The multifunctional tool reaches nooks and crannies and hard-to-reach places, while the soft brush allows you to get rid of dust particles from desks, as well as clean windows and doors.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/6924/8064/13.jpg"/>
-</p><h3>Easy to use and store</h3>
-<p>The included adapter attaches to the top of the tube to enjoy convenient cleaning of the whole house. The foldable design of the tube allows you to clean hard-to-reach areas and eliminates the need to bend down. All vacuum cleaner components can be stored on a special base for easy organization. The solution used eliminates the need to drill holes in the walls for traditional attachment of accessories and allows you to maintain the aesthetics of the interior.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/6924/8064/2.jpg"/>
-</p>
-<h3>Included:</h3>
-<ul class="list-disc pl-5"><li>Bezprzewodowy odkurzacz pionowy Dreame Z30</li><li>Multifunctional brush with illumination</li><li>Soft brush with illumination</li><li>Motorized mini brush</li><li>Multifunction tool</li><li>Rotating soft dust brush</li><li>Pet hair removal tool</li><li>Extension hose</li><li>Soft dusting brush</li><li>Extension arm</li><li>Adapter</li><li>Base (for vacuum cleaner body and accessories)</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Manufacturer</th><td>Dreame</td></tr><tr><th>Model</th><td>Z30</td></tr><tr><th>Suction power</th><td>28 000 Pa</td></tr><tr><th>Operating time</th><td>Up to 90 min</td></tr><tr><th>Dust container capacity</th><td>600 ml</td></tr><tr><th>Mopping function</th><td>No</td></tr><tr><th>Battery capacity</th><td>8x3200 mAh</td></tr><tr><th>Charging time</th><td>Approx. 4h</td></tr><tr><th>Weight</th><td>2.20 kg</td></tr><tr><th>Filter type</th><td>HEPA</td></tr><tr><th>Features</th><td>LCD display, LED backlight, undercoat removal tool</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=53275_44273_spa_53ae1e08dd83d5ac74333d8dc8109c68" target="_blank" rel="noopener">Stiahnuť dokument 1</a></p><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=53472_44273_eng_2758fecc342fd528d3aca7e26abf2cda" target="_blank" rel="noopener">Stiahnuť dokument 2</a></p><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=53473_44273_cze_af00534ececf9237346e8f45955cdd04" target="_blank" rel="noopener">Stiahnuť dokument 3</a></p><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=53474_44273_hun_8d2d743e599b6274116fb4acc9a6495e" target="_blank" rel="noopener">Stiahnuť dokument 4</a></p><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=53475_44273_rum_4ad691d8bde38788eef5f44011d2fc22" target="_blank" rel="noopener">Stiahnuť dokument 5</a></p><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=53476_44273_slo_f2764278ce2bba5f73dfcad911c74700" target="_blank" rel="noopener">Stiahnuť dokument 6</a></p><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=53477_44273_gre_582fe16bbcd444a0ee5665114f51073f" target="_blank" rel="noopener">Stiahnuť dokument 7</a></p><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=70867_44273_pol_79cb0af22269bfa8f20e132b58429ea3" target="_blank" rel="noopener">Stiahnuť dokument 8</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/vysavace/">Vysávače</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[DREAME]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>065367</CODE>
-<EAN>6976233677231</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Dreame Z30 cordless upright vacuum cleaner - obrázok 1">https://b2b.innpro.sk/hpeciai/b8baf7e279b9b39a2dbe2ccd64919de9/44273_5.jpg</IMAGE>
-  <IMAGE description="Dreame Z30 cordless upright vacuum cleaner - obrázok 2">https://b2b.innpro.sk/hpeciai/75019585fb9c122bf27a82dcd1ddbca9/44273_1.jpg</IMAGE>
-  <IMAGE description="Dreame Z30 cordless upright vacuum cleaner - obrázok 3">https://b2b.innpro.sk/hpeciai/ca68e8508d4d5b419a394eef465152f3/44273_3.jpg</IMAGE>
-  <IMAGE description="Dreame Z30 cordless upright vacuum cleaner - obrázok 4">https://b2b.innpro.sk/hpeciai/daf142a86fe5cf15dd80c71b8d8701af/44273_10.jpg</IMAGE>
-  <IMAGE description="Dreame Z30 cordless upright vacuum cleaner - obrázok 5">https://b2b.innpro.sk/hpeciai/1d32008ab103093a6d54ad99b81ef197/44273_2.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pojemność akumulatora]]></NAME>
-    <VALUE><![CDATA[3200]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Čas nabíjania (h)]]></NAME>
-    <VALUE><![CDATA[4]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Moc zasilacza]]></NAME>
-    <VALUE><![CDATA[Na akumulátory]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Ďalšie funkcie]]></NAME>
-    <VALUE><![CDATA[Vymeniteľné trysky]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Mokré čistenie]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Mopowanie]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Sací výkon (Pa)]]></NAME>
-    <VALUE><![CDATA[28 000]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Prevádzkový čas (min)]]></NAME>
-    <VALUE><![CDATA[do 90]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita nádoby na prach (l)]]></NAME>
-    <VALUE><![CDATA[0,6]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>10.10</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>414.50</PRICE_VAT>
-<PURCHASE_PRICE>293.01</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Dreame Z30 cordless upright vacuum cleaner | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Dreame Z30 cordless upright vacuum cleaner: pojemność akumulatora 3200, čas nabíjania (h) 4, moc zasilacza Na akumulátory. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Dreame Z20 cordless upright vacuum cleaner]]></NAME>
@@ -150812,65 +150709,6 @@ Obsah balenia:
 <META_DESCRIPTION><![CDATA[Subwoofer Edifier Airpulse SW8 (čierny): značka Edifier, druh aktywny, moc znamionowa rms 160. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Torras Ostand R Fusion Series Case for iPhone 16 Pro (blue)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Torras Ostand R Fusion Case for iPhone 16 Pro (Blue) The TORRAS Ostand R Fusion case is designed for maximum protection of your iPhone 16 Pro. Made of durable materials, it provides effective…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Torras Ostand R Fusion Case for iPhone 16 Pro (Blue)</h3>
-<p>The TORRAS Ostand R Fusion case is designed for maximum protection of your iPhone 16 Pro. Made of durable materials, it provides effective protection against drops, scratches and other damage. Its slim design does not add unnecessary bulk, so your phone retains its original silhouette while being fully protected.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/9264/10827/5.jpg"/>
-</p><h3>Convenience in any position - 360° rotation</h3>
-<p>Thanks to its innovative 360-degree rotating ring design, the TORRAS Ostand R Fusion case offers unparalleled convenience. You can position your phone at any angle, making watching videos, video calls or browsing the Internet even more comfortable. This feature also allows you to hold the phone securely in your hand, reducing the risk of accidentally dropping it.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/9264/10827/1.jpg"/>
-</p><h3>Magnetic grip</h3>
-<p>The case is equipped with strong magnets that provide a stable attachment to both car mounts and other magnetic accessories. You can use your phone without worry while driving, working out on a stationary bike, or just relaxing with the device in your hand - the strong magnet will ensure that the phone stays in place, regardless of the conditions.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/9264/10827/3.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Manufacturer</th><td>Torras</td></tr><tr><th>Model</th><td>Ostand R Fusion</td></tr><tr><th>Color</th><td>Blue</td></tr><tr><th>Compatibility</th><td>iPhone 16 Pro</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/puzdra-na-mobily/">Puzdrá na mobilné telefóny</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Torras]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>069970</CODE>
-<EAN>6970592331674</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Puzdrá na mobilné telefóny]]></CATEGORY><CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY><CATEGORY><![CDATA[Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom]]></CATEGORY></CATEGORIES>
-<IMAGES>
-  <IMAGE description="Torras Ostand R Fusion Series Case for iPhone 16 Pro (blue)">https://b2b.innpro.sk/hpeciai/8cd11f2b8bb29a7a39e508df1235b399/45959_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[Inne [slo] (1)]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[modrá]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>15.00</PRICE_VAT>
-<PURCHASE_PRICE>10.69</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Torras Ostand R Fusion Series Case for iPhone 16… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Torras Ostand R Fusion Series Case for iPhone 16 Pro (blue): kompatibilita Inne [slo] (1). PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Torras Ostand Pro Case for iPhone 16 Plus (Black)]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Torras Ostand Pro Case for iPhone 16 Plus (Black) TORRAS Ostand Pro is a case designed with your iPhone 16 Plus in mind that provides unparalleled protection. Created with scratch- and…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Torras Ostand Pro Case for iPhone 16 Plus (Black)</h3>
@@ -156405,14 +156243,14 @@ Obsah balenia:
 </tbody>
 </table>
 </div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace/">Kuchynské roboty a krájače</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace-mixery-a-slahace/">Mixéry a šľahače</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[amzchef]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>069813</CODE>
 <EAN>0798038994353</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Mixéry a šľahače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
 <IMAGES>
   <IMAGE description="Šálkový mixér AMZCHEF ZM5003-GA (sivý)">https://b2b.innpro.sk/hpeciai/237d60397f393b52a57322fa10c3cce4/46534_1.jpg</IMAGE>
 </IMAGES>
@@ -165648,6 +165486,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -175245,6 +175084,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -175967,14 +175807,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73561_48996_pol_6132b894596c1c6844bb93bfeadf6feb" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/tasky-a-kufre-pre-drony/">Tašky a kufre pre drony</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ochranne-skla-a-folie-pre-kamery/">Ochranné sklá a fólie pre kamery</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>073522</CODE>
 <EAN>5907085523224</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Skladovacie vrecko Sunnylife DJI NEO">https://b2b.innpro.sk/hpeciai/6b6d25ced5585c70114bf3eee2764d0d/48996_1.jpg</IMAGE>
@@ -208503,6 +208343,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.01</WEIGHT></LOGISTIC>
@@ -213365,6 +213206,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -232565,6 +232407,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.26</WEIGHT></LOGISTIC>
@@ -261042,10 +260885,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>75.50</PRICE_VAT>
 <PURCHASE_PRICE>53.35</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -272842,6 +272687,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
@@ -272918,6 +272764,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -288911,10 +288758,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>1</FREE_SHIPPING>
 <PRICE_VAT>186.00</PRICE_VAT>
 <PURCHASE_PRICE>131.61</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -333828,6 +333677,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.76</WEIGHT></LOGISTIC>
@@ -349434,6 +349284,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.30</WEIGHT></LOGISTIC>
@@ -352787,6 +352638,66 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Infračervený teplomer Uni-T UT302A+. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
+<NAME><![CDATA[Filament Sunlu PETG (zelený)]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Filament Sunlu PETG (zelený) Filament Sunlu PETG v bielej farbe je vynikajúcou voľbou pre tých, ktorí od 3D tlače očakávajú nielen esteticky príťažlivé výsledky, ale aj vysokú odolnosť hotových…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Filament Sunlu PETG (zelený)</h3>
+<p>Filament Sunlu PETG v bielej farbe je vynikajúcou voľbou pre tých, ktorí od 3D tlače očakávajú nielen esteticky príťažlivé výsledky, ale aj vysokú odolnosť hotových modelov. Materiál sa vyznačuje vynikajúcou priľnavosťou medzi vrstvami, čo sa prejavuje hladkými, konzistentnými a pevnými výtlačkami s veľmi dobrou konštrukčnou integritou. Tým sa znižuje riziko deformácie, vďaka čomu je celý proces tlače predvídateľnejší a pohodlnejší. Je to filament, ktorý preukáže svoju hodnotu všade tam, kde záleží na kvalite, odolnosti a dôvere vo výsledok.</p>
+<p>
+<img alt="Farebné vlákna a hotové figúrky robotov a dekoratívne vázy na svetlom pozadí." border="0" src="https://assets.innpro.pl/20628/27439/1.jpg"/>
+</p><h3>Odolnosť, ktorá obstojí v skúške času</h3>
+<p>PETG je známy svojou odolnosťou a v tomto ohľade prekonáva mnoho iných populárnych vlákien. Sunlu PETG vám umožňuje vytvárať odolné, robustné diely, ktoré vydržia každodenné používanie, čo ho robí ideálnym pre tlač komponentov vystavených veľkým zaťaženiam a intenzívnemu používaniu. Vysoká odolnosť proti nárazom znamená, že výtlačky lepšie odolávajú nárazom, otrasom alebo náhodným pádom a zachovávajú si svoj tvar bez prasklín alebo poškodenia. Je to ideálna voľba pre projekty, kde záleží na vzhľade, funkčnosti aj životnosti.</p>
+<p>
+<img alt="Cievky tmavohnedého, fialového a modrého vlákna spolu s modelom pretekárskeho auta na pozadí balónov." border="0" src="https://assets.innpro.pl/20628/27439/2.jpg"/>
+</p><h3>Vždy odolné výtlačky</h3>
+<p>Hotové modely vyrobené z PETG si dlho zachovávajú svoje vlastnosti, vďaka čomu je tento materiál veľmi univerzálny v použití. Filament Sunlu PETG je vhodný na vytváranie funkčných interiérových prvkov aj dielov určených na vonkajšie použitie, kde je odolnosť voči poveternostným vplyvom nevyhnutná. Je to riešenie pre používateľov, ktorí chcú tlačiť odolné, pružné modely pripravené na použitie v náročnejších prostrediach.</p>
+<p>
+<img alt="Biela 3D tlačiareň vedľa veľkého čierneho ozubeného kolesa a cievok materiálu na drevenej pracovnej doske v dielni." border="0" src="https://assets.innpro.pl/20628/27439/3.jpg"/>
+</p>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>Sunlu</td></tr><tr><th>Model</th><td>PETG G</td></tr><tr><th>Farba</th><td>Zelená</td></tr><tr><th>Hustota</th><td>1,27 g/cm³</td></tr><tr><th>Teplota zmäknutia podľa Vicata</th><td>68 °C</td></tr><tr><th>Teplota tepelnej deformácie</th><td>68 °C</td></tr><tr><th>Teplota topenia</th><td>195 °C</td></tr><tr><th>Rýchlosť toku taveniny</th><td>5,3 g/10 min</td></tr><tr><th>Pevnosť v ťahu</th><td>53 MPa</td></tr><tr><th>Predĺženie pri zlome</th><td>17,3 %</td></tr><tr><th>Pevnosť v ohybe</th><td>77 MPa</td></tr><tr><th>Modul ohybu</th><td>2226 MPa</td></tr><tr><th>Rázová pevnosť</th><td>2,7 kJ/m</td></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/petg-filamenty/">PETG filamenty</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Sunlu]]></MANUFACTURER>
+<WARRANTY>12</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>085182</CODE>
+<EAN>6933582315078</EAN>
+<CATEGORIES><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna > PETG filamenty]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna]]></CATEGORY></CATEGORIES>
+<HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
+<IMAGES>
+  <IMAGE description="PETG vlákno Sunlu (zelené) - obrázok 1">https://b2b.innpro.sk/hpeciai/df5f26dbc0a7649e81b175dc89790416/58092_1.jpg</IMAGE>
+  <IMAGE description="PETG vlákno Sunlu (zelené) - obrázok 2">https://b2b.innpro.sk/hpeciai/a44622c15ef6a21b23720b95eafcec2c/58092_2.jpg</IMAGE>
+  <IMAGE description="PETG vlákno Sunlu (zelené) - obrázok 3">https://b2b.innpro.sk/hpeciai/702b025aed90c18d27fd631fcf76250b/58092_3.jpg</IMAGE>
+  <IMAGE description="PETG vlákno Sunlu (zelené) - obrázok 4">https://b2b.innpro.sk/hpeciai/ebd8d3fe6eb4bd7a57ac38347800d739/58092_4.jpg</IMAGE>
+  <IMAGE description="PETG vlákno Sunlu (zelené) - obrázok 5">https://b2b.innpro.sk/hpeciai/e58b1e91837ec10b47a7340a30456c6a/58092_5.jpg</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Druh]]></NAME>
+    <VALUE><![CDATA[PETG]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>1.32</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>12.00</PRICE_VAT>
+<PURCHASE_PRICE>8.46</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[PETG vlákno Sunlu (zelené) | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[PETG vlákno Sunlu (zelené): druh PETG. PremiumStore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
 <NAME><![CDATA[Filament Sunlu PETG (azúrový)]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Filament Sunlu PETG (cyan) Filament Sunlu PETG v bielej farbe je vynikajúcou voľbou pre tých, ktorí od 3D tlače očakávajú nielen esteticky príťažlivé výsledky, ale aj vysokú odolnosť hotových…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Filament Sunlu PETG (cyan)</h3>
@@ -354564,70 +354475,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Dvojfarebná vlákna Sunlu PLA+ Silk (červená a zlatá) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Dvojfarebná vlákna Sunlu PLA+ Silk (červená a zlatá): druh PLA. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Dvojfarebný hodvábny filament Sunlu PLA+ (červený a modrý)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Dvojfarebné vlákno Sunlu PLA+ Silk (červená-modrá) Dvojfarebné vlákno Sunlu PLA+ Silk v červenej a modrej farbe je určené pre tých, ktorí chcú svojim 3D výtlačkom dodať jedinečný a pôsobivejší…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Dvojfarebné vlákno Sunlu PLA+ Silk (červená-modrá)</h3>
-<p>Dvojfarebné vlákno Sunlu PLA+ Silk v červenej a modrej farbe je určené pre tých, ktorí chcú svojim 3D výtlačkom dodať jedinečný a pôsobivejší vzhľad. Vďaka technológii Multi Color vám jediné vlákno umožňuje dosiahnuť viacfarebné výsledky a hotové modely menia svoj vzhľad v závislosti od uhla dopadu svetla a uhla pohľadu. Je to skvelá voľba pre dekoratívne projekty, figúrky, gadgety, prototypy a všetky projekty, kde záleží na presnosti aj originálnom vizuálnom efekte.</p>
-<p>
-<img alt="Dve cievky farebného vlákna ležiace na lesklom, tmavom materiáli vedľa malých figúrok." border="0" src="https://assets.innpro.pl/20675/27487/2.jpg"/>
-</p><h3>Hedvábny lesk a hladký povrch</h3>
-<p>Filament vyniká svojou elegantnou, hodvábnou textúrou a hladkým povrchom, ktorý dodáva výtlačkom estetický vzhľad. Živé, pútavé farby v kombinácii s lesklým povrchom dodávajú projektom pôsobivý vzhľad hneď po vytlačení, bez potreby dodatočného leštenia. Vďaka tomu získa každý projekt umeleckejší a ušľachtilejší charakter, pričom ušetríte čas potrebný na dodatočné spracovanie.</p>
-<p>
-<img alt="Súbor farebných figúrok zvierat a váz usporiadaných na cievkach tlačového materiálu." border="0" src="https://assets.innpro.pl/20675/27487/3.jpg"/>
-</p><h3>Vyššia pevnosť, flexibilita a odolnosť</h3>
-<p>Sunlu Silk PLA+ nielenže dodáva vašim výtlačkom atraktívny vzhľad, ale tiež zlepšuje ich mechanické vlastnosti. Materiál ponúka až 50-násobnú pevnosť v porovnaní so štandardným PLA, vďaka čomu je vysoko flexibilný bez rizika zlomenia, odolný voči nárazom bez praskania a vyznačuje sa vynikajúcou pevnosťou v tlaku. Toto vlákno sa hodí ako na vytváranie pôsobivých výstavných modelov, tak aj na náročnejšie projekty, kde záleží na trvanlivosti hotového výtlačku.</p>
-<p>
-<img alt="Záber zblízka na modro-ružovú figúrku rozprávkovej bytosti s lesklým, kovovým povrchom." border="0" src="https://assets.innpro.pl/20675/27487/4.jpg"/>
-</p><h3>Široká kompatibilita s FDM tlačiarňami</h3>
-<p>Filament bol navrhnutý pre stabilnú a bezproblémovú prevádzku. Rozmerová presnosť +/- 0,02 mm, nízka zmršťovateľnosť a rovnomerný priemer zabezpečujú plynulé podávanie materiálu a spoľahlivé výsledky tlače. Minimálne odchýlky v priemere zvyšujú kompatibilitu so širokou škálou zariadení, preto Sunlu PLA+ Silk Dual Color funguje perfektne s väčšinou FDM 3D tlačiarní, vrátane modelov od Bambu Lab, Creality, Prusa a Anycubic. Je to riešenie, ktoré spája pôsobivý vzhľad, vysokú kvalitu a pohodlie každodenného používania.</p>
-<p>
-<img alt="Koláž so šiestimi rôznymi lesklými figúrkami, vrátane vtáka, lebky v prilbe a draka." border="0" src="https://assets.innpro.pl/20675/27487/5.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Sunlu</td></tr><tr><th>Model</th><td>PLA+ Silk DC R Blu</td></tr><tr><th>Farba</th><td>Červeno-modrá</td></tr><tr><th>Hustota</th><td>1,23 g/cm³</td></tr><tr><th>Teplota zmäkčenia podľa Vicata</th><td>54 °C</td></tr><tr><th>Teplota tepelnej deformácie</th><td>57±3 °C</td></tr><tr><th>Teplota topenia</th><td>164 °C</td></tr><tr><th>Rýchlosť toku taveniny</th><td>7±2,5 g/10 min</td></tr><tr><th>Pevnosť v ťahu</th><td>50±4 MPa</td></tr><tr><th>Predĺženie pri zlome</th><td>11±3%</td></tr><tr><th>Pevnosť v ohybe</th><td>78±5 MPa</td></tr><tr><th>Modul pružnosti v ohybe</th><td>2600±300 MPa</td></tr><tr><th>Odolnosť proti nárazu (X-Y)</th><td>78±5 kJ/m²</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/pla-filamenty/">PLA filamenty</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Sunlu]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>085216</CODE>
-<EAN>6933582316617</EAN>
-<CATEGORIES><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna > PLA filamenty]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna]]></CATEGORY></CATEGORIES>
-<HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Dvojfarebná niť Sunlu PLA+ Silk (červená a modrá) - obrázok 1">https://b2b.innpro.sk/hpeciai/32051a171d67bf20cd9838527edfa9b0/58126_1.jpg</IMAGE>
-  <IMAGE description="Dvojfarebná niť Sunlu PLA+ Silk (červená a modrá) - obrázok 2">https://b2b.innpro.sk/hpeciai/0def23b767239004f1cc123d0b26a0d0/58126_2.jpg</IMAGE>
-  <IMAGE description="Dvojfarebná niť Sunlu PLA+ Silk (červená a modrá) - obrázok 3">https://b2b.innpro.sk/hpeciai/af59925c566c173bd904b14d1c1e6eb9/58126_3.jpg</IMAGE>
-  <IMAGE description="Dvojfarebná niť Sunlu PLA+ Silk (červená a modrá) - obrázok 4">https://b2b.innpro.sk/hpeciai/013305f94676a5ad6815e75860a656aa/58126_4.jpg</IMAGE>
-  <IMAGE description="Dvojfarebná niť Sunlu PLA+ Silk (červená a modrá) - obrázok 5">https://b2b.innpro.sk/hpeciai/83994d0b89fc6f4f3f514450e0a4d779/58126_5.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[PLA]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.30</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>14.00</PRICE_VAT>
-<PURCHASE_PRICE>9.91</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Dvojfarebná niť Sunlu PLA+ Silk (červená a modrá) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Dvojfarebná niť Sunlu PLA+ Silk (červená a modrá): druh PLA. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Recenzia zariadenia SMD Uni-T UT116A]]></NAME>
@@ -359086,6 +358933,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.59</WEIGHT></LOGISTIC>
@@ -359176,6 +359024,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.62</WEIGHT></LOGISTIC>
@@ -365041,6 +364890,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.33</WEIGHT></LOGISTIC>
@@ -368681,6 +368531,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>29.72</WEIGHT></LOGISTIC>
@@ -378753,6 +378604,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
@@ -406525,6 +406377,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
@@ -415117,7 +414970,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <UNIT>ks</UNIT>
 <CODE>086522</CODE>
 <EAN>6955974968006</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="UV-C lampa SUNSUN CUV-224">https://b2b.innpro.sk/hpeciai/9fecc4d824e46ae871a5539b64c058f3/60029_1_1.webp</IMAGE>
 </IMAGES>
@@ -421335,14 +421191,18 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=77808_60111_pol_540c4826c7850b2412dcfeb601c3956f" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zvonceky-2/">Domové a video zvončeky</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ip-kamery-3/">Wi-Fi kamery pre domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088131</CODE>
 <EAN>0810150546163</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Domové a video zvončeky]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>1899</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Inteligentný videozvonček SwitchBot - obrázok 1">https://b2b.innpro.sk/hpeciai/b4ed1d459b3cd207b30411aa53005ad8/60111_1.webp</IMAGE>
@@ -448063,6 +447923,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -450006,6 +449867,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.16</WEIGHT></LOGISTIC>
@@ -451038,6 +450900,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -451196,6 +451059,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -474069,10 +473933,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.04</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>5.30</PRICE_VAT>
 <PURCHASE_PRICE>3.75</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -485563,10 +485429,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>23.50</PRICE_VAT>
 <PURCHASE_PRICE>16.57</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -487645,10 +487513,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>42.50</PRICE_VAT>
 <PURCHASE_PRICE>30.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -489143,14 +489013,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=79594_62168_pol_4431672652bc61f25e5e158fab7298c2" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/smart-ovladace-a-panely/">Smart ovládače a panely</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/smart-domacnost/">Smart domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>12</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>090614</CODE>
 <EAN>0810150549775</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart ovládače a panely]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Klávesnica pre SwitchBot Keypad Vision Pro - obrázok 1">https://b2b.innpro.sk/hpeciai/32260ba839aa5437fcd4febd6ba6a63f/62168_1.jpg</IMAGE>
   <IMAGE description="Klávesnica pre SwitchBot Keypad Vision Pro - obrázok 2">https://b2b.innpro.sk/hpeciai/7cd60eba0c33efe8632733b843cd806d/62168_2.jpg</IMAGE>
@@ -511301,81 +511174,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[projekčná podložka GODOX AK-R21 | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[projekčná podložka GODOX AK-R21. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Kompletná sada posuvných lišt GODOX AK-S]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Kompletná sada filtrov GODOX AK-S Sada filtrov AK-S je kompletná sada určená na použitie s projekčným nástavcom AK-R21 (predáva sa samostatne). Súprava obsahuje 6 sád diafilmov s označením AK-S01,…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Kompletná sada filtrov GODOX AK-S</h3>
-<p>Sada filtrov AK-S je kompletná sada určená na použitie s projekčným nástavcom AK-R21 (predáva sa samostatne). Súprava obsahuje 6 sád diafilmov s označením AK-S01, AK-S02, AK-S03, AK-S04, AK-S05 a AK-S06, z ktorých každá obsahuje 10 vzorov. Celkovo získate až 60 jedinečných šablón, ktoré vám umožnia vytvárať rôznorodé svetelné efekty a ľahko prispôsobiť projekciu charakteru podujatia, fotenia alebo projektu. Ide o ideálne riešenie pre tých, ktorí chcú mať k dispozícii široký výber efektov bez nutnosti kupovať jednotlivé sady.</p>
-<p>
-<img alt="Súprava diapozitívov GODOX AK-S na sivom pozadí" border="0" src="https://assets.innpro.pl/23391/30652/2.jpg"/>
-</p><h3>Kompletná sada pre kreatívnu prácu</h3>
-<p>Kompletná sada AK-S ponúka najväčšiu flexibilitu pri práci s projekčnou fóliou AK-R21, keďže poskytuje prístup k celej kolekcii dostupných vzorov. Vďaka veľkému počtu šablón môžete rýchlo meniť efekty a prispôsobovať ich rôznym scénam, čo vám umožní dosiahnuť kreatívnejšie a pestrejšie výsledky. Originálne balenie uľahčuje uskladnenie celej sady a pomáha udržiavať vaše príslušenstvo prehľadne usporiadané. Sada obsahuje všetky série diapozitívov od AK-S01 po AK-S06, čím vám hneď poskytuje plný výber efektov pripravených na okamžité použitie.</p>
-<p>
-<img alt="Žena pózujúca pred fialovým abstraktným pozadím" border="0" src="https://assets.innpro.pl/23391/30652/1.jpg"/>
-</p>
-<h3>Obsah balenia</h3>
-<ul class="list-disc pl-5"><li>Sada 6 diafilmov (AK-S01, AK-S02, AK-S03, AK-S04, AK-S05, AK-S06)</li><li>Obal výrobcu</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>GODOX</td></tr><tr><th>Model</th><td>AK-S</td></tr><tr><th>Určenie použitia</th><td>Projekčný nástavec AK-R21 (predáva sa samostatne)</td></tr><tr><th>Označenia súpravy</th><td>AK-S01, AK-S02, AK-S03, AK-S04, AK-S05, AK-S06</td></tr><tr></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/prislusenstvo-pre-fotoaparaty-a-akcne-kamery/">Príslušenstvo pre fotoaparáty a akčné kamery</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[GODOX]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>091071</CODE>
-<EAN>6952344228715</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY>
-  <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
-  <CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Kompletná sada posuvných lišt GODOX AK-S - obrázok 1">https://b2b.innpro.sk/hpeciai/b423edbc7ae86a4037efd825ec5bcc8e/62835_1_1.webp</IMAGE>
-  <IMAGE description="Kompletná sada posuvných lišt GODOX AK-S - obrázok 2">https://b2b.innpro.sk/hpeciai/e4d06b6c2ff3d77551d9b3a1cc0d4ad9/62835_2_1.webp</IMAGE>
-  <IMAGE description="Kompletná sada posuvných lišt GODOX AK-S - obrázok 3">https://b2b.innpro.sk/hpeciai/f1f63d86adbf51c530a320617ad9135f/62835_3_1.webp</IMAGE>
-  <IMAGE description="Kompletná sada posuvných lišt GODOX AK-S - obrázok 4">https://b2b.innpro.sk/hpeciai/e581baf7826a2bbf1cccc2a67c06ba38/62835_4_1.webp</IMAGE>
-  <IMAGE description="Kompletná sada posuvných lišt GODOX AK-S - obrázok 5">https://b2b.innpro.sk/hpeciai/7cc43cbb3c7944319e393ad06bfc469d/62835_5_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[GODOX]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Určenie použitia]]></NAME>
-    <VALUE><![CDATA[Projekčný nástavec AK-R21 (predáva sa samostatne)]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Označenia súpravy]]></NAME>
-    <VALUE><![CDATA[AK-S01, AK-S02, AK-S03, AK-S04, AK-S05, AK-S06]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[12 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<FREE_SHIPPING>0</FREE_SHIPPING>
-<PRICE_VAT>38.50</PRICE_VAT>
-<PURCHASE_PRICE>27.05</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Kompletná sada posuvných lišt GODOX AK-S | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Kompletná sada posuvných lišt GODOX AK-S. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Sada diapozitívov GODOX AK-S01]]></NAME>
@@ -596241,6 +596039,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.12</WEIGHT></LOGISTIC>
@@ -613274,14 +613073,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87897_64814_pol_24ad3eefdfd9e4458b86ab5cd5d1eacd" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/detektory/">Detektory a lokátory</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/outdoor/">Turistika a outdoor</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[GARRETT]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>093318</CODE>
 <EAN>0786156007598</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Detektory a lokátory]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 1">https://b2b.innpro.sk/hpeciai/f177506e358e8ba9d52ced99d614d344/64814_1_1.webp</IMAGE>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 2">https://b2b.innpro.sk/hpeciai/ad6c696968907fc4cc7a65260ff6287f/64814_2_1.webp</IMAGE>
@@ -630370,131 +630172,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Computer mouse ATTACK SHARK X11Ultra (red) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Computer mouse ATTACK SHARK X11Ultra (red). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Myš ATTACK SHARK X3MAX (čierna)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Myš ATTACK SHARK X3MAX (čierna) Myš ATTACK SHARK X3MAX ponúka voľnosť pohybu a presnosť potrebnú na vykonávanie zložitých manévrov aj počas tých najdynamickejších herných situácií. Pokročilý senzor…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Myš ATTACK SHARK X3MAX (čierna)</h3>
-<p>Myš ATTACK SHARK X3MAX ponúka voľnosť pohybu a presnosť potrebnú na vykonávanie zložitých manévrov aj počas tých najdynamickejších herných situácií. Pokročilý senzor PixArt zaisťuje presné sledovanie pohybu a ľahká, odolná konštrukcia je navrhnutá tak, aby vyhovovala rôznym štýlom uchopenia. Tri režimy pripojenia a dlhá výdrž batérie na jedno nabitie zaručujú flexibilitu tak pri intenzívnych herných seansách, ako aj pri každodennom používaní počítača. Odolné spínače Omron, presné rolovacie koliesko a kvalitné klzné podložky zaisťujú pohodlné používanie. Špecializovaný softvér zároveň ponúka rozsiahle možnosti prispôsobenia nastavení výkonu myši.</p>
-<p>
-<img alt="Čierna bezdrôtová počítačová myš na čiernej podložke s geometrickým vzorom, vedľa notebooku, klávesnice a zošitu s perom." border="0" src="https://assets.innpro.pl/26385/34760/1-2b748f3c-c122-4ea8-8ccb-3fca0b3aea04.jpg"/>
-</p><h3>Bezkompromisná presnosť</h3>
-<p>Pokročilý optický senzor PixArt PAW3950 vyniká vysokou presnosťou sledovania, čo je obzvlášť dôležité pri súťažení v rýchlych hrách. Programovateľné rozlíšenie až do 42 000 DPI vám umožňuje prispôsobiť citlivosť vašim individuálnym preferenciám a špecifikám hry. Rýchlosť sledovania 750 IPS a podpora zrýchlenia až 50 G zaručujú presné sledovanie aj tých najnáhlejších pohybov ruky. Vďaka tomu je myš ideálna ako na rýchle otočky, tak aj na presné mierenie.</p>
-<p>
-<img alt="Dva zábery čiernej bezdrôtovej počítačovej myši Attack Shark, pohľad zhora a zboku, na svetlo modrom pozadí." border="0" src="https://assets.innpro.pl/26385/34760/2-b00d5e06-d277-4f33-9230-7fffe28270e0.jpg"/>
-</p><h3>Technologicky prepracovaná ľahká konštrukcia</h3>
-<p>Starostlivo navrhnuté telo bolo vytvorené pomocou inovatívnej technológie vstrekovania chladeného tekutým dusíkom. Tento proces umožnil znížiť hrúbku stien konštrukcie pri zachovaní jej vysokej odolnosti. Vďaka tomu je model ATTACK SHARK X3MAX o 30 % ľahší ako model G Pro X, čo uľahčuje rýchle manévre a znižuje namáhanie ruky počas dlhých herných sedení. Tento model je ideálny pre hry žánrov FPS, RPG, MMO, MOBA, Battle Royale a ďalšie, ktoré vyžadujú presné ovládanie kurzora.</p>
-<p>
-<img alt="Čierna bezdrôtová počítačová myš s modrou LED diódou na tmavom pozadí, s logom Attack Shark v ľavom hornom rohu." border="0" src="https://assets.innpro.pl/26385/34760/3-e148dca0-d2f4-4138-b51a-fc0defae8c74.jpg"/>
-</p><h3>Tri spôsoby pripojenia</h3>
-<p>Bezdrôtová technológia HYPERSPEED zaisťuje rýchlu komunikáciu v pásme 2,4 GHz, čo je obzvlášť užitočné pri hraní hier, ktoré vyžadujú bleskové reakcie. Myš podporuje aj Bluetooth, čo je ideálne pre každodenné používanie počítača, ako aj tradičné káblové pripojenie. Vďaka tejto univerzálnosti si môžete spôsob pripojenia ľahko prispôsobiť svojim aktuálnym potrebám. Ďalšou výhodou je vysokokapacitná batéria, ktorá poskytuje až 200 hodín prevádzky, takže sa nemusíte obávať prerušenia hry.</p>
-<p>
-<img alt="Pohľad zhora na čiernu bezdrôtovú počítačovú myš s modrým LED svetlom na tmavomodrom a striebornom pozadí." border="0" src="https://assets.innpro.pl/26385/34760/4-baee5ede-be0b-4e9a-88df-ff6a52c2a4c7.jpg"/>
-</p><h3>Kliknutia pod kontrolou</h3>
-<p>Myš je vybavená vysokokvalitnými spínačmi Omron s životnosťou presahujúcou 100 miliónov kliknutí. Vynikajú svojimi charakteristickými prevádzkovými vlastnosťami a poskytujú jasne vnímateľnú odozvu na každé stlačenie. Koliesko na scrollovanie je vybavené enkodérom F-Switch, ktorý zaručuje presné a hmatateľné kliknutia. Toto riešenie uľahčuje okrem iného plynulé prepínanie zariadení v hrách a presné scrollovanie obsahom.</p>
-<p>
-<img alt="Čierna bezdrôtová počítačová myš na drevenom stole vedľa čiernej podložky pod myš, klávesnice, knihy a kvetináča." border="0" src="https://assets.innpro.pl/26385/34760/5-a414b0a2-38ef-44a2-82c2-cc746c2b0820.jpg"/>
-</p><h3>Plynulý pohyb a ergonómia</h3>
-<p>Vysoko kvalitné kĺzacie podložky vyrobené z čistého PTFE bez akýchkoľvek prísad sú vysoko odolné proti opotrebeniu a zabezpečujú plynulý pohyb. Ich vlastnosti boli prispôsobené ultralahkej konštrukcii myši, čím sa zaručuje nielen plynulý pohyb, ale aj dostatočná kontrola pri náhlom zastavení zariadenia. Symetrický tvar tela bol navrhnutý s ohľadom na rôznorodé preferencie hráčov. Myš zaručuje pohodlnú polohu ruky bez ohľadu na to, či uprednostňujete úchop typu „claw“, „fingertip“ alebo „palm“.</p>
-<p>
-<img alt="Čierna bezdrôtová počítačová myš umiestnená na pravej strane záberu na tmavom pozadí so svietiacimi vlnami." border="0" src="https://assets.innpro.pl/26385/34760/6-dc6724b6-56e9-425d-9e85-0baa0ddaac44.jpg"/>
-</p><h3>Prispôsobte si ju podľa svojich predstáv</h3>
-<p>Špecializovaný softvér ATTACK SHARK poskytuje prístup k pokročilým nastaveniam, vďaka čomu si môžete prispôsobiť správanie myši svojmu individuálnemu hernému štýlu. Môžete programovať funkcie tlačidiel, meniť úrovne DPI, nastavovať frekvenciu odberu údajov a nastavovať vzdialenosť zdvihnutia senzora (LOD) – výšku, pri ktorej senzor prestane sledovať pohyb, keď je myš zdvihnutá z povrchu. Rozsiahle možnosti konfigurácie uľahčujú vytvorenie nastavení prispôsobených konkrétnym herným žánrom.</p>
-<p>
-<img alt="Pohľad zhora na čiernu bezdrôtovú počítačovú myš na svetlom drevenom stole vedľa šálky na kávu, rastliny, knihy a notebooku." border="0" src="https://assets.innpro.pl/26385/34760/7-fd433999-d2ad-4e62-a6e5-8695bdeb23c3.jpg"/>
-</p>
-<h3>Súčasť balenia</h3>
-<ul class="list-disc pl-5"><li>Bezdrôtová myš ATTACK SHARK X3MAX Tri-mode</li><li>Prijímač 2,4 GHz</li><li>USB kábel</li><li>Návod na použitie</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Attack Shark</td></tr><tr><th>Model</th><td>X3MAX Tri-mode</td></tr><tr><th>Farba</th><td>Biela</td></tr><tr><th>Senzor</th><td>PAW 3950MAX</td></tr><tr><th>Mikrokontrolér</th><td>BK3633</td></tr><tr><th>Mikrospínač</th><td>Spínač Omron – 100 miliónov kliknutí</td></tr><tr><th>Koleso na posúvanie</th><td>F-Switch – 2 milióny otáčok</td></tr><tr><th>Frekvencia aktualizácie</th><td>1 000 Hz</td></tr><tr><th>DPI</th><td>42 000</td></tr><tr><th>Maximálne zrýchlenie</th><td>50 G</td></tr><tr><th>Maximálna rýchlosť sledovania</th><td>750 IPS</td></tr><tr><th>Podporovaný softvér</th><td>Webový konfigurátor a softvér pre stolné počítače</td></tr><tr><th>Prijímač</th><td>Prijímač NANO</td></tr><tr><th>Typ pripojenia</th><td>Bluetooth / bezdrôtové pripojenie 2,4 GHz / káblové pripojenie</td></tr><tr><th>Kapacita batérie</th><td>300 mAh</td></tr><tr><th>Nôžky myši</th><td>PTFE klzáky</td></tr><tr><th>Rozmery</th><td>118,5 x 61 x 39,7 mm</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/herne-prislusenstvo-3/">Herné príslušenstvo pre PC</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Attack Shark]]></MANUFACTURER>
-<WARRANTY>12</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>094395</CODE>
-<EAN>6972792470931</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Myš ATTACK SHARK X3MAX (čierna)">https://b2b.innpro.sk/hpeciai/d7fab064966d3bae4945eb06f9c36119/65201_1_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Attack Shark]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[biela]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Senzor]]></NAME>
-    <VALUE><![CDATA[PAW 3950MAX]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Mikrokontrolér]]></NAME>
-    <VALUE><![CDATA[BK3633]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Mikrospínač]]></NAME>
-    <VALUE><![CDATA[Spínač Omron – 100 miliónov kliknutí]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Koleso na posúvanie]]></NAME>
-    <VALUE><![CDATA[F-Switch – 2 milióny otáčok]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Frekvencia aktualizácie]]></NAME>
-    <VALUE><![CDATA[1 000 Hz]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[DPI]]></NAME>
-    <VALUE><![CDATA[42 000]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálne zrýchlenie]]></NAME>
-    <VALUE><![CDATA[50 G]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rýchlosť sledovania]]></NAME>
-    <VALUE><![CDATA[750 IPS]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Podporovaný softvér]]></NAME>
-    <VALUE><![CDATA[Webový konfigurátor a softvér pre stolné počítače]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[Bluetooth]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[12 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.26</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>43.50</PRICE_VAT>
-<PURCHASE_PRICE>30.65</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Myš ATTACK SHARK X3MAX (čierna) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Myš ATTACK SHARK X3MAX (čierna). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Bezdrôtová myš ATTACK SHARK X5 (biela)]]></NAME>
@@ -681196,10 +680873,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>34.00</PRICE_VAT>
 <PURCHASE_PRICE>24.17</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -683304,6 +682983,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>065367</CODE>
+    <EAN>6976233677231</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>065539</CODE>
     <EAN>6928493309230</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -683873,6 +683559,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>069969</CODE>
     <EAN>6970592331667</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>069970</CODE>
+    <EAN>6970592331674</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -688722,13 +688415,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>085182</CODE>
-    <EAN>6933582315078</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <CODE>085186</CODE>
     <EAN>6933582314217</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -688745,6 +688431,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>085211</CODE>
     <EAN>6933582315641</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>085216</CODE>
+    <EAN>6933582316617</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -689609,7 +689302,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>Meross MRS200MA-EU – Wi-Fi navíjací mechanizmus na rolety</SEO_TITLE><META_DESCRIPTION>Inteligentný navíjací mechanizmus Meross MRS200MA-EU na rolety s Wi-Fi. Overte si kompatibilitu, napájanie a podmienky montáže.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>087765</CODE>
     <EAN>6942349202094</EAN>
@@ -689819,7 +689512,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>MINIS FORUM X1 Pro-370 – mini PC s Ryzen AI 9 HX370</SEO_TITLE><META_DESCRIPTION>MINIS FORUM X1 Pro-370 s Ryzen AI 9 HX370 v základnej zostave. Overte si presnú konfiguráciu, možnosti rozšírenia a dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>088360</CODE>
     <EAN>4897118837217</EAN>
@@ -691146,6 +690839,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>091068</CODE>
     <EAN>6952344221365</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>091071</CODE>
+    <EAN>6952344228715</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -692539,6 +692239,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>094393</CODE>
     <EAN>6972792470436</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>094395</CODE>
+    <EAN>6972792470931</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
