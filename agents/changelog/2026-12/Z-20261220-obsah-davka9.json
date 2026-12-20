@@ -1,0 +1,17 @@
+{
+  "id": "Z-20261220-obsah-davka9",
+  "datum": "2026-12-20",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (zápis popisov)",
+  "zhrnutie": "Preklad českého krátkeho a dlhého popisu spájkovacej stanice Atos ZD-8916 a súpravy Kemot KIT 920B do slovenčiny v AI štýle (KIT 920B aj meta title).",
+  "polozky": [
+    {"typ": "produkt", "kod": "AT_TIP-06510024", "guid": "073a3a76-93dc-11f1-8d81-bc2411833e01", "model": "Atos Mikropájka ZD-8916", "polia": {"shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}},
+    {"typ": "produkt", "kod": "AT_LP-LUT0015", "guid": "7b0e8598-93db-11f1-957a-bc2411833e01", "model": "Kemot KIT 920B", "polia": {"metaTitle": {"pred": "Pájka Kemot KIT 920B", "po": "Spájkovacia súprava Kemot KIT 920B s cínom a odsávačkou"}, "shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}}
+  ],
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "trvalá zmena",
+  "navrat": "pôvodný text v zdroji dodávateľa Atos Elektro"
+}
