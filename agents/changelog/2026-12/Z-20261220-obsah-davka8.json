@@ -1,0 +1,17 @@
+{
+  "id": "Z-20261220-obsah-davka8",
+  "datum": "2026-12-20",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (zápis popisov a názvov, URL sa nemení)",
+  "zhrnutie": "Preklad českého názvu, meta údajov, krátkeho a dlhého popisu spájkovacej súpravy 60 W (AT_HAD-P117K) a spájkovačky ZD-738BL do slovenčiny v AI štýle.",
+  "polozky": [
+    {"typ": "produkt", "kod": "AT_HAD-P117K", "guid": "fd2df720-93db-11f1-8d9f-bc2411833e01", "model": "Atos spájkovacia súprava 60 W", "polia": {"name": {"pred": "Spájkovačka Atos Pájecí souprava 60 W páječka, hroty, cín, pinzeta, stojan", "po": "Spájkovacia súprava Atos 60 W so spájkovačkou, hrotmi, cínom, pinzetou a stojanom"}, "metaTitle": {"pred": "český meta title", "po": "slovenský meta title"}, "metaDescription": {"pred": "mix SK/CZ šablóna", "po": "slovenská meta description"}, "shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}},
+    {"typ": "produkt", "kod": "AT_TIP-06530097", "guid": "a8d5a786-93db-11f1-83f1-bc2411833e01", "model": "Atos ZD-738BL", "polia": {"name": {"pred": "Spájkovačka Atos Pájka ZD-738BL 60 W / 4xLED, vypínač", "po": "Spájkovačka Atos ZD-738BL 60 W s 4× LED osvetlením a vypínačom"}, "metaTitle": {"pred": "mix SK/CZ", "po": "slovenský meta title"}, "metaDescription": {"pred": "mix SK/CZ šablóna", "po": "slovenská meta description"}, "shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}}
+  ],
+  "overenie": "product_update vrátil updatedFields; URL (indexName) nezmenená",
+  "trvanlivost": "trvalá zmena",
+  "navrat": "pôvodný text v zdroji dodávateľa Atos Elektro"
+}
