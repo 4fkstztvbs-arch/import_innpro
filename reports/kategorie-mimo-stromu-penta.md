@@ -1,6 +1,6 @@
 # Kategórie mimo stromu — penta
 
-Kontrola z 2026-12-19 23:00 UTC.
+Kontrola z 2026-12-20 01:28 UTC.
 
 Tieto kategórie feed zapisoval, ale v strome neexistujú. Shoptet by ich pri
 importe vytvoril, preto boli **skrátené na najhlbšieho existujúceho predka** (produkty
