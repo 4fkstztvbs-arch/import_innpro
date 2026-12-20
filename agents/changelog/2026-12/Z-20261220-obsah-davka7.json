@@ -1,0 +1,17 @@
+{
+  "id": "Z-20261220-obsah-davka7",
+  "datum": "2026-12-20",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": "povolené bez schválenia (zápis popisov a názvov, URL sa nemení)",
+  "zhrnutie": "Preklad českého názvu, meta údajov, krátkeho a dlhého popisu spájkovacieho kúpeľa ZD-8911B a pištoľovej spájkovačky LTQ75/LP-100 do slovenčiny v AI štýle.",
+  "polozky": [
+    {"typ": "produkt", "kod": "AT_TIP-06530094", "guid": "e0da8a66-93db-11f1-b255-bc2411833e01", "model": "Atos ZD-8911B", "polia": {"name": {"pred": "Spájkovačka Pájecí lázeň ZD-8911B bezolovnatá", "po": "Spájkovací kúpeľ ZD-8911B pre bezolovnatú spájku, 300 W"}, "metaTitle": {"pred": "Spájkovačka Pájecí lázeň ZD-8911B bezolovnatá", "po": "Spájkovací kúpeľ ZD-8911B pre bezolovnatú spájku, 300 W"}, "metaDescription": {"pred": "mix SK/CZ šablóna", "po": "slovenská meta description"}, "shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}},
+    {"typ": "produkt", "kod": "AT_TIP-06530005", "guid": "192fe960-93dc-11f1-982e-bc2411833e01", "model": "Atos LTQ75/LP-100", "polia": {"name": {"pred": "Spájkovačka Atos Pájka LTQ75/LP-100", "po": "Pištoľová spájkovačka Atos LTQ75/LP-100, 40/130 W"}, "metaTitle": {"pred": "Spájkovačka Atos Pájka LTQ75/LP-100", "po": "Pištoľová spájkovačka Atos LTQ75/LP-100, 40/130 W"}, "metaDescription": {"pred": "mix SK/CZ šablóna", "po": "slovenská meta description"}, "shortDescription": {"pred": "český krátky popis", "po": "slovenský krátky popis"}, "description": {"pred": "český dlhý popis", "po": "slovenský popis v AI štýle"}}}
+  ],
+  "overenie": "product_update vrátil updatedFields; URL (indexName) nezmenená",
+  "trvanlivost": "trvalá zmena",
+  "navrat": "pôvodný text v zdroji dodávateľa Atos Elektro"
+}
