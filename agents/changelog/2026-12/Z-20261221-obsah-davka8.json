@@ -1,0 +1,67 @@
+{
+ "id": "Z-20261221-obsah-davka8",
+ "datum": "2026-12-21",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Prepis ZD-715L 200 W (odstránený nesprávny údaj o objeme 715 l) a preklad Kemot ZD-211",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06530055",
+   "guid": "9b9ad11c-93dc-11f1-9e68-bc2411833e01",
+   "model": "ZD-715L 200W",
+   "polia": {
+    "name": {
+     "pred": "české/nekvalitné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české/nekvalitné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české/nekvalitné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české/nekvalitné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/nekvalitné znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06530022",
+   "guid": "9af0f25a-93dc-11f1-9a00-bc2411833e01",
+   "model": "ZD-211",
+   "polia": {
+    "name": {
+     "pred": "české/nekvalitné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české/nekvalitné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české/nekvalitné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/nekvalitné znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodné texty v histórii Shoptetu"
+}
