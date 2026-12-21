@@ -28,3 +28,4 @@ Prvé týždenné meranie zapísané a dopyty zo vzorky pripravené.
 ## Priebeh
 
 - 2026-12-14: Krok 1 hotový (GA4), vzorka otázok a krok 2 pri ďalšom behu.
+- 2026-12-21: týždenné meranie č. 1 zapísané do findings/seo.md (991 AI klikov za 28 dní, +25 % týždeň na týždeň; konverzia ChatGPT približne 1,9× Google organika). Ďalšie meranie v pondelok 28. 12.
