@@ -22,3 +22,6 @@ rola: hlavny-agent
 
 ## Kde pokračovať
 - 22. 12. 07:05: ranný beh; pozrieť, či meranie vyhodnotilo tri experimenty.
+
+## Doplnok (11:00)
+- Martin nechal vytvoriť GA4 dimenzie: `variant` a `experiment_id` (rozsah Udalosť) sú vytvorené. ux-cro môže nasadiť test platby a ceny dopravy (bez doby doručenia).
