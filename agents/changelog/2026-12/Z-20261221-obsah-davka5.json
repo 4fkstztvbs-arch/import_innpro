@@ -1,0 +1,71 @@
+{
+ "id": "Z-20261221-obsah-davka5",
+ "datum": "2026-12-21",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad českých textov staníc Tipa ZD-8919 a ZD-8925 do slovenčiny",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06510028",
+   "guid": "16696746-93dd-11f1-a3ae-bc2411833e01",
+   "model": "ZD-8919",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06520025",
+   "guid": "d53749aa-93dc-11f1-8419-bc2411833e01",
+   "model": "ZD-8925",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodné texty v histórii Shoptetu"
+}
