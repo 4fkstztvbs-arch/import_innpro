@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601071,
+    "nextCardNumber": 202601079,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6422,6 +6422,54 @@
         "nazov": "Slučovač Ivo I017-P hybridní 1-69.kanál (2x DC průchozí)",
         "dodavatel": "atos",
         "code": "IVI017PF"
+      },
+      "6972470561562": {
+        "kod": "202601071",
+        "nazov": "ONIKUMA B90 Gaming",
+        "dodavatel": "innpro",
+        "code": "053942"
+      },
+      "6975746637978": {
+        "kod": "202601072",
+        "nazov": "Thermal Label Niimbot",
+        "dodavatel": "innpro",
+        "code": "056365"
+      },
+      "6973137270490": {
+        "kod": "202601073",
+        "nazov": "Moza Racing Quick Release",
+        "dodavatel": "innpro",
+        "code": "073688"
+      },
+      "6977031211689": {
+        "kod": "202601074",
+        "nazov": "B21 Pro Portable Label",
+        "dodavatel": "innpro",
+        "code": "075669"
+      },
+      "5905156101470": {
+        "kod": "202601075",
+        "nazov": "Sunnylife Adventure Combo",
+        "dodavatel": "innpro",
+        "code": "083370"
+      },
+      "6972436987344": {
+        "kod": "202601076",
+        "nazov": "COLMI RING 2 BLACK SIZE",
+        "dodavatel": "innpro",
+        "code": "092869"
+      },
+      "5905156109704": {
+        "kod": "202601077",
+        "nazov": "Amzchef Induction Cooker",
+        "dodavatel": "innpro",
+        "code": "090419"
+      },
+      "6972792470771": {
+        "kod": "202601078",
+        "nazov": "Mouse Attack shark X11",
+        "dodavatel": "innpro",
+        "code": "094381"
       }
     }
   },
