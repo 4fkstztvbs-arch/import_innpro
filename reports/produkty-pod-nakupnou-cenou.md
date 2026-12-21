@@ -1,16 +1,15 @@
 # Produkty pod nákupnou cenou (skryté)
 
-Kontrola z 2026-12-21 18:02 UTC.
+Kontrola z 2026-12-21 18:08 UTC.
 
-Týchto **6** produktov má predajnú cenu bez DPH nižšiu než nákupnú, takže by sme
+Týchto **5** produktov má predajnú cenu bez DPH nižšiu než nákupnú, takže by sme
 na každom predanom kuse prerobili. Sú preto nastavené ako **skryté** a v e-shope sa
 nepredávajú. Keď dodávateľ cenu opraví, skript ich prestane skrývať sám od seba.
 
-## basys — 2 ks
+## basys — 1 ks
 
 | Kód | Produkt | Predaj s DPH | Predaj bez DPH | Nákup | Marža |
 |---|---|---:|---:|---:|---:|
-| `BASYS-B 783342-0400` | BOSE SoundLink Micro bluetooth reproduktor, smoke white | 79.00 € | 64.23 € | 91.20 € | -29.6 % |
 | `BASYS-B 881046-0040` | BOSE Ultra Open  Earbuds  - Bezdrôtové slúchadlá Diamond 6Oth Edition, | 259.00 € | 210.57 € | 246.73 € | -14.7 % |
 
 ## penta — 3 ks
