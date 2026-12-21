@@ -1,0 +1,63 @@
+{
+ "id": "Z-20261221-obsah-davka1",
+ "datum": "2026-12-21",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad českých popisov hrotov N9-1/2/3 do slovenčiny",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06540194",
+   "guid": "07465dec-93dc-11f1-a1e3-bc2411833e01",
+   "model": "N9-1",
+   "polia": {
+    "shortDescription": {
+     "pred": "české/stručné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/stručné znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06540195",
+   "guid": "07520cfa-93dc-11f1-acb1-bc2411833e01",
+   "model": "N9-2",
+   "polia": {
+    "shortDescription": {
+     "pred": "české/stručné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/stručné znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06540196",
+   "guid": "075d9192-93dc-11f1-980b-bc2411833e01",
+   "model": "N9-3",
+   "polia": {
+    "shortDescription": {
+     "pred": "české/stručné znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/stručné znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodné texty v histórii Shoptetu"
+}
