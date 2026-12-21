@@ -1,0 +1,27 @@
+{
+ "id": "Z-20261221-obsah-davka3",
+ "datum": "2026-12-21",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "oprava preklepu, pravidlo kvality textu",
+ "zhrnutie": "Oprava preklepu „doliewania“ → „dolievania“ v popise Xtreme 40Ah",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_BL-82-227",
+   "guid": "399557fc-e946-11f1-84e4-bc2411833e01",
+   "model": "Xtreme 12V 40Ah",
+   "polia": {
+    "description": {
+     "pred": "bez doliewania vody",
+     "po": "bez dolievania vody"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "história Shoptetu"
+}
