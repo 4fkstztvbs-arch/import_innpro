@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601080,
+    "nextCardNumber": 202601084,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6476,6 +6476,30 @@
         "nazov": "GMKtec K13 Core Ultra 256V",
         "dodavatel": "innpro",
         "code": "087147"
+      },
+      "5901890118712": {
+        "kod": "202601080",
+        "nazov": "Adaptér s vyhýbkou REBEL -F/IEC- 12V / 300mA",
+        "dodavatel": "atos",
+        "code": "LEC-URZ1194-3"
+      },
+      "5904335414837": {
+        "kod": "202601081",
+        "nazov": "Stojan pro tepelné čerpadlo klimatizace STRONGLIFT SL500X INOX",
+        "dodavatel": "atos",
+        "code": "STRONGLIFT SL500X"
+      },
+      "8594208420088": {
+        "kod": "202601082",
+        "nazov": "Zes. EVERCON AM-797 5G 2x UHF / 2x výstup",
+        "dodavatel": "atos",
+        "code": "SPR-322AM797"
+      },
+      "8592920006580": {
+        "kod": "202601083",
+        "nazov": "Adaptér s vyhýbkou - F - 12V / 100mA EMOS EM-0712A / J58133",
+        "dodavatel": "atos",
+        "code": "EMO1702010034"
       }
     }
   },
