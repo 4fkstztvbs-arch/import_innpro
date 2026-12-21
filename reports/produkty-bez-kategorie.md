@@ -1,6 +1,6 @@
 # Produkty bez kategórie (skryté)
 
-Kontrola z 2026-12-21 11:21 UTC.
+Kontrola z 2026-12-21 18:02 UTC.
 
 Týmto produktom dodávateľ neposiela vo feede kategóriu, takže by v e-shope
 zostali mimo navigácie. Sú preto nastavené ako **skryté**. Keď sa pre ne nájde správna
@@ -55,12 +55,12 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 | Kód | Produkt |
 |---|---|
 | `100001405220` | Beper BEP-P206ZAN200 |
-| `700000308251` | Colop COL-MICRO0101 Razítková poduška |
-| `100002204243` | GLOX Sprchová hadice siliko. 180 cm šedá |
 | `100002204242` | GLOX Sprchová hadice silik. 180 cm bílá |
+| `700000308251` | Colop COL-MICRO0101 Razítková poduška |
 | `100001880301` | Drosselmeyer NCGP03 |
 | `100002204241` | GLOX Sprchová hadice silik. 180 cm černá |
 | `100002206793` | Black&Decker BXFC1000E |
+| `100002204243` | GLOX Sprchová hadice siliko. 180 cm šedá |
 
 ## solight — 3 ks
 
