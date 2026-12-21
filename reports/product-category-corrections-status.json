@@ -1,7 +1,7 @@
 {
   "products": 33473,
-  "matched": 616,
-  "categoryChanges": 19,
+  "matched": 615,
+  "categoryChanges": 15,
   "nameChanges": 0,
   "descriptionChanges": 0,
   "automaticCategoryChanges": 0,
@@ -523,6 +523,12 @@
       "supplier": "innpro",
       "code": "071368",
       "ean": "6955578044649",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "innpro",
+      "code": "073522",
+      "ean": "5907085523224",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -2471,8 +2477,80 @@
     },
     {
       "supplier": "penta",
-      "code": "549342",
-      "ean": "6971008024319",
+      "code": "6552564",
+      "ean": "8594182425338",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526100",
+      "ean": "4895252500424",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "5578786",
+      "ean": "8594182427172",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "5578793",
+      "ean": "8594182427325",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "5494010",
+      "ean": "6971008021493",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "5494011",
+      "ean": "6971008021226",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "5494014",
+      "ean": "6971008020212",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526102",
+      "ean": "8885020627534",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526103",
+      "ean": "8885020628470",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526104",
+      "ean": "8885020627619",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526105",
+      "ean": "8885020627510",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "549402",
+      "ean": "6971008023879",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "5494020",
+      "ean": "6971008023886",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -2509,24 +2587,6 @@
       "supplier": "penta",
       "code": "5494017",
       "ean": "6971008024494",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "549402",
-      "ean": "6971008023879",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "5494020",
-      "ean": "6971008023886",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "549385",
-      "ean": "6971008025330",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -2579,38 +2639,20 @@
     },
     {
       "supplier": "penta",
-      "code": "6552564",
-      "ean": "8594182425338",
+      "code": "549342",
+      "ean": "6971008024319",
       "reason": "Changed name or category; needs review"
     },
     {
       "supplier": "penta",
-      "code": "65526100",
-      "ean": "4895252500424",
+      "code": "65526109",
+      "ean": "8885020627596",
       "reason": "Changed name or category; needs review"
     },
     {
       "supplier": "penta",
-      "code": "5578793",
-      "ean": "8594182427325",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "65526102",
-      "ean": "8885020627534",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "65526103",
-      "ean": "8885020628470",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "65526104",
-      "ean": "8885020627619",
+      "code": "549385",
+      "ean": "6971008025330",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -2629,42 +2671,6 @@
       "supplier": "penta",
       "code": "65526111",
       "ean": "1210002613415",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "5494010",
-      "ean": "6971008021493",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "5494011",
-      "ean": "6971008021226",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "5494014",
-      "ean": "6971008020212",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "5578786",
-      "ean": "8594182427172",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "65526105",
-      "ean": "8885020627510",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "65526109",
-      "ean": "8885020627596",
       "reason": "Changed name or category; needs review"
     },
     {
