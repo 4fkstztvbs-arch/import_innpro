@@ -256,7 +256,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096847 | 6937120323860 | 3D Printer FLASHFORGE AD5X | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096567 | 5905156115057 | Inšpekčná kamera INSKAM S50 6 mm, 1 m, s jedným objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096832 | 6973137271688 | Letecký ovládač MOZA RACING AIRBUS MA3F | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096833 | 6973137271657 | Simulačný volant MOZA RACING Mustang GTD RS114 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097118 | 6974657419925 | Thermal label printer XPRINTER XP-410B, USB + LAN (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097119 | 6980485250029 | Label printer XPRINTER XP-410B thermal, USB+WIFI (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097120 | 6974657415651 | Label printer XPRINTER XP-420B thermal, USB+LAN (black) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -280,7 +279,7 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097937 | 6975179763732 | Puzdro na okuliare INMO pre GO3 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098216 | 6979469752550 | Termokamera pre smartfóny HIKMICRO MiniK | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098217 | 6979469752574 | Termokamera pre smartfóny HIKMICRO MINI2 V3 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098227 | 6974004642426 | Termokamera pre smartfón HIKMICRO Mini2Plus V2 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098227 | 6974004644734 | Termokamera pre smartfón HIKMICRO Mini2Plus V2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098218 | 6974004643966 | Termokamera pre smartfóny HIKMICRO Mini3 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098219 | 6974004646257 | Termokamera pre smartfóny HIKMICRO MiniX | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098228 | 6974004648831 | Termokamera HIKMICRO ECO LITE | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -299,7 +298,5 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 098362 | 6977390121100 | Glasses chain EVEN REALITIES G2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098363 | 6977390121124 | Clip-on sunglasses EVEN REALITIES G2 A (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098364 | 6977390121131 | Clip-on sunglasses EVEN REALITIES for G2 B (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
-| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |
