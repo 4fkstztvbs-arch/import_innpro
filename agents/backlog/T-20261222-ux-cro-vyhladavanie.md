@@ -2,7 +2,7 @@
 id: T-20261222-ux-cro-vyhladavanie
 nazov: Lepšie výsledky vyhľadávania
 rola: ux-cro
-stav: navrh
+stav: hotovo
 priorita: 2
 vytvoril: ux-cro
 vytvorene: 2026-12-22
@@ -28,3 +28,4 @@ Skúšobné dopyty (sonos, iphone 17 pro, externa bateria, zavacie lodky) ukáž
 ## Priebeh
 
 - 2026-12-22: Prehliadka na Martinovu žiadosť, čaká na jeho rozhodnutie.
+- 2026-12-22: Martin schválil všetko, nasadené (bundle v=45). Vianočné úpravy zrušené na jeho pokyn. Sledovať vyhľadávanie v GA4 po týždni.
