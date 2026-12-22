@@ -8,7 +8,7 @@ Lišta je skutočný prvok `#ps-dorucenie-lista`, ktorý vkladá skript `premium
 V administrácii Shoptetu v pätičke zvýšiť číslo `?v=` pri `premiumstore-bundle-20261009.js` o 1 a uložiť.
 
 ## Automatické vypnutie
-Skript má konštantu `HIDE_FROM` (predvolene `2027-01-07`). Od tohto dňa sa lišta sama nezobrazí, bez ďalšej zmeny v Shoptete. Dátum sa dá zmeniť v `premiumstore-dorucenie-lista-20261208.js` (potom build a zvýšenie `?v=`).
+Skript má konštantu `HIDE_FROM` (predvolene `2026-12-24`, Martin 22. 12.). Od tohto dňa sa lišta sama nezobrazí, bez ďalšej zmeny v Shoptete. Dátum sa dá zmeniť v `premiumstore-dorucenie-lista-20261208.js` (potom build a zvýšenie `?v=`).
 
 ## Odstránenie po sviatkoch (upratanie)
 1. V `premiumstore-dorucenie-lista-20261208.js` nastaviť `ENABLED = false` (alebo súbor zmazať a odstrániť ho zo `SOURCES` v `scripts/build-ux-js-bundle.js`).
