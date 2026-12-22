@@ -1,0 +1,29 @@
+---
+id: T-20261222-ux-cro-jednoduchsi-blok-pri-kosiku
+nazov: Zjednodušiť blok okolo tlačidla Do košíka
+rola: ux-cro
+stav: navrh
+priorita: 1
+vytvoril: ux-cro
+vytvorene: 2026-12-22
+experiment:
+---
+
+## Prečo
+
+Martinovi príde blok okolo tlačidla prehustený a riadok o doprave príliš nápadný.
+
+Clarity, 30 dní (22. 11. až 22. 12.), relácie s klikom v pomere k relaciám s klikom na Do košíka: riadok Doprava od asi 13 %, Potrebujete poradiť asi 4 %, Vrátenie do 14 dní alebo Predajňa asi 1 %.
+
+## Návrh
+
+Nenasadzovať, kým Martin neschváli. Verzia po Martinových komentároch (22. 12.): dva zarovnané riadky Dostupnosť a Doprava (od 4,90 €), oba s zeleným i na konci riadku (pri doprave otvorí možnosti doručenia), malá medzera medzi nimi. Pod tlačidlom ostávajú Garancia, Vrátenie do 14 dní a Predajňa, aj na mobile. Box Potrebujete poradiť presunúť nižšie. Zoznam platieb na stránke produktu nezobrazovať.
+
+Meranie po schválení: A/B s experimentom v rámci testov, pridania do košíka a kliky na dopravu.
+
+## Priebeh
+
+- 2026-12-22: Náhľady poslané Martinovi. Test platby zrušený, nahrádza ho test tohto bloku.
+- 2026-12-22: Martin tri komentáre k náhľadom (zarovnanie, medzera, ponechať všetky tri istoty). Poslaná druhá verzia.
+- 2026-12-22: Štvrtý komentár: väčšie písmo ceny (asi 40 px, vyrovnať s políčkom počtu kusov). Poslaná tretia verzia.
+- 2026-12-22: Desktop Martin schválil vzhľadom ("na desktope ok"); na mobile bola cena príliš veľká, zmenšená (desktop 40 px, mobil 29 px). Čaká sa na potvrdenie mobilu a nasadenia.
