@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — monacor — 2026-12-20
+# Cenové anomálie vynechané z feedu — monacor — 2026-12-22
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -92,14 +92,13 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | ATS-80EM | 4007754273793 | Monacor ATS-80EM Earphone microphone for ATS 80T | cena mimo 8x rozsah mediánu kategórie | 429.50 € | 26.50 € | 1/16.2x | 7 |
 | RM/MXR-60 | 4007754275841 | IMG Stage Line RM/MXR-60 482 mm (19") sada montážnych konzol pre MXR-60 | cena mimo 8x rozsah mediánu kategórie | 195.00 € | 22.50 € | 1/8.7x | 26 |
 | RM/MXR-80 | 4007754275858 | IMG Stage Line RM/MXR-80 482 mm sada montážnych konzol pre MXR-80 | cena mimo 8x rozsah mediánu kategórie | 195.00 € | 22.50 € | 1/8.7x | 26 |
-| IT-400DTM | 4007754417647 | Monacor IT-400DTM Weatherproof active 2-way horn speaker (music horn) with integ | cena mimo 8x rozsah mediánu kategórie | 95.90 € | 873.00 € | 9.1x | 15 |
-| R-H6200T/SW | 8588008802427 | ARVOX R-H6200T/SW Štadiónový reproduktor | cena mimo 8x rozsah mediánu kategórie | 69.90 € | 712.50 € | 10.2x | 17 |
-| RM-4125DX | 4007754428261 | Monacor RM-4125DX 482 mm (19") mounting bracket kit for PA-4125DX and PA-4125DX/ | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 41.90 € | 1/19.9x | 10 |
-| WM-4125DX | 4007754428278 | Monacor WM-4125DX Wall mounting bracket for PA-4125DX and PA-4125DX/DT | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 22.00 € | 1/37.9x | 10 |
+| R-H6200T/SW | 8588008802427 | ARVOX R-H6200T/SW Štadiónový reproduktor | cena mimo 8x rozsah mediánu kategórie | 70.45 € | 712.50 € | 10.1x | 18 |
+| RM-4125DX | 4007754428261 | Monacor RM-4125DX 482 mm (19") mounting bracket kit for PA-4125DX and PA-4125DX/ | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 41.90 € | 1/19.9x | 9 |
+| WM-4125DX | 4007754428278 | Monacor WM-4125DX Wall mounting bracket for PA-4125DX and PA-4125DX/DT | cena mimo 8x rozsah mediánu kategórie | 834.00 € | 22.00 € | 1/37.9x | 9 |
 | MZZX300 | 8051361591432 | ZZIPP MZZX300 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 167.00 € | 15.00 € | 1/11.1x | 15 |
 | MZZX500 | 8051361591449 | ZZIPP MZZX500 Mikrofónový kábel | cena mimo 8x rozsah mediánu kategórie | 167.00 € | 17.90 € | 1/9.3x | 15 |
 | SPZZ515 | 8051361591890 | ZZIPP SPZZ515 Reproduktorový kábel | cena mimo 8x rozsah mediánu kategórie | 223.00 € | 2.00 € | 1/111.5x | 25 |
-| EVOCAHP300B | 8051706393875 | Helvia EVOCAHP300B High-Power 2-Way 12” Projector Speaker for Outdoor (Black) | cena mimo 8x rozsah mediánu kategórie | 69.90 € | 822.00 € | 11.8x | 17 |
+| EVOCAHP300B | 8051706393875 | Helvia EVOCAHP300B High-Power 2-Way 12” Projector Speaker for Outdoor (Black) | cena mimo 8x rozsah mediánu kategórie | 70.45 € | 822.00 € | 11.7x | 18 |
 | SM-FRC5-100BL | 8054301335769 | Helvia SM-FRC5-100BL Flame Retardant CAT5e cable reel (100 mt) | cena mimo 8x rozsah mediánu kategórie | 39.50 € | 370.00 € | 9.4x | 9 |
 | SM-FRC6-300B | 8054301335776 | Helvia SM-FRC6-300B Flame Retardant CAT6e cable reel (300 mt) | cena mimo 8x rozsah mediánu kategórie | 39.50 € | 1429.00 € | 36.2x | 9 |
 | FOGFLUIDPRO20L | 3700752712431 | Evoli FOGFLUIDPRO20L Fluids | cena mimo 8x rozsah mediánu kategórie | 11.00 € | 112.00 € | 10.2x | 19 |
