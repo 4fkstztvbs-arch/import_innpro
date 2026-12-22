@@ -31,3 +31,10 @@ Rozšírenie Claude for Chrome na Martinovom Macu je pripojené priamo k vláknu
 ## Úprava produktov cez Chrome (Martin 14. 11. 2026)
 
 Produkty a texty sa smú upravovať aj v administrácii Shoptetu cez Chrome na Martinovom Macu, ak je to kvalitnejšie, rýchlejšie alebo jednoduchšie ako Shoptet MCP. Platia pravidlá z RULES.md: záznam pôvodných hodnôt do changelogu, zákaz zmien cien, viditeľnosti, dostupnosti a skladu, overenie po zápise. Ak je Mac nedostupný, rola pokračuje cez MCP a zapíše to do handoffu.
+
+## Aktualizácia 22. 12. (audit)
+
+- premiumstore.sk už cloudu odpovedá 200. Zdrojový kód stránok, robots.txt, sitemap aj štruktúrované údaje sa dajú čítať príkazom `curl` bez Chrome (najviac 5 požiadaviek naraz).
+- Doména cdn.myshoptet.com (štýly, obrázky a skripty Shoptetu) je z cloudu zablokovaná, preto snímka z vlastného prehliadača v cloude neukazuje skutočný vzhľad.
+- Náhrada na kontrolu vzhľadu verejných stránok bez Maca: OpenSEO `scrape_page` s parametrom `screenshot` a `viewport` 390 × 844, približne 2 kredity za stránku. Platí denný limit kreditov z `config.json`.
+- Administrácia, pokladňa a Clarity stále potrebujú Chrome na Macu.
