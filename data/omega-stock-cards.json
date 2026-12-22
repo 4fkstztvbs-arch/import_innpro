@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601092,
+    "nextCardNumber": 202601098,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6548,6 +6548,42 @@
         "nazov": "GameSir T7 Pro Wired",
         "dodavatel": "innpro",
         "code": "086659"
+      },
+      "6923520264872": {
+        "kod": "202601092",
+        "nazov": "Edifier R2000DB speakers",
+        "dodavatel": "innpro",
+        "code": "028426"
+      },
+      "4710343794141": {
+        "kod": "202601093",
+        "nazov": "DK352 Plus Computer Case",
+        "dodavatel": "innpro",
+        "code": "053497"
+      },
+      "6930444800093": {
+        "kod": "202601094",
+        "nazov": "Led light pad L4S",
+        "dodavatel": "innpro",
+        "code": "077190"
+      },
+      "6959422615818": {
+        "kod": "202601095",
+        "nazov": "Projector JMGO PicoPlay+",
+        "dodavatel": "innpro",
+        "code": "086822"
+      },
+      "6976831837846": {
+        "kod": "202601096",
+        "nazov": "NEEWER SRP18 RING",
+        "dodavatel": "innpro",
+        "code": "083722"
+      },
+      "5031192994155": {
+        "kod": "202601097",
+        "nazov": "Fifine MICROPHONE A6VB",
+        "dodavatel": "innpro",
+        "code": "087754"
       }
     }
   },
