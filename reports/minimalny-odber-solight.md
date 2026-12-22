@@ -1,6 +1,6 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-20 22:22 UTC.
+Kontrola z 2026-12-22 01:24 UTC.
 
 Solight pri **461** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
