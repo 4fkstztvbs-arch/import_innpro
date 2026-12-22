@@ -1,6 +1,6 @@
 # Sklad — InnPro
 
-Kontrola z 2026-12-21 22:47 UTC.
+Kontrola z 2026-12-22 01:42 UTC.
 
 Produktov v full.xml: **7999**, z toho 6301 má záznam aj v light.xml.
 Dostupnosť: Skladom 6283, ostatné 1716 (tie sa do XML nezapisujú, INNPRO_EXCLUDE_UNAVAILABLE=1).
