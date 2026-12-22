@@ -1,0 +1,21 @@
+{
+ "id": "Z-20261222-ux-cro-menu-vsetkym",
+ "datum": "2026-12-22",
+ "rola": "ux-cro",
+ "uloha": "T-20261110-ux-cro-menu-a-domovska-stranka",
+ "system": "sablona",
+ "zhrnutie": "Spodná lišta na mobile pre všetkých, koniec A/B testu menu (rozhodol Martin 22. 12.).",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "html-kody-footer",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "skript": {
+     "pred": "https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/premiumstore-bundle-20261009.js?v=42",
+     "po": "https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/premiumstore-bundle-20261009.js?v=43"
+    }
+   }
+  }
+ ]
+}
