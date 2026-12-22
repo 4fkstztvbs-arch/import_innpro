@@ -1,0 +1,53 @@
+{
+ "id": "Z-20261222-ux-cro-doprava-terminy",
+ "datum": "2026-12-22",
+ "rola": "ux-cro",
+ "uloha": "T-20261222-ux-cro-stranka-doprava-rozpor",
+ "system": "shoptet",
+ "zhrnutie": "Zo stránky Doprava a platba odstránené termíny doručenia a expedície (rozhodol Martin 22. 12.); doplnený meta popis.",
+ "polozky": [
+  {
+   "typ": "clanok",
+   "kod": "stranka-39411",
+   "url": "https://www.premiumstore.sk/doprava-a-platba/",
+   "polia": {
+    "text_1": {
+     "pred": "✓Tovar skladom sa snažíme expedovať nasledujúci pracovný deň po prijatí objednávky – pri všetkých spôsoboch doručenia.",
+     "po": "(odstránený celý odsek p.ps-intro)"
+    },
+    "text_2": {
+     "pred": "Výdajné miesto, doručenie nasledujúci pracovný deň (karty Packeta, Balíkobox/Alzabox, Balíkovo)",
+     "po": "Výdajné miesto"
+    },
+    "text_3": {
+     "pred": "Doručenie nasledujúci pracovný deň (karta Slovenská pošta na adresu)",
+     "po": "Doručenie na adresu"
+    },
+    "text_4": {
+     "pred": "Štandardne nasledujúci pracovný deň po prevzatí zásielky dopravcom. Počas sviatkov môže doručenie trvať dlhšie. (karta SPS)",
+     "po": "Doručenie kuriérom na adresu."
+    },
+    "metaDescription": {
+     "pred": "",
+     "po": "Doprava od 4,90 €: Packeta, AlzaBox, Balíkobox, Slovenská pošta, SPS. Osobný odber v Banskej Bystrici zadarmo. Platba kartou, prevodom, na dobierku."
+    }
+   }
+  },
+  {
+   "typ": "clanok",
+   "kod": "stranka-29",
+   "url": "https://www.premiumstore.sk/kontakty/",
+   "polia": {
+    "metaDescription": {
+     "pred": "",
+     "po": "Kontakt na PremiumStore.sk: telefón +421 48 4151999, obchod@premiumstore.sk, predajňa Národná 2, Banská Bystrica, po–pi 9:00–17:00."
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "kedy": "2026-12-22",
+  "ok": true,
+  "poznamka": "Uložené; verejná stránka Doprava a platba bez termínov doručenia, meta popis platí."
+ }
+}

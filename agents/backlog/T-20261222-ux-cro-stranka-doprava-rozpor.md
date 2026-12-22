@@ -2,7 +2,7 @@
 id: T-20261222-ux-cro-stranka-doprava-rozpor
 nazov: Stránka Doprava a platba: odstrániť rozpor s lištou o doručení
 rola: ux-cro
-stav: pripravene
+stav: hotovo
 priorita: 1
 vytvoril: kostra
 vytvorene: 2026-12-22
@@ -30,3 +30,4 @@ Na stránke nie je údaj, ktorý odporuje lište, a obe stránky majú vecný me
 
 - 2026-12-22: Založené z jednorazového auditu UX a AI viditeľnosti (schválil Martin 22. 12.). Priorita je návrh, potvrdí ju hlavný agent.
 - 2026-12-22: Martin schválil odstránenie termínov. Čaká len na pripojený Chrome (Shoptet MCP stránky upravovať nevie).
+- 2026-12-22 (ux-cro): Termíny doručenia a expedície zo stránky odstránené, meta popisy Kontakty a Doprava doplnené (Z-20261222-ux-cro-doprava-terminy).
