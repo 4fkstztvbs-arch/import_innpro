@@ -1,0 +1,39 @@
+{
+ "id": "Z-20261222-obsah-davka5",
+ "datum": "2026-12-22",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "kvalita textu (šablóna psc bez obsahu)",
+ "zhrnutie": "Prepis šablónových popisov Solight LLM360 a stojančeka LLM",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "SOL_LLM360",
+   "guid": "214fea7a-92d6-11f1-b287-bc24110eff41",
+   "model": "LLM360",
+   "polia": {
+    "description": {
+     "pred": "šablónový text bez obsahu",
+     "po": "AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_LLM-S",
+   "guid": "07a018ac-92d6-11f1-b46f-bc24110eff41",
+   "model": "stojanček LLM",
+   "polia": {
+    "description": {
+     "pred": "šablónový text bez obsahu",
+     "po": "AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodné texty v histórii Shoptetu"
+}
