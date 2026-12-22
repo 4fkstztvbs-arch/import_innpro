@@ -1,0 +1,55 @@
+{
+ "id": "Z-20261222-obsah-davka8",
+ "datum": "2026-12-22",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština) a kvalita textu",
+ "zhrnutie": "Prepis lišty Solight RNP150 a RNP255 (šablóna popisovala lištu ako napájací zdroj), xmlFeedName do slovenčiny",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "SOL_RNP150-L",
+   "guid": "0e6de9c0-92d6-11f1-abd3-bc24110eff41",
+   "model": "RNP150-L",
+   "polia": {
+    "description": {
+     "pred": "šablónový text (napájací zdroj) bez obsahu",
+     "po": "AI štýl"
+    },
+    "shortDescription": {
+     "pred": "stručné/odkaz na produktový list",
+     "po": "slovenský krátky popis"
+    },
+    "xmlFeedName": {
+     "pred": "Solight Vodící lišta (česky)",
+     "po": "Solight vodiaca lišta"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_RNP255-L",
+   "guid": "16823756-92d6-11f1-bde6-bc24110eff41",
+   "model": "RNP255-L",
+   "polia": {
+    "description": {
+     "pred": "šablónový text (napájací zdroj) bez obsahu",
+     "po": "AI štýl"
+    },
+    "shortDescription": {
+     "pred": "stručné/odkaz na produktový list",
+     "po": "slovenský krátky popis"
+    },
+    "xmlFeedName": {
+     "pred": "Solight Vodící lišta (česky)",
+     "po": "Solight vodiaca lišta"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodné texty v histórii Shoptetu"
+}
