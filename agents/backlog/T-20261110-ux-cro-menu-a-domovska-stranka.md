@@ -25,3 +25,4 @@ Návrh a test.
 ## Priebeh
 
 - 2026-11-10: Založené z prieskumu prvého dňa.
+- 2026-12-22: Test mobilného menu skončil, Martin zapol spodnú lištu všetkým. Ostáva pozrieť mŕtve kliky pri lište a domovskú stránku.
