@@ -2967,7 +2967,7 @@ try {
       var n = node.querySelector('[data-testid="productCardName"]'), a = node.querySelector('a.name, a.image, a[href]');
       var av = node.querySelector('.availability'), pr = node.querySelector('.price-final strong'), img = node.querySelector('img');
       var st = av ? av.textContent.replace(/\s+/g, ' ').trim() : '';
-      return { node: node, name: n ? n.textContent.replace(/\s+/g, ' ').trim() : '', href: a ? a.getAttribute('href') : '', stock: /skladom/i.test(st), stockText: st,
+      return { node: node, name: n ? n.textContent.replace(/\s+/g, ' ').trim() : '', href: a ? a.getAttribute('href') : '', stock: !!st && !/objedn|vypredan|nedostup|dostupn[eé] od/i.test(st), stockText: st,
         price: pr ? pr.textContent.replace(/\s+/g, ' ').trim() : '', img: img ? (img.getAttribute('data-src') || img.getAttribute('src') || '').trim() : '' };
     });
   }
