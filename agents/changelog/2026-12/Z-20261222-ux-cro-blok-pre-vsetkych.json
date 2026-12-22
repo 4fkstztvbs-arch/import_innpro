@@ -1,0 +1,30 @@
+{
+ "id": "Z-20261222-ux-cro-blok-pre-vsetkych",
+ "datum": "2026-12-22",
+ "rola": "ux-cro",
+ "uloha": "T-20261222-ux-cro-jednoduchsi-blok-pri-kosiku",
+ "system": "sablona",
+ "zhrnutie": "Na Martinov pokyn: nový blok pri košíku pre všetkých bez A/B testu, Skladom s orientačnou dobou doručenia, lišta sa vypne 24. 12.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "html-kody-footer",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "skript": {
+     "pred": "https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/premiumstore-experiment-20261222-v3.js?v=1",
+     "po": "https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/premiumstore-experiment-20261222-v5.js?v=1"
+    },
+    "bundle": {
+     "pred": "https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/premiumstore-bundle-20261009.js?v=41",
+     "po": "https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/premiumstore-bundle-20261009.js?v=42"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-22",
+  "poznamka": "živá stránka načíta experiment-20261222-v5 a bundle v=42; blok, Skladom a nové texty overené na produkte a kategórii; lišta dnes svieti, vypnutie 24. 12. overené simuláciou dátumu"
+ }
+}

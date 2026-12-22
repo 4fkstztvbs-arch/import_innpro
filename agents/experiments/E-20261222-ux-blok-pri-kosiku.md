@@ -3,12 +3,12 @@ id: E-20261222-ux-blok-pri-kosiku
 nazov: A/B test jednoduchšieho bloku okolo tlačidla Do košíka
 typ: ab-web
 rola: ux-cro
-stav: bezi
+stav: zruseny
 uloha: T-20261222-ux-cro-jednoduchsi-blok-pri-kosiku
 start: 2026-12-22
 vyhodnotenie: 2027-01-19
 metrika: konverzia
-verdikt:
+verdikt: nerozhodne
 ---
 
 ## Hypotéza
@@ -29,3 +29,5 @@ Ak bude blok okolo tlačidla pokojnejší (dva zarovnané riadky Dostupnosť a D
 Dopĺňa meranie: pridania do košíka a konverzia podľa vetvy, kliky na dopravu v Clarity (tag `ps_exp_blok-20261222`).
 
 ## Priebeh vyhodnotenia
+
+2026-12-22: Test zrušený v deň spustenia na Martinov pokyn, blok je zapnutý všetkým. Údaje sa nevyhodnocujú. Porovnanie pred a po urobí meranie (pridania do košíka).
