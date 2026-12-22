@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601086,
+    "nextCardNumber": 202601092,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6512,6 +6512,42 @@
         "nazov": "SONOFF Zigbee T&H",
         "dodavatel": "innpro",
         "code": "084496"
+      },
+      "6976297860037": {
+        "kod": "202601086",
+        "nazov": "Air pump Cycplus A2",
+        "dodavatel": "innpro",
+        "code": "065093"
+      },
+      "6974028140175": {
+        "kod": "202601087",
+        "nazov": "OneOdio Fusion A70",
+        "dodavatel": "innpro",
+        "code": "070535"
+      },
+      "0652726293381": {
+        "kod": "202601088",
+        "nazov": "Fanttik S1 APEX 3.7V",
+        "dodavatel": "innpro",
+        "code": "079825"
+      },
+      "6975114120491": {
+        "kod": "202601089",
+        "nazov": "Digital photo frame 14",
+        "dodavatel": "innpro",
+        "code": "080015"
+      },
+      "0757047110499": {
+        "kod": "202601090",
+        "nazov": "Projector Magcubic HY310",
+        "dodavatel": "innpro",
+        "code": "086343"
+      },
+      "6936685223370": {
+        "kod": "202601091",
+        "nazov": "GameSir T7 Pro Wired",
+        "dodavatel": "innpro",
+        "code": "086659"
       }
     }
   },
