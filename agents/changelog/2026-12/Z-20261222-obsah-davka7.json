@@ -1,0 +1,43 @@
+{
+ "id": "Z-20261222-obsah-davka7",
+ "datum": "2026-12-22",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "kvalita textu (šablóna psc bez obsahu)",
+ "zhrnutie": "Prepis popisov batérií Solight 6 Ah a RNP100/A; oprava xmlFeedName 6 Ah (mal chybne údaj 4000mAh)",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "SOL_RN-B6",
+   "guid": "195e211a-92d6-11f1-9a82-bc24110eff41",
+   "model": "RN-B6",
+   "polia": {
+    "description": {
+     "pred": "šablónový text bez obsahu",
+     "po": "AI štýl"
+    },
+    "xmlFeedName": {
+     "pred": "šablónový text / chybný názov feedu (4000mAh)",
+     "po": "AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_RNP100-B2",
+   "guid": "16535a76-92d6-11f1-9338-bc24110eff41",
+   "model": "RNP100-B2",
+   "polia": {
+    "description": {
+     "pred": "šablónový text bez obsahu",
+     "po": "AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodné texty v histórii Shoptetu"
+}
