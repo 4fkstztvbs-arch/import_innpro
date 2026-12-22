@@ -6,7 +6,7 @@ stav: navrh
 priorita: 1
 vytvoril: kostra
 vytvorene: 2026-12-22
-zavisi-od: []
+zavisi-od: [T-20261222-obsah-kratky-popis-cistenie]
 experiment:
 ---
 
@@ -30,3 +30,4 @@ Krátky popis je v zdrojovom kóde stránky a pri 390 × 844 vidno bez posunu n�
 ## Priebeh
 
 - 2026-12-22: Založené z jednorazového auditu UX a AI viditeľnosti (schválil Martin 22. 12.). Priorita je návrh, potvrdí ju hlavný agent.
+- 2026-12-22 (ux-cro): Ide o vypnuté nastavenie (Zobrazenie produktov → Detail tovaru → Krátky popis), šablónu netreba meniť. Vzorka 123 produktov: asi 40 % useknutých a 42 % s českými písmenami, preto nezapínam, kým obsah nevyčistí popisy.
