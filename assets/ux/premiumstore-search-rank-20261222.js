@@ -12,15 +12,17 @@
     s = (s || '').toLowerCase();
     return (s.normalize ? s.normalize('NFD').replace(/[̀-ͯ]/g, '') : s).replace(/\s+/g, ' ').trim();
   }
-  function words(s) { return norm(s).split(/[^a-z0-9]+/).filter(Boolean); }
+  // „20 000 mAh“ sa číta ako 20000.
+  function words(s) { return norm(s).replace(/(\d) (?=000(?!\d))/g, '$1').split(/[^a-z0-9]+/).filter(Boolean); }
 
   // Slová, podľa ktorých spoznáme príslušenstvo (ak ho zákazník sám nehľadá).
   var ACC = /^(puzdr|kryt|obal|sklo|ochrann|foli|drziak|stojan|polick|konzol|kabel|redukci|adapter|nabijac|napajac|zdroj|bateri|akumulator|nahradn|naramok|remienok|nausnik|filter|vrecka|kefa|sada|suprava|vymenn|diaľkov|dialkov|ramik|ramcek|prislusenstv|taska|brasna|kufor|uchyt|montazn|konektor|cistiac|pripravok|popruh|hrot|tryska|objektiv|teleobjektiv|predlzovac)/;
 
   // Iné slová pre to isté. Kľúč sa porovnáva s textom bez diakritiky.
   var SYN = [
-    { test: /extern\w* bateri\w*|power ?bank\w*/, q: 'powerbanka' },
-    { test: /\bsluchatk\w*/, q: 'slúchadlá' }
+    { test: /extern\w* bateri\w*|\bpower bank\w*/, q: 'powerbanka' },
+    { test: /\bsluchatk\w*/, q: 'slúchadlá' },
+    { test: /vianocn\w* (osvetleni|svetl)\w*/, q: 'vianočná reťaz' }
   ];
 
   var SHORTCUTS = [
@@ -33,7 +35,10 @@
   function stem(t) { return t.length >= 5 && !/\d/.test(t) ? t.slice(0, -1) : t; }
   function has(nameWords, t) {
     var st = stem(t);
-    return nameWords.some(function (w) { return t.length >= 5 && !/\d/.test(t) ? w.indexOf(st) === 0 : w === t || (t.length === 4 && w.indexOf(t) === 0); });
+    return nameWords.some(function (w) {
+      if (/^\d+$/.test(t)) return w === t || (w.indexOf(t) === 0 && /^[a-z]+$/.test(w.slice(t.length)));
+      return t.length >= 5 && !/\d/.test(t) ? w.indexOf(st) === 0 : w === t;
+    });
   }
   // Vyššie číslo = vyššie vo výsledkoch.
   function score(p, toks, wantsAcc) {
@@ -83,7 +88,7 @@
   // Výsledky so synonymami, prípadne s opraveným výrazom.
   function search(q, pages) {
     var nq = norm(q), syn = null, i;
-    for (i = 0; i < SYN.length; i++) if (SYN[i].test.test(nq) && norm(SYN[i].q) !== nq) { syn = SYN[i].q; break; }
+    for (i = 0; i < SYN.length; i++) if (SYN[i].test.test(nq)) { syn = nq.replace(SYN[i].test, SYN[i].q); break; }
     return Promise.all([pool(q, pages), syn ? pool(syn, pages) : Promise.resolve([])]).then(function (r) {
       var seen = {};
       var main = rank(r[1], syn || q), own = rank(r[0], q);
