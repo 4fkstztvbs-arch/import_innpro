@@ -1,0 +1,31 @@
+{
+ "id": "Z-20261222-obsah-davka3",
+ "datum": "2026-12-22",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "kvalita textu (šablóna psc bez obsahu)",
+ "zhrnutie": "Prepis šablónového popisu Solight spájkovacej pištole 100 W",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "SOL_PPS01",
+   "guid": "2871f532-92d6-11f1-8dd6-bc24110eff41",
+   "model": "Solight 100 W sada",
+   "polia": {
+    "shortDescription": {
+     "pred": "šablónový text bez obsahu",
+     "po": "AI štýl"
+    },
+    "description": {
+     "pred": "šablónový text bez obsahu",
+     "po": "AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodné texty v histórii Shoptetu"
+}
