@@ -29,3 +29,4 @@ Meranie po schválení: A/B s experimentom v rámci testov, pridania do košíka
 - 2026-12-22: Desktop Martin schválil vzhľadom ("na desktope ok"); na mobile bola cena príliš veľká, zmenšená (desktop 40 px, mobil 29 px). Čaká sa na potvrdenie mobilu a nasadenia.
 - 2026-12-22: Martin schválil ("takto je to ok"). Nasadené ako A/B test 50:50 (PR #338), vyhodnotenie najskôr 19. 1. 2027.
 - 2026-12-22: Martin: bez A/B testu, zapnúť všetkým a zapracovať všetky zmeny jednotne. Nasadené v5 (blok pre všetkých, pri Skladom orientačná doba: do 23. 12. 4 až 7 dní, od 24. 12. 3 až 5 pracovných dní). Sledovať pridania do košíka pred a po (bez kontrolnej skupiny, Martinovo rozhodnutie).
+- 2026-12-22: Martin: poznámku o orientačnej dobe presunúť do okienka po nabehnutí myšou. Nasadené v6.
