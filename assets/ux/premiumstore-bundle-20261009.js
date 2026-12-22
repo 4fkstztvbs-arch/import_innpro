@@ -1,5 +1,5 @@
 /* PremiumStore – spoločný skript (generované: node scripts/build-ux-js-bundle.js). Neupravovať ručne, upravuj zdrojové súbory.
-   Zdroje: premiumstore-cro.js, premiumstore-pdp-final.js, premiumstore-pdp-mobile-buybar.js, premiumstore-pdp-conversion-20261004.js, premiumstore-pdp-polish-20261008.js, premiumstore-pdp-soldout-20261008.js, premiumstore-audit-fixes-20261003.js, premiumstore-home-desktop-20261009.js, premiumstore-home-v2-20261012.js, premiumstore-home-categories-mobile.js, premiumstore-checkout-20261009.js, premiumstore-category-20261009.js, premiumstore-search-assist-20261009.js, premiumstore-search-20261009.js, premiumstore-search-bestseller-20261016.js, premiumstore-trust-20261009.js, premiumstore-checkout-pickup-20261016.js, premiumstore-checkout-combos-20261024.js, premiumstore-checkout-redesign-20261024.js, premiumstore-pdp-pilot-20261016.js, premiumstore-pdp-avail-20261017.js, premiumstore-menu-ab-20261222.js, premiumstore-mobile-nav-20261022.js, premiumstore-pdp-schema-20261102.js, premiumstore-dorucenie-lista-20261208.js */
+   Zdroje: premiumstore-cro.js, premiumstore-pdp-final.js, premiumstore-pdp-mobile-buybar.js, premiumstore-pdp-conversion-20261004.js, premiumstore-pdp-polish-20261008.js, premiumstore-pdp-soldout-20261008.js, premiumstore-audit-fixes-20261003.js, premiumstore-home-desktop-20261009.js, premiumstore-home-v2-20261222.js, premiumstore-home-categories-mobile.js, premiumstore-checkout-20261009.js, premiumstore-category-20261009.js, premiumstore-search-assist-20261222.js, premiumstore-search-20261222.js, premiumstore-search-bestseller-20261016.js, premiumstore-search-rank-20261222.js, premiumstore-trust-20261009.js, premiumstore-checkout-pickup-20261016.js, premiumstore-checkout-combos-20261024.js, premiumstore-checkout-redesign-20261024.js, premiumstore-pdp-pilot-20261016.js, premiumstore-pdp-avail-20261017.js, premiumstore-menu-ab-20261222.js, premiumstore-mobile-nav-20261022.js, premiumstore-pdp-schema-20261102.js, premiumstore-dorucenie-lista-20261208.js */
 
 /* ---- premiumstore-cro.js ---- */
 try {
@@ -2129,7 +2129,7 @@ try {
 
 } catch (e) { if (window.console) console.error("PS bundle: premiumstore-home-desktop-20261009.js", e); }
 
-/* ---- premiumstore-home-v2-20261012.js ---- */
+/* ---- premiumstore-home-v2-20261222.js ---- */
 try {
 /* PremiumStore – úvodná stránka, desktop (2026-10-12): vkladá blok „Značky v ponuke“, banner Zimná výbava do auta a dvojicu
    bannerov Smart vykurovanie + Vianočné osvetlenie (2026-10-31, bez cien) do main#content. Poradie blokov a vzhľad riadi premiumstore-home-v2-20261012.css
@@ -2178,13 +2178,11 @@ try {
   }
 
   function duo() {
-    return el('<section class="ps-v2-duo" aria-label="Smart vykurovanie a Vianočné osvetlenie">' +
+    return el('<section class="ps-v2-duo" aria-label="Smart vykurovanie" style="grid-template-columns:minmax(0,1fr)">' +
       '<a class="ps-v2-promo ice" href="/smart-termostaty-a-hlavice/" data-ps-track="banner-smart-heating"><div class="ps-v2-copy"><span class="ps-v2-eyebrow">Smart Home · Vykurovanie</span>' +
       '<h3>Kúrte len tam, kde ste.</h3><p>Termostatické hlavice SONOFF ZigBee ovládate z mobilu. Potrebujú ZigBee bránu.</p><span class="ps-v2-btn brand">Pozrieť produkty</span></div>' +
       '<img src="' + BASE + 'sonoff-trvzb.jpg" alt="Termostatická hlavica SONOFF ZigBee TRVZB" width="300" height="225" loading="lazy" decoding="async"></a>' +
-      '<a class="ps-v2-promo sand" href="/vianocne-osvetlenie/" data-ps-track="banner-christmas-lights"><div class="ps-v2-copy"><span class="ps-v2-eyebrow">Vianočné osvetlenie</span>' +
-      '<h3>Rozsvieťte dom pred sviatkami.</h3><p>Vonkajšia LED reťaz Solight, 10 m, teplá biela, IP44, s časovačom a 8 funkciami.</p><span class="ps-v2-btn brand">Pozrieť produkty</span></div>' +
-      '<img src="' + BASE + 'solight-retaz.jpg" alt="Vonkajšia vianočná LED reťaz Solight, 10 m" width="300" height="225" loading="lazy" decoding="async"></a></section>');
+      '</section>');
   }
 
   function track(e) {
@@ -2212,7 +2210,7 @@ try {
   else init();
 })();
 
-} catch (e) { if (window.console) console.error("PS bundle: premiumstore-home-v2-20261012.js", e); }
+} catch (e) { if (window.console) console.error("PS bundle: premiumstore-home-v2-20261222.js", e); }
 
 /* ---- premiumstore-home-categories-mobile.js ---- */
 try {
@@ -2581,7 +2579,7 @@ try {
 
 } catch (e) { if (window.console) console.error("PS bundle: premiumstore-category-20261009.js", e); }
 
-/* ---- premiumstore-search-assist-20261009.js ---- */
+/* ---- premiumstore-search-assist-20261222.js ---- */
 try {
 /* PremiumStore – pomocník vyhľadávania (2026-10-09): "Mysleli ste…?" pri preklepe a pravidlá pre konkrétne výrazy (banner/rozcestník).
    Beží v našeptávači (okno pod políčkom) aj na stránke výsledkov. Nové pravidlá pridávaj do RULES nižšie. */
@@ -2594,7 +2592,6 @@ try {
 
   // Pravidlá pre konkrétne výrazy. test = regulárny výraz na text bez diakritiky a malými písmenami.
   var RULES = [
-    { test: /vianoc|retaz|cencul|girland|stromcek|svetelne zavesy|svetelny retaz/, href: '/vianocne-osvetlenie/', eyebrow: 'Vianoce sú za dverami', title: 'Vianočné osvetlenie a dekorácie', text: 'LED reťaze, cencúle, závesy a svietiace dekorácie. Vyberte podľa miesta.', cta: 'Pozrieť ponuku', xmas: true },
     { test: /^tv$|televiz|smart tv|oled|qled/, href: '/televizory/', eyebrow: 'Rozcestník', title: 'Televízory', text: 'Vyberte podľa uhlopriečky a typu displeja.', cta: 'Zobraziť televízory' },
     { test: /powerbank|power bank|powerbanka/, href: '/powerbanky/', eyebrow: 'Rozcestník', title: 'Powerbanky', text: 'Mobilné batérie rôznych kapacít a výkonov.', cta: 'Zobraziť powerbanky' },
     { test: /slucha|earbuds|airpods|tws/, href: '/sluchadla/', eyebrow: 'Rozcestník', title: 'Slúchadlá', text: 'Drôtové, bezdrôtové, TWS aj náhlavné.', cta: 'Zobraziť slúchadlá' },
@@ -2733,11 +2730,11 @@ try {
   input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(enhance, 400); });
 })();
 
-} catch (e) { if (window.console) console.error("PS bundle: premiumstore-search-assist-20261009.js", e); }
+} catch (e) { if (window.console) console.error("PS bundle: premiumstore-search-assist-20261222.js", e); }
 
-/* ---- premiumstore-search-20261009.js ---- */
+/* ---- premiumstore-search-20261222.js ---- */
 try {
-/* PremiumStore – výsledky vyhľadávania (2026-10-09): sezónny banner (vianočné osvetlenie) a pomoc pri nulových výsledkoch. */
+/* PremiumStore – výsledky vyhľadávania (2026-10-09): pomoc pri nulových výsledkoch. */
 (function () {
   if (!document.body || !document.body.classList.contains('type-search')) return;
   var h2 = document.querySelector('#content > h2');
@@ -2747,33 +2744,12 @@ try {
   try { q = (new URLSearchParams(location.search).get('string') || '').toLowerCase(); } catch (e) {}
   var plain = q.normalize ? q.normalize('NFD').replace(/[̀-ͯ]/g, '') : q;
 
-  // Pravidlo pre konkrétny výraz (rozcestník), okrem vianočných, tie rieši sezónny banner nižšie.
+  // Pravidlo pre konkrétny výraz (rozcestník).
   var A = window.PSSearchAssist, rl = A && A.rule(q);
-  if (rl && !rl.xmas) {
+  if (rl) {
     var rh = document.createElement('div');
     rh.innerHTML = A.ruleHtml(rl, false);
     h2.parentNode.insertBefore(rh.firstChild, h2.nextSibling);
-  }
-
-  // Sezónny banner do 24. 12. 2026 (aj pri vianočných dopytoch ako rozcestník).
-  var now = new Date();
-  var seasonOn = now < new Date(2026, 11, 25) && !(rl && !rl.xmas);
-  if (seasonOn) {
-    var a = document.createElement('a');
-    a.className = 'ps-season';
-    a.href = '/vianocne-osvetlenie/';
-    a.innerHTML = '<span><span class="ps-season__eyebrow">Vianoce sú za dverami</span>' +
-      '<span class="ps-season__title">Vianočné osvetlenie a dekorácie</span>' +
-      '<span class="ps-season__text">Rozsvieťte stromček, okná aj záhradu: LED reťaze, cencúle, závesy a svietiace dekorácie.</span>' +
-      '<span class="ps-season__btn">Pozrieť ponuku</span></span>' +
-      '<span class="ps-season__imgs" aria-hidden="true"><span class="ps-season__img ps-season__img--a"></span><span class="ps-season__img ps-season__img--b"></span><span class="ps-season__img ps-season__img--c"></span></span>' +
-      '<span class="ps-season__scene" aria-hidden="true"></span>';
-    var base = 'https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/big/';
-    var pics = { a: '628470_solight-led-vianocna-hviezda-3d--150-led--60cm--ip44--tepla-biela--casovac-obrazok-1.jpg',
-      b: '642570_solight-led-vonkajsia-vanocna-retaz--100-led--10m--privod-3m--8-funkcii--casovac--ip44--tepla-biela-obrazok-1.jpg',
-      c: '628449_solight-led-vianocna-girlanda--cencule--200-led--10m--ip44--teple-biele-svetlo-obrazok-1.jpg' };
-    for (var k in pics) a.querySelector('.ps-season__img--' + k).style.backgroundImage = 'url(' + base + pics[k] + ')';
-    h2.parentNode.insertBefore(a, h2.nextSibling);
   }
 
   // Žiadne výsledky: čo skúsiť a kam ďalej.
@@ -2785,7 +2761,7 @@ try {
     d.innerHTML = '<h3>Skúste to inak</h3>' +
       '<p>Skontrolujte preklepy, použite kratší výraz alebo značku a model. Alebo začnite v niektorej z kategórií:</p>' +
       '<ul><li><a href="/televizory/">Televízory</a></li><li><a href="/sluchadla/">Slúchadlá</a></li><li><a href="/powerbanky/">Powerbanky</a></li>' +
-      '<li><a href="/domace-spotrebice/">Domáce spotrebiče</a></li><li><a href="/vianocne-osvetlenie/">Vianočné osvetlenie</a></li></ul>' +
+      '<li><a href="/domace-spotrebice/">Domáce spotrebiče</a></li><li><a href="/smart-termostaty-a-hlavice/">Smart termostaty</a></li></ul>' +
       '<p>Produkt nevidíte? <a href="/kontakty/">Napíšte nám</a> alebo zavolajte na +421 48 4151999 (Po–Pia 9:00–17:00), poradíme a zistíme dostupnosť.</p>';
     found.appendChild(d);
     if (A) A.withDict(function (dict) {
@@ -2795,7 +2771,7 @@ try {
   }
 })();
 
-} catch (e) { if (window.console) console.error("PS bundle: premiumstore-search-20261009.js", e); }
+} catch (e) { if (window.console) console.error("PS bundle: premiumstore-search-20261222.js", e); }
 
 /* ---- premiumstore-search-bestseller-20261016.js ---- */
 try {
@@ -2922,6 +2898,214 @@ input.addEventListener('input', function () { clearTimeout(timer); timer = setTi
 })();
 
 } catch (e) { if (window.console) console.error("PS bundle: premiumstore-search-bestseller-20261016.js", e); }
+
+/* ---- premiumstore-search-rank-20261222.js ---- */
+try {
+/* PremiumStore – lepšie výsledky vyhľadávania (2026-12-22). Martin schválil 22. 12.
+   1. zoradenie: zhoda v názve, hlavný produkt pred príslušenstvom, skladom pred objednávkou,
+   2. pri nule skúsi opravený alebo kratší výraz,
+   3. skratky na najhľadanejšie značky a kategórie,
+   4. oprava názvu na karte „Najpredávanejšie“.
+   Shoptet poradie nevie, preto sa berie prvých 120 jeho výsledkov a zoradí sa v prehliadači. */
+(function () {
+  if (window.__psRank) return; window.__psRank = 1;
+  var STEP = 24, PAGES = 5;
+
+  function norm(s) {
+    s = (s || '').toLowerCase();
+    return (s.normalize ? s.normalize('NFD').replace(/[̀-ͯ]/g, '') : s).replace(/\s+/g, ' ').trim();
+  }
+  // „20 000 mAh“ sa číta ako 20000.
+  function words(s) { return norm(s).replace(/(\d) (?=000(?!\d))/g, '$1').split(/[^a-z0-9]+/).filter(Boolean); }
+
+  // Slová, podľa ktorých spoznáme príslušenstvo (ak ho zákazník sám nehľadá).
+  var ACC = /^(puzdr|kryt|obal|sklo|ochrann|foli|drziak|stojan|polick|konzol|kabel|redukci|adapter|nabijac|napajac|zdroj|bateri|akumulator|nahradn|naramok|remienok|nausnik|filter|vrecka|kefa|sada|suprava|vymenn|diaľkov|dialkov|ramik|ramcek|prislusenstv|taska|brasna|kufor|uchyt|montazn|konektor|cistiac|pripravok|popruh|hrot|tryska|objektiv|teleobjektiv|predlzovac)/;
+
+  // Iné slová pre to isté. Kľúč sa porovnáva s textom bez diakritiky.
+  var SYN = [
+    { test: /extern\w* bateri\w*|\bpower bank\w*/, q: 'powerbanka' },
+    { test: /\bsluchatk\w*/, q: 'slúchadlá' },
+    { test: /vianocn\w* (osvetleni|svetl)\w*/, q: 'vianočná reťaz' }
+  ];
+
+  var SHORTCUTS = [
+    { test: /energi[sz]e|eilik/, href: '/znacka/energize-lab/', title: 'Roboty Eilik (Energize Lab)' },
+    { test: /sonof|sonoff/, href: '/znacka/sonoff/', title: 'Všetko od Sonoff' },
+    { test: /telesin/, href: '/znacka/telesin/', title: 'Všetko od Telesin' },
+    { test: /zavaz|flytec|lodk/, href: '/zavazacie-lodky/', title: 'Zavážacie loďky' }
+  ];
+
+  function stem(t) { return t.length >= 5 && !/\d/.test(t) ? t.slice(0, -1) : t; }
+  function has(nameWords, t) {
+    var st = stem(t);
+    return nameWords.some(function (w) {
+      if (/^\d+$/.test(t)) return w === t || (w.indexOf(t) === 0 && /^[a-z]+$/.test(w.slice(t.length)));
+      return t.length >= 5 && !/\d/.test(t) ? w.indexOf(st) === 0 : w === t;
+    });
+  }
+  // Vyššie číslo = vyššie vo výsledkoch.
+  function score(p, toks, wantsAcc) {
+    var nw = words(p.name), hit = 0, i;
+    for (i = 0; i < toks.length; i++) if (has(nw, toks[i])) hit++;
+    var match = !toks.length ? 0 : hit === toks.length ? 3 : hit ? 1 : 0;
+    var phrase = toks.length > 1 && (' ' + nw.join(' ') + ' ').indexOf(' ' + toks.join(' ')) > -1 ? 1 : 0;
+    var acc = !wantsAcc && (nw.slice(0, 2).some(function (w) { return ACC.test(w); }) || / pre | na /.test(' ' + norm(p.name) + ' '));
+    return match * 100 + (acc ? 0 : 20) + phrase * 5 + (p.stock ? 2 : 0);
+  }
+  function rank(list, q) {
+    var toks = words(q).filter(function (t) { return t.length > 1 || /\d/.test(t); });
+    var wantsAcc = toks.some(function (t) { return ACC.test(t); });
+    return list.map(function (p, i) { return { p: p, i: i, s: score(p, toks, wantsAcc) }; })
+      .sort(function (a, b) { return b.s - a.s || a.i - b.i; })
+      .map(function (x) { x.p.score = x.s; return x.p; });
+  }
+
+  function parse(html) {
+    var d = new DOMParser().parseFromString(html, 'text/html');
+    return [].map.call(d.querySelectorAll('[data-testid="productItem"]'), function (el) {
+      var node = el.closest('.product') || el;
+      var n = node.querySelector('[data-testid="productCardName"]'), a = node.querySelector('a.name, a.image, a[href]');
+      var av = node.querySelector('.availability'), pr = node.querySelector('.price-final strong'), img = node.querySelector('img');
+      var st = av ? av.textContent.replace(/\s+/g, ' ').trim() : '';
+      return { node: node, name: n ? n.textContent.replace(/\s+/g, ' ').trim() : '', href: a ? a.getAttribute('href') : '', stock: /skladom/i.test(st), stockText: st,
+        price: pr ? pr.textContent.replace(/\s+/g, ' ').trim() : '', img: img ? (img.getAttribute('data-src') || img.getAttribute('src') || '').trim() : '' };
+    });
+  }
+  var cache = {};
+  function get(q, offset) {
+    return fetch('/action/productSearch/ajaxNextContent?string=' + encodeURIComponent(q) + '&offset=' + offset, { credentials: 'same-origin', headers: { 'X-Requested-With': 'XMLHttpRequest' } })
+      .then(function (r) { return r.ok ? r.text() : ''; }).then(parse);
+  }
+  function pool(q, pages) {
+    var key = pages + ':' + q;
+    if (cache[key]) return cache[key];
+    cache[key] = get(q, 0).then(function (first) {
+      if (first.length < STEP) return first;
+      var more = [], i;
+      for (i = 1; i < pages; i++) more.push(get(q, i * STEP));
+      return Promise.all(more).then(function (r) { return r.reduce(function (a, b) { return a.concat(b); }, first); });
+    });
+    return cache[key];
+  }
+
+  // Výsledky so synonymami, prípadne s opraveným výrazom.
+  function search(q, pages) {
+    var nq = norm(q), syn = null, i;
+    for (i = 0; i < SYN.length; i++) if (SYN[i].test.test(nq)) { syn = nq.replace(SYN[i].test, SYN[i].q); break; }
+    return Promise.all([pool(q, pages), syn ? pool(syn, pages) : Promise.resolve([])]).then(function (r) {
+      var seen = {};
+      var main = rank(r[1], syn || q), own = rank(r[0], q);
+      // Pri synonyme idú najprv jeho najlepšie zhody, potom pôvodné.
+      var all = syn ? main.filter(function (p) { return p.score >= 320; }).concat(own) : own;
+      all = all.filter(function (p) { if (seen[p.href]) return false; seen[p.href] = 1; return true; });
+      if (all.length) return { q: q, used: q, items: all, weak: !syn && !own.some(function (p) { return p.score >= 100; }) };
+      return retry(q, pages);
+    });
+  }
+  function retry(q, pages) {
+    var w = q.trim().split(/\s+/), tries = [];
+    if (w.length > 1) w.slice().sort(function (a, b) { return b.length - a.length; }).forEach(function (x) { if (x.length >= 3) tries.push(x); });
+    w.forEach(function (x) { if (x.length >= 6 && !/\d/.test(x)) tries.push(x.slice(0, -2)); });
+    return tries.reduce(function (p, t) {
+      return p.then(function (res) {
+        if (res) return res;
+        return pool(t, pages).then(function (l) { return l.length ? { q: q, used: t, items: rank(l, t) } : null; });
+      });
+    }, Promise.resolve(null)).then(function (res) { return res || { q: q, used: q, items: [] }; });
+  }
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function css() {
+    if (document.getElementById('ps-rank-css')) return;
+    var s = document.createElement('style'); s.id = 'ps-rank-css';
+    s.textContent = '.ps-short{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;padding:12px 14px;border:1px solid #cfd8d5;border-radius:10px;background:#f3f8f6;color:#167450!important;font-weight:700;text-decoration:none}' +
+      '.ps-note{margin:0 0 12px;font-size:14px;color:#4b5560}' +
+      '.ps-rank-more{display:block;margin:18px auto}' +
+      '.ps-rank-on .loadMore{display:none!important}';
+    document.head.appendChild(s);
+  }
+  function shortcut(q) {
+    var nq = norm(q), i;
+    for (i = 0; i < SHORTCUTS.length; i++) if (SHORTCUTS[i].test.test(nq)) {
+      var a = document.createElement('a'); a.className = 'ps-short'; a.href = SHORTCUTS[i].href;
+      a.innerHTML = '<span>' + esc(SHORTCUTS[i].title) + '</span><span aria-hidden="true">→</span>';
+      return a;
+    }
+    return null;
+  }
+  function note(res) {
+    var t = res.used !== res.q ? 'Na „' + res.q + '“ sme nič nenašli. Zobrazujeme výsledky pre „' + res.used + '“.'
+      : res.weak ? 'Presný produkt „' + res.q + '“ sme nenašli. Zobrazujeme podobné výsledky.' : '';
+    if (!t) return null;
+    var p = document.createElement('p'); p.className = 'ps-note'; p.textContent = t; return p;
+  }
+
+  function resultsPage() {
+    if (!document.body.classList.contains('type-search')) return;
+    var q = ''; try { q = new URLSearchParams(location.search).get('string') || ''; } catch (e) {}
+    var found = document.getElementById('products-found') || document.getElementById('content');
+    if (!q || !found) return;
+    css();
+    search(q, PAGES).then(function (res) {
+      if (!res.items.length) return;
+      var box = document.getElementById('products');
+      if (!box) { box = document.createElement('div'); box.id = 'products'; box.className = 'products products-block'; found.innerHTML = ''; found.appendChild(box); }
+      var token = document.querySelector('input[name="__csrf__"]'), shown = 0;
+      var more = document.createElement('button'); more.type = 'button'; more.className = 'btn btn-secondary ps-rank-more'; more.textContent = 'Zobraziť ďalšie';
+      function page() {
+        res.items.slice(shown, shown + STEP).forEach(function (p) {
+          var n = document.importNode(p.node, true);
+          [].forEach.call(n.querySelectorAll('img[data-src]'), function (im) { im.setAttribute('src', im.getAttribute('data-src').trim()); });
+          if (token) [].forEach.call(n.querySelectorAll('form'), function (f) { if (!f.querySelector('input[name="__csrf__"]')) f.appendChild(token.cloneNode()); });
+          box.appendChild(n);
+        });
+        shown += STEP; more.style.display = shown < res.items.length ? '' : 'none';
+        document.dispatchEvent(new Event('ShoptetDOMPageMoreProductsLoaded'));
+      }
+      box.innerHTML = ''; page();
+      more.addEventListener('click', page);
+      box.parentNode.insertBefore(more, box.nextSibling);
+      document.documentElement.classList.add('ps-rank-on');
+      var n = note(res); if (n) box.parentNode.insertBefore(n, box);
+      var s = shortcut(q); if (s) box.parentNode.insertBefore(s, n || box);
+    });
+  }
+
+  function whisperer() {
+    var input = document.querySelector('.js-search-input'), box = document.querySelector('.search');
+    if (!input || !box || !window.MutationObserver) return;
+    var timer = null;
+    function li(p) {
+      return '<li class="searchWhisperer__products__listItem" data-testid="productItem"><a href="' + esc(p.href) + '" class="searchWhisperer__product">' +
+        '<div class="searchWhisperer__product__image"><img src="' + esc(p.img) + '" alt=""></div><div class="searchWhisperer__product__infoWrapper">' +
+        '<div class="searchWhisperer__product__name" data-testid="productCardName">' + esc(p.name) + '</div>' +
+        '<div class="searchWhisperer__product__availability"><span class="availability-label"' + (p.stock ? ' style="color:#3c840f"' : '') + '>' + esc(p.stockText) + '</span></div>' +
+        '<div class="searchWhisperer__product__price">' + esc(p.price) + '</div></div></a></li>';
+    }
+    function enhance() {
+      var w = box.querySelector('.searchWhisperer'), q = (input.value || '').trim();
+      if (!w || q.length < 3) return;
+      var t = w.querySelector('.ps-bs__name');
+      if (t && / \| PremiumStore\.sk$/.test(t.textContent)) t.textContent = t.textContent.replace(/ \| PremiumStore\.sk$/, '');
+      var s = shortcut(q);
+      if (s && !w.querySelector('.ps-short')) { css(); w.insertBefore(s, w.firstChild); }
+      var ul = w.querySelector('.searchWhisperer__products__list');
+      if (!ul || ul.getAttribute('data-ps-q') === q) return;
+      ul.setAttribute('data-ps-q', q); css();
+      search(q, 2).then(function (res) {
+        if (!ul.isConnected || (input.value || '').trim() !== q || !res.items.length) return;
+        ul.innerHTML = res.items.slice(0, 10).map(li).join('');
+      });
+    }
+    new MutationObserver(function () { clearTimeout(timer); timer = setTimeout(enhance, 120); }).observe(box, { childList: true, subtree: true });
+  }
+
+  window.PSSearchRank = { search: search, rank: rank };
+  resultsPage();
+  whisperer();
+})();
+
+} catch (e) { if (window.console) console.error("PS bundle: premiumstore-search-rank-20261222.js", e); }
 
 /* ---- premiumstore-trust-20261009.js ---- */
 try {
