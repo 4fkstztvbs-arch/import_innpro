@@ -1,0 +1,67 @@
+{
+ "id": "Z-20261222-obsah-davka9",
+ "datum": "2026-12-22",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština) a kvalita textu",
+ "zhrnutie": "Prepis reťazí Solight pre píly RNP100/A/A1, RNP150, RNP255; xmlFeedName RNP100-R do slovenčiny",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "SOL_RNP255-R",
+   "guid": "0e37d182-92d6-11f1-b270-bc24110eff41",
+   "model": "RNP255-R",
+   "polia": {
+    "shortDescription": {
+     "pred": "šablónový text (napájací zdroj) / české znenie",
+     "po": "AI štýl"
+    },
+    "description": {
+     "pred": "šablónový text (napájací zdroj) / české znenie",
+     "po": "AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_RNP100-R",
+   "guid": "1131bc04-92d6-11f1-a85a-bc24110eff41",
+   "model": "RNP100-R",
+   "polia": {
+    "shortDescription": {
+     "pred": "šablónový text (napájací zdroj) / české znenie",
+     "po": "AI štýl"
+    },
+    "description": {
+     "pred": "šablónový text (napájací zdroj) / české znenie",
+     "po": "AI štýl"
+    },
+    "xmlFeedName": {
+     "pred": "šablónový text (napájací zdroj) / české znenie",
+     "po": "AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_RNP150-R",
+   "guid": "1cdf096c-92d6-11f1-bc49-bc24110eff41",
+   "model": "RNP150-R",
+   "polia": {
+    "shortDescription": {
+     "pred": "šablónový text (napájací zdroj) / české znenie",
+     "po": "AI štýl"
+    },
+    "description": {
+     "pred": "šablónový text (napájací zdroj) / české znenie",
+     "po": "AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodné texty v histórii Shoptetu"
+}
