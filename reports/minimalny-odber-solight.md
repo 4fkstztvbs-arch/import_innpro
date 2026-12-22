@@ -1,8 +1,8 @@
 # Minimálny odber — Solight
 
-Kontrola z 2026-12-22 01:24 UTC.
+Kontrola z 2026-12-22 23:50 UTC.
 
-Solight pri **461** produktoch vo výslednom XML uvádza MINQTY > 1.
+Solight pri **459** produktoch vo výslednom XML uvádza MINQTY > 1.
 Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 `package` je iba veľkosť kartónu/balenia dodávateľa a nepoužíva sa ako minimum.
 
@@ -450,7 +450,6 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PP332` | Solight predlžovací prívod IP44, 4 zásuvky, vypínač, vonkajš | 2 | 20 |
 | `PP72` | Solight predlžovací prívod, 6 zásuviek, biely, vypínač, 3m | 2 | 40 |
 | `5D01` | Solight vypínač do vlhka, jednopólový, biely | 2 | 10 |
-| `P105B` | Solight rozbočovač, 2x 10A, čierny, vypínač | 2 | 24 |
 | `PS04` | Solight predlžovací prívod - spojka, 1 zásuvka, 5m, 3 x 1mm2 | 2 | 40 |
 | `P106B` | Solight rozbočovač, 3x 15A, čierny, vypínač | 2 | 10 |
 | `PP73` | Solight predlžovací prívod, 6 zásuviek, biely, vypínač, 5m | 2 | 40 |
@@ -468,4 +467,3 @@ Do XML sa zapisuje ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 | `PA01-IT` | Solight cestovný adaptér do Talianska, typ L | 2 | 100 |
 | `PP03X` | Solight predlžovací prívod 3m, 3 zásuvky, 16A/3680W, PVC, bi | 2 | 50 |
 | `PA01-AU` | Solight cestovný adaptér do Číny a Austrálie, typ I | 2 | 100 |
-| `DT35` | Solight digitálny časový spínač | 2 | 30 |
