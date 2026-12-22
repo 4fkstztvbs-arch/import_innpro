@@ -1,8 +1,8 @@
 # Minimálny odber — InnPro
 
-Kontrola z 2026-12-22 21:10 UTC.
+Kontrola z 2026-12-22 23:55 UTC.
 
-InnPro pri **351** produktoch uvádza minimálny odber väčší než 1 kus.
+InnPro pri **352** produktoch uvádza minimálny odber väčší než 1 kus.
 Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 
 | Kód | Produkt | Maloobchodné | Veľkoobchodné |
@@ -108,6 +108,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `055643` | Vodotesný snímač teploty Sonoff WTS01, RJ9 4P4C (THR316/320) | — | 5 |
 | `060927` | Main brush for MOVA M1 | — | 5 |
 | `059286` | Vysávačová kefa DREAME U10 | — | 5 |
+| `061842` | Joyroom PN-15B3 Ľadovcové puzdro pre iPhone 15 Plus (číre) | — | 5 |
 | `063431` | Silikónové bezpečnostné puzdro pre Puluz Insta360 GO 3 s kry | — | 5 |
 | `063488` | Selfie tyč Puluz pre športové fotoaparáty (čierna) | — | 5 |
 | `061847` | Joyroom PN-14L2 Puzdro Dancing Circle pre iPhone 14 Pro (mod | — | 5 |
@@ -208,7 +209,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `080533` | Niimbot T100*100-75 tepelné nálepky (biele) | — | 5 |
 | `080658` | Tvrdené sklo puluz DJI Osmo 360 (číre) | — | 5 |
 | `080661` | PULUZ DJI Osmo 360 silikónový stojan (čierny) | — | 5 |
-| `080663` | Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý) | — | 5 |
+| `080663` | Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý) | — | 2 |
 | `080664` | PULUZ silikónový kryt objektívu DJI Osmo 360 (čierny) | — | 5 |
 | `080679` | Telesin DJI Osmo 360 sada ochranných skiel | — | 5 |
 | `080743` | Sunnylife BK03 rýchloupínač pre OP 3 (ružový) | — | 5 |

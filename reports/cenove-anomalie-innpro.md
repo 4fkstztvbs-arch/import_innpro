@@ -153,9 +153,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096396 | 5905156114050 | Metal flap disc HILDA MG04, 4" | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096397 | 5905156114043 | Metal grinding disc HILDA MGT04 4" | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096595 | 6937224158078 | Rukoväť s batériou DJI pre Osmo Pocket 4 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096727 | 5905156115316 | Power Station ABOK ARK2000 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096729 | 5905156115323 | Power Station ABOK ARK2800 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096761 | 5905156115330 | Power Station ABOK ARK3600 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096600 | 5905156114944 | Digitálny mikroskop INSKAM 307-B | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096599 | 5905156114982 | Inšpekčná kamera INSKAM 5003B-2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096588 | 5905156115231 | Otoskop s displejom INSKAM Q10 | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -247,12 +244,12 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096813 | 6978414652372 | Keyboard switches AKKO Creamy Purple U1 45pcs | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096814 | 6978414652365 | Keyboard switches AKKO Crystal Silver U1 45pcs | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096815 | 6978414652389 | Keyboard switches AKKO Piano U1 45pcs | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096842 | 6937120331551 | 3D Printer FLASHFORGE Creator 5 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096843 | 6937120331568 | 3D Printer FLASHFORGE Creator 5 Pro | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096844 | 6937120334842 | Filament dryer FLASHFORGE VDS | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096845 | 6937120321248 | 3D Printer FLASHFORGE Adventurer 5M | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096846 | 6937120307525 | 3D Printer FLASHFORGE Adventurer 5M Pro | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096847 | 6937120323860 | 3D Printer FLASHFORGE AD5X | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096842 | 6937120331551 | 3D tlačiareň FLASHFORGE Creator 5 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096843 | 6937120331568 | 3D tlačiareň FLASHFORGE Creator 5 Pro | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096844 | 6937120334842 | Sušička vlákien FLASHFORGE VDS | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096845 | 6937120321248 | 3D tlačiareň FLASHFORGE Adventurer 5M | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096846 | 6937120307525 | 3D tlačiareň FLASHFORGE Adventurer 5M Pro | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096847 | 6937120323860 | 3D tlačiareň FLASHFORGE AD5X | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096567 | 5905156115057 | Inšpekčná kamera INSKAM S50 6 mm, 1 m, s jedným objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096832 | 6973137271688 | Letecký ovládač MOZA RACING AIRBUS MA3F | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097118 | 6974657419925 | Thermal label printer XPRINTER XP-410B, USB + LAN (black) | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -292,10 +289,10 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 098224 | 6974004642853 | Termovízna kamera HIKMICRO M11W | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098225 | 6974004642013 | Termovízna kamera HIKMICRO M20 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098226 | 6974004642006 | Termokamera HIKMICRO M20W | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098360 | 6977390120165 | AR Glasses EVEN REALITIES G2 A (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098361 | 6977390120189 | AR Glasses EVEN REALITIES G2B (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098362 | 6977390121100 | Glasses chain EVEN REALITIES G2 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098363 | 6977390121124 | Clip-on sunglasses EVEN REALITIES G2 A (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098364 | 6977390121131 | Clip-on sunglasses EVEN REALITIES for G2 B (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098360 | 6977390120165 | AR okuliare EVEN REALITIES G2A (hnedé) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098361 | 6977390120189 | AR okuliare EVEN REALITIES G2B (hnedé) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098362 | 6977390121100 | Reťaz na okuliare EVEN REALITIES G2 | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098363 | 6977390121124 | Slnečné okuliare s odnímateľnými stranicami EVEN REALITIES G2 A (sivé) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 098364 | 6977390121131 | Slnečné okuliare s odnímateľnými stranicami EVEN REALITIES pre model G2 B (sivé) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |
