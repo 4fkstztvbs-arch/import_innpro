@@ -153,7 +153,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096396 | 5905156114050 | Metal flap disc HILDA MG04, 4" | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096397 | 5905156114043 | Metal grinding disc HILDA MGT04 4" | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096595 | 6937224158078 | Rukoväť s batériou DJI pre Osmo Pocket 4 (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096596 | 6937224177499 | Stativ DJI Osmo Mini (biely) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096727 | 5905156115316 | Power Station ABOK ARK2000 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096729 | 5905156115323 | Power Station ABOK ARK2800 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096761 | 5905156115330 | Power Station ABOK ARK3600 | nulová/neplatná cena |  | 0.00 € |  |  |
@@ -298,7 +297,5 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 098362 | 6977390121100 | Glasses chain EVEN REALITIES G2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098363 | 6977390121124 | Clip-on sunglasses EVEN REALITIES G2 A (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098364 | 6977390121131 | Clip-on sunglasses EVEN REALITIES for G2 B (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 035845 | 6941565916839 | Luminiscenčná letová mapa DJI RoboMaster TT | zmena ceny > 5x oproti minulému importu | 801.00 € | 102.50 € | 1/7.8x |  |
-| 061857 | 6976788020391 | Joyroom PN-14F2 Starry Case pre iPhone 14 Pro (ružové) | zmena ceny > 5x oproti minulému importu | 16.00 € | 3.10 € | 1/5.2x |  |
 | 083142 | 0810098388061 | Sedátko FUNWATER SOP1820001 pre SUP dosku | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 16.90 € | 1/9.0x | 13 |
 | 089175 | 0810143169003 | Ramenný popruh FunWater | cena mimo 8x rozsah mediánu kategórie | 151.90 € | 8.50 € | 1/17.9x | 13 |

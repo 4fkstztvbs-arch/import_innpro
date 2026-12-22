@@ -1,11 +1,17 @@
 # Produkty bez kategórie (skryté)
 
-Kontrola z 2026-12-22 21:08 UTC.
+Kontrola z 2026-12-22 21:11 UTC.
 
 Týmto produktom dodávateľ neposiela vo feede kategóriu, takže by v e-shope
 zostali mimo navigácie. Sú preto nastavené ako **skryté**. Keď sa pre ne nájde správna
 kategória (pravidlo v `categoryRenamesByPath` daného dodávateľa alebo priradenie ručne
 v Shoptete), skript ich prestane skrývať sám od seba.
+
+## atos — 1 ks
+
+| Kód | Produkt |
+|---|---|
+| `MS-GARNI 1NG3` | Integrované čidlo Garni 1NG pre meteostanice Garni (AT_MS-GARNI 1NG3) |
 
 ## basys — 1 ks
 
@@ -13,7 +19,7 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 |---|---|
 | `BASYS-B112D2` | Aktívny PA reproduktor Behringer EUROLIVE B112D, 12″ |
 
-## innpro — 26 ks
+## innpro — 24 ks
 
 | Kód | Produkt |
 |---|---|
@@ -34,8 +40,6 @@ v Shoptete), skript ich prestane skrývať sám od seba.
 | `090418` | Elektrický gril AMZCHEF CE-LS-GC02C-H-WP |
 | `093068` | DJI Care Refresh pre DJI Osmo Pocket 4P (ročný balík) |
 | `093069` | DJI Care Refresh pre DJI Osmo Pocket 4P (2-ročný balík) |
-| `092672` | Odvlhčovač Dreame DB40 |
-| `092680` | Odvlhčovač Dreame DD20 |
 | `095292` | Pamäťová karta GODOX microSD s kapacitou 8 GB |
 | `095293` | Pamäťová karta GODOX microSD 16 GB |
 | `095728` | Softvér Revo Design Pro (trvalá licencia) – elektronický kód |
