@@ -1,6 +1,6 @@
 # Kategórie mimo stromu — penta
 
-Kontrola z 2026-12-22 02:09 UTC.
+Kontrola z 2026-12-22 03:29 UTC.
 
 Tieto kategórie feed zapisoval, ale v strome neexistujú. Shoptet by ich pri
 importe vytvoril, preto boli **skrátené na najhlbšieho existujúceho predka** (produkty
@@ -12,8 +12,8 @@ kategóriu vedome pridať do Shoptetu a obnoviť `data/known-categories.json` ce
 
 | Kategória mimo stromu | Produktov | Zaradené namiesto toho do | Príklad produktu |
 |---|---|---|---|
-| `Telefóny, TV a audio` | 48 | **bez kategórie** | Sada BOYA BY-WFM12 bezdrátový klopový mikrofon, vysílač, při |
-| `Telefóny, TV a audio > Audio > Mikrofóny > Mikrofóny pre foto a video` | 47 | **bez kategórie** | Sada BOYA BY-WFM12 bezdrátový klopový mikrofon, vysílač, při |
-| `Telefóny, TV a audio > Audio > Mikrofóny` | 47 | **bez kategórie** | Sada BOYA BY-WFM12 bezdrátový klopový mikrofon, vysílač, při |
-| `Telefóny, TV a audio > Audio` | 47 | **bez kategórie** | Sada BOYA BY-WFM12 bezdrátový klopový mikrofon, vysílač, při |
-| `Telefóny, TV a audio > Výpredaj` | 43 | **bez kategórie** | Sada BOYA BY-WFM12 bezdrátový klopový mikrofon, vysílač, při |
+| `Telefóny, TV a audio` | 48 | **bez kategórie** | Mikrofón BOYA BY-BM2021 kondenzátorový směrový pro fotoapará |
+| `Telefóny, TV a audio > Audio > Mikrofóny > Mikrofóny pre foto a video` | 47 | **bez kategórie** | Mikrofón BOYA BY-BM2021 kondenzátorový směrový pro fotoapará |
+| `Telefóny, TV a audio > Audio > Mikrofóny` | 47 | **bez kategórie** | Mikrofón BOYA BY-BM2021 kondenzátorový směrový pro fotoapará |
+| `Telefóny, TV a audio > Audio` | 47 | **bez kategórie** | Mikrofón BOYA BY-BM2021 kondenzátorový směrový pro fotoapará |
+| `Telefóny, TV a audio > Výpredaj` | 43 | **bez kategórie** | Mikrofón BOYA BY-BM2021 kondenzátorový směrový pro fotoapará |
