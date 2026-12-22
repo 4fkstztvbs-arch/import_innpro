@@ -1,0 +1,59 @@
+{
+ "id": "Z-20261222-obsah-davka2",
+ "datum": "2026-12-22",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad Kemot 9830C a prepis šablónového popisu Solight spájkovačky 30 W",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_LP-LUT0040",
+   "guid": "3b7158a0-93dd-11f1-b7fd-bc2411833e01",
+   "model": "Kemot 9830C",
+   "polia": {
+    "name": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "SOL_PHR01",
+   "guid": "275c2f6e-92d6-11f1-9c89-bc24110eff41",
+   "model": "Solight 30 W",
+   "polia": {
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update updatedFields",
+ "trvanlivost": "trvalé",
+ "navrat": "pôvodné texty v histórii Shoptetu"
+}
