@@ -1,5 +1,5 @@
 # Kategórie mimo stromu — atos
 
-Kontrola z 2026-12-21 22:47 UTC.
+Kontrola z 2026-12-22 01:19 UTC.
 
 Žiadne — všetky kategórie v tomto feede existujú v našom strome.
