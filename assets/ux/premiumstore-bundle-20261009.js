@@ -1,5 +1,5 @@
 /* PremiumStore – spoločný skript (generované: node scripts/build-ux-js-bundle.js). Neupravovať ručne, upravuj zdrojové súbory.
-   Zdroje: premiumstore-cro.js, premiumstore-pdp-final.js, premiumstore-pdp-mobile-buybar.js, premiumstore-pdp-conversion-20261004.js, premiumstore-pdp-polish-20261008.js, premiumstore-pdp-soldout-20261008.js, premiumstore-audit-fixes-20261003.js, premiumstore-home-desktop-20261009.js, premiumstore-home-v2-20261012.js, premiumstore-home-categories-mobile.js, premiumstore-checkout-20261009.js, premiumstore-category-20261009.js, premiumstore-search-assist-20261009.js, premiumstore-search-20261009.js, premiumstore-search-bestseller-20261016.js, premiumstore-trust-20261009.js, premiumstore-checkout-pickup-20261016.js, premiumstore-checkout-combos-20261024.js, premiumstore-checkout-redesign-20261024.js, premiumstore-pdp-pilot-20261016.js, premiumstore-pdp-avail-20261017.js, premiumstore-menu-ab-20261022.js, premiumstore-mobile-nav-20261022.js, premiumstore-pdp-schema-20261102.js, premiumstore-dorucenie-lista-20261208.js */
+   Zdroje: premiumstore-cro.js, premiumstore-pdp-final.js, premiumstore-pdp-mobile-buybar.js, premiumstore-pdp-conversion-20261004.js, premiumstore-pdp-polish-20261008.js, premiumstore-pdp-soldout-20261008.js, premiumstore-audit-fixes-20261003.js, premiumstore-home-desktop-20261009.js, premiumstore-home-v2-20261012.js, premiumstore-home-categories-mobile.js, premiumstore-checkout-20261009.js, premiumstore-category-20261009.js, premiumstore-search-assist-20261009.js, premiumstore-search-20261009.js, premiumstore-search-bestseller-20261016.js, premiumstore-trust-20261009.js, premiumstore-checkout-pickup-20261016.js, premiumstore-checkout-combos-20261024.js, premiumstore-checkout-redesign-20261024.js, premiumstore-pdp-pilot-20261016.js, premiumstore-pdp-avail-20261017.js, premiumstore-menu-ab-20261222.js, premiumstore-mobile-nav-20261022.js, premiumstore-pdp-schema-20261102.js, premiumstore-dorucenie-lista-20261208.js */
 
 /* ---- premiumstore-cro.js ---- */
 try {
@@ -3697,35 +3697,23 @@ try {
 
 } catch (e) { if (window.console) console.error("PS bundle: premiumstore-pdp-avail-20261017.js", e); }
 
-/* ---- premiumstore-menu-ab-20261022.js ---- */
+/* ---- premiumstore-menu-ab-20261222.js ---- */
 try {
-/* PremiumStore – A/B test mobilného menu, 2026-10-22.
-   Variant A = pôvodné menu, variant B = nová spodná lišta (premiumstore-mobile-nav-20261022.js).
-   Priradenie 50/50 na prvej mobilnej návšteve, uloží sa do localStorage + cookie (90 dní).
-   Do GA4 posiela vlastnosť používateľa menu_variant a udalosti pmb_* (parameter menu_variant).
-   Do Microsoft Clarity posiela tag menu_variant, ak je Clarity na stránke.
-   Test na vlastnom zariadení: ?pmb_ab=A alebo ?pmb_ab=B (variant sa vynúti a udalosti sa neposielajú), ?pmb_ab=reset zruší.
-   Vypnutie testu: SPLIT=1 (všetci B) alebo SPLIT=0 (všetci A). */
+/* PremiumStore – mobilné menu po A/B teste, 2026-12-22.
+   Test (22. 10. – 22. 12.) skončil: Martin rozhodol zapnúť spodnú lištu (variant B) všetkým.
+   Uložený variant z testu sa ignoruje. Ostáva meranie udalostí pmb_* v GA4 a tag menu_variant v Clarity.
+   ?pmb_ab=A na vlastnom zariadení ukáže pôvodné menu (len na to jedno načítanie, bez udalostí).
+   Návrat na pôvodné menu pre všetkých: v tomto súbore zmeniť VARIANT na 'A'. */
 (function(){
   if(window.__pmbAb)return;window.__pmbAb=1;
 
-  var SPLIT=0.5;                                     /* podiel návštevníkov s novou lištou (B) */
-  var KEY='pmb_ab',KEY_X='pmb_ab_x';
+  var VARIANT='B';
   var MOBILE=window.matchMedia&&window.matchMedia('(max-width:767px)').matches;
   if(!MOBILE)return;
 
-  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v);}catch(e){}return null;}
-  function ck(k){var m=document.cookie.match(new RegExp('(?:^|; )'+k+'=([^;]*)'));return m?m[1]:null;}
-  function setCk(k,v,d){document.cookie=k+'='+v+';path=/;max-age='+(d*86400)+';SameSite=Lax';}
-
   var q=(location.search.match(/[?&]pmb_ab=([^&]*)/)||[])[1];
-  if(q==='reset'){ls(KEY,null);ls(KEY_X,null);setCk(KEY,'',-1);setCk(KEY_X,'',-1);}
-  var internal=false;
-  if(q==='A'||q==='B'){ls(KEY,q);ls(KEY_X,'1');setCk(KEY,q,90);setCk(KEY_X,'1',90);}
-  var v=ls(KEY)||ck(KEY);
-  if(v!=='A'&&v!=='B'){v=Math.random()<SPLIT?'B':'A';}
-  ls(KEY,v);setCk(KEY,v,90);
-  internal=ls(KEY_X)==='1'||ck(KEY_X)==='1';
+  var internal=q==='A'||q==='B';
+  var v=internal?q:VARIANT;
   window.__pmbVariant=v;
   document.documentElement.setAttribute('data-menu-variant',v);
 
@@ -3744,8 +3732,6 @@ try {
 
   if(!internal){
     try{(typeof window.gtag==='function'?window.gtag:g)('set','user_properties',{menu_variant:v});}catch(e){}
-    var seen=false;try{seen=sessionStorage.getItem('pmb_ab_seen')==='1';sessionStorage.setItem('pmb_ab_seen','1');}catch(e){}
-    if(!seen)send('pmb_ab_assign',{page_path:location.pathname});
   }
 
   function txt(el){return ((el&&(el.textContent||el.getAttribute('aria-label')))||'').replace(/\s+/g,' ').trim().slice(0,60);}
@@ -3782,7 +3768,7 @@ try {
   },true);
 })();
 
-} catch (e) { if (window.console) console.error("PS bundle: premiumstore-menu-ab-20261022.js", e); }
+} catch (e) { if (window.console) console.error("PS bundle: premiumstore-menu-ab-20261222.js", e); }
 
 /* ---- premiumstore-mobile-nav-20261022.js ---- */
 try {

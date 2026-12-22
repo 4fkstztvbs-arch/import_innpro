@@ -25,7 +25,7 @@ const SOURCES = [
   'premiumstore-checkout-redesign-20261024.js',
   'premiumstore-pdp-pilot-20261016.js',
   'premiumstore-pdp-avail-20261017.js',
-  'premiumstore-menu-ab-20261022.js',
+  'premiumstore-menu-ab-20261222.js',
   'premiumstore-mobile-nav-20261022.js',
   'premiumstore-pdp-schema-20261102.js',
   'premiumstore-dorucenie-lista-20261208.js'
