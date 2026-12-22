@@ -2,11 +2,11 @@
 id: T-20261222-ux-cro-jednoduchsi-blok-pri-kosiku
 nazov: Zjednodušiť blok okolo tlačidla Do košíka
 rola: ux-cro
-stav: navrh
+stav: hotovo
 priorita: 1
 vytvoril: ux-cro
 vytvorene: 2026-12-22
-experiment:
+experiment: E-20261222-ux-blok-pri-kosiku
 ---
 
 ## Prečo
@@ -27,3 +27,4 @@ Meranie po schválení: A/B s experimentom v rámci testov, pridania do košíka
 - 2026-12-22: Martin tri komentáre k náhľadom (zarovnanie, medzera, ponechať všetky tri istoty). Poslaná druhá verzia.
 - 2026-12-22: Štvrtý komentár: väčšie písmo ceny (asi 40 px, vyrovnať s políčkom počtu kusov). Poslaná tretia verzia.
 - 2026-12-22: Desktop Martin schválil vzhľadom ("na desktope ok"); na mobile bola cena príliš veľká, zmenšená (desktop 40 px, mobil 29 px). Čaká sa na potvrdenie mobilu a nasadenia.
+- 2026-12-22: Martin schválil ("takto je to ok"). Nasadené ako A/B test 50:50 (PR #338), vyhodnotenie najskôr 19. 1. 2027.

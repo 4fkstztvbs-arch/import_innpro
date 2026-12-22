@@ -1,0 +1,27 @@
+{
+ "id": "Z-20261222-ux-cro-blok-pri-kosiku",
+ "datum": "2026-12-22",
+ "rola": "ux-cro",
+ "uloha": "T-20261222-ux-cro-jednoduchsi-blok-pri-kosiku",
+ "experiment": "E-20261222-ux-blok-pri-kosiku",
+ "system": "sablona",
+ "zhrnutie": "V pätičke šablóny vymenený skript rámca testov; spustený A/B test jednoduchšieho bloku okolo tlačidla Do košíka (Martin schválil vzhľad 22. 12.).",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "html-kody-footer",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "skript": {
+     "pred": "<script src=\"https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/premiumstore-experiment-20261112.js?v=1\"></script>",
+     "po": "<script src=\"https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/premiumstore-experiment-20261222-v3.js?v=1\"></script>"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-22",
+  "poznamka": "živá stránka načíta experiment-20261222-v3, vetva B overená na počítači aj v šírke mobilu, okno dopravy sa otvára"
+ }
+}
