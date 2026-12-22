@@ -1,8 +1,8 @@
-/* PremiumStore – lepšie výsledky vyhľadávania (2026-12-22). Zatiaľ len na náhľad, na webe sa nenačítava.
+/* PremiumStore – lepšie výsledky vyhľadávania (2026-12-22). Martin schválil 22. 12.
    1. zoradenie: zhoda v názve, hlavný produkt pred príslušenstvom, skladom pred objednávkou,
    2. pri nule skúsi opravený alebo kratší výraz,
    3. skratky na najhľadanejšie značky a kategórie,
-   4. bez sezónneho banneru, oprava názvu na karte „Najpredávanejšie“.
+   4. oprava názvu na karte „Najpredávanejšie“.
    Shoptet poradie nevie, preto sa berie prvých 120 jeho výsledkov a zoradí sa v prehliadači. */
 (function () {
   if (window.__psRank) return; window.__psRank = 1;
@@ -115,8 +115,7 @@
   function css() {
     if (document.getElementById('ps-rank-css')) return;
     var s = document.createElement('style'); s.id = 'ps-rank-css';
-    s.textContent = 'html body .ps-season{display:none!important}' +
-      '.ps-short{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;padding:12px 14px;border:1px solid #cfd8d5;border-radius:10px;background:#f3f8f6;color:#167450!important;font-weight:700;text-decoration:none}' +
+    s.textContent = '.ps-short{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;padding:12px 14px;border:1px solid #cfd8d5;border-radius:10px;background:#f3f8f6;color:#167450!important;font-weight:700;text-decoration:none}' +
       '.ps-note{margin:0 0 12px;font-size:14px;color:#4b5560}' +
       '.ps-rank-more{display:block;margin:18px auto}' +
       '.ps-rank-on .loadMore{display:none!important}';
@@ -153,6 +152,7 @@
       function page() {
         res.items.slice(shown, shown + STEP).forEach(function (p) {
           var n = document.importNode(p.node, true);
+          [].forEach.call(n.querySelectorAll('img[data-src]'), function (im) { im.setAttribute('src', im.getAttribute('data-src').trim()); });
           if (token) [].forEach.call(n.querySelectorAll('form'), function (f) { if (!f.querySelector('input[name="__csrf__"]')) f.appendChild(token.cloneNode()); });
           box.appendChild(n);
         });
