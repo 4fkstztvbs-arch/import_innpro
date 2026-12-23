@@ -1,0 +1,47 @@
+{
+ "id": "Z-20261223-obsah-davka10",
+ "datum": "2026-12-23",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad Sixtol Tool Set 171 a Home Pink SX3019 do slovenčiny; odstránený vložený iframe",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX3041",
+   "guid": "7c1d78ea-93db-11f1-b698-bc2411833e01",
+   "model": "Sixtol Tool Set 171",
+   "polia": {
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_SX3019",
+   "guid": "3679a272-9d05-11f1-bfc4-bc2411833e01",
+   "model": "Sixtol Home Pink SX3019",
+   "polia": {
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty nie sú zachované, text je dostupný v histórii Shoptetu"
+}
