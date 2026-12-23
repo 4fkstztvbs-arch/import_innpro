@@ -1,542 +1,12 @@
 {
   "minimum": 8,
-  "totalProducts": 33544,
-  "matchedRules": 1812,
-  "changedProducts": 114,
+  "totalProducts": 31439,
+  "matchedRules": 1817,
+  "changedProducts": 396,
   "rejected": [
     {
       "supplier": "atos",
       "code": "EMO3069052040",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-17-44-371",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-17-44-372",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-17-44-374",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-17-44-375",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-17-44-376",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-17-44-377",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-17-44-378",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-006",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-018",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-029",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-039",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-040",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-081",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-093",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-182",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-191",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-196",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-197",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-254",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-257",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-258",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-262",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-284",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-285",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-286",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-306",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-307",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-309",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-315",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-316",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-317",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-356",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-369",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-383",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-415",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-431",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-449",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-454",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-460",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-461",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-478",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-481",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-485",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-487",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-494",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-504",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-505",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-516",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-608",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-609",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B1-613",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-002",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-031",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-046",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-051",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-053",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-056",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-065",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-077",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-083",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-087",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-105",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B3-636",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B4-015",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B4-020",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B4-021",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B4-031",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B4-034",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-30-B4-040",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ATO-2101310000",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ATO-EVCH37KWBK20",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ATO-KW510",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ATO-RA-1003",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ATO-RA-1004",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ATO-RA-1005",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ATO-RA-1006",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ATO-RA-1007",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "ATO-RC-10",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "CMP-TO-70420",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "EMO2202003000",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "LEC-KM2015",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "LEC-MIE0016",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "LEC-MIE0426",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "LEC-RA-1103-XS",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "LEC-RA-1104-XL",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "LEV-82546",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "LEV-83844",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "LP-MIE0403",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720154",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720170",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720172",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720179",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720186",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720190",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720213",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720227",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720228",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720229",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720230",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720233",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720237",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720243",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720249",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720265",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07720280",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "atos",
-      "code": "TIP-07730147",
       "reason": "Reviewed product name changed"
     },
     {
@@ -4374,6 +3844,116 @@
       "reason": "Reviewed product name changed"
     },
     {
+      "supplier": "penta",
+      "code": "52410002",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "52410003",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "52410012",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "52410014",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "52410019",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "5241002",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "5537661",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "5537663",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "55450700",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "5545072",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "5578861",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "6008154",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "6025405",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "6025405",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526000",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526050",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526051",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526054",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526102",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526107",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526112",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
+      "code": "7380440",
+      "reason": "Reviewed product name changed"
+    },
+    {
       "supplier": "wiim",
       "code": "WiiM_AMP_Ultra_013",
       "reason": "Reviewed EAN changed",
@@ -4439,143 +4019,31 @@
   ],
   "categoryDrifts": [
     {
-      "supplier": "innpro",
-      "code": "073522",
+      "supplier": "atos",
+      "code": "IST-SECQI13PIR",
       "reason": "Reviewed product moved outside its approved scope",
       "feedCategories": [
-        "Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony"
+        "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Detektory a alarmy"
       ],
       "approvedCurrent": [
-        "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery"
+        "Elektro, Smart Home a osvetlenie > Smart domácnosť"
       ],
       "approvedProposed": [
-        "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery"
+        "Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart senzory > Senzory pohybu a otvorenia"
       ]
     },
     {
-      "supplier": "penta",
-      "code": "65526100",
+      "supplier": "atos",
+      "code": "IST-SECQI13WDS2",
       "reason": "Reviewed product moved outside its approved scope",
       "feedCategories": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
+        "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Detektory a alarmy"
       ],
       "approvedCurrent": [
-        "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom"
+        "Elektro, Smart Home a osvetlenie > Smart domácnosť"
       ],
       "approvedProposed": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Príslušenstvo k vysávačom"
-      ]
-    },
-    {
-      "supplier": "penta",
-      "code": "65526109",
-      "reason": "Reviewed product moved outside its approved scope",
-      "feedCategories": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
-      ],
-      "approvedCurrent": [
-        "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom"
-      ],
-      "approvedProposed": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Príslušenstvo k vysávačom"
-      ]
-    },
-    {
-      "supplier": "penta",
-      "code": "6552611",
-      "reason": "Reviewed product moved outside its approved scope",
-      "feedCategories": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
-      ],
-      "approvedCurrent": [
-        "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom"
-      ],
-      "approvedProposed": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Príslušenstvo k vysávačom"
-      ]
-    },
-    {
-      "supplier": "penta",
-      "code": "65526110",
-      "reason": "Reviewed product moved outside its approved scope",
-      "feedCategories": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
-      ],
-      "approvedCurrent": [
-        "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom"
-      ],
-      "approvedProposed": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Príslušenstvo k vysávačom"
-      ]
-    },
-    {
-      "supplier": "penta",
-      "code": "65526111",
-      "reason": "Reviewed product moved outside its approved scope",
-      "feedCategories": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
-      ],
-      "approvedCurrent": [
-        "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom"
-      ],
-      "approvedProposed": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Príslušenstvo k vysávačom"
-      ]
-    },
-    {
-      "supplier": "penta",
-      "code": "65526103",
-      "reason": "Reviewed product moved outside its approved scope",
-      "feedCategories": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
-      ],
-      "approvedCurrent": [
-        "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom"
-      ],
-      "approvedProposed": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Príslušenstvo k vysávačom"
-      ]
-    },
-    {
-      "supplier": "penta",
-      "code": "65526104",
-      "reason": "Reviewed product moved outside its approved scope",
-      "feedCategories": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
-      ],
-      "approvedCurrent": [
-        "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom"
-      ],
-      "approvedProposed": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Príslušenstvo k vysávačom"
-      ]
-    },
-    {
-      "supplier": "penta",
-      "code": "65526105",
-      "reason": "Reviewed product moved outside its approved scope",
-      "feedCategories": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
-      ],
-      "approvedCurrent": [
-        "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom"
-      ],
-      "approvedProposed": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Príslušenstvo k vysávačom"
-      ]
-    },
-    {
-      "supplier": "penta",
-      "code": "65526108",
-      "reason": "Reviewed product moved outside its approved scope",
-      "feedCategories": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
-      ],
-      "approvedCurrent": [
-        "Domáce spotrebiče a domácnosť > Príslušenstvo k spotrebičom"
-      ],
-      "approvedProposed": [
-        "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Príslušenstvo k vysávačom"
+        "Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart senzory > Senzory pohybu a otvorenia"
       ]
     }
   ],
@@ -4624,7 +4092,7 @@
     },
     {
       "path": "Cestovanie, šport a outdoor > Bojové športy > Boxerské rukavice",
-      "visibleUnique": 85,
+      "visibleUnique": 86,
       "active": true,
       "parent": "Cestovanie, šport a outdoor > Bojové športy"
     },
@@ -4666,13 +4134,13 @@
     },
     {
       "path": "Chovateľské potreby > Pelechy, škrabadlá a klietky > Pelechy pre psy a mačky",
-      "visibleUnique": 14,
+      "visibleUnique": 15,
       "active": true,
       "parent": "Chovateľské potreby > Pelechy, škrabadlá a klietky"
     },
     {
       "path": "Chovateľské potreby > Pelechy, škrabadlá a klietky > Škrabadlá pre mačky",
-      "visibleUnique": 5,
+      "visibleUnique": 6,
       "active": false,
       "parent": "Chovateľské potreby > Pelechy, škrabadlá a klietky"
     },
@@ -4690,7 +4158,7 @@
     },
     {
       "path": "Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače > Kliešťové merače",
-      "visibleUnique": 51,
+      "visibleUnique": 53,
       "active": true,
       "parent": "Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače"
     },
@@ -4780,13 +4248,13 @@
     },
     {
       "path": "Energia a napájanie > Fotovoltaika > Káble a konektory pre fotovoltaiku > Fotovoltaické konektory",
-      "visibleUnique": 17,
+      "visibleUnique": 16,
       "active": true,
       "parent": "Energia a napájanie > Fotovoltaika > Káble a konektory pre fotovoltaiku"
     },
     {
       "path": "Energia a napájanie > Fotovoltaika > Káble a konektory pre fotovoltaiku > Fotovoltaické káble",
-      "visibleUnique": 55,
+      "visibleUnique": 56,
       "active": true,
       "parent": "Energia a napájanie > Fotovoltaika > Káble a konektory pre fotovoltaiku"
     },

@@ -1,5 +1,5 @@
 # Chýbajúce pravidlá zaradenia — atos
 
-Kontrola z 2026-12-22 21:07 UTC.
+Kontrola z 2026-12-23 02:48 UTC.
 
 _Žiadne — každá cesta z feedu má pravidlo._
