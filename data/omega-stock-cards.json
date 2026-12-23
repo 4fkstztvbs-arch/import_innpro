@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601098,
+    "nextCardNumber": 202601102,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6584,6 +6584,30 @@
         "nazov": "Fifine MICROPHONE A6VB",
         "dodavatel": "innpro",
         "code": "087754"
+      },
+      "8596425220946": {
+        "kod": "202601098",
+        "nazov": "Akumulátor LiPo 3,7V/200mA 502025 /Nabíjecí baterie Li-Pol/",
+        "dodavatel": "atos",
+        "code": "ATO-R615B"
+      },
+      "4025221018012": {
+        "kod": "202601099",
+        "nazov": "Svorka připojovací AS/35-K, vidlička, nekrytá, 35mm2, 100A / 2010302",
+        "dodavatel": "atos",
+        "code": "ELE-1000390"
+      },
+      "4025221401258": {
+        "kod": "202601100",
+        "nazov": "Svorkovnice rozbočovací HLAK 25 1/6 M2 1001230 šedá na DIN, 100A, 1pól., AL/CU,",
+        "dodavatel": "atos",
+        "code": "ELE-1001230"
+      },
+      "1111111111112": {
+        "kod": "202601101",
+        "nazov": "Vysílač DO Sunsat S400HDi +++ ORIGINÁL +++",
+        "dodavatel": "atos",
+        "code": ""
       }
     }
   },
