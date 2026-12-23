@@ -523,8 +523,8 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-B 883848-0400",
-      "code": "BASYS-B 883848-0400",
+      "key": "code:BASYS-B 884369-0010",
+      "code": "BASYS-B 884369-0010",
       "ean": ""
     },
     {
@@ -595,6 +595,11 @@
     {
       "key": "code:BASYS-B A00559-0100",
       "code": "BASYS-B A00559-0100",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-B A01477-0100",
+      "code": "BASYS-B A01477-0100",
       "ean": ""
     },
     {
@@ -1170,11 +1175,6 @@
     {
       "key": "code:BASYS-DR600",
       "code": "BASYS-DR600",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-DW 20R",
-      "code": "BASYS-DW 20R",
       "ean": ""
     },
     {
@@ -2303,11 +2303,6 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-SE-C7BT-W",
-      "code": "BASYS-SE-C7BT-W",
-      "ean": ""
-    },
-    {
       "key": "code:BASYS-SE-CH3T-S",
       "code": "BASYS-SE-CH3T-S",
       "ean": ""
@@ -2330,6 +2325,11 @@
     {
       "key": "code:BASYS-SE-LTC5R-T",
       "code": "BASYS-SE-LTC5R-T",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-SE-QL7BT-R",
+      "code": "BASYS-SE-QL7BT-R",
       "ean": ""
     },
     {
@@ -2520,6 +2520,11 @@
     {
       "key": "code:BASYS-SPL 22401",
       "code": "BASYS-SPL 22401",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-SPL 2400",
+      "code": "BASYS-SPL 2400",
       "ean": ""
     },
     {
@@ -3208,13 +3213,13 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-UMC202HD",
-      "code": "BASYS-UMC202HD",
+      "key": "code:BASYS-UMC204HD",
+      "code": "BASYS-UMC204HD",
       "ean": ""
     },
     {
-      "key": "code:BASYS-UMC204HD",
-      "code": "BASYS-UMC204HD",
+      "key": "code:BASYS-UMC22",
+      "code": "BASYS-UMC22",
       "ean": ""
     },
     {
@@ -3290,11 +3295,6 @@
     {
       "key": "code:BASYS-WB212",
       "code": "BASYS-WB212",
-      "ean": ""
-    },
-    {
-      "key": "code:BASYS-WING COMPACT",
-      "code": "BASYS-WING COMPACT",
       "ean": ""
     },
     {
@@ -4301,11 +4301,6 @@
       "key": "ean:0698596028432",
       "code": "BASYS-LIR2-EP",
       "ean": "0698596028432"
-    },
-    {
-      "key": "ean:0698596028470",
-      "code": "BASYS-2PIN-4.4SP",
-      "ean": "0698596028470"
     },
     {
       "key": "ean:0698596028531",
@@ -5668,6 +5663,11 @@
       "ean": "4033653032285"
     },
     {
+      "key": "ean:4033653032353",
+      "code": "BASYS-TD-3-GP",
+      "ean": "4033653032353"
+    },
+    {
       "key": "ean:4033653032780",
       "code": "BASYS-TC 0709-AJX86",
       "ean": "4033653032780"
@@ -5836,6 +5836,11 @@
       "key": "ean:4033653072250",
       "code": "BASYS-XENYX 502S",
       "ean": "4033653072250"
+    },
+    {
+      "key": "ean:4033653072267",
+      "code": "BASYS-XENYX 802S",
+      "ean": "4033653072267"
     },
     {
       "key": "ean:4033653072281",
@@ -6623,11 +6628,6 @@
       "ean": "5706622022141"
     },
     {
-      "key": "ean:5706622022165",
-      "code": "BASYS-TC 960815001",
-      "ean": "5706622022165"
-    },
-    {
       "key": "ean:5706622022202",
       "code": "BASYS-TC 966130001",
       "ean": "5706622022202"
@@ -6865,8 +6865,8 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-B 884369-0010",
-      "code": "BASYS-B 884369-0010",
+      "key": "code:BASYS-B 883848-0400",
+      "code": "BASYS-B 883848-0400",
       "ean": ""
     },
     {
@@ -6955,6 +6955,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-DW 20R",
+      "code": "BASYS-DW 20R",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-EN 451739",
       "code": "BASYS-EN 451739",
       "ean": ""
@@ -7030,6 +7035,11 @@
       "ean": ""
     },
     {
+      "key": "code:BASYS-SE-C7BT-W",
+      "code": "BASYS-SE-C7BT-W",
+      "ean": ""
+    },
+    {
       "key": "code:BASYS-SPL 1160",
       "code": "BASYS-SPL 1160",
       "ean": ""
@@ -7080,8 +7090,8 @@
       "ean": ""
     },
     {
-      "key": "code:BASYS-UMC22",
-      "code": "BASYS-UMC22",
+      "key": "code:BASYS-UMC202HD",
+      "code": "BASYS-UMC202HD",
       "ean": ""
     },
     {
@@ -7097,6 +7107,11 @@
     {
       "key": "code:BASYS-VREC-Z820DC",
       "code": "BASYS-VREC-Z820DC",
+      "ean": ""
+    },
+    {
+      "key": "code:BASYS-WING COMPACT",
+      "code": "BASYS-WING COMPACT",
       "ean": ""
     },
     {
@@ -7123,6 +7138,11 @@
       "key": "ean:0017817819497",
       "code": "BASYS-B 835265-0210",
       "ean": "0017817819497"
+    },
+    {
+      "key": "ean:0698596028470",
+      "code": "BASYS-2PIN-4.4SP",
+      "ean": "0698596028470"
     },
     {
       "key": "ean:0698596028814",
@@ -7185,11 +7205,6 @@
       "ean": "4033653030618"
     },
     {
-      "key": "ean:4033653032353",
-      "code": "BASYS-TD-3-GP",
-      "ean": "4033653032353"
-    },
-    {
       "key": "ean:4033653050227",
       "code": "BASYS-GI100",
       "ean": "4033653050227"
@@ -7213,11 +7228,6 @@
       "key": "ean:4033653071529",
       "code": "BASYS-FLOW 8",
       "ean": "4033653071529"
-    },
-    {
-      "key": "ean:4033653072267",
-      "code": "BASYS-XENYX 802S",
-      "ean": "4033653072267"
     },
     {
       "key": "ean:4033653080262",
@@ -7258,6 +7268,11 @@
       "key": "ean:5706622021847",
       "code": "BASYS-TC 966111001",
       "ean": "5706622021847"
+    },
+    {
+      "key": "ean:5706622022165",
+      "code": "BASYS-TC 960815001",
+      "ean": "5706622022165"
     },
     {
       "key": "ean:8432426446506",
