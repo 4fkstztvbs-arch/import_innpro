@@ -1,0 +1,99 @@
+{
+ "id": "Z-20261223-obsah-davka3",
+ "datum": "2026-12-23",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad 3 trafospájkoviek Nuba (ETP 5 Š, ETP III Š) do slovenčiny v AI štýle",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06530086",
+   "guid": "11bcf6c2-a805-11f1-a2c3-bc2411e8af0e",
+   "model": "Nuba ETP 5 Š kufrík",
+   "polia": {
+    "name": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06530085",
+   "guid": "ced00aae-b3ce-11f1-9492-bc24110eff41",
+   "model": "Nuba ETP 5 Š blister",
+   "polia": {
+    "name": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06530081",
+   "guid": "0e947c56-b3cf-11f1-9267-bc24110eff41",
+   "model": "Nuba ETP III Š blister",
+   "polia": {
+    "name": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty nie sú zachované, text je dostupný v histórii Shoptetu"
+}
