@@ -18,3 +18,6 @@ rola: hlavny-agent
 
 ## Kde pokračovať
 - 24. 12. 07:05: ranný beh; objednávky 23. 12.; odpoveď Martina k Kemot.
+
+## Doplnok (19:40)
+- Martin 23. 12. schválil dočasné skrytie: Kemot PROavr-10k (a0fb3bf2-93db-11f1-a236-bc2411833e01) a PROavr-20k (4f5bad9e-93dc-11f1-9783-bc2411833e01) nastavené na hidden pre chybnú cenu z importu. Po oprave ceny vrátiť na visible len na Martinov pokyn. Role: ráno skontrolovať, či ich import znova nezobrazil.
