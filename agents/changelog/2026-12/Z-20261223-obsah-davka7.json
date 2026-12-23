@@ -1,0 +1,99 @@
+{
+ "id": "Z-20261223-obsah-davka7",
+ "datum": "2026-12-23",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad ZD-70D, Rebel LUT0044 a Sixtol HOME 299 do slovenčiny; odstránené obrázky atoselektro a vložený iframe",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TIP-06530088",
+   "guid": "4a2d0e94-93dc-11f1-a236-bc2411833e01",
+   "model": "ZD-70D 20/130 W",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_LEC-LUT0044",
+   "guid": "acd56980-b6f3-11f1-9822-bc2411833e01",
+   "model": "Rebel LUT0044",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX5020",
+   "guid": "b9f03a94-e233-11f1-9c32-bc2411e8af0e",
+   "model": "Sixtol HOME 299",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty nie sú zachované, text je dostupný v histórii Shoptetu"
+}
