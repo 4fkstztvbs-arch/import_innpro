@@ -1,0 +1,43 @@
+{
+ "id": "Z-20261223-obsah-davka9",
+ "datum": "2026-12-23",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Prepis šablónových „psc“ popisov Sixtol SX3022 a HOME PINK 120 BAG (české „nářadí“ v texte) do slovenčiny v AI štýle",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX3022",
+   "guid": "7af6327c-93db-11f1-8572-bc2411833e01",
+   "model": "Sixtol SX3022",
+   "polia": {
+    "description": {
+     "pred": "šablónový/český popis",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100001241317",
+   "guid": "591bf93c-92ac-11f1-8e44-bc2411833e01",
+   "model": "Sixtol HOME PINK 120 BAG v taške",
+   "polia": {
+    "shortDescription": {
+     "pred": "šablónový/český popis",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "šablónový/český popis",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty nie sú zachované, text je dostupný v histórii Shoptetu"
+}
