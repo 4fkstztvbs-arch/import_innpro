@@ -1,0 +1,67 @@
+{
+ "id": "Z-20261224-obsah-davka2",
+ "datum": "2026-12-24",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad Sixtol Home Pink 128, Home 110 a Gola SX3023 do slovenčiny; z meta odstránená zmienka o sklade",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "KB_100001467006",
+   "guid": "82acfc72-cd9b-11f1-b8d5-bc24110eff41",
+   "model": "Sixtol Home Pink 128 (KB)",
+   "polia": {
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX3016",
+   "guid": "ea0a27c2-93db-11f1-bb52-bc2411833e01",
+   "model": "Sixtol Home 110",
+   "polia": {
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX3023",
+   "guid": "b25e1a54-93db-11f1-ad72-bc2411833e01",
+   "model": "Sixtol SX3023",
+   "polia": {
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty nie sú zachované, text je dostupný v histórii Shoptetu"
+}
