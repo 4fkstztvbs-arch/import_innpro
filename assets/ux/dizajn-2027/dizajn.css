@@ -758,3 +758,5 @@ html.d27 .d7-pat a.d7-pat-odst{display:inline-flex;align-items:center;min-height
   html.d27 .d7-s-znenie h2{font-size:20px!important;line-height:27px!important}
   html.d27 .type-posts-listing .news-wrapper{grid-template-columns:minmax(0,1fr);margin-top:22px!important}
 }
+html.d27 .d7-s-eu img{border:1px solid var(--line2)}
+html.d27 #footer .footer-bottom .container::before,html.d27 #footer .footer-bottom .container::after{display:none!important}
