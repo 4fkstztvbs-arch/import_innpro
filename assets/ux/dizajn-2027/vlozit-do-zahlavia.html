@@ -1,7 +1,7 @@
 <!-- Dizajn 2027: nahlad / zapnute / vypnute -->
 <script>
 (function(){
-var REZIM = 'zapnute', V = '2', Z = 'https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/dizajn-2027/';
+var REZIM = 'zapnute', V = '3', Z = 'https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/dizajn-2027/';
 if (REZIM === 'vypnute' || /^\/objednavka\//.test(location.pathname)) return;
 var o = (location.search.match(/[?&]ps-dizajn=([01])/) || [])[1], h = document.documentElement;
 try { if (o) localStorage.setItem('ps-dizajn', o); else o = localStorage.getItem('ps-dizajn'); } catch (e) {}
@@ -10,6 +10,6 @@ h.classList.add('d27');
 window.psDizajn = {zdroj: Z, verzia: V};
 window.psDizajnZrus = function(){ if (!psDizajn.bezi) h.classList.remove('d27'); };
 setTimeout(psDizajnZrus, 7000);
-document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@800&display=swap"><link rel="stylesheet" href="' + Z + 'dizajn.css?v=' + V + '" onerror="psDizajnZrus()"><script defer src="' + Z + 'dizajn.js?v=' + V + '" onerror="psDizajnZrus()"><\/script>');
+document.write('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@800&display=swap"><link rel="stylesheet" href="' + Z + 'dizajn.css?v=' + V + '" onerror="psDizajnZrus()"><script src="' + Z + 'uvod.js?v=' + V + '"><\/script><script defer src="' + Z + 'dizajn.js?v=' + V + '" onerror="psDizajnZrus()"><\/script>');
 })();
 </script>
