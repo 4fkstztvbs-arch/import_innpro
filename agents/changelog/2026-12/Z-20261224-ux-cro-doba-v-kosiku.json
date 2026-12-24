@@ -1,0 +1,22 @@
+{
+ "id": "Z-20261224-ux-cro-doba-v-kosiku",
+ "datum": "2026-12-24",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Kosik a pokladna: namiesto 48-72 hodin orientacna doba dorucenia 3 az 5 pracovnych dni (znenie podla Martina z 22. 12.).",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "html-kody-footer",
+   "url": "https://www.premiumstore.sk/kosik/",
+   "polia": {
+    "skript": {
+     "pred": "https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/premiumstore-bundle-20261009.js?v=45",
+     "po": "https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/premiumstore-bundle-20261009.js?v=46"
+    }
+   }
+  }
+ ],
+ "overenie": { "stav": "ok", "kedy": "2026-12-24", "poznamka": "Nazivo v kosiku (1400 px) overeny novy text, testovacia polozka odstranena." }
+}
