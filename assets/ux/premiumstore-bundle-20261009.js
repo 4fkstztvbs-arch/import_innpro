@@ -1,5 +1,5 @@
 /* PremiumStore – spoločný skript (generované: node scripts/build-ux-js-bundle.js). Neupravovať ručne, upravuj zdrojové súbory.
-   Zdroje: premiumstore-cro.js, premiumstore-pdp-final.js, premiumstore-pdp-mobile-buybar.js, premiumstore-pdp-conversion-20261004.js, premiumstore-pdp-polish-20261008.js, premiumstore-pdp-soldout-20261008.js, premiumstore-audit-fixes-20261003.js, premiumstore-home-desktop-20261009.js, premiumstore-home-v2-20261222.js, premiumstore-home-categories-mobile.js, premiumstore-checkout-20261009.js, premiumstore-category-20261009.js, premiumstore-search-assist-20261222.js, premiumstore-search-20261222.js, premiumstore-search-bestseller-20261016.js, premiumstore-search-rank-20261222.js, premiumstore-trust-20261009.js, premiumstore-checkout-pickup-20261016.js, premiumstore-checkout-combos-20261024.js, premiumstore-checkout-redesign-20261024.js, premiumstore-pdp-pilot-20261016.js, premiumstore-pdp-avail-20261017.js, premiumstore-menu-ab-20261222.js, premiumstore-mobile-nav-20261022.js, premiumstore-pdp-schema-20261102.js, premiumstore-dorucenie-lista-20261208.js */
+   Zdroje: premiumstore-cro.js, premiumstore-pdp-final.js, premiumstore-pdp-mobile-buybar.js, premiumstore-pdp-conversion-20261004.js, premiumstore-pdp-polish-20261008.js, premiumstore-pdp-soldout-20261008.js, premiumstore-audit-fixes-20261003.js, premiumstore-home-desktop-20261009.js, premiumstore-home-v2-20261222.js, premiumstore-home-categories-mobile.js, premiumstore-checkout-20261224.js, premiumstore-category-20261009.js, premiumstore-search-assist-20261222.js, premiumstore-search-20261222.js, premiumstore-search-bestseller-20261016.js, premiumstore-search-rank-20261222.js, premiumstore-trust-20261009.js, premiumstore-checkout-pickup-20261016.js, premiumstore-checkout-combos-20261024.js, premiumstore-checkout-redesign-20261024.js, premiumstore-pdp-pilot-20261016.js, premiumstore-pdp-avail-20261017.js, premiumstore-menu-ab-20261222.js, premiumstore-mobile-nav-20261022.js, premiumstore-pdp-schema-20261102.js, premiumstore-dorucenie-lista-20261208.js */
 
 /* ---- premiumstore-cro.js ---- */
 try {
@@ -2272,7 +2272,7 @@ try {
 
 } catch (e) { if (window.console) console.error("PS bundle: premiumstore-home-categories-mobile.js", e); }
 
-/* ---- premiumstore-checkout-20261009.js ---- */
+/* ---- premiumstore-checkout-20261224.js ---- */
 try {
 /* PremiumStore – objednávka: lepkavá lišta s CTA a zhrnutie hore (mobil). */
 (function () {
@@ -2320,7 +2320,7 @@ try {
   st2.textContent = css2;
   document.head.appendChild(st2);
 
-  var NOTE = '<b>Skladom na predajni</b> odosielame v ten istý deň, ostatný tovar zvyčajne do 48–72 hodín.';
+  var NOTE = '<b>Skladom na predajni</b> odosielame v ten istý deň. Pri tovare skladom je orientačná doba doručenia 3 až 5 pracovných dní.';
 
   /* Košík: doprava od, poznámka o odoslaní, dôvody dôvery, súvisiaci tovar */
   var cartDone = false;
@@ -2520,7 +2520,7 @@ try {
   update();
 })();
 
-} catch (e) { if (window.console) console.error("PS bundle: premiumstore-checkout-20261009.js", e); }
+} catch (e) { if (window.console) console.error("PS bundle: premiumstore-checkout-20261224.js", e); }
 
 /* ---- premiumstore-category-20261009.js ---- */
 try {
