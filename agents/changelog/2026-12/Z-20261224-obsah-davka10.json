@@ -1,0 +1,111 @@
+{
+ "id": "Z-20261224-obsah-davka10",
+ "datum": "2026-12-24",
+ "rola": "obsah",
+ "uloha": "T-20261224-obsah-male-obrazky-google-500px",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-12-24: malé obrázky (Google 500 px)",
+ "zhrnutie": "Presun veľkej fotky z galérie na 1. miesto pre 8 produktov (časť A)",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "KB_100002103471",
+   "guid": "ad252242-92ac-11f1-a904-bc2411833e01",
+   "model": "Tyčový a ručný vysávač Ariete Handy Force One 2v1 2708, 600 W",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/440136-5_4dbac20234165bf4b84d345eeec0de8d2fc7bce5.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002202275",
+   "guid": "b4af136a-92ac-11f1-8c30-bc2411833e01",
+   "model": "Ručný naparovač odevov Ariete SteamStyle 4301/02, koralový",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/440676-5_ad56f6f27a06c25efc82bcf83f1677b33f81971a.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002203417",
+   "guid": "b82646ee-92ac-11f1-8a04-bc2411833e01",
+   "model": "Sušička bielizne Candy BRS 7N3BX-S",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/440925-6_01ab72dd690924d0c6e4b2326d49d262b81237bd.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002130283",
+   "guid": "bacfc9c4-92ac-11f1-b983-bc2411833e01",
+   "model": "Teplovzdušná fritéza Beko FRL5474B, 7,6 l, 2570 W, čierna",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/441123-1_b07c8b80ea77175909ea8db310555aa58f60e28d.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002202994",
+   "guid": "be99affc-92ac-11f1-a461-bc2411833e01",
+   "model": "Práčka Candy GD 48SB8C-S, 8 kg, 1 400 ot./min",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/441399-6_bc088e5687976afdf99196e708daaf15ea1cc2c9.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002131584",
+   "guid": "beb6e360-92ac-11f1-939a-bc2411833e01",
+   "model": "Rýchlovarná kanvica WMF Stelio, 1,7 l, Paper Grey",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/441408-3_6d8b50787b1e7a2a63f5d1df726774190de40b67.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002193602",
+   "guid": "c9129e6c-92ac-11f1-8787-bc2411833e01",
+   "model": "Elektrický sekáčik Ariete Breakfast 437/00, 700 ml, tmavosivý",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/442152-3_d991680053b4c28a36e42f56647d3940f8ab4188.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002202996",
+   "guid": "d0fd02de-92ac-11f1-a6a5-bc2411833e01",
+   "model": "Práčka Candy GD 17SSB7-S, 7 kg, 1 100 ot./min",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/442713-2_3fa4ccade6b5580671f1c4c47b054ac993e3e371.jpg"
+    }
+   }
+  }
+ ],
+ "overenie": "job_status completed pre skúšané joby",
+ "trvanlivost": "overiť po dennom importe (cca 11:05)",
+ "navrat": "vrátiť pôvodnú fotku na priority 1 v administrácii"
+}
