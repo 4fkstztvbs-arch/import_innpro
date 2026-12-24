@@ -136,6 +136,39 @@
      "po": "O nás: obchod s technikou z Banskej Bystrice | PremiumStore.sk"
     }
    }
+  },
+  {
+   "typ": "email",
+   "kod": "orderWithdrawalCustomer",
+   "url": "",
+   "polia": {
+    "nazov firmy v adrese": {
+     "pred": "PremiumStore services s.r.o, 97401",
+     "po": "Premium Store Services spol. s.r.o., 974 01"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "301",
+   "url": "https://www.premiumstore.sk/odstupenie-od-zmluvy.html",
+   "polia": {
+    "ciel": {
+     "pred": "404",
+     "po": "/odstupenie-od-zmluvy/"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "301",
+   "url": "https://www.premiumstore.sk/reklamacne-podmienky.html",
+   "polia": {
+    "ciel": {
+     "pred": "404",
+     "po": "/reklamacne-podmienky/"
+    }
+   }
   }
  ],
  "overenie": {
