@@ -1,0 +1,22 @@
+{
+ "id": "Z-20261224-dizajn-2027-rychly-uvod",
+ "datum": "2026-12-24",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Zrychlenie homepage bez zmeny vzhladu: blok Dizajn 2027 v zahlavi nacita aj uvod.js, ktory zobrazi uvod homepage uz pocas nacitania. V teste na mobile sa hlavny obsah ukazal za 0,7 s namiesto 1,6 s. Navrat: v bloku odstranit skript uvod.js, homepage potom funguje ako predtym.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "html-kody-header",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "skript": {
+     "pred": "V '2', bez uvod.js",
+     "po": "V '3', s uvod.js (assets/ux/dizajn-2027/vlozit-do-zahlavia.html)"
+    }
+   }
+  }
+ ],
+ "overenie": { "stav": "caka", "kedy": "", "poznamka": "" }
+}

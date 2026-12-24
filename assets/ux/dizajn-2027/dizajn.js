@@ -273,8 +273,22 @@
 
     if (!h1) h1 = document.createElement('h1');
     h1.className = ''; h1.textContent = 'Technika, s ktorou vám vieme aj poradiť.';
-    var t = $('.d7-uvod-t', m); t.insertBefore(h1, t.firstChild);
-    stare.parentNode.insertBefore(m, stare);
+    var skory = $('#d7-obsah[data-skory]');
+    if (skory) {
+      /* úvod je už na stránke z uvod.js: nadpis ostáva na mieste, doplnia sa tlačidlá, produkty a ďalšie sekcie */
+      if (h1.parentNode) h1.parentNode.removeChild(h1);
+      var su = $('.d7-uvod', skory), sm = $('.d7-uvod-m', skory), novy = $('.d7-uvod', m), np = $('.d7-uvod-p', novy);
+      $('.d7-uvod-t', skory).replaceChild($('.d7-tls', novy), $('.d7-tls', skory));
+      if (np) sm.replaceChild(np, $('.d7-uvod-p', skory)); else sm.removeChild($('.d7-uvod-p', skory));
+      su.appendChild($('.d7-fakty', novy));
+      m.removeChild(novy);
+      while (m.firstChild) skory.appendChild(m.firstChild);
+      skory.removeAttribute('data-skory');
+      m = skory;
+    } else {
+      var t = $('.d7-uvod-t', m); t.insertBefore(h1, t.firstChild);
+      stare.parentNode.insertBefore(m, stare);
+    }
     var skip = $('.skip-link'); if (skip) skip.setAttribute('href', '#d7-obsah');
 
     $$('.d7-naj .d7-k', m).forEach(function (k, i) { $('button', k).addEventListener('click', function () { if (!doKosika(naj[i].kod, this)) location.href = naj[i].url; }); });
@@ -577,8 +591,11 @@
   if (!skus(hlavicka)) { window.__d27 = 0; html.classList.remove('d27'); return; }
   skus(paticka);
   if (jeHome) {
-    fetch(ZDROJ + 'produkty.json?t=' + Math.floor(Date.now() / 6e5)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (d) {
-      if (!skus(homepage, d)) html.classList.add('d27-stara-home');
+    (NAST.produkty || fetch(ZDROJ + 'produkty.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })).then(function (d) {
+      if (!skus(homepage, d)) {
+        var sk = $('#d7-obsah'); if (sk) sk.parentNode.removeChild(sk);
+        html.classList.add('d27-stara-home');
+      }
       hotovo();
       if (location.hash === '#potreby') { var p = $('#potreby'); if (p) p.scrollIntoView(); }
     });
