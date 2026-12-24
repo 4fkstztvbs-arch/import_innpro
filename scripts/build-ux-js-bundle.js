@@ -16,7 +16,7 @@ const SOURCES = [
   'premiumstore-home-desktop-20261009.js',
   'premiumstore-home-v2-20261222.js',
   'premiumstore-home-categories-mobile.js',
-  'premiumstore-checkout-20261009.js',
+  'premiumstore-checkout-20261224.js',
   'premiumstore-category-20261009.js',
   'premiumstore-search-assist-20261222.js',
   'premiumstore-search-20261222.js', 'premiumstore-search-bestseller-20261016.js',
