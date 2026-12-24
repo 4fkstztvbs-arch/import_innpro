@@ -1,0 +1,71 @@
+{
+ "id": "Z-20261224-obsah-davka7",
+ "datum": "2026-12-24",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad a prepis dvoch štartovacích powerbánk Qoltec do slovenčiny v AI štýle; odstránené atoselektro obrázky a zmienky o sklade v meta",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_Q-52819",
+   "guid": "6e639858-ea0f-11f1-bd88-bc24110eff41",
+   "model": "Qoltec 52819 štartovací zdroj 4v1",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_Q-52820",
+   "guid": "90831a16-ead8-11f1-9574-bc24110eff41",
+   "model": "Qoltec 52820 štartovacia powerbanka 3v1",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty v histórii Shoptetu"
+}
