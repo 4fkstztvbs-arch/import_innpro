@@ -16,3 +16,6 @@ rola: hlavny-agent
 
 ## Kde pokračovať
 - 25. 12. 07:05: ranný beh (sviatok, report krátky); skontrolovať Kemot a odpoveď Martina k oprave importu.
+
+## Doplnok (opravy importu)
+- Martin 24. 12. schválil opravu importu Atos. Kódy LEC-URZ3437 (Kemot PROavr-10k) a LEC-URZ3437-20 (20k) pridané do data/atos-manually-unavailable.json: vypadnú z feedu a nočný beh ich pošle ako Vypredané/skryté. Dôvod: chybná nákupná cena v zdroji. Po oprave ceny dodávateľom kódy z tohto súboru odstrániť. meranie ráno overí, že ostali skryté.
