@@ -1,0 +1,123 @@
+{
+ "id": "Z-20261224-obsah-davka9",
+ "datum": "2026-12-24",
+ "rola": "obsah",
+ "uloha": "T-20261224-obsah-male-obrazky-google-500px",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "Martin 2026-12-24: malé obrázky (Google 500 px)",
+ "zhrnutie": "Presun veľkej fotky z galérie na 1. miesto (min. strana >= 500 px) pre 9 produktov (časť A)",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "KB_100002121611",
+   "guid": "6f87b3e6-92ac-11f1-86ce-bc2411833e01",
+   "model": "Zvlhčovač vzduchu Gorenje H45W, ultrazvukový",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/435684-2_zvlhcovac-vzduchu-gorenje-h45w--ultrazvukovy.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002074968",
+   "guid": "70b56434-92ac-11f1-b5af-bc2411833e01",
+   "model": "Inteligentný elektrický gril Tefal GC728D10, 9 programov, 800 cm²",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/435771-2_244d8df19e5415953ac6ce6b867adad3f0029db0.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002102484",
+   "guid": "75a594b4-92ac-11f1-a922-bc2411833e01",
+   "model": "Prekvapkávací kávovar Ariete Breakfast Coffee Drip 1394, 12 šálok, čierny",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/436122-3_21e8e58ca8ae7bcae9424846e9f619d7.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002103586",
+   "guid": "76bd779a-92ac-11f1-af0e-bc2411833e01",
+   "model": "Tyčový vysávač Beko VRT65421VC (250 W, 0,5 l)",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/436200-5_b449b65f827506d23263fe0c4f19f26341511907.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002073878",
+   "guid": "928a78d8-92ac-11f1-a1d2-bc2411833e01",
+   "model": "Komínový digestor Gorenje WHT643E4XBG, 60 cm",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/438195-6_7b2a91cc0ca0b8a910d1582551e761a96cf228f9.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002126788",
+   "guid": "9506c5d0-92ac-11f1-8e1e-bc2411833e01",
+   "model": "Vstavaná umývačka riadu Beko BDIN38646D",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/438381-4_4ed6abae71161cc4f862910814e9062dfd60845f.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002142508",
+   "guid": "9e17bc4c-92ac-11f1-a182-bc2411833e01",
+   "model": "Samsung VG-SCFF75BWBXC",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/439035-5_77b84bbe7122512b629be6fabfdfdf1eb42a9bd9.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002203000",
+   "guid": "a61ac448-92ac-11f1-9d88-bc2411833e01",
+   "model": "Práčka Candy BR 26SSB6G-S, 6 kg, 1 200 ot./min",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/439629-4_9049ff9efb775fe6d3af16e959cbbc38382673ce.jpg"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002203170",
+   "guid": "a62500a2-92ac-11f1-bea0-bc2411833e01",
+   "model": "Sušička bielizne Candy BR 10N3BX-S s tepelným čerpadlom, 10 kg, trieda C",
+   "polia": {
+    "hlavny_obrazok": {
+     "pred": "malá hlavná fotka (pod 500 px) ostáva v galérii",
+     "po": "https://cdn.myshoptet.com/usr/www.premiumstore.sk/user/shop/orig/439632-6_01ab72dd690924d0c6e4b2326d49d262b81237bd.jpg"
+    }
+   }
+  }
+ ],
+ "overenie": "job_result Gorenje H45W: nová fotka isMainImage true; ostatné joby odoslané",
+ "trvanlivost": "overiť po dennom importe (cca 11:05), že hlavnú fotku nevrátil",
+ "navrat": "vrátiť pôvodnú fotku na priority 1 v administrácii"
+}
