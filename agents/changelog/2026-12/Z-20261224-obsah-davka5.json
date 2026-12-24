@@ -1,0 +1,75 @@
+{
+ "id": "Z-20261224-obsah-davka5",
+ "datum": "2026-12-24",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Prepis troch káblov InAkustik (671934, 671920, 671936) do slovenčiny; z meta odstránená zmienka o sklade",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "KB_700000288507",
+   "guid": "4b9dbdd8-afbf-11f1-9672-bc2411e8af0e",
+   "model": "InAkustik 671934",
+   "polia": {
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_700000458507",
+   "guid": "85350034-ed12-11f1-b159-bc2411833e01",
+   "model": "InAkustik 671920",
+   "polia": {
+    "metaTitle": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_700000348507",
+   "guid": "100333c4-d324-11f1-8312-bc24110eff41",
+   "model": "InAkustik 671936",
+   "polia": {
+    "metaDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty nie sú zachované, text je dostupný v histórii Shoptetu"
+}
