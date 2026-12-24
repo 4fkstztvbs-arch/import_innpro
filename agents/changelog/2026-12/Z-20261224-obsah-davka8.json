@@ -1,0 +1,43 @@
+{
+ "id": "Z-20261224-obsah-davka8",
+ "datum": "2026-12-24",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad záložného zdroja Qoltec 52791 do slovenčiny v AI štýle; odstránené české zákony a atoselektro obrázky",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_Q-52791",
+   "guid": "06bc2eee-fb59-11f1-a4f6-bc24110eff41",
+   "model": "Qoltec 52791 záložný zdroj",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty v histórii Shoptetu"
+}
