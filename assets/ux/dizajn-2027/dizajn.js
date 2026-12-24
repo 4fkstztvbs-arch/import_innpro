@@ -86,7 +86,7 @@
     var stara = $('#header');
     if (!stara || $('.d7-hl')) return;
     var rychle = [['Auto-moto', '/auto-moto/'], ['Smart Home', '/elektro-smart-home-a-osvetlenie/'], ['TV a audio', '/tv-foto-audio-video/'], ['3D tlač', '/3d-tlac-a-digitalna-vyroba/'], ['Záloha energie', '/zalozne-zdroje-a-ups/'], ['Dielňa', '/dielna-a-zahrada/'], ['Spotrebiče', '/domace-spotrebice/'], ['Zavážacie loďky', '/zavazacie-lodky/']];
-    var info = [['Kde je moja objednávka', '/moja-objednavka/'], ['Doprava a platba', '/doprava-a-platba/'], ['Vrátenie tovaru', '/moja-objednavka/'], ['Poradňa', '/poradna/']];
+    var info = [['Kde je moja objednávka', '/moja-objednavka/'], ['Doprava a platba', '/doprava-a-platba/'], ['Vrátenie a reklamácie', '/vratenie-a-reklamacie/'], ['Poradňa', '/poradna/']];
     var h = uzol('<header class="d7-hl">' +
       '<div class="d7-hl-pas"><div class="d7-w"><a href="/kontakty/">' + ik('miesto', 17) + 'Predajňa Banská Bystrica, Národná 2, po až pia 9:00 – 17:00</a>' +
       '<nav aria-label="Pomoc">' + info.map(function (i) { return '<a href="' + i[1] + '">' + i[0] + '</a>'; }).join('') + '<a class="d7-hl-tel" href="' + TELH + '">' + TEL + '</a></nav></div></div>' +
@@ -178,14 +178,14 @@
     var f = $('#footer');
     if (!f || $('.d7-pat')) return;
     var st = [
-      ['Nákup', [['Doprava a platba', '/doprava-a-platba/'], ['Kde je moja objednávka', '/moja-objednavka/'], ['Vrátenie tovaru', '/moja-objednavka/'], ['Obchodné podmienky', '/obchodne-podmienky/'], ['Ochrana osobných údajov', '/podmienky-ochrany-osobnych-udajov/']]],
-      ['Pomoc s výberom', [['Poradňa', '/poradna/'], ['Všetky značky', '/znacka/'], ['Akcie', '/black-friday/'], ['Kontakty', '/kontakty/']]],
+      ['Nákup', [['Doprava a platba', '/doprava-a-platba/'], ['Kde je moja objednávka', '/moja-objednavka/'], ['Vrátenie a reklamácie', '/vratenie-a-reklamacie/'], ['Reklamačné podmienky', '/reklamacne-podmienky/'], ['Zákonná záruka', '/zakonna-zaruka/'], ['Obchodné podmienky', '/obchodne-podmienky/'], ['Ochrana osobných údajov', '/podmienky-ochrany-osobnych-udajov/']]],
+      ['Pomoc s výberom', [['Poradňa', '/poradna/'], ['Všetky značky', '/znacka/'], ['Akcie', '/black-friday/'], ['Kontakty', '/kontakty/'], ['O nás', '/o-nas/']]],
       ['Môj účet', [['Prihlásenie', '/login/'], ['Registrácia', '/registracia/'], ['Moje objednávky', '/klient/objednavky/']]]
     ];
     var up = 'https://www.premiumstore.sk/user/documents/upload/';
     var loga = [['visa.svg', 'Visa'], ['mcard.svg', 'Mastercard'], ['applepay.svg', 'Apple Pay'], ['gpay.svg', 'Google Pay'], ['packeta.png', 'Packeta'], ['balikovo.png', 'Balíkovo']];
     var otv = window.innerWidth >= 768 ? ' open' : '';
-    var p = uzol('<div class="d7-pat"><div class="d7-w"><div class="d7-pat-st"><div class="d7-pat-kontakt"><strong>PremiumStore.sk</strong><p>Predajňa Národná 2<br>974 01 Banská Bystrica<br>Po až pia 9:00 – 17:00</p><a class="d7-pat-tel" href="' + TELH + '">' + TEL + '</a><a href="mailto:' + MAIL + '">' + MAIL + '</a></div>' +
+    var p = uzol('<div class="d7-pat"><div class="d7-w"><div class="d7-pat-st"><div class="d7-pat-kontakt"><strong>PremiumStore.sk</strong><p>Predajňa Národná 2<br>974 01 Banská Bystrica<br>Po až pia 9:00 – 17:00</p><a class="d7-pat-tel" href="' + TELH + '">' + TEL + '</a><a href="mailto:' + MAIL + '">' + MAIL + '</a><a class="d7-pat-odst" href="/odstupenie-od-zmluvy/">Odstúpiť od zmluvy tu</a></div>' +
       st.map(function (s) { return '<details' + otv + '><summary>' + s[0] + ik('dole', 18) + '</summary><div>' + s[1].map(function (o) { return '<a href="' + o[1] + '">' + o[0] + '</a>'; }).join('') + '</div></details>'; }).join('') +
       '</div><div class="d7-pat-loga">' + loga.map(function (l) { return '<span><img src="' + up + l[0] + '" alt="' + l[1] + '" loading="lazy"></span>'; }).join('') + '</div></div></div>');
     f.insertBefore(p, f.firstChild);
@@ -265,7 +265,7 @@
       (akcia ? '<section class="d7-w d7-akcny"><div>' + obr(foto(akcia.foto), akcia.nazov) + '<div><h2>' + esc(akcia.nazov) + '</h2><p><strong>' + eur(akcia.cena) + '</strong><s>' + eur(akcia.povodna) + '</s><span>ušetríte ' + eur(Math.round((akcia.povodna - akcia.cena) * 100) / 100) + '</span></p><div class="d7-tls">' + tl('Pozrieť produkt', akcia.url) + tl('Všetky akcie', '/black-friday/', 'obrys') + '</div></div></div></section>' : '') +
       '<section class="d7-znacky"><div class="d7-w"><h2>Značky, ktoré u nás hľadáte</h2><div>' + ZNACKY.map(function (z) { return '<a href="/znacka/' + z.toLowerCase() + '/">' + z + '</a>'; }).join('') + '</div><a class="d7-odkaz" href="/znacka/">Všetky značky</a></div></section>' +
       '<section class="d7-pomoc"><div class="d7-w"><h2>Objednávka, doprava, vrátenie</h2><div class="d7-pomoc-m"><div class="d7-pomoc-l">' +
-        [['balik', 'Kde je moja objednávka', 'Stav a podrobnosti objednávky', '/moja-objednavka/'], ['spat', 'Chcem vrátiť tovar', 'Do 14 dní, formulár pri objednávke', '/moja-objednavka/'], ['telefon', 'Zavolať ' + TEL, 'Po až pia 9:00 – 17:00', TELH]].map(function (l) { return '<a href="' + l[3] + '">' + ik(l[0], 26) + '<span><strong>' + l[1] + '</strong>' + l[2] + '</span>' + ik('vpravo', 18) + '</a>'; }).join('') + '</div>' +
+        [['balik', 'Kde je moja objednávka', 'Stav a podrobnosti objednávky', '/moja-objednavka/'], ['spat', 'Chcem vrátiť tovar', 'Do 14 dní, vybavíte online', '/odstupenie-od-zmluvy/'], ['telefon', 'Zavolať ' + TEL, 'Po až pia 9:00 – 17:00', TELH]].map(function (l) { return '<a href="' + l[3] + '">' + ik(l[0], 26) + '<span><strong>' + l[1] + '</strong>' + l[2] + '</span>' + ik('vpravo', 18) + '</a>'; }).join('') + '</div>' +
         '<div><h3>Koľko stojí doprava</h3><dl>' + DOPRAVA.map(function (d) { return '<div><dt>' + d[0] + '</dt><dd>' + d[1] + '</dd></div>'; }).join('') + '</dl><p>Dobierka 2,90 €. Karta, prevod aj QR platba sú bez poplatku.</p></div>' +
         '<div class="d7-predajna"><h3>Predajňa v Banskej Bystrici</h3><p>Národná 2, 974 01 Banská Bystrica<br>Pondelok až piatok 9:00 – 17:00</p><p>Tovar si tu vyzdvihnete zadarmo a radi vám pomôžeme s výberom.</p><a class="d7-odkaz" href="' + esc(MAPA) + '" target="_blank" rel="noopener">Ukázať na mape</a></div></div></div></section>' +
       '<section class="d7-w d7-clanky"><div class="d7-clanky-h"><h2>Z našej poradne</h2><a class="d7-odkaz" href="/poradna/">Všetky rady</a></div><div>' + CLANKY.map(function (c) { return '<a href="' + c[1] + '">' + c[0] + '</a>'; }).join('') + '</div></section></main>');
@@ -533,6 +533,44 @@
     $$('.products-related-header, .products-alternative-header').concat(w).forEach(function (x) { x.classList.add('d7-skryte'); });
   }
 
+  /* ---------- prázdny košík, stránka 404, vložená objednávka ---------- */
+  function rozcestnik(nadpis, text) {
+    var s = uzol('<section class="d7-prazdno"><h1>' + nadpis + '</h1><p>' + text + '</p><p class="d7-tls"><button type="button" class="d7-tl">' + ik('hladat', 20) + 'Hľadať v obchode</button>' + tl(ik('telefon', 20) + TEL, TELH, 'obrys') + '</p><h2>Vyberte si kategóriu</h2><div class="d7-s-kat">' +
+      KAT.map(function (k) { return '<a href="' + k[2] + '">' + obr(foto(k[0]), '') + '<span>' + esc(k[1]) + '</span></a>'; }).join('') + '</div></section>');
+    $('button', s).addEventListener('click', function () { var p = $('.d7-hladaj input.js-search-input'); if (p) { window.scrollTo(0, 0); p.focus(); } });
+    return s;
+  }
+  function prazdnyKosik() {
+    var w = $('#cart-wrapper');
+    if (!w) return;
+    function skontroluj() {
+      var p = $('.cart-empty', w);
+      if (!p || $('.d7-prazdno', p)) return;
+      p.appendChild(rozcestnik('Košík je zatiaľ prázdny', 'Nájdite tovar podľa názvu, značky alebo kódu, prípadne si vyberte kategóriu. S výberom vám poradíme aj po telefóne.'));
+    }
+    skontroluj();
+    new MutationObserver(skontroluj).observe(w, { childList: true, subtree: true });
+  }
+  function nenajdene() {
+    var e = $('.empty-content-404');
+    if (!e) return;
+    e.parentNode.insertBefore(rozcestnik('Túto stránku sme nenašli', 'Produkt sme mohli stiahnuť z ponuky alebo sa zmenila adresa. Skúste ho vyhľadať podľa názvu alebo kódu.'), e);
+    e.classList.add('d7-skryte');
+  }
+  /* „Zobraziť detail objednávky“ je uzavretý komponent Shoptetu, vzhľad sa doň vkladá samostatne */
+  function objednavka() {
+    var o = $('#order-withdraw'), n = 0;
+    if (!o) return;
+    var css = ':host{--p:#167450}.layout,.layout *{font-family:"Plus Jakarta Sans",Arial,sans-serif!important;letter-spacing:0!important}.layout{color:#17283c}.layout h1{font-weight:800!important;letter-spacing:-.6px!important}' +
+      '.form-input{min-height:52px!important;border:1px solid #7d8fa3!important;border-radius:14px!important;padding:0 16px!important;font-size:16px!important;background:#fff!important}.form-input:focus{outline:3px solid #6fa3df!important;outline-offset:1px}' +
+      '.button{border-radius:999px!important;min-height:50px!important;font-weight:700!important}.button__primary{background:var(--p)!important;border-color:var(--p)!important;color:#fff!important}.button__primary:hover{background:#146443!important}' +
+      (o.classList.contains('orderWithdraw--inline') ? '.layout__login{padding:0!important;margin:0!important;max-width:none!important;width:100%!important;background:none!important;box-shadow:none!important}.layout__login h1,.layout__login h1+p{display:none!important}' : '.layout__login{border-radius:24px!important}');
+    (function cakaj() {
+      if (o.shadowRoot) { var st = document.createElement('style'); st.textContent = css; o.shadowRoot.appendChild(st); }
+      else if (n++ < 100) setTimeout(cakaj, 100);
+    })();
+  }
+
   /* ---------- spustenie ---------- */
   function skus(f, a) { try { f(a); } catch (e) { if (window.console) console.error('Dizajn 2027:', e); return false; } return true; }
   function hotovo() { NAST.bezi = 1; html.classList.add('d27-ok'); }
@@ -548,6 +586,6 @@
     var poDom = function () { setTimeout(function () { skus(produkt); hotovo(); }, 0); };
     if (document.readyState === 'complete' || (document.readyState === 'interactive' && window.performance && performance.timing && performance.timing.domContentLoadedEventStart)) poDom(); else document.addEventListener('DOMContentLoaded', poDom);
   } else {
-    skus(vypis); hotovo(); sledujVypis();
+    skus(vypis); skus(prazdnyKosik); skus(nenajdene); skus(objednavka); hotovo(); sledujVypis();
   }
 })();

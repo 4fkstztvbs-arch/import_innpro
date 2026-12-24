@@ -1,0 +1,179 @@
+{
+ "id": "Z-20261224-dizajn-2027-spustenie",
+ "datum": "2026-12-24",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "Spustenie noveho dizajnu 2027 pre vsetkych (Martin 24. 12. 17:41): blok Dizajn 2027 v zahlavi REZIM 'zapnute' V '2', nove stranky a nove znenie podmienok. Navrat vzhladu: REZIM 'vypnute'. Povodne texty stranok su v sukromnej zalohe zaloha-2026-12-24.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "html-kody-header",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "skript": {
+     "pred": "REZIM 'nahlad', V '1'",
+     "po": "REZIM 'zapnute', V '2'"
+    }
+   }
+  },
+  {
+   "typ": "stranka",
+   "kod": "29",
+   "url": "https://www.premiumstore.sk/kontakty/",
+   "polia": {
+    "obsah": {
+     "pred": "povodny text (zaloha)",
+     "po": "assets/ux/dizajn-2027/stranky/kontakty.html"
+    },
+    "meta titulok": {
+     "pred": "",
+     "po": "Kontakty a predajňa v Banskej Bystrici | PremiumStore.sk"
+    }
+   }
+  },
+  {
+   "typ": "stranka",
+   "kod": "39411",
+   "url": "https://www.premiumstore.sk/doprava-a-platba/",
+   "polia": {
+    "obsah": {
+     "pred": "povodny text (zaloha)",
+     "po": "assets/ux/dizajn-2027/stranky/doprava-a-platba.html"
+    },
+    "meta titulok": {
+     "pred": "",
+     "po": "Doprava a platba: ceny a možnosti | PremiumStore.sk"
+    }
+   }
+  },
+  {
+   "typ": "stranka",
+   "kod": "nova",
+   "url": "https://www.premiumstore.sk/vratenie-a-reklamacie/",
+   "polia": {
+    "obsah": {
+     "pred": "stranka neexistovala",
+     "po": "assets/ux/dizajn-2027/stranky/vratenie-a-reklamacie.html"
+    },
+    "meta titulok": {
+     "pred": "",
+     "po": "Vrátenie tovaru a reklamácie | PremiumStore.sk"
+    }
+   }
+  },
+  {
+   "typ": "stranka",
+   "kod": "nova",
+   "url": "https://www.premiumstore.sk/odstupenie-od-zmluvy/",
+   "polia": {
+    "obsah": {
+     "pred": "stranka neexistovala",
+     "po": "assets/ux/dizajn-2027/stranky/odstupenie-od-zmluvy.html"
+    },
+    "meta titulok": {
+     "pred": "",
+     "po": "Odstúpiť od zmluvy tu: vrátenie tovaru do 14 dní | PremiumStore.sk"
+    }
+   }
+  },
+  {
+   "typ": "stranka",
+   "kod": "nova",
+   "url": "https://www.premiumstore.sk/reklamacne-podmienky/",
+   "polia": {
+    "obsah": {
+     "pred": "stranka neexistovala",
+     "po": "assets/ux/dizajn-2027/stranky/reklamacne-podmienky.html"
+    },
+    "meta titulok": {
+     "pred": "",
+     "po": "Reklamácia tovaru a reklamačné podmienky | PremiumStore.sk"
+    }
+   }
+  },
+  {
+   "typ": "stranka",
+   "kod": "nova",
+   "url": "https://www.premiumstore.sk/zakonna-zaruka/",
+   "polia": {
+    "obsah": {
+     "pred": "stranka neexistovala",
+     "po": "assets/ux/dizajn-2027/stranky/zakonna-zaruka.html"
+    },
+    "meta titulok": {
+     "pred": "",
+     "po": "Zákonná záruka 24 mesiacov na nový tovar | PremiumStore.sk"
+    }
+   }
+  },
+  {
+   "typ": "stranka",
+   "kod": "39",
+   "url": "https://www.premiumstore.sk/obchodne-podmienky/",
+   "polia": {
+    "obsah": {
+     "pred": "povodny text (zaloha)",
+     "po": "assets/ux/dizajn-2027/stranky/obchodne-podmienky.html"
+    },
+    "meta titulok": {
+     "pred": "",
+     "po": "Obchodné podmienky | PremiumStore.sk"
+    }
+   }
+  },
+  {
+   "typ": "stranka",
+   "kod": "nova",
+   "url": "https://www.premiumstore.sk/o-nas/",
+   "polia": {
+    "obsah": {
+     "pred": "stranka neexistovala",
+     "po": "assets/ux/dizajn-2027/stranky/o-nas.html"
+    },
+    "meta titulok": {
+     "pred": "",
+     "po": "O nás: obchod s technikou z Banskej Bystrice | PremiumStore.sk"
+    }
+   }
+  },
+  {
+   "typ": "email",
+   "kod": "orderWithdrawalCustomer",
+   "url": "",
+   "polia": {
+    "nazov firmy v adrese": {
+     "pred": "PremiumStore services s.r.o, 97401",
+     "po": "Premium Store Services spol. s.r.o., 974 01"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "301",
+   "url": "https://www.premiumstore.sk/odstupenie-od-zmluvy.html",
+   "polia": {
+    "ciel": {
+     "pred": "404",
+     "po": "/odstupenie-od-zmluvy/"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "301",
+   "url": "https://www.premiumstore.sk/reklamacne-podmienky.html",
+   "polia": {
+    "ciel": {
+     "pred": "404",
+     "po": "/reklamacne-podmienky/"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "",
+  "poznamka": ""
+ }
+}

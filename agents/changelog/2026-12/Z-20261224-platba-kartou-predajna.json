@@ -1,0 +1,29 @@
+{
+ "id": "Z-20261224-platba-kartou-predajna",
+ "datum": "2026-12-24",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "Platba v predajni: doplnena karta popri hotovosti na stranke Doprava a platba a v nazve platby v pokladni (Martin 24. 12.). Meni sa iba text, sposob fakturacie, ceny ani dopravy sa nemenia.",
+ "polozky": [
+  {
+   "typ": "stranka",
+   "kod": "39411",
+   "url": "https://www.premiumstore.sk/doprava-a-platba/",
+   "polia": {
+    "nazov karty": { "pred": "V hotovosti", "po": "Platba v predajni" },
+    "poznamka karty": { "pred": "Iba pri osobnom odbere na predajni", "po": "Kartou alebo v hotovosti pri osobnom odbere" }
+   }
+  },
+  {
+   "typ": "platba",
+   "kod": "2",
+   "url": "https://www.premiumstore.sk/objednavka/krok-1/",
+   "polia": {
+    "nazov": { "pred": "V hotovosti pri osobnom odbere", "po": "Kartou alebo v hotovosti pri osobnom odbere" },
+    "popis": { "pred": "Platba v hotovosti pri osobnom odbere tovaru", "po": "Platba kartou alebo v hotovosti pri osobnom odbere tovaru" }
+   }
+  }
+ ],
+ "overenie": { "stav": "ok", "kedy": "2026-12-24", "poznamka": "Nazov platby vidno v pokladni na pocitaci aj mobile, platba sa da vybrat a prenesie sa do posledneho kroku. Objednavka sa neodoslala." }
+}
