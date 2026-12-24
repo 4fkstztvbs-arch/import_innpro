@@ -1,7 +1,7 @@
 <!-- Dizajn 2027: nahlad / zapnute / vypnute -->
 <script>
 (function(){
-var REZIM = 'nahlad', V = '1', Z = 'https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/dizajn-2027/';
+var REZIM = 'zapnute', V = '2', Z = 'https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/dizajn-2027/';
 if (REZIM === 'vypnute' || /^\/objednavka\//.test(location.pathname)) return;
 var o = (location.search.match(/[?&]ps-dizajn=([01])/) || [])[1], h = document.documentElement;
 try { if (o) localStorage.setItem('ps-dizajn', o); else o = localStorage.getItem('ps-dizajn'); } catch (e) {}
