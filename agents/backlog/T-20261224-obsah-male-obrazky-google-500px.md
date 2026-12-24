@@ -1,9 +1,11 @@
 ---
 id: T-20261224-obsah-male-obrazky-google-500px
+nazov: Malé hlavné obrázky pre Google Merchant (min. 500x500 px)
 rola: obsah
-priorita: 1
 stav: v-praci
-zalozene: 2026-12-24
+priorita: 1
+vytvoril: hlavny-agent
+vytvorene: 2026-12-24
 termin: 2027-01-31
 ---
 # Malé hlavné obrázky (Google Merchant: min. 500x500 px od 31. 1. 2027)
