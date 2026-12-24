@@ -1,6 +1,6 @@
 /* PremiumStore – nový dizajn 2027: hlavička, menu, homepage, kategória, produktová stránka, pätička.
-   Načítava ho zapinac.js. Pracuje nad pôvodnou stránkou Shoptetu: natívny formulár, košík, filter aj hľadanie ostávajú,
-   mení sa len ich usporiadanie a vzhľad. Vypnutie: REZIM vo zapinac.js. */
+   Načítava ho vlozit-do-zahlavia.html. Pracuje nad pôvodnou stránkou Shoptetu: natívny formulár, košík, filter aj hľadanie ostávajú,
+   mení sa len ich usporiadanie a vzhľad. Vypnutie: REZIM vo vlozit-do-zahlavia.html. */
 (function () {
   'use strict';
   var html = document.documentElement, body = document.body;

@@ -1,4 +1,4 @@
-/* PremiumStore – nový dizajn 2027. Načítava ho zapinac.js, všetko platí len pod html.d27.
+/* PremiumStore – nový dizajn 2027. Načítava ho vlozit-do-zahlavia.html, všetko platí len pod html.d27.
    Časti s predponou d7- vytvára dizajn.js, ostatné pravidlá prekrývajú pôvodné CSS. */
 html.d27{--ink:#17283c;--soft:#536477;--mid:#40536a;--brand:#285a98;--brand-h:#1c467b;--buy:#167450;--buy-h:#146443;--stock:#2f6f12;--deal:#b93d0d;--cream:#efece4;--sand:#f0eddf;--ice:#f0f5fa;--ice2:#eaf0f5;--line:#e6e9ed;--line2:#dce3ec;--line3:#d5e0eb;--ctl:#b9c6d4;--r1:8px;--r2:14px;--r3:24px;--pill:999px;scroll-padding-top:16px}
 html.d27 body{letter-spacing:0;color:var(--ink);font-family:'Plus Jakarta Sans',Arial,sans-serif;background:#fff}
