@@ -1,0 +1,246 @@
+{
+ "uvod": [
+  "v060",
+  "ottocast",
+  "prosinus1000",
+  "v802",
+  "avatto",
+  "kobrax"
+ ],
+ "potreby": [
+  {
+   "nazov": "Technika do auta",
+   "popis": "Displej, kamera a pomoc, keď auto neštartuje",
+   "rada": "Neviete, či zariadenie sadne do vášho auta? Zavolajte nám značku, model a rok výroby.",
+   "url": "/auto-moto/",
+   "produkty": [
+    "ottocast",
+    "ddpai",
+    "utrai",
+    "obd",
+    "ddpai4g",
+    "obd100"
+   ]
+  },
+  {
+   "nazov": "Výpadok prúdu",
+   "popis": "Záloha pre kotol, čerpadlo, svetlo aj správy",
+   "rada": "Pri výbere zálohy rozhoduje príkon spotrebiča a to, ako dlho má bežať. Radi to s vami spočítame.",
+   "url": "/zalozne-zdroje-a-ups/",
+   "produkty": [
+    "prosinus1000",
+    "prosinus800",
+    "geti",
+    "km0837"
+   ]
+  },
+  {
+   "nazov": "Kúrenie a smart domácnosť",
+   "popis": "Termostaty, hlavice, ovládanie a dohľad",
+   "rada": "Hlavice SONOFF TRVZB potrebujú ZigBee bránu. Termostat Avatto vyberajte podľa typu kúrenia.",
+   "url": "/elektro-smart-home-a-osvetlenie/",
+   "produkty": [
+    "avatto",
+    "trvzb",
+    "nspanel",
+    "tapo"
+   ]
+  },
+  {
+   "nazov": "Na ryby",
+   "popis": "Zavážacie loďky s GPS a echosondy",
+   "rada": "GPS oceníte, keď sa chcete vracať na to isté miesto. Pri loďkách porovnajte aj nosnosť zásobníkov.",
+   "url": "/zavazacie-lodky/",
+   "produkty": [
+    "v060",
+    "v802",
+    "v050",
+    "sonar",
+    "v803"
+   ]
+  },
+  {
+   "nazov": "3D tlač",
+   "popis": "Tlačiarne, živice a dokončenie výtlačkov",
+   "rada": "Živica patrí do živicovej tlačiarne, struna do filamentovej. Poradíme, čím začať.",
+   "url": "/3d-tlac-a-digitalna-vyroba/",
+   "produkty": [
+    "kobrax",
+    "kobraneo",
+    "abs",
+    "wash"
+   ]
+  },
+  {
+   "nazov": "Práca z domu",
+   "popis": "Malý počítač, druhý monitor, lepší zvuk",
+   "rada": "Mini PC je dobrá voľba na kanceláriu, web a video. Ak na ňom chcete aj hrať, najprv sa ozvite.",
+   "url": "/pocitace-mobily-a-tablety/",
+   "produkty": [
+    "gmktec",
+    "minix",
+    "emeet",
+    "niimbot"
+   ]
+  }
+ ],
+ "najpredavanejsie": [
+  "abs",
+  "avatto",
+  "v060",
+  "km0837",
+  "ut15b",
+  "niimbot",
+  "trvzb"
+ ],
+ "akcia": [
+  "merach"
+ ],
+ "produkty": {
+  "ottocast": {
+   "nazov": "Multimediálny adaptér Ottocast OTTOAIBOX P3 Pro",
+   "url": "/bezdrotovy-adapter-ottocast-ottoaibox-p3-pro-pre-android/",
+   "foto": "ottocast"
+  },
+  "ddpai": {
+   "nazov": "Autokamera DDPAI Z50 Pro 4K",
+   "url": "/autokamera-ddpai-z50-pro/",
+   "foto": "ddpai"
+  },
+  "utrai": {
+   "nazov": "Štartovací box UTRAI JS40",
+   "url": "/utrai-js40-multifunkcny-starter-do-auta/",
+   "foto": "utrai"
+  },
+  "obd": {
+   "nazov": "Diagnostika OBDeleven 3",
+   "url": "/diagnosticky-skener-obdeleven-3/",
+   "foto": "obd"
+  },
+  "ddpai4g": {
+   "nazov": "Autokamera DDPAI Z50 Pro Dual 4G",
+   "url": "/autokamera-ddpai-z50-pro-dual-4g/",
+   "foto": "ddpai"
+  },
+  "obd100": {
+   "nazov": "Diagnostika OBDeleven 3, 100 kreditov",
+   "url": "/diagnosticky-skener-obdeleven-3--100-kreditov/",
+   "foto": "obd"
+  },
+  "prosinus1000": {
+   "nazov": "Záložný zdroj Kemot PROsinus 1000 s batériou",
+   "url": "/zdroj-zalozni-kemot-prosinus-1000-urz3406-lfp4--700w-12v-baterie/",
+   "foto": "prosinus1000"
+  },
+  "prosinus800": {
+   "nazov": "Záložný zdroj Kemot PROsinus 800",
+   "url": "/zdroj-zalozni-kemot-prosinus--800-urz3405-lfp4--500w-12v/",
+   "foto": "prosinus800"
+  },
+  "geti": {
+   "nazov": "Akumulátor Geti LiFePO4 12,8 V 100 Ah",
+   "url": "/baterie-lifepo4-12-8v-100ah-geti-gbl-12-100bv2-bluetooth/",
+   "foto": "geti"
+  },
+  "km0837": {
+   "nazov": "Rádio s powerbankou Kruger & Matz KM0837",
+   "url": "/radio-kruger-matz-km0837-sos-fm--am--powerbanka-10000mah--svitilna--solar--dynamo/",
+   "foto": "km0837"
+  },
+  "avatto": {
+   "nazov": "Smart termostat Avatto WT20R",
+   "url": "/inteligentny-termostat-wifi-avatto-wt20r-eh-16a-w-wifi/",
+   "foto": "avatto"
+  },
+  "trvzb": {
+   "nazov": "Termostatická hlavica SONOFF TRVZB, 2 ks",
+   "url": "/termostaticka-hlavica-sonoff-zigbee-trvzb-balenie-po-2-kusoch/",
+   "foto": "trvzb"
+  },
+  "nspanel": {
+   "nazov": "Ovládací panel SONOFF NSPanel Pro 120",
+   "url": "/sonoff-nspanel-pro-120-smart-control-panel-matter-wifi-bluetooth-zigbee--cierny/",
+   "foto": "nspanel"
+  },
+  "tapo": {
+   "nazov": "Wi-Fi kamera TP-Link Tapo C100",
+   "url": "/kamera-tp-link-tapo-c100-ip--fhd--wifi--prisvit/",
+   "foto": "tapo"
+  },
+  "v060": {
+   "nazov": "Zavážacia loďka Flytec V060 s GPS",
+   "url": "/zavazacia-lodka-flytec-v060-gps--12-000-mah/",
+   "foto": "v060"
+  },
+  "v802": {
+   "nazov": "Zavážacia loďka Flytec V802 PRO",
+   "url": "/flytec-v802-pro-12000mah-navnada-lod--cierna/",
+   "foto": "v802"
+  },
+  "v050": {
+   "nazov": "Zavážacia loďka Flytec V050",
+   "url": "/flytec-v050-12000mah-navnada-lod--cierna/",
+   "foto": "v050"
+  },
+  "sonar": {
+   "nazov": "Echosonda XJ-01",
+   "url": "/echosonda-flytec-xj-01-fishfinder/",
+   "foto": "sonar"
+  },
+  "v803": {
+   "nazov": "Zavážacia loďka Flytec V803 s GPS",
+   "url": "/flytec-v803-gps-12000mah-lod-na-navnadu/",
+   "foto": "v803"
+  },
+  "kobrax": {
+   "nazov": "3D tlačiareň Anycubic Kobra X",
+   "url": "/3d-tlaciaren-anycubic-kobra-x/",
+   "foto": "kobrax"
+  },
+  "kobraneo": {
+   "nazov": "3D tlačiareň Anycubic Kobra 2 Neo",
+   "url": "/3d-tlaciaren-anycubic-kobra-2-neo/",
+   "foto": "kobraneo"
+  },
+  "abs": {
+   "nazov": "Živica Anycubic ABS-Like Pro 2, čierna",
+   "url": "/zivica-anycubic-abs-like-pro-2--cierna-/",
+   "foto": "abs"
+  },
+  "wash": {
+   "nazov": "Umývanie a vytvrdzovanie Anycubic Wash & Cure 3",
+   "url": "/umyvacia-a-vytvrdzovacia-stanica-anycubic-wash-cure-3/",
+   "foto": "wash"
+  },
+  "gmktec": {
+   "nazov": "Mini PC GMKtec G3 Plus",
+   "url": "/mini-pc-gmktec-g3-plus-s-procesorom-intel-n150-8-gb-ram-a-512-gb/",
+   "foto": "gmktec"
+  },
+  "minix": {
+   "nazov": "Prenosný monitor Minix SF16T, 16\"",
+   "url": "/prenosny-monitor-minix-sf16t-s-uhloprieckou-16/",
+   "foto": "minix"
+  },
+  "emeet": {
+   "nazov": "Konferenčný reproduktor EMEET OfficeCore M2 Max",
+   "url": "/konferencny-reproduktor-emeet-officecore-m2-max/",
+   "foto": "emeet"
+  },
+  "niimbot": {
+   "nazov": "Tlačiareň štítkov NIIMBOT D110M",
+   "url": "/niimbot-d110m-portable-label-printer-white/",
+   "foto": "niimbot"
+  },
+  "ut15b": {
+   "nazov": "Digitálny multimeter UNI-T UT15B MAX",
+   "url": "/digitalny-multimeter-uni-t-true-rms-ut15b-max/",
+   "foto": "ut15b"
+  },
+  "merach": {
+   "nazov": "Stacionárny bicykel Merach MR-S26B2",
+   "url": "/merach-spinningove-kolo-mr-s26b2-eu--cierne-/",
+   "foto": "merach"
+  }
+ }
+}
