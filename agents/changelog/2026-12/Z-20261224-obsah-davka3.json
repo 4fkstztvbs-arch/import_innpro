@@ -1,0 +1,55 @@
+{
+ "id": "Z-20261224-obsah-davka3",
+ "datum": "2026-12-24",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Oprava odkazu kategórie v lište RNP100 a preklad InAkustik MP3 kábla (názov, popisy, meta) do slovenčiny",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "SOL_RNP100-L",
+   "guid": "13e31b32-92d6-11f1-82c6-bc24110eff41",
+   "model": "Solight RNP100-L lišta",
+   "polia": {
+    "description": {
+     "pred": "pôvodné znenie",
+     "po": "opravené / slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_700001068507",
+   "guid": "b49db6ba-daff-11f1-8835-bc2411e8af0e",
+   "model": "InAkustik Premium II MP3 kábel",
+   "polia": {
+    "name": {
+     "pred": "pôvodné znenie",
+     "po": "opravené / slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "pôvodné znenie",
+     "po": "opravené / slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "pôvodné znenie",
+     "po": "opravené / slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "pôvodné znenie",
+     "po": "opravené / slovenský AI štýl"
+    },
+    "description": {
+     "pred": "pôvodné znenie",
+     "po": "opravené / slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty nie sú zachované, text je dostupný v histórii Shoptetu"
+}
