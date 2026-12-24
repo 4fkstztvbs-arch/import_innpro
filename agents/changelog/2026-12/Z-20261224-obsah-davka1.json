@@ -1,0 +1,75 @@
+{
+ "id": "Z-20261224-obsah-davka1",
+ "datum": "2026-12-24",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad/prepis súprav Sixtol Home Pink SX3020, SX3025, SX3026, SX3027 do slovenčiny v AI štýle; odstránené iframe a obrázky atoselektro",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_SX3020",
+   "guid": "3685cb1a-9d05-11f1-bb03-bc2411833e01",
+   "model": "Sixtol Home Pink SX3020",
+   "polia": {
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX3025",
+   "guid": "db603df6-93db-11f1-8bcb-bc2411833e01",
+   "model": "Sixtol Home Pink SX3025",
+   "polia": {
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX3026",
+   "guid": "7528a5f6-b6f3-11f1-b289-bc2411833e01",
+   "model": "Sixtol Home Pink SX3026",
+   "polia": {
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX3027",
+   "guid": "91695920-93dc-11f1-91ec-bc2411833e01",
+   "model": "Sixtol Home Pink SX3027",
+   "polia": {
+    "shortDescription": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české/šablónové znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty nie sú zachované, text je dostupný v histórii Shoptetu"
+}
