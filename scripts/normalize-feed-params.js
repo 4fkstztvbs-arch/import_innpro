@@ -2,6 +2,7 @@
 // Usage: PARAMS_XML=output/innpro.xml [PARAMS_OUT=...] node scripts/normalize-feed-params.js
 const fs = require('fs');
 const { normalizeParams } = require('./lib/param-normalize');
+const { fixWarranty, fixWarrantyParam } = require('./lib/min-warranty');
 
 const cdata = (s) => '<![CDATA[' + String(s).replace(/]]>/g, ']]&gt;') + ']]>';
 const unwrap = (s) => {
@@ -18,14 +19,14 @@ function rewriteBlock(block, tag, wrapTag, stats) {
     const values = [...it.matchAll(/<VALUE>([\s\S]*?)<\/VALUE>/g)].map((m) => unwrap(m[1].trim()));
     return { name: unwrap(name.trim()), values };
   });
-  const norm = normalizeParams(params);
+  const norm = normalizeParams(params).map(fixWarrantyParam);
   stats.before += params.length; stats.after += norm.length;
   return norm.map((p) => `  <${tag}>\n    <NAME>${cdata(p.name)}</NAME>\n` +
     p.values.map((v) => `    <VALUE>${cdata(v)}</VALUE>\n`).join('') + `  </${tag}>`).join('\n');
 }
 
 function normalizeItem(item, stats) {
-  let out = item;
+  let out = item.replace(/<WARRANTY>\s*(\d+)\s*<\/WARRANTY>/, (m, w) => `<WARRANTY>${fixWarranty(w)}</WARRANTY>`);
   for (const [wrap, tag] of [['TEXT_PROPERTIES', 'TEXT_PROPERTY'], ['INFORMATION_PARAMETERS', 'INFORMATION_PARAMETER']]) {
     const re = new RegExp(`<${wrap}>([\\s\\S]*?)</${wrap}>`);
     const m = out.match(re);

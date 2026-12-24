@@ -18,6 +18,7 @@
 const fs = require('fs');
 const path = require('path');
 const { streamRecords } = require('./stream-records');
+const { fixWarranty } = require('./lib/min-warranty');
 const { parseRecord, field, toFloat } = require('./parse-kb');
 const { roundPrice, roundPriceUp } = require('./round-price');
 const { heurekaCategoryIdFor, isHeurekaHidden, marginEurFor } = require('./heureka-category');
@@ -396,7 +397,7 @@ async function main() {
     const titleCore = (manufacturer && !nameHasManufacturer) ? `${name} – ${manufacturer}` : name;
     const seoTitle = buildSeoTitle(titleCore, STORE_NAME, 70);
     const availText = availability ? availability.toLowerCase() : 'dostupnosť na dopyt';
-    const warrantyText = warranty ? `${warranty} mesiacov záruka` : 'záruka podľa výrobcu';
+    const warrantyText = warranty ? `${fixWarranty(warranty)} mesiacov záruka` : 'záruka podľa výrobcu';
     const metaDescription = truncateAtWord(
       `${name}${manufacturer && !nameHasManufacturer ? ' od ' + manufacturer : ''} – ${warrantyText}. Parametre a cenu nájdete na ${STORE_NAME}.`,
       155
