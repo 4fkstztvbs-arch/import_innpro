@@ -1,0 +1,553 @@
+/* PremiumStore – nový dizajn 2027: hlavička, menu, homepage, kategória, produktová stránka, pätička.
+   Načítava ho vlozit-do-zahlavia.html. Pracuje nad pôvodnou stránkou Shoptetu: natívny formulár, košík, filter aj hľadanie ostávajú,
+   mení sa len ich usporiadanie a vzhľad. Vypnutie: REZIM vo vlozit-do-zahlavia.html. */
+(function () {
+  'use strict';
+  var html = document.documentElement, body = document.body;
+  if (!html.classList.contains('d27') || !body || window.__d27) return;
+  window.__d27 = 1;
+
+  var NAST = window.psDizajn || {};
+  var ZDROJ = NAST.zdroj, V = '?v=' + (NAST.verzia || '1');
+  var TEL = '+421 48 4151999', TELH = 'tel:+421484151999', MAIL = 'obchod@premiumstore.sk';
+  var MAPA = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Národná 2, 974 01 Banská Bystrica');
+  var jeHome = body.classList.contains('type-index');
+  var jeKat = body.classList.contains('type-category');
+  var jeProd = body.classList.contains('type-detail');
+
+  /* ---------- pomocné ---------- */
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return [].slice.call((r || document).querySelectorAll(s)); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function txt(e) { return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; }
+  /* „12 000 mAh“ sa nesmie rozdeliť na dva riadky */
+  function pevne(t) { return String(t).replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0').replace(/(\d) (?=(mAh|Ah|Wh|kWh|GB|TB|W|kW|V|A|m|cm|mm|kg|g|l|ml|ks|°C|lm|Hz)(?![\wÀ-ž]))/g, '$1\u00a0'); }
+  function uzol(h) { var d = document.createElement('div'); d.innerHTML = h; return d.firstElementChild; }
+  function cesta(u) { try { return new URL(u, location.origin).pathname; } catch (e) { return u || ''; } }
+  function foto(n) { return ZDROJ + 'img/' + n + '.webp' + V; }
+  function eur(n) { return (n % 1 ? n.toFixed(2).replace('.', ',') : String(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + '\u00a0€'; }
+  function udalost(meno, p) {
+    p = p || {}; p.send_to = 'GA4';
+    try { if (typeof window.gtag === 'function') window.gtag('event', meno, p); } catch (e) {}
+  }
+  var IK = {
+    hladat: '<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',
+    osoba: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4.5-7 8-7s7 2 8 7"/>',
+    kosik: '<path d="M3 4h2.5l2.5 11h10l2-8H6.5"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/>',
+    menu: '<path d="M4 7h16M4 12h16M4 17h16"/>', x: '<path d="M6 6l12 12M18 6 6 18"/>',
+    telefon: '<path d="M6.500 3.500 9.500 4l1.500 4-2 1.800a12 12 0 0 0 5.200 5.200l1.800-2 4 1.500.5 3c0 1.500-1.200 2.500-2.500 2.500C10.500 20 4 13.500 4 6c0-1.300 1-2.500 2.500-2.500Z"/>',
+    miesto: '<path d="M12 21s7-6 7-11.500a7 7 0 0 0-14 0C5 15 12 21 12 21Z"/><circle cx="12" cy="9.500" r="2.500"/>',
+    balik: '<path d="m4 8 8-4 8 4v8l-8 4-8-4V8Z"/><path d="m4 8 8 4 8-4M12 12v8"/>',
+    spat: '<path d="M8 5 4 9l4 4"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/>',
+    karta: '<rect x="3" y="5.500" width="18" height="13" rx="2"/><path d="M3 10h18"/>',
+    auto: '<path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7.500" cy="17.500" r="1.800"/><circle cx="17" cy="17.500" r="1.800"/>',
+    dom: '<path d="m4 11 8-7 8 7v9h-5v-6H9v6H4z"/>',
+    vpravo: '<path d="m9 5 7 7-7 7"/>', vlavo: '<path d="m15 5-7 7 7 7"/>', dole: '<path d="m5 9 7 7 7-7"/>', ano: '<path d="m5 12 5 5 9-10"/>'
+  };
+  function ik(n, v) { v = v || 22; return '<svg class="d7-ik" width="' + v + '" height="' + v + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + IK[n] + '</svg>'; }
+  function obr(src, alt, trieda, hned) { return '<img src="' + esc(src) + '" alt="' + esc(alt || '') + '"' + (trieda ? ' class="' + trieda + '"' : '') + (hned ? '' : ' loading="lazy"') + ' decoding="async">'; }
+  function tl(t, h, tr) { return '<a class="d7-tl ' + (tr || '') + '" href="' + esc(h) + '">' + t + '</a>'; }
+
+  /* ---------- kategórie ---------- */
+  var KAT = [
+    ['auto', 'Auto-moto', '/auto-moto/', [['Autodiagnostika', '/autodiagnostika/'], ['Kamery do auta', '/elektronika-do-auta-kamery-do-auta/'], ['Štartovacie boxy', '/autobaterie-nabijacky-a-startovacie-boxy/']]],
+    ['smart', 'Smart Home a osvetlenie', '/elektro-smart-home-a-osvetlenie/', [['Smart termostaty', '/smart-termostaty-a-hlavice/'], ['Smart zásuvky', '/smart-domacnost-zariadenia-smart-zasuvky/'], ['LED osvetlenie', '/led-osvetlenie/']]],
+    ['tv', 'TV, foto, audio, video', '/tv-foto-audio-video/', [['Projektory', '/projektory-4/'], ['Slúchadlá', '/sluchadla/'], ['Soundbary', '/soundbary/']]],
+    ['pc', 'Počítače, mobily a tablety', '/pocitace-mobily-a-tablety/', [['Mini PC', '/mini-pc-2/'], ['Powerbanky', '/powerbanky/'], ['Monitory', '/monitory-2/']]],
+    ['3d', '3D tlač a digitálna výroba', '/3d-tlac-a-digitalna-vyroba/', [['3D tlačiarne', '/3d-tlaciarne/'], ['Živice', '/zivice-pre-3d-tlac/'], ['Laserové gravírovanie', '/laserove-gravirovacie-a-rezacie-stroje/']]],
+    ['energia', 'Fotovoltika a energie', '/fotovoltaika-a-energie/', [['Záložné zdroje a UPS', '/zalozne-zdroje-a-ups/'], ['LiFePO4 akumulátory', '/lifepo4-akumulatory/'], ['Solárne panely', '/solarne-panely/']]],
+    ['dielna', 'Dielňa a záhrada', '/dielna-a-zahrada/', [['Multimetre', '/multimetre-a-kliestove-merace/'], ['Ručné náradie', '/mechanicke-naradie/'], ['Spájkovanie', '/spajkovacie-technika/']]],
+    ['sport', 'Cestovanie, šport a outdoor', '/cestovanie-sport-a-outdoor/', [['Zavážacie loďky', '/zavazacie-lodky/'], ['Rotopedy', '/stacionarne-bicykle/'], ['SUP dosky', '/sup-dosky/']]],
+    ['dom', 'Domáce spotrebiče', '/domace-spotrebice/', [['Práčky', '/pracky/'], ['Vysávače', '/vysavace/'], ['Klimatizácia', '/klimatizacia/']]],
+    ['proaudio', 'Profesionálna audio technika', '/profesionalna-audio-technika/', [['PA reproduktory', '/pa-reproduktory/'], ['Mikrofóny', '/mikrofony-a-bezdrotove-systemy/'], ['Car audio', '/car-audio/']]],
+    ['zdravie', 'Zdravie a starostlivosť', '/zdravie-a-starostlivost/', [['Zubné kefky', '/starostlivost-o-zuby-elektricke-zubne-kefky/'], ['Osobné váhy', '/osobne-vahy/'], ['Starostlivosť o vlasy', '/starostlivost-o-vlasy/']]],
+    ['chov', 'Chovateľské potreby', '/chovatelske-potreby/', [['Fontány', '/fontany-pre-psy-a-macky/'], ['Dávkovače krmiva', '/misky-a-davkovace-krmiva/'], ['Pelechy', '/pelechy-pre-psy-a-macky/']]]
+  ];
+
+  /* strom z natívneho menu: [{t, h, d:[{t, h, d:[…]}]}] */
+  function vetva(ul) {
+    return $$(':scope > li', ul).map(function (li) {
+      var a = $(':scope > a:not(.menu-image)', li) || $(':scope > div > a:not(.menu-image)', li);
+      if (!a || !txt(a)) return null;
+      var pod = $(':scope > ul', li) || $(':scope > div > ul', li);
+      return { t: txt(a).replace(/,\s*$/, ''), h: a.getAttribute('href'), d: pod ? vetva(pod) : [] };
+    }).filter(Boolean);
+  }
+  var strom = null;
+  function stromKat() {
+    if (strom) return strom;
+    var ul = $('#navigation ul.menu-level-1');
+    strom = ul ? vetva(ul) : [];
+    return strom;
+  }
+
+  /* ---------- hlavička ---------- */
+  function hlavicka() {
+    var stara = $('#header');
+    if (!stara || $('.d7-hl')) return;
+    var rychle = [['Auto-moto', '/auto-moto/'], ['Smart Home', '/elektro-smart-home-a-osvetlenie/'], ['TV a audio', '/tv-foto-audio-video/'], ['3D tlač', '/3d-tlac-a-digitalna-vyroba/'], ['Záloha energie', '/zalozne-zdroje-a-ups/'], ['Dielňa', '/dielna-a-zahrada/'], ['Spotrebiče', '/domace-spotrebice/'], ['Zavážacie loďky', '/zavazacie-lodky/']];
+    var info = [['Kde je moja objednávka', '/moja-objednavka/'], ['Doprava a platba', '/doprava-a-platba/'], ['Vrátenie tovaru', '/moja-objednavka/'], ['Poradňa', '/poradna/']];
+    var h = uzol('<header class="d7-hl">' +
+      '<div class="d7-hl-pas"><div class="d7-w"><a href="/kontakty/">' + ik('miesto', 17) + 'Predajňa Banská Bystrica, Národná 2, po až pia 9:00 – 17:00</a>' +
+      '<nav aria-label="Pomoc">' + info.map(function (i) { return '<a href="' + i[1] + '">' + i[0] + '</a>'; }).join('') + '<a class="d7-hl-tel" href="' + TELH + '">' + TEL + '</a></nav></div></div>' +
+      '<div class="d7-w d7-hl-hlavny"><a class="d7-logo" href="/" aria-label="PremiumStore.sk, domov"><img src="' + foto('logo') + '" alt="PremiumStore.sk" width="224" height="41"></a>' +
+      '<button type="button" class="d7-menu-tl" aria-expanded="false" aria-controls="d7-menu"><span class="d7-otv">' + ik('menu', 20) + '</span><span class="d7-zat">' + ik('x', 20) + '</span>Produkty</button>' +
+      '<div class="d7-hladaj"></div>' +
+      '<div class="d7-akcie"><a class="d7-a-tel" href="' + TELH + '" aria-label="Zavolať ' + TEL + '">' + ik('telefon', 24) + '</a>' +
+      '<a class="d7-a-ucet" href="/klient/">' + ik('osoba', 24) + '<span>Účet</span></a>' +
+      '<a class="d7-a-kosik" href="/kosik/" rel="nofollow">' + ik('kosik', 24) + '<span>Košík</span><b class="d7-pocet" hidden></b></a></div></div>' +
+      '<nav class="d7-w d7-rychle" aria-label="Najhľadanejšie kategórie">' + rychle.map(function (r) { return '<a href="' + r[1] + '"' + (location.pathname === r[1] ? ' aria-current="page"' : '') + '>' + r[0] + '</a>'; }).join('') + '<a class="d7-akcia" href="/black-friday/">Akcie</a></nav>' +
+      '<div id="d7-menu" class="d7-menu" hidden></div></header>');
+    stara.parentNode.insertBefore(h, stara);
+
+    var hl = $('.search', stara) || $('.search');
+    if (hl) {
+      $('.d7-hladaj', h).appendChild(hl);
+      var pole = $('input.js-search-input', hl);
+      if (pole) { pole.placeholder = window.innerWidth < 768 ? 'Názov, značka alebo kód' : 'Názov, značka alebo kód produktu'; pole.setAttribute('aria-label', 'Hľadať v obchode'); }
+      /* našepkávač je otvorený, len kým zákazník píše */
+      var hb = $('.d7-hladaj', h);
+      hb.addEventListener('focusin', function () { hb.classList.add('d7-pise'); });
+      document.addEventListener('click', function (e) { if (!hb.contains(e.target)) hb.classList.remove('d7-pise'); });
+      document.addEventListener('focusin', function (e) { if (!hb.contains(e.target)) hb.classList.remove('d7-pise'); });
+      var ht = $('.search-button', hl); if (ht) ht.setAttribute('aria-label', 'Hľadať');
+    }
+    kosikPocet(h);
+    menu(h);
+    html.classList.add('d27-hl');
+  }
+
+  function kosikPocet(h) {
+    var zdroj = $('#header a.cart-count'), ciel = $('.d7-pocet', h), odkaz = $('.d7-a-kosik', h);
+    if (!zdroj) return;
+    function obnov() {
+      var i = $('i', zdroj), n = i ? i.textContent.replace(/\D/g, '') : '';
+      var ma = n && +n > 0, cena = txt($('.cart-price', zdroj));
+      ciel.hidden = !ma; ciel.textContent = ma ? n : '';
+      $('span', odkaz).textContent = ma && cena && !/prázdn/i.test(cena) ? cena : 'Košík';
+      odkaz.setAttribute('aria-label', ma ? 'Košík, počet kusov ' + n : 'Košík');
+    }
+    obnov();
+    new MutationObserver(obnov).observe(zdroj, { childList: true, subtree: true, characterData: true });
+    ['ShoptetCartUpdated', 'ShoptetDOMCartCountUpdated'].forEach(function (u) { document.addEventListener(u, obnov); });
+  }
+
+  function menu(h) {
+    var tlac = $('.d7-menu-tl', h), box = $('.d7-menu', h), hotove = false, aktivna = -1, cas;
+    var RADY = { '/auto-moto/': ['Sadne to do vášho auta?', 'Povedzte nám značku, model a rok výroby. Pomôžeme vám to overiť pred nákupom.', 'ottocast'] };
+    var polozky = [];
+    function ukaz(i) {
+      if (i === aktivna) return;
+      aktivna = i;
+      var k = polozky[i], r = RADY[k.h] || ['Neviete si vybrať?', 'Povedzte nám, na čo to potrebujete. Pomôžeme vám porovnať parametre aj cenu.', k.foto];
+      $$('.d7-m-kat a', box).forEach(function (a, j) { a.classList.toggle('je', j === i); });
+      $('.d7-m-obsah', box).innerHTML = '<a class="d7-m-nadpis" href="' + esc(k.h) + '">' + esc(k.t) + '</a><div class="d7-m-pod">' + k.d.slice(0, 15).map(function (s) {
+        return '<div><a href="' + esc(s.h) + '">' + esc(s.t) + '</a>' + s.d.slice(0, 3).map(function (x) { return '<a class="d7-m-3" href="' + esc(x.h) + '">' + esc(x.t) + '</a>'; }).join('') + '</div>';
+      }).join('') + '</div><a class="d7-m-vsetko" href="' + esc(k.h) + '">Zobraziť celú kategóriu</a>';
+      $('.d7-m-rada', box).innerHTML = '<strong>' + esc(r[0]) + '</strong>' + (r[2] ? obr(foto(r[2]), '', '', true) : '') + '<p>' + esc(r[1]) + '</p><a href="' + TELH + '">' + ik('telefon', 18) + TEL + '</a>';
+    }
+    function postav() {
+      hotove = true;
+      var s = stromKat();
+      polozky = KAT.map(function (k) {
+        var v = s.filter(function (x) { return cesta(x.h) === k[2]; })[0];
+        return { t: k[1], h: k[2], foto: k[0], d: v && v.d.length ? v.d : k[3].map(function (p) { return { t: p[0], h: p[1], d: [] }; }) };
+      });
+      box.innerHTML = '<div class="d7-w"><nav class="d7-m-kat" aria-label="Kategórie">' + polozky.map(function (p) { return '<a href="' + p.h + '">' + obr(foto(p.foto), '', '', true) + '<span>' + esc(p.t) + '</span>' + ik('vpravo', 15) + '</a>'; }).join('') + '</nav><div class="d7-m-obsah"></div><aside class="d7-m-rada"></aside></div>';
+      $$('.d7-m-kat a', box).forEach(function (a, i) {
+        a.addEventListener('mouseenter', function () { clearTimeout(cas); cas = setTimeout(function () { ukaz(i); }, 90); });
+        a.addEventListener('mouseleave', function () { clearTimeout(cas); });
+        a.addEventListener('focus', function () { ukaz(i); });
+      });
+      var zaciatok = 0;
+      polozky.forEach(function (p, i) { if (location.pathname === p.h || $('.breadcrumbs a[href="' + p.h + '"]')) zaciatok = i; });
+      ukaz(zaciatok);
+    }
+    function otvor(o) {
+      if (o && !hotove) postav();
+      box.hidden = !o; tlac.setAttribute('aria-expanded', String(o)); html.classList.toggle('d27-menu', o);
+      if (o) udalost('d27_menu', { page_path: location.pathname });
+    }
+    tlac.addEventListener('click', function (e) { e.stopPropagation(); otvor(box.hidden); });
+    document.addEventListener('click', function (e) { if (!box.hidden && !box.contains(e.target)) otvor(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) { otvor(false); tlac.focus(); } });
+  }
+
+  /* ---------- pätička ---------- */
+  function paticka() {
+    var f = $('#footer');
+    if (!f || $('.d7-pat')) return;
+    var st = [
+      ['Nákup', [['Doprava a platba', '/doprava-a-platba/'], ['Kde je moja objednávka', '/moja-objednavka/'], ['Vrátenie tovaru', '/moja-objednavka/'], ['Obchodné podmienky', '/obchodne-podmienky/'], ['Ochrana osobných údajov', '/podmienky-ochrany-osobnych-udajov/']]],
+      ['Pomoc s výberom', [['Poradňa', '/poradna/'], ['Všetky značky', '/znacka/'], ['Akcie', '/black-friday/'], ['Kontakty', '/kontakty/']]],
+      ['Môj účet', [['Prihlásenie', '/login/'], ['Registrácia', '/registracia/'], ['Moje objednávky', '/klient/objednavky/']]]
+    ];
+    var up = 'https://www.premiumstore.sk/user/documents/upload/';
+    var loga = [['visa.svg', 'Visa'], ['mcard.svg', 'Mastercard'], ['applepay.svg', 'Apple Pay'], ['gpay.svg', 'Google Pay'], ['packeta.png', 'Packeta'], ['balikovo.png', 'Balíkovo']];
+    var otv = window.innerWidth >= 768 ? ' open' : '';
+    var p = uzol('<div class="d7-pat"><div class="d7-w"><div class="d7-pat-st"><div class="d7-pat-kontakt"><strong>PremiumStore.sk</strong><p>Predajňa Národná 2<br>974 01 Banská Bystrica<br>Po až pia 9:00 – 17:00</p><a class="d7-pat-tel" href="' + TELH + '">' + TEL + '</a><a href="mailto:' + MAIL + '">' + MAIL + '</a></div>' +
+      st.map(function (s) { return '<details' + otv + '><summary>' + s[0] + ik('dole', 18) + '</summary><div>' + s[1].map(function (o) { return '<a href="' + o[1] + '">' + o[0] + '</a>'; }).join('') + '</div></details>'; }).join('') +
+      '</div><div class="d7-pat-loga">' + loga.map(function (l) { return '<span><img src="' + up + l[0] + '" alt="' + l[1] + '" loading="lazy"></span>'; }).join('') + '</div></div></div>');
+    f.insertBefore(p, f.firstChild);
+    $$('details', p).forEach(function (d) { $('summary', d).addEventListener('click', function (e) { if (window.innerWidth >= 768) e.preventDefault(); }); });
+  }
+
+  /* ---------- karta produktu ---------- */
+  function doKosika(kod, b) {
+    var s = window.shoptet && window.shoptet.cartShared;
+    if (!s || !s.addToCart) return false;
+    if (b) { b.classList.add('caka'); setTimeout(function () { b.classList.remove('caka'); }, 1500); }
+    s.addToCart({ productCode: kod, amount: 1 });
+    return true;
+  }
+  function karta(d) {
+    return '<div class="d7-k"><a class="d7-k-hore" href="' + esc(d.url) + '"><span class="d7-k-foto">' + obr(d.foto, d.alt, '', d.hned) + '</span>' + (d.stitok ? '<em class="d7-k-stitok">' + esc(d.stitok) + '</em>' : '') + '<span class="d7-k-meno">' + esc(pevne(d.nazov)) + '</span></a>' +
+      '<span class="d7-k-sklad' + (d.skladom ? ' je' : '') + '">' + esc(d.dost) + '</span><div class="d7-k-dole"><span class="d7-k-ceny">' + (d.povodna ? '<s>' + esc(d.povodna) + '</s>' : '') + '<strong' + (d.povodna ? ' class="akcia"' : '') + '>' + esc(d.cena) + '</strong></span>' +
+      (d.tlac === 'kosik' ? '<button type="button" class="d7-k-kup" aria-label="Do košíka: ' + esc(d.nazov) + '">Do košíka</button>' : '<a class="d7-k-kup d7-k-detail" href="' + esc(d.url) + '" aria-label="Zobraziť: ' + esc(d.nazov) + '">Zobraziť</a>') + '</div></div>';
+  }
+  function dostupnost(e) {
+    var t = txt(e), m = t.match(/^(\d+)\s*(?:-\s*(\d+)|a viac)?\s*ks skladom/i);
+    if (m) t = !/a viac/i.test(t) && parseInt(m[2] || m[1], 10) <= 2 ? 'Posledné kusy' : 'Skladom';
+    if (/skladom na predajni/i.test(t)) t = 'Skladom na predajni';
+    return { t: t, je: /^(skladom|posledné kusy|na sklade)/i.test(t) };
+  }
+  function prerobKarty(kde) {
+    $$('.product', kde).forEach(function (p, i) {
+      if (p.classList.contains('d7-hotovo')) return;
+      var a = $('a.name', p), im = $('a.image img', p), cena = $('.price-final', p);
+      if (!a || !im || !cena) return;
+      var dost = dostupnost($('.availability', p)), kup = $('form .add-to-cart-button', p), std = $('.price-standard span, .price-standard', p);
+      var kodE = $('.p > .no-display, .p-in .no-display', p), kod = txt(kodE);
+      var src = im.getAttribute('data-src') || im.getAttribute('src');
+      var fl = $('.flag-discount, .flag-action, .flag-new', p);
+      var slider = !kup && kod && dost.je && !$('.p-tools a', p);
+      var c = $('strong', cena) || cena;
+      var k = uzol(karta({ url: a.getAttribute('href'), foto: src, alt: im.getAttribute('alt'), nazov: txt(a), dost: dost.t, skladom: dost.je, cena: txt(c), povodna: txt(std), stitok: txt(fl), tlac: kup || slider ? 'kosik' : 'detail', hned: i < 3 }));
+      var b = $('button.d7-k-kup', k);
+      if (b) b.addEventListener('click', function () {
+        if (kup) { b.classList.add('caka'); setTimeout(function () { b.classList.remove('caka'); }, 1500); kup.click(); }
+        else if (!doKosika(kod, b)) location.href = a.getAttribute('href');
+      });
+      p.appendChild(k);
+      p.classList.add('d7-hotovo');
+    });
+  }
+
+  /* ---------- homepage ---------- */
+  var CLANKY = [
+    ['STVR prešla na DVB-T2: čo robiť, ak vám nejde Jednotka?', '/poradna/stvr-dvb-t2-jednotka-nefunguje/'],
+    ['Chytrá Wi-Fi zásuvka: ovládanie spotrebičov na diaľku aj s meraním spotreby', '/poradna/chytra-wi-fi-zasuvka--ovladanie-spotrebicov-na-dialku-aj-s-meranim-spotreby/'],
+    ['Rádio s powerbankou na výpadok prúdu: čo zvládne Albrecht DR 112', '/poradna/radio-s-powerbankou-na-vypadok-prudu--co-zvladne-albrecht-dr-112/']
+  ];
+  var ZNACKY = ['Flytec', 'Telesin', 'RingConn', 'NIIMBOT', 'Ottocast', 'SONOFF', 'Anycubic', 'Creality', 'Edifier', 'GMKtec', 'UNI-T', 'Kemot'];
+  var DOPRAVA = [['Packeta, výdajné miesto', '4,90 €'], ['Pošta na adresu', '4,90 €'], ['Balíkobox a Alzabox', '4,90 €'], ['Kuriér SPS', '9,90 €'], ['Balíkovo', '9,90 €'], ['Osobný odber v predajni', 'zadarmo']];
+
+  function homepage(data) {
+    var stare = $('#content-wrapper'), h1 = $('h1', stare);
+    var P = data ? data.produkty : {}, ceny = data && Date.now() - Date.parse(data.aktualizovane) < 48 * 3600e3;
+    function vyber(z, n) { return (z || []).filter(function (k) { return P[k] && P[k].skladom; }).slice(0, n).map(function (k) { return P[k]; }); }
+    function cena(p) { return ceny ? eur(p.cena) : ''; }
+    var uvod = vyber(data && data.uvod, 3), naj = vyber(data && data.najpredavanejsie, 5), akcia = ceny ? vyber(data.akcia, 1)[0] : null;
+    if (akcia && !akcia.povodna) akcia = null;
+    var potreby = (data ? data.potreby : []).map(function (n) { return { n: n, p: vyber(n.produkty, 4) }; }).filter(function (x) { return x.p.length >= 2; });
+    var fakty = [['miesto', 'Výdajné miesto od 4,90 €', 'Packeta, pošta, Balíkobox, Alzabox'], ['dom', 'Osobný odber zadarmo', 'Národná 2, Banská Bystrica'], ['spat', 'Vrátenie do 14 dní online', 'Formulár priamo pri objednávke'], ['karta', 'Platba bez poplatku', 'Karta, Apple Pay, Google Pay, QR']];
+
+    var m = uzol('<main class="d7-home" id="d7-obsah">' +
+      '<section class="d7-uvod"><div class="d7-w d7-uvod-m"><div class="d7-uvod-t"><p>Od zavážacích lodiek po mini PC. Vyberte podľa toho, čo riešite, alebo zavolajte do našej predajne v Banskej Bystrici.</p><div class="d7-tls">' +
+        (potreby.length ? tl('Vybrať podľa potreby', '#potreby') : tl('Pozrieť kategórie', '#kategorie')) + tl(ik('telefon', 19) + TEL, TELH, 'obrys') + '</div></div>' +
+        (uvod.length === 3 ? '<div class="d7-uvod-p">' + uvod.map(function (p, i) { return '<a href="' + esc(p.url) + '" class="' + (i ? '' : 'velka') + '">' + obr(foto(p.foto), '', '', true) + '<span>' + esc(p.nazov) + '</span><strong>' + cena(p) + '</strong></a>'; }).join('') + '</div>' : '') + '</div>' +
+        '<ul class="d7-fakty"><li hidden></li>' + fakty.map(function (f) { return '<li>' + ik(f[0], 28) + '<span><strong>' + f[1] + '</strong>' + f[2] + '</span></li>'; }).join('') + '</ul></section>' +
+      '<section class="d7-w d7-kat" id="kategorie"><h2>Celý sortiment v dvanástich kategóriách</h2><div>' + KAT.map(function (k) {
+        return '<div class="d7-kat-1" data-k="' + k[0] + '"><a class="d7-kat-f" href="' + k[2] + '" tabindex="-1" aria-hidden="true">' + obr(foto(k[0])) + '</a><div><a class="d7-kat-n" href="' + k[2] + '">' + k[1] + '</a>' + k[3].map(function (p) { return '<a class="d7-kat-p" href="' + p[1] + '">' + p[0] + '</a>'; }).join('') + '</div></div>';
+      }).join('') + '</div></section>' +
+      (potreby.length ? '<section class="d7-potreby" id="potreby"><div class="d7-w"><h2>Čo potrebujete vyriešiť?</h2><div class="d7-potreby-m"><div class="d7-potreby-z" role="group" aria-label="Situácie">' + potreby.map(function (x, i) { return '<button type="button" aria-pressed="' + (i ? 'false' : 'true') + '"><span>' + esc(x.n.nazov) + '</span><small>' + esc(x.n.popis) + '</small></button>'; }).join('') + '</div><div class="d7-potreby-o" aria-live="polite"></div></div></div></section>' : '') +
+      (naj.length > 3 ? '<section class="d7-w d7-naj"><h2>Najpredávanejšie za posledné dva mesiace</h2><div class="d7-rad">' + naj.map(function (p) { return karta({ url: p.url, foto: foto(p.foto), nazov: p.nazov, dost: 'Skladom', skladom: true, cena: cena(p), tlac: 'kosik' }); }).join('') + '</div></section>' : '') +
+      (akcia ? '<section class="d7-w d7-akcny"><div>' + obr(foto(akcia.foto), akcia.nazov) + '<div><h2>' + esc(akcia.nazov) + '</h2><p><strong>' + eur(akcia.cena) + '</strong><s>' + eur(akcia.povodna) + '</s><span>ušetríte ' + eur(Math.round((akcia.povodna - akcia.cena) * 100) / 100) + '</span></p><div class="d7-tls">' + tl('Pozrieť produkt', akcia.url) + tl('Všetky akcie', '/black-friday/', 'obrys') + '</div></div></div></section>' : '') +
+      '<section class="d7-znacky"><div class="d7-w"><h2>Značky, ktoré u nás hľadáte</h2><div>' + ZNACKY.map(function (z) { return '<a href="/znacka/' + z.toLowerCase() + '/">' + z + '</a>'; }).join('') + '</div><a class="d7-odkaz" href="/znacka/">Všetky značky</a></div></section>' +
+      '<section class="d7-pomoc"><div class="d7-w"><h2>Objednávka, doprava, vrátenie</h2><div class="d7-pomoc-m"><div class="d7-pomoc-l">' +
+        [['balik', 'Kde je moja objednávka', 'Stav a podrobnosti objednávky', '/moja-objednavka/'], ['spat', 'Chcem vrátiť tovar', 'Do 14 dní, formulár pri objednávke', '/moja-objednavka/'], ['telefon', 'Zavolať ' + TEL, 'Po až pia 9:00 – 17:00', TELH]].map(function (l) { return '<a href="' + l[3] + '">' + ik(l[0], 26) + '<span><strong>' + l[1] + '</strong>' + l[2] + '</span>' + ik('vpravo', 18) + '</a>'; }).join('') + '</div>' +
+        '<div><h3>Koľko stojí doprava</h3><dl>' + DOPRAVA.map(function (d) { return '<div><dt>' + d[0] + '</dt><dd>' + d[1] + '</dd></div>'; }).join('') + '</dl><p>Dobierka 2,90 €. Karta, prevod aj QR platba sú bez poplatku.</p></div>' +
+        '<div class="d7-predajna"><h3>Predajňa v Banskej Bystrici</h3><p>Národná 2, 974 01 Banská Bystrica<br>Pondelok až piatok 9:00 – 17:00</p><p>Tovar si tu vyzdvihnete zadarmo a radi vám pomôžeme s výberom.</p><a class="d7-odkaz" href="' + esc(MAPA) + '" target="_blank" rel="noopener">Ukázať na mape</a></div></div></div></section>' +
+      '<section class="d7-w d7-clanky"><div class="d7-clanky-h"><h2>Z našej poradne</h2><a class="d7-odkaz" href="/poradna/">Všetky rady</a></div><div>' + CLANKY.map(function (c) { return '<a href="' + c[1] + '">' + c[0] + '</a>'; }).join('') + '</div></section></main>');
+    $('.d7-fakty li[hidden]', m).remove();
+
+    if (!h1) h1 = document.createElement('h1');
+    h1.className = ''; h1.textContent = 'Technika, s ktorou vám vieme aj poradiť.';
+    var t = $('.d7-uvod-t', m); t.insertBefore(h1, t.firstChild);
+    stare.parentNode.insertBefore(m, stare);
+    var skip = $('.skip-link'); if (skip) skip.setAttribute('href', '#d7-obsah');
+
+    $$('.d7-naj .d7-k', m).forEach(function (k, i) { $('button', k).addEventListener('click', function () { if (!doKosika(naj[i].kod, this)) location.href = naj[i].url; }); });
+    var zal = $$('.d7-potreby-z button', m), obs = $('.d7-potreby-o', m);
+    function potreba(i) {
+      var x = potreby[i];
+      zal.forEach(function (b, j) { b.setAttribute('aria-pressed', String(i === j)); });
+      obs.innerHTML = '<div class="d7-potreby-p">' + x.p.map(function (p) { return '<a href="' + esc(p.url) + '">' + obr(foto(p.foto)) + '<span>' + esc(p.nazov) + '</span><strong>' + cena(p) + '</strong></a>'; }).join('') + '</div><div class="d7-potreby-r"><p>' + esc(x.n.rada) + '</p>' + tl('Zobraziť celý výber', x.n.url, 'biele') + '</div>';
+    }
+    zal.forEach(function (b, i) { b.addEventListener('click', function () { potreba(i); udalost('d27_potreba', { item_name: potreby[i].n.nazov }); }); });
+    if (potreby.length) potreba(0);
+  }
+
+  /* ---------- kategória ---------- */
+  var RADA_KAT = { '/zavazacie-lodky/': ['Neviete, ktorú loďku vybrať?', 'Povedzte nám, kde chytáte a akú máte vzdialenosť. Prejdeme s vami dosah, nosnosť aj GPS.'] };
+  function sklonuj(n) { return n + (n === 1 ? ' produkt' : n > 1 && n < 5 ? ' produkty' : ' produktov'); }
+  function veta(e) {
+    var p = e && ($('.pa-intro', e) || $$('p', e).filter(function (x) { return txt(x).length > 30; })[0]);
+    var t = txt(p);
+    if (t.length <= 200) return t;
+    var v = t.match(/^.{40,200}?[.!?](?=\s)/);
+    return v ? v[0] : '';
+  }
+  function hlavaKat() {
+    var ob = $('#content-wrapper'), h1 = $('#content h1.category-title');
+    if (!h1) return;
+    if ($('.d7-kh')) { h1.remove(); return; }
+    var perex = $('.category-perex'), druhy = $('.category__secondDescription');
+    var rozc = perex && $('.pa-grid', perex) ? perex : null;
+    var uvod = veta(druhy) && !rozc ? veta(druhy) : veta(perex);
+    var im = $('#products .product a.image img'), src = im && (im.getAttribute('data-src') || im.getAttribute('src'));
+    var omr = $('#content-wrapper .breadcrumbs');
+    var hlavna = KAT.filter(function (x) { return x[2] === location.pathname; })[0];
+    if (hlavna) src = foto(hlavna[0]);
+    var k = uzol('<section class="d7-kh"><div class="d7-w"><div class="d7-kh-t"></div>' + (src ? '<div class="d7-kh-f">' + obr(src, '', '', true) + '</div>' : '') + '</div></section>');
+    var t = $('.d7-kh-t', k);
+    if (omr) t.appendChild(omr);
+    h1.removeAttribute('class'); t.appendChild(h1);
+    if (uvod) t.appendChild(uzol('<p>' + esc(uvod) + '</p>'));
+    ob.parentNode.insertBefore(k, ob);
+
+    if (rozc) { ob.parentNode.insertBefore(uzol('<div class="d7-w d7-rozc"></div>'), ob); $('.d7-rozc').appendChild(rozc); }
+    else {
+      /* príbuzné kategórie: podkategórie, inak susedné kategórie; na počítači z bočného stromu, na mobile z menu */
+      var z = [], tu = location.pathname.replace(/strana-\d+\/$/, ''), li = $('#categories li.active');
+      var pod = li && $(':scope > ul', li), zoz = pod && pod.children.length ? pod : li && li.parentNode;
+      if (zoz) {
+        if (zoz === pod) z.push([txt(h1), tu]);
+        $$(':scope > li > a', zoz).forEach(function (a) { if (txt(a)) z.push([txt(a), cesta(a.getAttribute('href'))]); });
+      } else {
+        (function hladaj(uz) {
+          return uz.some(function (u) {
+            if (cesta(u.h) === tu) { z = (u.d.length ? [u].concat(u.d) : uz).map(function (x) { return [x.t, cesta(x.h)]; }); return true; }
+            return hladaj(u.d);
+          });
+        })(stromKat());
+      }
+      z = z.map(function (x) { return [x[0], x[1], x[1] === tu]; });
+      z.sort(function (a, b) { return b[2] - a[2]; });
+      if (z.length > 1) ob.parentNode.insertBefore(uzol('<nav class="d7-w d7-cip" aria-label="Príbuzné kategórie">' + z.slice(0, 12).map(function (x) { return '<a href="' + esc(x[1]) + '"' + (x[2] ? ' aria-current="page"' : '') + '>' + esc(x[0]) + '</a>'; }).join('') + '</nav>'), ob);
+    }
+    var texty = [druhy, rozc ? null : perex].filter(function (x) { return x && txt(x).length > 60; });
+    if (texty.length) {
+      var g = uzol('<section class="d7-guide"><div class="d7-w"></div></section>');
+      texty.forEach(function (x) { $('.d7-w', g).appendChild(x); });
+      ob.parentNode.insertBefore(g, ob.nextSibling);
+    }
+  }
+  function listaKat() {
+    var cw = $('.category-content-wrapper'), pr = $('#products', cw || document);
+    if (!cw || !pr || $('.d7-lista', cw)) return;
+    var ovl = $$('.listSorting__control', cw), spolu = parseInt(txt($('.itemsTotal strong', cw) || $$('.category-header-pagination strong', cw).pop()).replace(/\D/g, ''), 10);
+    var filter = $('#filters');
+    var l = uzol('<div class="d7-lista"><strong>' + (spolu ? sklonuj(spolu) : '') + '</strong>' +
+      (filter ? '<button type="button" class="d7-filter-tl">Filtrovať</button>' : '') +
+      (ovl.length ? '<div class="d7-zorad" role="group" aria-label="Zoradiť">' + ovl.map(function (o) { return '<button type="button" aria-pressed="' + o.classList.contains('listSorting__control--current') + '">' + esc(txt(o)) + '</button>'; }).join('') + '</div><label class="d7-zorad-m"><span class="sr-only">Zoradiť</span><select>' + ovl.map(function (o) { return '<option' + (o.classList.contains('listSorting__control--current') ? ' selected' : '') + '>' + esc(txt(o)) + '</option>'; }).join('') + '</select>' + ik('dole', 16) + '</label>' : '') + '</div>');
+    function zorad(i) { var o = ovl[i]; if (o && !o.classList.contains('listSorting__control--current')) o.click(); }
+    $$('.d7-zorad button', l).forEach(function (b, i) { b.addEventListener('click', function () { zorad(i); }); });
+    var se = $('select', l); if (se) se.addEventListener('change', function () { zorad(se.selectedIndex); });
+    var ft = $('.d7-filter-tl', l);
+    if (ft) ft.addEventListener('click', function () { var u = $('.unveil-button'); if (u) u.click(); });
+    cw.insertBefore(l, cw.firstChild);
+  }
+  function radaKat() {
+    var pr = $('#products');
+    if (!pr || $('.d7-rada', pr)) return;
+    var p = $$(':scope > .product', pr);
+    if (p.length < 8) return;
+    var r = RADA_KAT[location.pathname] || ['Neviete si vybrať?', 'Povedzte nám, na čo to potrebujete. Pomôžeme vám porovnať parametre aj cenu.'];
+    pr.insertBefore(uzol('<aside class="d7-rada"><strong>' + r[0] + '</strong><p>' + r[1] + '</p><a href="' + TELH + '">' + ik('telefon', 19) + TEL + '</a></aside>'), p[window.innerWidth < 768 ? 4 : 5]);
+  }
+  function vypis() {
+    $$('#products, .products-block, .products-page').forEach(function (x) { if (!x.closest('.d7-podobne')) prerobKarty(x); });
+    if (jeKat) { hlavaKat(); listaKat(); radaKat(); }
+  }
+  function sledujVypis() {
+    var c = $('#content-wrapper'), cas;
+    if (!c) return;
+    new MutationObserver(function (z) {
+      if (!z.some(function (m) { return m.addedNodes.length; })) return;
+      clearTimeout(cas); cas = setTimeout(vypis, 30);
+    }).observe(c, { childList: true, subtree: true });
+  }
+
+  /* ---------- produkt ---------- */
+  function parametre() {
+    var v = [], bolo = {};
+    $$('#extendedDescription table tr, .extended-description table tr').forEach(function (r) {
+      var th = $('th', r), td = $('td', r); if (!th || !td) return;
+      var k = txt(th).replace(/\s*[?:]+\s*$/, '').replace(/[?:]\s*$/, '').trim(), h = txt(td);
+      if (!k || !h || bolo[k.toLowerCase()]) return;
+      bolo[k.toLowerCase()] = 1;
+      if (/^záruka$/i.test(k) && /^\d+$/.test(h)) h += ' mesiacov';
+      if (/^hmotnosť$/i.test(k)) h = h.replace(/(\d)\.(\d)/, '$1,$2');
+      v.push([k, h, td]);
+    });
+    return v;
+  }
+  function galeria(obal) {
+    var nat = $('.p-image', obal), hl = $('.p-main-image', obal);
+    if (!nat || !hl) return;
+    var alt = txt($('.p-detail-inner-header h1'));
+    var nahl = $$('.p-thumbnail', obal), fotky = nahl.map(function (a) { var i = $('img', a); return [a.getAttribute('href'), i ? i.getAttribute('data-src') || i.getAttribute('src') : a.getAttribute('href')]; }).filter(function (f) { return f[0]; });
+    if (!fotky.length) { var im = $('img', hl); fotky = [[hl.getAttribute('href') || im.src, im.getAttribute('data-src') || im.src]]; }
+    var i = 0;
+    var g = uzol('<div class="d7-gal"><div class="d7-gal-v"><button type="button" class="d7-gal-zoom" aria-label="Zväčšiť fotku"><img alt="' + esc(alt) + '" fetchpriority="high"></button>' + (fotky.length > 1 ? '<button type="button" class="d7-gal-dalej" aria-label="Ďalšia fotka"><span></span>' + ik('vpravo', 15) + '</button>' : '') + '</div>' +
+      (fotky.length > 1 ? '<div class="d7-gal-n">' + fotky.map(function (f, n) { return '<button type="button" aria-label="Fotka ' + (n + 1) + '">' + obr(f[1], '', '', n < 5) + '</button>'; }).join('') + '</div>' : '') + '</div>');
+    var vel = $('.d7-gal-zoom img', g), poc = $('.d7-gal-dalej span', g);
+    function ukaz(n) {
+      i = n; vel.src = fotky[n][0];
+      if (poc) poc.textContent = (n + 1) + ' / ' + fotky.length;
+      $$('.d7-gal-n button', g).forEach(function (b, j) { b.setAttribute('aria-pressed', String(j === n)); });
+    }
+    $$('.d7-gal-n button', g).forEach(function (b, n) { b.addEventListener('click', function () { ukaz(n); }); });
+    var d = $('.d7-gal-dalej', g); if (d) d.addEventListener('click', function () { ukaz((i + 1) % fotky.length); });
+    $('.d7-gal-zoom', g).addEventListener('click', function () {
+      var cb = $$('.cbox-gal', obal)[i] || $('.cbox-gal', obal);
+      if (cb) cb.click(); else hl.click();
+    });
+    ukaz(0);
+    obal.insertBefore(g, obal.firstChild);
+    /* variant môže zmeniť hlavnú fotku */
+    var nim = $('img', hl), povod = hl.getAttribute('href');
+    new MutationObserver(function () {
+      var h = hl.getAttribute('href'); if (!h || h === povod) return; povod = h;
+      var meno = function (u) { return u.split('?')[0].split('/').pop(); }, n = fotky.map(function (f) { return meno(f[0]); }).indexOf(meno(h));
+      if (n > -1) ukaz(n); else vel.src = h;
+    }).observe(hl, { attributes: true, attributeFilter: ['href'] });
+    if (nim) nim.setAttribute('aria-hidden', 'true');
+  }
+  function produkt() {
+    var inner = $('.p-detail-inner'), data = $('.p-data-wrapper'), form = $('#product-detail-form'), hlava = $('.p-detail-inner-header', data || document);
+    if (!inner || !data || !form || !hlava || $('.d7-gal')) return;
+    galeria($('.p-image-wrapper', inner));
+
+    /* značka nad názvom */
+    var zn = $('.brand-wrapper a', hlava);
+    if (zn) { var za = uzol('<a class="d7-znacka" href="' + esc(zn.getAttribute('href')) + '">' + esc(txt(zn)) + '</a>'); hlava.insertBefore(za, hlava.firstChild); }
+
+    var nadpis = $('h1', hlava);
+    if (nadpis && !nadpis.children.length) nadpis.textContent = pevne(txt(nadpis));
+
+    /* hlavné parametre */
+    var par = parametre(), nie = /^(kategória|záruka|hmotnosť|ean|značka|výrobca|model|farba|kód|typ produktu|materiál|stav|certifik|balenie|v balení|rozmery)/i;
+    var hlavne = /dosah|rozsah|výkon|príkon|kapacit|napätie|napájan|rozlíšen|batéri|výdrž|prevádzk|nosnos|objem|uhlopriečk|rýchlos|hlučnos|pripojen|konektiv|svietiv|svetelný|procesor|pamäť|úložisk|kompatib|veľkos|priemer|počet|frekvenc|krytie|zóny|citlivos/i;
+    var mozne = par.filter(function (p) { return !nie.test(p[0]) && p[1].length <= 24 && p[0].length <= 26 && !/^(áno|nie)$/i.test(p[1]); });
+    var kl = mozne.filter(function (p) { return hlavne.test(p[0]); }).concat(mozne.filter(function (p) { return !hlavne.test(p[0]); })).slice(0, 4);
+    if (kl.length >= 3) data.insertBefore(uzol('<dl class="d7-klucove d7-kl-' + kl.length + '">' + kl.map(function (p) { return '<div><dt>' + esc(p[0]) + '</dt><dd>' + esc(pevne(p[1])) + '</dd></div>'; }).join('') + '</dl>'), form);
+
+    /* blok nákupu */
+    form.classList.add('d7-kup');
+    var lab = $$('.availability-label', form), je = lab.length === 1 ? dostupnost(lab[0]) : null;
+    if (je && je.t) form.insertBefore(uzol('<p class="d7-dost"><strong class="' + (je.je ? 'je' : '') + '">' + esc(je.t) + '</strong>' + (je.je ? ', doručenie orientačne 3 až 5 pracovných dní' : '') + '</p>'), form.firstChild);
+    else form.classList.add('d7-viac-dost');
+    var lod = $('a.ps-ship', form), nat = $('a.shipping-options', form), dt = txt($('.ps-ship__text strong', lod || document)).replace(/^\s*Doprava\s+/, '');
+    var zad = lod && lod.classList.contains('ps-ship--free');
+    var r = zad ? [['balik', 'Doprava cez Packetu', 'zadarmo', 1]] : dt === 'od 4,90 €' ? [['balik', 'Výdajné miesto a boxy', 'od 4,90 €', 1], ['auto', 'Kuriér SPS na adresu', '9,90 €', 1]] : dt ? [['balik', 'Doprava', dt, 1]] : [['balik', 'Možnosti doručenia', 'zobraziť', 1]];
+    r.push(['dom', 'Predajňa Národná 2, Banská Bystrica', 'zadarmo'], ['spat', 'Vrátenie online', 'do 14 dní']);
+    var ul = uzol('<ul class="d7-dor">' + r.map(function (x) { return '<li>' + ik(x[0], 23) + (x[3] ? '<button type="button">' + x[1] + '</button>' : '<span>' + x[1] + '</span>') + '<strong>' + esc(x[2]) + '</strong></li>'; }).join('') + '</ul>');
+    $$('button', ul).forEach(function (b) { b.addEventListener('click', function () { var c = lod || nat; if (c) c.click(); else location.href = '/doprava-a-platba/'; }); });
+    form.appendChild(ul);
+    var zav = uzol('<a class="d7-zavolaj" href="' + TELH + '">' + ik('telefon', 24) + '<span><strong>Poradíme s výberom, ' + TEL + '</strong>Po až pia 9:00 – 17:00</span></a>');
+    form.parentNode.insertBefore(zav, form.nextSibling);
+
+    popis(par);
+    podobne();
+  }
+  function popis(par) {
+    var obal = $('.p-detail-tabs-wrapper'), pop = $('#description');
+    if (!obal) return;
+    var di = pop && ($('.description-inner', pop) || pop);
+    /* na mobile je kópia parametrov vložená v popise */
+    if (di) $$('.ps-par, .ps-par-h', pop).forEach(function (x) { x.remove(); });
+    var s = uzol('<div class="d7-info"><nav class="d7-obsah-s" aria-label="Obsah stránky"></nav><div class="d7-info-m"><section id="d7-popis"><h2>Popis</h2></section><div class="d7-info-p"></div></div></div>');
+    var lavy = $('#d7-popis', s), pravy = $('.d7-info-p', s), nav = [];
+    if (di && txt(di).length > 20) { lavy.appendChild(di); nav.push(['d7-popis', 'Popis']); } else lavy.remove();
+    if (di) {
+      $$('h2, h3, h4', di).some(function (h) {
+        if (!/balen[ií]/i.test(txt(h))) return false;
+        var u = h.nextElementSibling; if (!u || u.tagName !== 'UL') return false;
+        var b = uzol('<section id="d7-balenie"><h2>V balení</h2></section>'); u.className = 'd7-balenie'; b.appendChild(u); h.remove(); pravy.appendChild(b); nav.push(['d7-balenie', 'V balení']); return true;
+      });
+      /* tabuľka v popise, ktorá len opakuje parametre */
+      var kluce = par.map(function (p) { return p[0].toLowerCase(); });
+      $$('table', di).forEach(function (t) {
+        var r = $$('tr', t).map(function (x) { return x.children.length === 2 ? txt(x.children[0]).replace(/:$/, '').toLowerCase() : null; }).filter(Boolean);
+        if (r.length > 2 && r.filter(function (x) { return kluce.indexOf(x) > -1; }).length >= r.length * 0.7) t.classList.add('d7-dupl');
+      });
+    }
+    if (par.length) {
+      var ps = uzol('<section id="d7-parametre"><h2>Parametre</h2><dl></dl></section>'), dl = $('dl', ps);
+      par.forEach(function (p) {
+        var d = uzol('<div><dt>' + esc(p[0]) + '</dt><dd></dd></div>'), a = $('a', p[2]);
+        if (a) $('dd', d).appendChild(a.cloneNode(true)); else $('dd', d).textContent = p[1];
+        dl.appendChild(d);
+      });
+      if (par.length > 16) {
+        ps.classList.add('kratke');
+        var v = uzol('<button type="button" class="d7-viac">Zobraziť všetky parametre (' + par.length + ')</button>');
+        v.addEventListener('click', function () { ps.classList.remove('kratke'); v.remove(); });
+        ps.appendChild(v);
+      }
+      pravy.appendChild(ps); nav.push(['d7-parametre', 'Parametre']);
+    }
+    /* ostatné záložky (diskusia, súbory, videá) ostávajú pod popisom ako samostatné časti */
+    $$('#p-detail-tabs a.shp-tab-link, .shp-accordion-link').forEach(function (a) {
+      var h = a.getAttribute('href') || '', meno = txt(a), id = h.charAt(0) === '#' ? h.slice(1) : '';
+      if (!id || id === 'description' || id === 'extendedDescription' || document.getElementById('d7-' + id)) return;
+      var pane = document.getElementById(id); if (!pane) return;
+      var o = uzol('<section class="d7-dalsia" id="d7-' + esc(id) + '"><h2>' + esc(meno) + '</h2></section>');
+      pane.classList.add('active', 'in'); pane.style.display = 'block'; o.appendChild(pane); s.appendChild(o); nav.push(['d7-' + id, meno]);
+    });
+    if (!pravy.children.length) { pravy.remove(); s.classList.add('d7-1st'); }
+    if (!$('#d7-popis', s)) s.classList.add('d7-1st');
+    if ($('.products-related-wrapper, .products-alternative-wrapper')) nav.push(['podobne', 'Podobné']);
+    $('.d7-obsah-s', s).innerHTML = nav.map(function (n) { return '<a href="#' + n[0] + '">' + esc(n[1]) + '</a>'; }).join('');
+    obal.parentNode.insertBefore(s, obal);
+    obal.classList.add('d7-skryte');
+  }
+  function podobne() {
+    var w = $$('.products-related-wrapper, .products-alternative-wrapper'), pr = [], bolo = {};
+    w.forEach(function (x) { $$('.product', x).forEach(function (p) { var a = $('a.name', p), h = a && a.getAttribute('href'); if (h && !bolo[h]) { bolo[h] = 1; pr.push(p); } }); });
+    if (!pr.length) return;
+    prerobKarty(w[0]); if (w[1]) prerobKarty(w[1]);
+    var k = pr.map(function (p) { return $('.d7-k', p); }).filter(Boolean);
+    /* najprv tovar, ktorý je skladom */
+    k.sort(function (a, b) { return ($('.je', b) ? 1 : 0) - ($('.je', a) ? 1 : 0); });
+    var s = uzol('<section class="d7-podobne" id="podobne"><div class="d7-w"><h2>Podobné produkty a príslušenstvo</h2><div class="d7-mriezka"></div></div></section>'), m = $('.d7-mriezka', s);
+    k.forEach(function (x, i) { if (i > 3) x.classList.add('d7-navyse'); m.appendChild(x); });
+    if (k.length > 4) {
+      var b = uzol('<button type="button" class="d7-tl obrys d7-viac-p">Zobraziť ďalšie</button>');
+      b.addEventListener('click', function () { s.classList.add('vsetko'); b.remove(); });
+      $('.d7-w', s).appendChild(b);
+    }
+    var cw = $('#content-wrapper'); cw.parentNode.insertBefore(s, cw.nextSibling);
+    $$('.products-related-header, .products-alternative-header').concat(w).forEach(function (x) { x.classList.add('d7-skryte'); });
+  }
+
+  /* ---------- spustenie ---------- */
+  function skus(f, a) { try { f(a); } catch (e) { if (window.console) console.error('Dizajn 2027:', e); return false; } return true; }
+  function hotovo() { NAST.bezi = 1; html.classList.add('d27-ok'); }
+  if (!skus(hlavicka)) { window.__d27 = 0; html.classList.remove('d27'); return; }
+  skus(paticka);
+  if (jeHome) {
+    fetch(ZDROJ + 'produkty.json?t=' + Math.floor(Date.now() / 6e5)).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (d) {
+      if (!skus(homepage, d)) html.classList.add('d27-stara-home');
+      hotovo();
+      if (location.hash === '#potreby') { var p = $('#potreby'); if (p) p.scrollIntoView(); }
+    });
+  } else if (jeProd) {
+    var poDom = function () { setTimeout(function () { skus(produkt); hotovo(); }, 0); };
+    if (document.readyState === 'complete' || (document.readyState === 'interactive' && window.performance && performance.timing && performance.timing.domContentLoadedEventStart)) poDom(); else document.addEventListener('DOMContentLoaded', poDom);
+  } else {
+    skus(vypis); hotovo(); sledujVypis();
+  }
+})();

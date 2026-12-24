@@ -1,0 +1,22 @@
+{
+ "id": "Z-20261224-dizajn-2027-nahlad",
+ "datum": "2026-12-24",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Novy dizajn 2027 (hlavicka, homepage, kategoria, produkt, paticka) pridany do zahlavia ako skryty nahlad. Zakaznici vidia povodny vzhlad, nahlad sa otvara cez ?ps-dizajn=1. Povodne CSS a JS sa nemenia. Navrat: REZIM 'vypnute' alebo odstranit blok Dizajn 2027.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "html-kody-header",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "skript": {
+     "pred": "bez bloku Dizajn 2027",
+     "po": "blok Dizajn 2027 s obsahom assets/ux/dizajn-2027/vlozit-do-zahlavia.html, REZIM 'nahlad', VERZIA '1'"
+    }
+   }
+  }
+ ],
+ "overenie": { "stav": "caka", "kedy": "", "poznamka": "" }
+}

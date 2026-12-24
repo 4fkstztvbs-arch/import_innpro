@@ -1,0 +1,43 @@
+name: Homepage – ceny a dostupnosť produktov
+
+on:
+  schedule:
+    # každé 3 hodiny; homepage nového dizajnu číta assets/ux/dizajn-2027/produkty.json
+    - cron: '25 */3 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dizajn-2027-produkty
+
+jobs:
+  produkty:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Načítať ceny a dostupnosť z eshopu
+        run: node scripts/dizajn-2027-produkty.js
+
+      - name: Zapísať zmenu
+        run: |
+          git config user.name "homepage-produkty-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add assets/ux/dizajn-2027/produkty.json
+          if git diff --staged --quiet; then
+            echo "Bez zmeny"
+            exit 0
+          fi
+          git commit -m "Homepage: ceny a dostupnosť $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main
+            if git push; then exit 0; fi
+            sleep $((i * 5))
+          done
+          exit 1
