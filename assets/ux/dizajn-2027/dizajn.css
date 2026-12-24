@@ -23,7 +23,8 @@ html.d27 #header,html.d27 .top-navigation-bar{display:none!important}
 html.d27:not(.d27-hl) .overall-wrapper{padding-top:170px}
 html.d27:not(.d27-ok) :is(.type-index,.type-category,.type-detail) #content-wrapper{visibility:hidden}
 html.d27:not(.d27-stara-home) .type-index #content-wrapper{display:none!important}
-html.d27:not(.d27-ok) .type-index #footer{visibility:hidden;margin-top:100vh}
+html.d27:not(.d27-ok) .type-index :is(#footer,#signature),html.d27:not(.d27-ok) .type-index :is(#footer,#signature) *{visibility:hidden!important}
+html.d27:not(.d27-ok) .type-index #footer{margin-top:200vh}
 html.d27 .overall-wrapper{padding-top:0;margin-top:0}
 html.d27 body{padding-top:0!important}
 
