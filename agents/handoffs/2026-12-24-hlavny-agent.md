@@ -12,7 +12,7 @@ rola: hlavny-agent
 
 ## Pre iné roly
 - meranie: každé ráno overiť viditeľnosť a cenu Kemot 10k/20k (kódy AT_LEC-URZ3437, AT_LEC-URZ3437-20); vyhodnotiť tri experimenty po termíne; priebežne AI štýl.
-- ux-cro: po vypnutí lišty doručenia 7. 1. overiť úvod a produkt.
+- ux-cro: po vypnutí lišty doručenia 24. 12. overiť úvod a produkt.
 
 ## Kde pokračovať
 - 25. 12. 07:05: ranný beh (sviatok, report krátky); skontrolovať Kemot a odpoveď Martina k oprave importu.
