@@ -39,6 +39,8 @@ Potrebujem od vás: <schválenia a rozhodnutia>, alebo „nič“.
 Problémy: <len ak nejaké sú>.
 ```
 
+Výzvy na opätovné zaplatenie kartou sú bežný automatický mail po neúspešnej platbe (Martin 24. 12.); v reporte ich neuvádzaj ako problém, len pri nezvyčajnom náraste.
+
 Tržby a objednávky sa uvádzajú len v správe Martinovi a v súkromnom priečinku, nie v repozitári. Keď nie je čo hlásiť, report aj tak príde, s jednou vetou a číslami.
 
 ## Pondelok: týždenné zhodnotenie
