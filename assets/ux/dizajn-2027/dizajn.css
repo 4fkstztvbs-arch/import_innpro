@@ -23,6 +23,7 @@ html.d27 #header,html.d27 .top-navigation-bar{display:none!important}
 html.d27:not(.d27-hl) .overall-wrapper{padding-top:170px}
 html.d27:not(.d27-ok) :is(.type-index,.type-category,.type-detail) #content-wrapper{visibility:hidden}
 html.d27:not(.d27-stara-home) .type-index #content-wrapper{display:none!important}
+html.d27:not(.d27-ok) .type-index #footer{visibility:hidden;margin-top:100vh}
 html.d27 .overall-wrapper{padding-top:0;margin-top:0}
 html.d27 body{padding-top:0!important}
 
@@ -625,6 +626,7 @@ html.d27 .d7-s-kat img{flex:none;width:56px;height:56px;object-fit:contain;mix-b
 html.d27 :is(#formLogin,#register-form,.type-page #content form) .form-control{height:52px!important;min-height:52px!important;border:1px solid #7d8fa3!important;border-radius:14px!important;background:#fff!important;font-size:16px!important}
 html.d27 :is(.in-login,.in-registracia,.in-klient) #content .btn{border:2px solid var(--brand)!important;border-radius:var(--pill)!important;background:var(--brand)!important;color:#fff!important;font-weight:700!important}
 html.d27 :is(#formLogin,#register-form){margin-top:26px!important}
+html.d27 :is(#formLogin,#register-form) .smart-label-wrapper>label{top:7px!important;transform:none!important;font-size:12px!important;line-height:16px!important;color:var(--soft)!important}
 html.d27 #formLogin .alternative-links a{display:inline-flex;align-items:center;min-height:44px;margin-right:20px;color:var(--brand);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 
 html.d27 .type-posts-listing .sectionDescription p{margin:12px 0 0!important;font-size:18px;line-height:28px;color:var(--mid)}
