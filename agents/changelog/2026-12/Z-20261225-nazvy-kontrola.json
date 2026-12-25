@@ -1,0 +1,26 @@
+{
+ "id": "Z-20261225-nazvy-kontrola",
+ "datum": "2026-12-25",
+ "rola": "obsah",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "Názvy a popisy pre Google z kontroly celého webu: odstránené čiarové kódy a opakované slová z názvov, preložené anglické a české názvy, titulky v češtine a chýbajúce alebo české meta popisy. Adresy, ceny, viditeľnosť a sklad sa nemenia.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "data/nazvy-kontrola/",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "názov, titulok, meta popis": {
+     "pred": "záloha v súkromnom priečinku zaloha-2026-12-25-nazvy-kontrola",
+     "po": "CSV v data/nazvy-kontrola/"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-26",
+  "poznamka": "Hromadný import po častiach, po každej časti kontrola na webe."
+ }
+}
