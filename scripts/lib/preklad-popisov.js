@@ -117,12 +117,14 @@ function makeDictionary(dict) {
 const numbers = (s) => (s.replace(/⟦\d+⟧/g, ' ').match(/\d+/g) || []).sort().join('|');
 const holders = (s) => (s.match(/⟦\d+⟧/g) || []).join('');
 const codes = (s) => (s.replace(/⟦\d+⟧/g, ' ').match(/(?<![\p{L}\d])(?=[A-Z\d-]*[A-Z])(?=[A-Z\d-]*\d)[A-Z\d]+(?:-[A-Z\d]+)*(?![\p{L}\d])/gu) || []);
-const LEFTOVER = word('nebo|jsou|který|která|které|kterou|kterým|kteří|není|lze|pouze|díky|nejsou|dle|skrze|barva|balení|délka|šířka|stěrač|stěrače|žárovka|napájení|použití|zajišťuje|splňuje|je-li|např|ovládání|připojení|měření|osvětlení');
+const LEFTOVER = word('nebo|jsou|který|která|které|kterou|kterým|kteří|není|lze|pouze|díky|nejsou|dle|skrze|barva|délka|šířka|stěrač|stěrače|žárovka|napájení|zajišťuje|splňuje|je-li|např|ovládání|připojení|měření|osvětlení');
+// „v balení“ a „pri použití“ je správna slovenčina, „balení“ a „použití“ inde je čeština.
+const LOCATIVE = /(?<![\p{L}])(?<!(?:v|vo|pri|po|o)\s(?:⟦\d+⟧\s?)?(?:[\p{L}\d]+\s){0,2}(?:⟦\d+⟧)?)(?:balení|použití)(?![\p{L}])/iu;
 function check(src, out) {
   const e = [];
   if (!out || !out.trim()) return ['prázdny preklad'];
   if (CZ.test(out)) e.push('česká hláska');
-  if (LEFTOVER.test(out)) e.push('české slovo');
+  if (LEFTOVER.test(out) || LOCATIVE.test(out)) e.push('české slovo');
   if (holders(src) !== holders(out)) e.push('značky HTML');
   if (numbers(src) !== numbers(out)) e.push('čísla');
   const missing = codes(src).filter((c) => !out.includes(c));
@@ -133,6 +135,19 @@ function check(src, out) {
 }
 
 // Preloží celý popis. Vráti { html, missing } – missing sú bloky bez prekladu.
+// Drobné opravy častých chýb prekladu: vokalizácia predložiek a české „i“ vo význame „aj“.
+function polish(t) {
+  const m = '((?:⟦\\d+⟧)*)';
+  const voc = (prep, next, long) => (x) => x.replace(new RegExp(`(?<![\\p{L}\\d.,/-])(?<!\\d\\s)(${prep})(\\s|&nbsp;)${m}(?=${next})`, 'giu'), (a, p, sp, tag) => `${p === p.toUpperCase() ? long[0].toUpperCase() + long.slice(1) : long}${sp}${tag}`);
+  return [
+    voc('s', '(?:[sšzž]\\p{Ll}|vs[tš])', 'so'),
+    voc('z', '(?:[sšzž]\\p{Ll}|vs[tš])', 'zo'),
+    voc('v', '[vf]\\p{Ll}', 'vo'),
+    voc('k', '[kg]\\p{Ll}', 'ku'),
+    (x) => x.replace(/(?<=\p{Ll}{2} ?(?:⟦\d+⟧)?) i (?=(?:⟦\d+⟧)?\p{Ll}{2})/gu, ' aj '),
+  ].reduce((x, f) => f(x), t);
+}
+
 function translateHtml(html, lookup) {
   const missing = [];
   let out = '';
@@ -170,4 +185,4 @@ function makeLookup(mem = loadMemory(), dict = JSON.parse(fs.readFileSync(path.j
   };
 }
 
-module.exports = { split, unifyWarranty, isSlovak, keyOf, makeDictionary, check, translateHtml, loadMemory, saveMemory, makeLookup, unescapeHtml, DIR };
+module.exports = { split, unifyWarranty, isSlovak, keyOf, makeDictionary, check, polish, translateHtml, loadMemory, saveMemory, makeLookup, unescapeHtml, DIR };
