@@ -857,3 +857,15 @@ html.d27 .ps-alt+*{margin-top:20px}
 html.d27 .d7-prazdno.d7-prazdno-k{padding:0 0 8px!important}
 html.d27 .d7-prazdno.d7-prazdno-k h2{margin:0!important}
 @media (max-width:767px){html.d27 .display-results-group{display:inline-flex!important;align-items:center;min-height:44px}}
+/* Panel Kategórie: nízke dlaždice s ikonou vedľa názvu, aby bola vidno celá ponuka */
+@media(max-width:767px){
+  html.d27 #pmb-sheet .pmb-top{padding-bottom:4px}
+  html.d27 #pmb-sheet .pmb-grid{gap:7px}
+  html.d27 #pmb-sheet .pmb-tile,html.d27 #pmb-sheet .pmb-tile.hot{flex-direction:row;align-items:center;justify-content:flex-start;gap:9px;min-height:56px;padding:6px 8px 6px 10px;border-radius:12px;background:var(--ice);box-shadow:none;color:var(--ink);font-size:13.5px;font-weight:600;line-height:1.2;text-align:left}
+  html.d27 #pmb-sheet .pmb-tile.hot{min-height:46px;background:#fdf1ea;color:var(--deal)}
+  html.d27 #pmb-sheet .pmb-tile:active{background:var(--ice2)}
+  html.d27 #pmb-sheet .pmb-tile .pmb-ic,html.d27 #pmb-sheet .pmb-tile.hot .pmb-ic{width:24px;height:24px;border-radius:0;background:none;color:var(--brand)}
+  html.d27 #pmb-sheet .pmb-tile .pmb-ic svg{width:23px;height:23px}
+  html.d27 #pmb-sheet .pmb-tile.hot .pmb-ic{color:var(--deal)}
+  html.d27 #pmb-sheet .pmb-tile.hot .pmb-t{font-size:15px;font-weight:700;letter-spacing:0}
+}
