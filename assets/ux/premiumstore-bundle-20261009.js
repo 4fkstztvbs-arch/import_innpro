@@ -1871,10 +1871,10 @@ try {
  *
  * Čo skript robí iba na vypredanom produkte (iné stránky nechá na pokoji):
  *  1) Štítok dostupnosti prepíše na "Vypredané" a skryje doručenie (nemá zmysel).
- *  2) Pod blok vloží "Podobné produkty skladom": z rodičovskej kategórie vyberie až 4 skladom
- *     produkty s najbližšou cenou (načíta HTML kategórie, žiadne API, žiadny zásah do šablóny).
- *     Ak je v kategórii menej ako 3 vhodné, skúsi nadradenú kategóriu. Ak nenájde nič,
- *     ukáže aspoň odkaz späť do kategórie.
+ *  2) Pod blok vloží "Podobné produkty skladom" (až 4). Od 25. 12. 2026 rozhoduje najprv typ
+ *     produktu (skrutkovač k skrutkovaču), potom značka a až potom cena; príslušenstvo sa neponúka,
+ *     ak ním vypredaný produkt nie je. Kandidáti: výsledky hľadania podľa typu, kategória produktu
+ *     a nadradená kategória (HTML stránok, žiadne API). Ak nenájde nič, ukáže odkaz do kategórie.
  *
  * Samostatný súbor, nemení ostatné skripty. Rollback = odstrániť jeden <script> odkaz.
  * V Shoptete (pätička, za premiumstore-pdp-conversion-20261004.js):
@@ -1932,6 +1932,51 @@ try {
     return out;
   }
 
+  function plain(t) {
+    t = String(t || '').toLowerCase();
+    return t.normalize ? t.normalize('NFD').replace(/[\u0300-\u036f]/g, '') : t;
+  }
+  function stem(w) { w = plain(w); return w.slice(0, Math.max(4, Math.min(7, w.length - 2))); }
+
+  /* Slová, ktoré samy nehovoria, čo to je za výrobok. */
+  var VOID = /^(sada|suprava|set|balenie|mini|profesional\w*|prenosn\w*|novy|nova|nahradn\w*|originaln\w*|univerzaln\w*|inteligentn\w*|smart|pro|pre|na|do|so|zo|pri|bez|podla|alebo|vratane|farba|farebn\w*|biel\w*|ciern\w*|cern\w*|siv\w*|sed\w*|modr\w*|ruzov\w*|zelen\w*|cerven\w*|zlt\w*|zlat\w*|striebor\w*)$/;
+  var PART = /^(nahradn|redukc|kabel|puzdr|obal|drziak|kryt|adapter pre|bateria (do|pre)|akumulator (do|pre)|remien|nabijac\S* (pre|do)|podlozk|tryska|hlavica pre|taska|folia)|nahradn[ae] diel/;
+
+  /* Rozoberie názov: hlavné podstatné meno (typ) a ostatné všeobecné slová. */
+  function nameInfo(name, brand) {
+    var br = plain(brand).split(/\s+/), kind = '', words = [];
+    String(name || '').split(/[\s,()\/–-]+/).forEach(function (w, i) {
+      if (/^[A-Z]{3,}\+?$/.test(w) && br.indexOf(plain(w)) < 0) { words.push(plain(w.replace('+', ''))); return; }
+      if (w.length < 3 || /\d/.test(w) || w.slice(1) !== w.slice(1).toLowerCase() || (i && w !== w.toLowerCase())) return;
+      var p = plain(w);
+      if (br.indexOf(p) > -1 || VOID.test(p)) return;
+      if (!/^[a-záäčďéíĺľňóôŕšťúýž]+$/i.test(w) && !/[ěřů]/i.test(w)) return;
+      words.push(stem(w));
+      if (!kind && (/(dlá|iá)$/i.test(w) || !/[ýáéí]$|(ých|ého|ej|ov[aeiy])$/i.test(w))) kind = w.toLowerCase();
+    });
+    if (/sietov\S* (\S+ )?prepinac|\bswitch\b/.test(plain(name))) kind = 'switch';
+    return {kind: kind, stem: kind ? stem(kind) : '', words: words, part: PART.test(plain(name))};
+  }
+
+  function rate(it, me) {
+    var info = nameInfo(it.name, me.brand), same = 0;
+    me.info.words.forEach(function (w) { if (w !== me.info.stem && info.words.indexOf(w) > -1) same++; });
+    var ours = !!me.brand && plain(it.name).indexOf(plain(me.brand)) > -1;
+    it.same = !!me.info.stem && info.stem === me.info.stem;
+    it.close = it.same && (same > 0 || ours || me.info.kind === 'switch');
+    it.drop = info.part && !me.info.part && !it.same;
+    it.score = (it.close ? 3 : it.same ? 2 : me.info.stem && info.words.indexOf(me.info.stem) > -1 ? 1 : 0) + Math.min(same, 3) * 0.5 +
+      (ours ? 1 : 0) - Math.min(it.dist, 3) * 0.8;
+    return it;
+  }
+
+  function currentProduct() {
+    var h1 = document.querySelector('.p-detail-inner h1, h1');
+    var b = document.querySelector('[itemprop="brand"] [itemprop="name"], .p-detail [data-testid="productCardBrandName"]');
+    var brand = b ? (b.getAttribute('content') || b.textContent).trim() : '';
+    return {path: location.pathname, price: currentPrice(), brand: brand, info: nameInfo(h1 ? h1.textContent.trim() : '', brand)};
+  }
+
   function parseCards(html, selfPath, price) {
     var doc = new DOMParser().parseFromString(html, 'text/html');
     var cards = [].slice.call(doc.querySelectorAll('#products .product'));
@@ -1960,7 +2005,6 @@ try {
         dist: price ? Math.abs(Math.log(p / price)) : 0
       });
     });
-    items.sort(function (a, b) { return a.dist - b.dist; });
     return items;
   }
 
@@ -1971,18 +2015,30 @@ try {
     });
   }
 
-  function collect(paths, selfPath, price) {
-    var seen = {};
-    var result = [];
-    function next(i) {
-      if (i >= paths.length || result.length >= MIN_ITEMS || i >= 2) return Promise.resolve();
-      return fetchCategory(paths[i]).then(function (html) {
-        parseCards(html, selfPath, price).forEach(function (it) {
-          if (!seen[it.href] && result.length < MAX_ITEMS) { seen[it.href] = 1; result.push(it); }
+  function collect(cats, me) {
+    var seen = {}, pool = [];
+    function sameCount() { return pool.filter(function (x) { return x.same; }).length; }
+    function take(path) {
+      return fetchCategory(path).then(function (html) {
+        parseCards(html, me.path, me.price).forEach(function (it) {
+          if (seen[it.href]) return;
+          seen[it.href] = 1;
+          rate(it, me);
+          if (!it.drop) pool.push(it);
         });
-      }).catch(function () {}).then(function () { return next(i + 1); });
+      }).catch(function () {});
     }
-    return next(0).then(function () { return result; });
+    var first = cats.slice(0, 1);
+    if (me.info.kind) first.push('/vyhladavanie/?string=' + encodeURIComponent(me.info.kind));
+    return Promise.all(first.map(take)).then(function () {
+      return cats[1] && (sameCount() < MIN_ITEMS || pool.length < MIN_ITEMS) ? take(cats[1]) : null;
+    }).then(function () {
+      pool.sort(function (x, y) { return y.score - x.score; });
+      /* keď je dosť výrobkov rovnakého typu, iné sa k nim nemiešajú */
+      var same = pool.filter(function (x) { return x.same; });
+      var close = pool.filter(function (x) { return x.close; });
+      return (close.length >= 2 ? close : same.length >= 2 ? same : pool).slice(0, MAX_ITEMS);
+    });
   }
 
   function el(tag, cls, text) {
@@ -1995,7 +2051,7 @@ try {
   function render(form, items, categoryPath) {
     var box = el('section', 'ps-alt');
     box.setAttribute('aria-label', 'Podobné produkty skladom');
-    box.appendChild(el('h2', 'ps-alt__title', items.length ? 'Podobné produkty skladom' : 'Tento produkt je vypredaný'));
+    box.appendChild(el('h2', 'ps-alt__title', items.length ? 'Tento produkt je vypredaný. Podobné máme skladom:' : 'Tento produkt je vypredaný'));
     if (items.length) {
       var list = el('ul', 'ps-alt__list');
       items.forEach(function (it) {
@@ -2041,8 +2097,7 @@ try {
     });
 
     var cats = categoryLinks();
-    var selfPath = location.pathname;
-    collect(cats, selfPath, currentPrice()).then(function (items) {
+    collect(cats, currentProduct()).then(function (items) {
       render(form, items, cats[0] || '');
     }).catch(function () {
       render(form, [], cats[0] || '');
@@ -2592,10 +2647,14 @@ try {
 
   // Pravidlá pre konkrétne výrazy. test = regulárny výraz na text bez diakritiky a malými písmenami.
   var RULES = [
+    { test: /reklamac|\bzaruk|zarucn|vraten|vratit|odstupen|vymena tovar/, href: '/vratenie-a-reklamacie/', eyebrow: 'Informácie', title: 'Vrátenie a reklamácie', text: 'Ako vrátiť tovar do 14 dní, uplatniť záruku alebo reklamáciu.', cta: 'Zobraziť postup' },
+    { test: /objednavk|sledovan\w* zasiel|stav zasiel|kde je (moj|zasiel|balik)/, href: '/moja-objednavka/', eyebrow: 'Informácie', title: 'Kde je moja objednávka', text: 'Stav a podrobnosti objednávky.', cta: 'Zistiť stav' },
+    { test: /^kontakt|predajn|otvarac|telefonne cislo|zakaznick\w* (servis|linka)|osobn\w* odber/, href: '/kontakty/', eyebrow: 'Informácie', title: 'Kontakty a predajňa', text: 'Telefón, e-mail, adresa a otváracie hodiny v Banskej Bystrici.', cta: 'Zobraziť kontakty' },
+    { test: /obchodn\w* podmien/, href: '/obchodne-podmienky/', eyebrow: 'Informácie', title: 'Obchodné podmienky', text: 'Práva a povinnosti pri nákupe.', cta: 'Zobraziť' },
     { test: /^tv$|televiz|smart tv|oled|qled/, href: '/televizory/', eyebrow: 'Rozcestník', title: 'Televízory', text: 'Vyberte podľa uhlopriečky a typu displeja.', cta: 'Zobraziť televízory' },
     { test: /powerbank|power bank|powerbanka/, href: '/powerbanky/', eyebrow: 'Rozcestník', title: 'Powerbanky', text: 'Mobilné batérie rôznych kapacít a výkonov.', cta: 'Zobraziť powerbanky' },
     { test: /slucha|earbuds|airpods|tws/, href: '/sluchadla/', eyebrow: 'Rozcestník', title: 'Slúchadlá', text: 'Drôtové, bezdrôtové, TWS aj náhlavné.', cta: 'Zobraziť slúchadlá' },
-    { test: /doprav|dodani|postovn|platb/, href: '/doprava-a-platba/', eyebrow: 'Informácie', title: 'Doprava a platba', text: 'Spôsoby dopravy, ceny a možnosti platby.', cta: 'Zobraziť' }
+    { test: /doprav|doruc|dodani|postovn|platb|dobierk/, href: '/doprava-a-platba/', eyebrow: 'Informácie', title: 'Doprava a platba', text: 'Spôsoby dopravy, ceny a možnosti platby.', cta: 'Zobraziť' }
   ];
 
   function norm(s) {
@@ -2905,7 +2964,8 @@ try {
    1. zoradenie: zhoda v názve, hlavný produkt pred príslušenstvom, skladom pred objednávkou,
    2. pri nule skúsi opravený alebo kratší výraz,
    3. skratky na najhľadanejšie značky a kategórie,
-   4. oprava názvu na karte „Najpredávanejšie“.
+   4. oprava názvu na karte „Najpredávanejšie“,
+   5. filter (skladom, značka, cena, príslušenstvo) a zoradenie na stránke výsledkov (25. 12. 2026).
    Shoptet poradie nevie, preto sa berie prvých 120 jeho výsledkov a zoradí sa v prehliadači. */
 (function () {
   if (window.__psRank) return; window.__psRank = 1;
@@ -2950,6 +3010,7 @@ try {
     var match = !toks.length ? 0 : hit === toks.length ? 3 : hit ? 1 : 0;
     var phrase = toks.length > 1 && (' ' + nw.join(' ') + ' ').indexOf(' ' + toks.join(' ')) > -1 ? 1 : 0;
     var acc = !wantsAcc && (nw.slice(0, 2).some(function (w) { return ACC.test(w); }) || / pre | na /.test(' ' + norm(p.name) + ' '));
+    p.acc = acc;
     return match * 100 + (acc ? 0 : 20) + phrase * 5 + (p.stock ? 2 : 0);
   }
   function rank(list, q) {
@@ -3021,7 +3082,15 @@ try {
     s.textContent = '.ps-short{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;padding:12px 14px;border:1px solid #cfd8d5;border-radius:10px;background:#f3f8f6;color:#167450!important;font-weight:700;text-decoration:none}' +
       '.ps-note{margin:0 0 12px;font-size:14px;color:#4b5560}' +
       '.ps-rank-more{display:block;margin:18px auto}' +
-      '.ps-rank-on .loadMore{display:none!important}';
+      '.ps-rank-on .loadMore{display:none!important}' +
+      '.ps-sf{margin:0 0 18px}.ps-sf__r{display:flex;flex-wrap:wrap;gap:10px}' +
+      '.ps-sf__s{position:relative;display:block;margin:0}.ps-sf__s>span{position:absolute;left:19px;top:6px;font-size:12px;line-height:16px;color:#536477;pointer-events:none}' +
+      '.ps-sf__s select{height:52px;min-width:190px;max-width:260px;margin:0;padding:20px 34px 4px 18px;border:1px solid #b9c6d4;border-radius:26px;background:#fff url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'14\' height=\'14\' fill=\'none\' stroke=\'%2317283c\' stroke-width=\'2\'%3E%3Cpath d=\'M2 5l5 5 5-5\'/%3E%3C/svg%3E") no-repeat right 14px center;-webkit-appearance:none;appearance:none;color:#17283c;font:700 15px/20px inherit;font-family:inherit;text-overflow:ellipsis;cursor:pointer}' +
+      '.ps-sf__c{display:flex;align-items:center;gap:10px;height:52px;margin:0;padding:0 18px;border:1px solid #b9c6d4;border-radius:26px;background:#fff;color:#17283c;font-size:15px;font-weight:700;cursor:pointer}.ps-sf .ps-sf__c input{position:static!important;-webkit-appearance:auto!important;appearance:auto!important;flex:none;display:block!important;visibility:visible!important;width:20px!important;height:20px!important;margin:0!important;opacity:1!important;accent-color:#285a98}.ps-sf .ps-sf__c span{padding:0!important}.ps-sf .ps-sf__c span:before,.ps-sf .ps-sf__c span:after{display:none!important}' +
+      '.ps-sf__s select:hover,.ps-sf__c:hover{border-color:#285a98}.ps-sf__c:has(input:checked){border-color:#285a98;background:#eaf0f5}' +
+      '.ps-sf :focus-visible{outline:3px solid #6fa3df;outline-offset:2px}' +
+      '.ps-sf__n{margin:12px 0 0;font-size:15px;color:#17283c}.ps-sf__n button{min-height:44px;margin-left:8px;padding:0 8px;border:0;background:none;color:#285a98;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer}' +
+      '@media(max-width:767px){.ps-sf__r{display:grid;grid-template-columns:1fr 1fr}.ps-sf__s select{width:100%;min-width:0;max-width:none}.ps-sf__c{padding:0 12px;font-size:14px}}';
     document.head.appendChild(s);
   }
   function shortcut(q) {
@@ -3050,25 +3119,98 @@ try {
       if (!res.items.length) return;
       var box = document.getElementById('products');
       if (!box) { box = document.createElement('div'); box.id = 'products'; box.className = 'products products-block'; found.innerHTML = ''; found.appendChild(box); }
-      var token = document.querySelector('input[name="__csrf__"]'), shown = 0;
+      var token = document.querySelector('input[name="__csrf__"]'), shown = 0, view = res.items;
       var more = document.createElement('button'); more.type = 'button'; more.className = 'btn btn-secondary ps-rank-more'; more.textContent = 'Zobraziť ďalšie';
       function page() {
-        res.items.slice(shown, shown + STEP).forEach(function (p) {
+        view.slice(shown, shown + STEP).forEach(function (p) {
           var n = document.importNode(p.node, true);
           [].forEach.call(n.querySelectorAll('img[data-src]'), function (im) { im.setAttribute('src', im.getAttribute('data-src').trim()); });
           if (token) [].forEach.call(n.querySelectorAll('form'), function (f) { if (!f.querySelector('input[name="__csrf__"]')) f.appendChild(token.cloneNode()); });
           box.appendChild(n);
         });
-        shown += STEP; more.style.display = shown < res.items.length ? '' : 'none';
+        shown += STEP; more.style.display = shown < view.length ? '' : 'none';
         document.dispatchEvent(new Event('ShoptetDOMPageMoreProductsLoaded'));
       }
-      box.innerHTML = ''; page();
+      function show(list) { view = list; shown = 0; box.innerHTML = ''; page(); }
+      show(res.items);
       more.addEventListener('click', page);
       box.parentNode.insertBefore(more, box.nextSibling);
       document.documentElement.classList.add('ps-rank-on');
       var n = note(res); if (n) box.parentNode.insertBefore(n, box);
       var s = shortcut(q); if (s) box.parentNode.insertBefore(s, n || box);
+      brands().then(function (list) { filterBar(res.items, list, box, show); });
     });
+  }
+
+  // Značky sú v samostatnom súbore, lebo karta produktu značku neobsahuje.
+  function brands() {
+    return fetch('https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/dizajn-2027/znacky.json')
+      .then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; });
+  }
+  function plain(s) { return ' ' + norm(s).replace(/[^a-z0-9]+/g, ' ').trim() + ' '; }
+  function brandOf(name, list) {
+    var n = plain(name), best = '', at = 1e9;
+    list.forEach(function (b) {
+      var i = n.indexOf(b.k);
+      if (i > -1 && (i < at || (i === at && b.k.length > best.k.length))) { best = b; at = i; }
+    });
+    return best ? best.n : '';
+  }
+  function euro(t) { var m = String(t).replace(/[\s\u00a0]/g, '').replace(',', '.').match(/\d+(\.\d+)?/); return m ? parseFloat(m[0]) : NaN; }
+  function count(n) { return n + (n === 1 ? ' produkt' : n > 1 && n < 5 ? ' produkty' : ' produktov'); }
+  // Tri až štyri cenové pásma podľa skutočných cien, zaokrúhlené na pekné čísla.
+  function bands(items) {
+    var c = items.map(function (p) { return p.eur; }).filter(function (x) { return x > 0; }).sort(function (a, b) { return a - b; });
+    if (c.length < 8) return [];
+    var nice = [5, 10, 20, 30, 50, 100, 150, 200, 300, 500, 1000, 2000], lim = [];
+    [0.25, 0.5, 0.75].forEach(function (q) {
+      var v = c[Math.floor(c.length * q)], l = nice.reduce(function (a, b) { return Math.abs(b - v) < Math.abs(a - v) ? b : a; });
+      if (lim.indexOf(l) < 0 && l > c[0] && l < c[c.length - 1]) lim.push(l);
+    });
+    if (!lim.length) return [];
+    return lim.map(function (l, i) { return i ? { od: lim[i - 1], po: l, t: lim[i - 1] + ' až ' + l + ' €' } : { od: 0, po: l, t: 'do ' + l + ' €' }; })
+      .concat({ od: lim[lim.length - 1], po: Infinity, t: 'nad ' + lim[lim.length - 1] + ' €' });
+  }
+  function filterBar(items, names, box, show) {
+    if (items.length < 6 || document.querySelector('.ps-sf')) return;
+    var list = names.map(function (n) { return { n: n, k: plain(n) }; }), cnt = {};
+    items.forEach(function (p) { p.eur = euro(p.price); p.brand = brandOf(p.name, list); if (p.brand) cnt[p.brand] = (cnt[p.brand] || 0) + 1; });
+    var zn = Object.keys(cnt).sort(function (a, b) { return cnt[b] - cnt[a] || a.localeCompare(b, 'sk'); }), pasma = bands(items);
+    var naSklade = items.filter(function (p) { return p.stock; }).length, prisl = items.filter(function (p) { return p.acc; }).length;
+    function sel(id, label, opts) { return '<label class="ps-sf__s"><span>' + label + '</span><select data-f="' + id + '">' + opts.map(function (o) { return '<option value="' + esc(o[0]) + '">' + esc(o[1]) + '</option>'; }).join('') + '</select></label>'; }
+    function chk(id, label) { return '<label class="ps-sf__c"><input type="checkbox" data-f="' + id + '"><span>' + label + '</span></label>'; }
+    var bar = document.createElement('div'); bar.className = 'ps-sf'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', 'Filter výsledkov');
+    bar.innerHTML = '<div class="ps-sf__r">' +
+      (zn.length > 1 ? sel('brand', 'Značka', [['', 'Všetky značky']].concat(zn.map(function (b) { return [b, b + ' (' + cnt[b] + ')']; }))) : '') +
+      (pasma.length ? sel('band', 'Cena', [['', 'Všetky ceny']].concat(pasma.map(function (b, i) { return [i, b.t]; }))) : '') +
+      sel('sort', 'Zoradiť', [['', 'Najvhodnejšie'], ['asc', 'Od najlacnejších'], ['desc', 'Od najdrahších']]) +
+      (naSklade && naSklade < items.length ? chk('stock', 'Iba skladom') : '') +
+      (prisl && prisl < items.length ? chk('noacc', 'Bez príslušenstva') : '') +
+      '</div><p class="ps-sf__n" role="status"></p>';
+    var stav = bar.querySelector('.ps-sf__n');
+    function val(id) { var e = bar.querySelector('[data-f="' + id + '"]'); return !e ? '' : e.type === 'checkbox' ? e.checked : e.value; }
+    function apply() {
+      var b = val('brand'), pi = val('band'), so = val('sort'), st = val('stock'), na = val('noacc'), pa = pi === '' ? null : pasma[pi];
+      var v = items.filter(function (p) {
+        return (!b || p.brand === b) && (!st || p.stock) && (!na || !p.acc) && (!pa || (p.eur >= pa.od && p.eur < pa.po));
+      });
+      if (so) v = v.slice().sort(function (x, y) { return (isNaN(x.eur) - isNaN(y.eur)) || (so === 'asc' ? x.eur - y.eur : y.eur - x.eur); });
+      show(v);
+      status(v.length, b || pi !== '' || st || na);
+    }
+    function status(n, filtered) {
+      stav.textContent = n ? (items.length >= STEP * PAGES && !filtered ? 'Najvhodnejších ' : '') + count(n) : 'Tejto kombinácii nezodpovedá žiadny produkt. ';
+      if (!filtered) return;
+      var z = document.createElement('button'); z.type = 'button'; z.textContent = 'Zrušiť filter';
+      z.addEventListener('click', function () {
+        [].forEach.call(bar.querySelectorAll('[data-f]'), function (e) { if (e.type === 'checkbox') e.checked = false; else if (e.getAttribute('data-f') !== 'sort') e.value = ''; });
+        apply(); bar.querySelector('[data-f]').focus();
+      });
+      stav.appendChild(z);
+    }
+    bar.addEventListener('change', apply);
+    box.parentNode.insertBefore(bar, box);
+    status(items.length, false);
   }
 
   function whisperer() {

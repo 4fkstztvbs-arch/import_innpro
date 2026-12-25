@@ -1,0 +1,22 @@
+{
+ "id": "Z-20261225-nazvy-cestina",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "Martin 25. 12.: vyriešiť väčšie veci",
+ "system": "shoptet",
+ "zhrnutie": "676 českých, poľských a chybných názvov produktov preložených do slovenčiny, pri 575 z nich aj titulok a meta popis. Adresy produktov ostali.",
+ "polozky": [
+  {
+   "typ": "import",
+   "kod": "nazvy a meta, 676 produktov (kódy v zálohe)",
+   "url": "https://www.premiumstore.sk/glox-masazni-pistole-seda/",
+   "polia": {
+    "name, seoTitle, metaDescription": {
+     "pred": "záloha eshop-agents/zaloha-2026-12-25-nazvy/",
+     "po": "slovenské názvy, titulky a meta popisy"
+    }
+   }
+  }
+ ],
+ "overenie": { "stav": "caka", "kedy": "", "poznamka": "" }
+}

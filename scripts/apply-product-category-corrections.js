@@ -22,6 +22,12 @@ function replaceCategory(xml,target) {
  if(!/<CATEGORIES>[\s\S]*?<\/CATEGORIES>/.test(xml))throw new Error('Missing category block for '+target);
  return xml.replace(/<CATEGORIES>[\s\S]*?<\/CATEGORIES>/,categoryBlock(target));
 }
+// Vymení jednu kategóriu za presnejšiu na tom istom mieste, ostatné kategórie výrobku ostanú.
+function swapCategory(xml,source,target) {
+ const cats=[...new Set(leaves(categories(xml)).map(c=>c===source?target:c))];
+ for(const c of [...cats]){const parts=c.split(' > ');for(let i=1;i<parts.length;i++)cats.push(parts.slice(0,i).join(' > '));}
+ return xml.replace(/<CATEGORIES>[\s\S]*?<\/CATEGORIES>/,()=>'<CATEGORIES>'+[...new Set(cats)].map(c=>'<CATEGORY>'+cdata(c)+'</CATEGORY>').join('')+'</CATEGORIES>');
+}
 function stripGeneratedIntro(description,name,manufacturer) {
  const n=escapeHtml(displayNameFor(name)),b=escapeHtml(manufacturer||'overeného výrobcu');
  let result=description;
@@ -63,9 +69,9 @@ function apply(files,config,knownCategories) {
     const detail={supplier:f.name,code:field(currentXml,'CODE'),ean:field(currentXml,'EAN'),name:automaticName};
     if(targets.length===1) {
      if(!leaves(categories(currentXml)).includes(targets[0])) {
-      currentXml=replaceCategory(currentXml,targets[0]);report.automaticCategoryChanges++;
+      currentXml=automaticRule.keepOthers?swapCategory(currentXml,automaticRule.sourceCategory,targets[0]):replaceCategory(currentXml,targets[0]);report.automaticCategoryChanges++;
      }
-    } else if(targets.length===0) report.automaticCategoryUnclassified.push(detail);
+    } else if(targets.length===0) { if(!automaticRule.keepOthers) report.automaticCategoryUnclassified.push(detail); }
     else report.automaticCategoryAmbiguous.push({...detail,targets});
    }
    const code=field(currentXml,'CODE'),ean=field(currentXml,'EAN'),key=[f.name,code,ean].join('\0'),r=rules.get(key);

@@ -148,8 +148,9 @@ test('full shared category pipeline preserves unavailable updates across repeate
       assert.equal(run.status, 0, `${script}, pass ${pass}: ${run.stderr || run.stdout}`);
       for (const [file, updates] of snapshots) {
         const text = fs.readFileSync(path.join(temp, 'output', file), 'utf8');
+        const items = new Set(text.match(/<SHOPITEM\b[^>]*>[\s\S]*?<\/SHOPITEM>/g) || []);
         for (const update of updates) {
-          assert.ok(text.includes(update), `${script}, pass ${pass}: modified or removed ${file}/${field(update, 'CODE')}`);
+          assert.ok(items.has(update), `${script}, pass ${pass}: modified or removed ${file}/${field(update, 'CODE')}`);
         }
       }
     }

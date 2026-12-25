@@ -10,20 +10,21 @@ const cfgFile = process.env.FILTERS_CONFIG || 'data/filter-params/filters.json';
 const cfg = JSON.parse(fs.readFileSync(path.join(root, cfgFile), 'utf8'));
 const unwrap = (s) => { const m = s.match(/^<!\[CDATA\[([\s\S]*?)\]\]>$/); return m ? m[1] : s; };
 const csv = (v) => `"${String(v).replace(/"/g, '""')}"`;
-const lowerFirst = (s) => (/^\p{Lu}\p{Ll}+(?:[\s,/-]\p{Ll}+)*$/u.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
 // Do filtra nepatria dlhá voľná veta ani "neuvedené": zákazník by videl nepoužiteľné hodnoty.
 const usable = (v) => v.length <= 30 && !/neuv[aáe]d|nezad[aá]n|neuveden/i.test(v);
 // Atos a Basys kódy so medzerou Shoptet zachováva (AT_MS-WT 235S); ostatní dodávatelia medzeru menia na _.
 const shoptetCode = (prefix, code) => prefix + ((prefix === 'AT_' || prefix === 'BAS_') ? code.trim() : code.trim().replace(/\s+/g, '_'));
 
-const columns = [...new Set(cfg.kategorie.flatMap((k) => Object.values(k.filtre)))];
+const { hodnotaFiltra, bezDiakritiky } = require('./lib/filter-values');
+const { pravidla } = require('../data/filter-params/odvodene.js');
 const rows = [];
 for (const [supplier, prefix] of Object.entries(cfg.prefixy)) {
   const file = path.join(root, 'output', `${supplier}.xml`);
   if (!fs.existsSync(file)) continue;
   const xml = fs.readFileSync(file, 'utf8');
   for (const it of xml.match(/<SHOPITEM>[\s\S]*?<\/SHOPITEM>/g) || []) {
-    const code = (it.match(/<CODE>([\s\S]*?)<\/CODE>/) || [])[1];
+    const text = (tag) => unwrap(((it.match(new RegExp(`<${tag}>([\\s\\S]*?)</${tag}>`)) || [, ''])[1]).trim());
+    const code = text('CODE');
     if (!code) continue;
     const cats = [...it.matchAll(/<CATEGORY>([\s\S]*?)<\/CATEGORY>/g)].map((m) => unwrap(m[1].trim()));
     const params = {};
@@ -35,14 +36,28 @@ for (const [supplier, prefix] of Object.entries(cfg.prefixy)) {
     const row = {};
     for (const k of cfg.kategorie) {
       if (!cats.includes(k.kategoria)) continue;
-      for (const [feedName, filterName] of Object.entries(k.filtre)) if (params[feedName] && usable(params[feedName])) row[filterName] = filterName === 'Farba' ? lowerFirst(params[feedName]) : params[feedName];
+      for (const [feedName, filterName] of Object.entries(k.filtre)) {
+        const v = params[feedName] && usable(params[feedName]) ? hodnotaFiltra(filterName, params[feedName]) : '';
+        if (v) row[filterName] = v;
+      }
     }
-    if (Object.keys(row).length) rows.push({ code: shoptetCode(prefix, unwrap(code.trim())), row });
+    // Pravidlá odvodené z názvu a popisu: dopĺňajú, čo dodávateľ neposlal ako parameter.
+    const n = bezDiakritiky(text('NAME'));
+    const kontext = { n, t: `${n} ${bezDiakritiky(text('SHORT_DESCRIPTION').replace(/<[^>]+>|&\w+;/g, ' ')).replace(/\s+/g, ' ')}`, p: params };
+    for (const r of pravidla) {
+      if (!cats.some((c) => r.kategorie.includes(c.split(' > ').pop()))) continue;
+      for (const [filterName, fn] of Object.entries(r.filtre)) { const v = fn(kontext); if (v) row[filterName] = v; }
+    }
+    if (Object.keys(row).length) rows.push({ code: shoptetCode(prefix, code), cats, row });
   }
 }
-// Shoptet vyžaduje pairCode ako druhý stĺpec (prázdny pri produktoch bez variantov).
-const lines = [['code', 'pairCode', ...columns.map((c) => `filteringProperty:${c}`)].map(csv).join(';')];
-for (const r of rows) lines.push([csv(r.code), csv(''), ...columns.map((c) => csv(r.row[c] || ''))].join(';'));
-const out = process.argv[2] || 'filter-params-import.csv';
-fs.writeFileSync(out, '﻿' + lines.join('\n') + '\n');
-console.log(`Riadkov: ${rows.length}, stĺpce: ${columns.join(', ')} -> ${out}`);
+module.exports = { rows };
+if (require.main === module) {
+  const columns = [...new Set(rows.flatMap((r) => Object.keys(r.row)))];
+  // Shoptet vyžaduje pairCode ako druhý stĺpec (prázdny pri produktoch bez variantov).
+  const lines = [['code', 'pairCode', ...columns.map((c) => `filteringProperty:${c}`)].map(csv).join(';')];
+  for (const r of rows) lines.push([csv(r.code), csv(''), ...columns.map((c) => csv(r.row[c] || ''))].join(';'));
+  const out = process.argv[2] || 'filter-params-import.csv';
+  fs.writeFileSync(out, '\ufeff' + lines.join('\n') + '\n');
+  console.log(`Riadkov: ${rows.length}, stĺpce: ${columns.join(', ')} -> ${out}`);
+}

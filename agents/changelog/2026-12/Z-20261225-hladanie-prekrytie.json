@@ -10,8 +10,17 @@
    "typ": "subor",
    "kod": "dizajn-2027/dizajn.css",
    "url": "https://www.premiumstore.sk/",
-   "polia": { "styl": { "pred": "vrstva stmavenia nad vysledkami hladania", "po": "bez vrstvy, vysledky sa daju stlacit" } }
+   "polia": {
+    "styl": {
+     "pred": "vrstva stmavenia nad vysledkami hladania",
+     "po": "bez vrstvy, vysledky sa daju stlacit"
+    }
+   }
   }
  ],
- "overenie": { "stav": "caka", "kedy": "2026-12-25", "poznamka": "Po nasadeni vyskusat klik na produkt, kategoriu a vsetky vysledky na mobile a pocitaci." }
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-25",
+  "poznamka": "Na webe overené na šírke 390 aj 1440: košík, doprava, platba, údaje bez odoslania; hľadanie sa dá klikať."
+ }
 }

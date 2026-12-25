@@ -1,0 +1,26 @@
+{
+ "id": "Z-20261225-filtre-hodnoty",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "Martin 25. 12.: vyriešiť väčšie veci",
+ "system": "shoptet",
+ "zhrnutie": "Parametre na filtrovanie doplnené a zjednotené (slovenčina, jednotky, jedna farba) importom CSV.",
+ "polozky": [
+  {
+   "typ": "import",
+   "kod": "data/filter-params/import/filtre-2026-12-25-1.csv až 4.csv",
+   "url": "https://www.premiumstore.sk/pla-filamenty-2/",
+   "polia": {
+    "filteringProperty": {
+     "pred": "data/filter-params/import/filtre-cast-1.csv až 4.csv",
+     "po": "filtre-2026-12-25-1.csv až 4.csv"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-25",
+  "poznamka": "Import bez chýb, filtre overené na webe v deviatich kategóriách."
+ }
+}

@@ -216,28 +216,28 @@
   "TV, audio, video a foto technika > Antény a satelity > Napájacie zdroje a výhybky": 2
  },
  "Druhy > ANTÉNY  SATELITY > ZESILOVAČE": {
-  "TV, audio, video a foto technika > Antény a satelity > Zosilňovače": 1
+  "TV, audio, video a foto technika > Antény a satelity > Anténne zosilňovače": 1
  },
  "Druhy > ANTÉNY  SATELITY > ZESILOVAČE > Aktivní TV rozbočovače": {
-  "TV, audio, video a foto technika > Antény a satelity > Zosilňovače": 6
+  "TV, audio, video a foto technika > Antény a satelity > Anténne zosilňovače": 6
  },
  "Druhy > ANTÉNY  SATELITY > ZESILOVAČE > Domovní": {
-  "TV, audio, video a foto technika > Antény a satelity > Zosilňovače": 38
+  "TV, audio, video a foto technika > Antény a satelity > Anténne zosilňovače": 38
  },
  "Druhy > ANTÉNY  SATELITY > ZESILOVAČE > HLAVNÍ STANICE > ALCAD > Zdroje": {
-  "TV, audio, video a foto technika > Antény a satelity > Zosilňovače": 3
+  "TV, audio, video a foto technika > Antény a satelity > Anténne zosilňovače": 3
  },
  "Druhy > ANTÉNY  SATELITY > ZESILOVAČE > K anténě": {
-  "TV, audio, video a foto technika > Antény a satelity > Zosilňovače": 21
+  "TV, audio, video a foto technika > Antény a satelity > Anténne zosilňovače": 21
  },
  "Druhy > ANTÉNY  SATELITY > ZESILOVAČE > Kanálové": {
-  "TV, audio, video a foto technika > Antény a satelity > Zosilňovače": 1
+  "TV, audio, video a foto technika > Antény a satelity > Anténne zosilňovače": 1
  },
  "Druhy > ANTÉNY  SATELITY > ZESILOVAČE > Linkové": {
-  "TV, audio, video a foto technika > Antény a satelity > Zosilňovače": 6
+  "TV, audio, video a foto technika > Antény a satelity > Anténne zosilňovače": 6
  },
  "Druhy > ANTÉNY  SATELITY > ZESILOVAČE > Programovatelné": {
-  "TV, audio, video a foto technika > Antény a satelity > Zosilňovače": 18
+  "TV, audio, video a foto technika > Antény a satelity > Anténne zosilňovače": 18
  },
  "Druhy > AUTO MOTO > Audio, Hi-Fi > Autorádia": {
   "Auto-moto > Elektronika do auta": 16
@@ -279,7 +279,7 @@
   "Auto-moto > Elektronika do auta": 12
  },
  "Druhy > AUTO MOTO > Bezpečnost > Tažná lana": {
-  "Auto-moto > Bezpečnostné a núdzové vybavenie > Ťažné laná a vyprosťovanie": 15
+  "Auto-moto > Bezpečnostné a núdzové vybavenie > Ťažné a vyprosťovacie laná": 15
  },
  "Druhy > AUTO MOTO > Bezpečnost > Testery alkoholu": {
   "Auto-moto > Bezpečnostné a núdzové vybavenie": 7
@@ -288,7 +288,7 @@
   "Auto-moto > Bezpečnostné a núdzové vybavenie > Upínacie pásy a gumy": 45
  },
  "Druhy > AUTO MOTO > Bezpečnost > Zimní doplňky": {
-  "Auto-moto > Bezpečnostné a núdzové vybavenie > Zimné vybavenie": 44
+  "Auto-moto > Bezpečnostné a núdzové vybavenie > Zimné vybavenie do auta": 44
  },
  "Druhy > AUTO MOTO > Elektromobilita > AC nabíjecí stanice Wallbox": {
   "Auto-moto > Elektromobilita": 5
@@ -678,7 +678,7 @@
   "Chovateľské potreby": 5
  },
  "Druhy > DŮM ZAHRADA > DOMÁCNOST > Aroma difuzéry": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Aróma difuzéry": 34
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Aróma difuzéry": 34
  },
  "Druhy > DŮM ZAHRADA > DOMÁCNOST > Doplňky do domácnosti > Koše na prádlo": {
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Žehličky": 1
@@ -729,7 +729,7 @@
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Upratovacie pomôcky": 3
  },
  "Druhy > DŮM ZAHRADA > DOMÁCNOST > Vonné oleje": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Aróma difuzéry": 4
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Aróma difuzéry": 4
  },
  "Druhy > DŮM ZAHRADA > KAMEROVÉ SYSTÉMY > Akční kamery": {
   "TV, audio, video a foto technika > Foto a príslušenstvo": 2
@@ -864,40 +864,40 @@
   "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Kamerové systémy > Príslušenstvo ku kamerovým systémom": 2
  },
  "Druhy > DŮM ZAHRADA > Kancelář - škola": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 2
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelárske a školské potreby": 2
  },
  "Druhy > DŮM ZAHRADA > Kancelář - škola > Pokladny": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 1
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelárske a školské potreby": 1
  },
  "Druhy > DŮM ZAHRADA > Kancelář - škola > Skartovače": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 2
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelárske a školské potreby": 2
  },
  "Druhy > DŮM ZAHRADA > Kancelář - škola > Školní potřeby > Malování a kreslení": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 7
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelárske a školské potreby": 7
  },
  "Druhy > DŮM ZAHRADA > Kancelář - škola > Trezory": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 5
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelárske a školské potreby": 5
  },
  "Druhy > DŮM ZAHRADA > Klimatizace, topení, ventilátory > Čističky vzduchu": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie": 3
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie": 3
  },
  "Druhy > DŮM ZAHRADA > Klimatizace, topení, ventilátory > Klimatizace": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Klimatizácia": 14
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Mobilné klimatizácie": 14
  },
  "Druhy > DŮM ZAHRADA > Klimatizace, topení, ventilátory > Odvlhčovače vzduchu": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Odvlhčovače vzduchu": 8
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Odvlhčovače vzduchu": 8
  },
  "Druhy > DŮM ZAHRADA > Klimatizace, topení, ventilátory > Příslušenství": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie": 12
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie": 12
  },
  "Druhy > DŮM ZAHRADA > Klimatizace, topení, ventilátory > Topení": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie": 35
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie": 35
  },
  "Druhy > DŮM ZAHRADA > Klimatizace, topení, ventilátory > Ventilátory": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Ventilátory": 9
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Ventilátory": 9
  },
  "Druhy > DŮM ZAHRADA > Klimatizace, topení, ventilátory > Zvlhčovače": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie": 1
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie": 1
  },
  "Druhy > DŮM ZAHRADA > KUCHYŇ > Filtrační konvice": {
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 4
@@ -948,22 +948,22 @@
   "Dielňa, náradie a záhrada > Záhrada a bazén > Odpudzovače škodcov": 3
  },
  "Druhy > DŮM ZAHRADA > SANITÁRNÍ TECHNIKA > Baterie": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Sanitárna technika": 11
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Batérie s ohrevom vody": 11
  },
  "Druhy > DŮM ZAHRADA > SANITÁRNÍ TECHNIKA > Dávkovače mýdla": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Sanitárna technika": 2
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Batérie s ohrevom vody": 2
  },
  "Druhy > DŮM ZAHRADA > SANITÁRNÍ TECHNIKA > Ostatní": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Sanitárna technika": 8
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Batérie s ohrevom vody": 8
  },
  "Druhy > DŮM ZAHRADA > SANITÁRNÍ TECHNIKA > Sprchové hadice": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Sanitárna technika": 1
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Batérie s ohrevom vody": 1
  },
  "Druhy > DŮM ZAHRADA > SANITÁRNÍ TECHNIKA > Sprchové hlavice": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Sanitárna technika": 7
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Batérie s ohrevom vody": 7
  },
  "Druhy > DŮM ZAHRADA > SANITÁRNÍ TECHNIKA > Umyvadlové výpusti": {
-  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Sanitárna technika": 1
+  "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Batérie s ohrevom vody": 1
  },
  "Druhy > DŮM ZAHRADA > ZABEZPEČENÍ > Detektory CO, CO2, plynu a vody": {
   "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Detektory a alarmy": 27
@@ -1155,22 +1155,22 @@
   "TV, audio, video a foto technika > AV káble": 7
  },
  "Druhy > ELEKTRO > AV příslušenství > AUDIO převodníky": {
-  "TV, audio, video a foto technika > Príslušenstvo k TV, audio a video technike": 3
+  "TV, audio, video a foto technika > Príslušenstvo k TV a audio technike": 3
  },
  "Druhy > ELEKTRO > AV příslušenství > Bezdrátové přenosy signálu > AUDIO přenosy": {
-  "TV, audio, video a foto technika > Príslušenstvo k TV, audio a video technike": 1
+  "TV, audio, video a foto technika > Príslušenstvo k TV a audio technike": 1
  },
  "Druhy > ELEKTRO > AV příslušenství > Bezdrátové přenosy signálu > Bluetooth": {
-  "TV, audio, video a foto technika > Príslušenstvo k TV, audio a video technike": 1
+  "TV, audio, video a foto technika > Príslušenstvo k TV a audio technike": 1
  },
  "Druhy > ELEKTRO > AV příslušenství > HDMI převodníky": {
-  "TV, audio, video a foto technika > Príslušenstvo k TV, audio a video technike": 2
+  "TV, audio, video a foto technika > Príslušenstvo k TV a audio technike": 2
  },
  "Druhy > ELEKTRO > AV příslušenství > HDMI rozbočovače": {
-  "TV, audio, video a foto technika > Príslušenstvo k TV, audio a video technike": 2
+  "TV, audio, video a foto technika > Príslušenstvo k TV a audio technike": 2
  },
  "Druhy > ELEKTRO > Chytrá domácnost a SMART elektronika > Čističky vzduchu": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 1
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Čističky a zvlhčovače vzduchu": 1
  },
  "Druhy > ELEKTRO > Chytrá domácnost a SMART elektronika > Detektory a alarmy": {
   "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Detektory a alarmy": 13
@@ -1218,37 +1218,37 @@
   "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Domové a video zvončeky": 11
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > AUDIO (AUX) > AIWA": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Audio ovládače > AIWA": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Audio ovládače > Diaľkové ovládače AIWA na audio": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > AUDIO (AUX) > Panasonic": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Audio ovládače > Panasonic": 44
+  "TV, audio, video a foto technika > Diaľkové ovládače > Audio ovládače > Diaľkové ovládače Panasonic na audio": 44
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > AUDIO (AUX) > Philips": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Audio ovládače > Philips": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Audio ovládače > Diaľkové ovládače Philips na audio": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > AUDIO (AUX) > TechniSat": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Audio ovládače > TechniSat": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Audio ovládače > Diaľkové ovládače TechniSat na audio": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > DVD > Denon": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Denon": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Diaľkové ovládače Denon na DVD": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > DVD > LG": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > LG": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Diaľkové ovládače LG na DVD": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > DVD > Philips": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Philips": 7
+  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Diaľkové ovládače Philips na DVD": 7
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > DVD > Samsung": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Samsung": 5
+  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Diaľkové ovládače Samsung na DVD": 5
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > DVD > Sharp": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Sharp": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Diaľkové ovládače Sharp na DVD": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > DVD > Sony": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Sony": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Diaľkové ovládače Sony na DVD": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > DVD > Technics": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Technics": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > DVD ovládače > Diaľkové ovládače Technics na DVD": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Hotelové a senior ovladače": {
   "TV, audio, video a foto technika > Diaľkové ovládače": 5
@@ -1260,376 +1260,376 @@
   "TV, audio, video a foto technika > Diaľkové ovládače": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > AB": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > AB": 5
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač AB na DVB-T2": 5
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Alma": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Alma": 15
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Alma na DVB-T2": 15
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Amiko": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Amiko": 11
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Amiko na DVB-T2": 11
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Cabletech": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Cabletech": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Cabletech na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > DIWAY": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > DIWAY": 7
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač DIWAY na DVB-T2": 7
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Dreambox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Dreambox": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Dreambox na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Edision": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Edision": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Edision na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Emos": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Emos": 8
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Emos na DVB-T2": 8
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Evolve": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Evolve": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Evolve na DVB-T2": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Ferguson": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Ferguson": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Ferguson na DVB-T2": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Fte": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Fte": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Fte na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Fuba": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Fuba": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Fuba na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > GoGEN": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > GoGEN": 8
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač GoGEN na DVB-T2": 8
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Golden Media": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Golden Media": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Golden Media na DVB-T2": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > GoSAT": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > GoSAT": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač GoSAT na DVB-T2": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Humax": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Humax": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Humax na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Hyundai": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Hyundai": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Hyundai na DVB-T2": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Mascom": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Mascom": 11
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Mascom na DVB-T2": 11
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Maxxo": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Maxxo": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Maxxo na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Medialink": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Medialink": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Medialink na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > New Digital": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > New Digital": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač New Digital na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Optex": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Optex": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Optex na DVB-T2": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Opticum": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Opticum": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Opticum na DVB-T2": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Philips": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Philips": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Philips na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Sencor": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Sencor": 8
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Sencor na DVB-T2": 8
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Skyworth": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Skyworth": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Skyworth na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Solight": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Solight": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Solight na DVB-T2": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Strong": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Strong": 12
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Strong na DVB-T2": 12
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Technisat": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Technisat": 7
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Technisat na DVB-T2": 7
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Telesystem": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Telesystem": 14
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Telesystem na DVB-T2": 14
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Tesla": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Tesla": 23
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Tesla na DVB-T2": 23
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Thomson": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Thomson": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Thomson na DVB-T2": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Wiwa": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Wiwa": 9
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Wiwa na DVB-T2": 9
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k DVB-T2 > Zircon": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Zircon": 7
+  "TV, audio, video a foto technika > Diaľkové ovládače > Ovládače k DVB-T2 > Diaľkový ovládač Zircon na DVB-T2": 7
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Ovladače k multimediálnímu boxu": {
   "TV, audio, video a foto technika > Diaľkové ovládače": 7
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > AB": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > AB": 18
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač AB na satelit": 18
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Allbox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Allbox": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Allbox na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Alma": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Alma": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Alma na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Amiko": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Amiko": 36
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Amiko na satelit": 36
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Apebox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Apebox": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Apebox na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > ATlink": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > ATlink": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač ATlink na satelit": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > AZBox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > AZBox": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač AZBox na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Bensat": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Bensat": 5
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Bensat na satelit": 5
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > DIWAY": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > DIWAY": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač DIWAY na satelit": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Dizipia": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Dizipia": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Dizipia na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Dreambox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Dreambox": 7
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Dreambox na satelit": 7
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Edision": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Edision": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Edision na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Evolve": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Evolve": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Evolve na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Ferguson": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Ferguson": 8
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Ferguson na satelit": 8
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Formuler": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Formuler": 5
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Formuler na satelit": 5
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Globo": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Globo": 9
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Globo na satelit": 9
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Golden Interstar": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Golden Interstar": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Ovládač Golden Interstar na satelit": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > GoSat": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > GoSat": 14
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač GoSAT na satelit": 14
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > HD-BOX": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > HD-BOX": 9
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač HD-BOX na satelit": 9
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Homecast": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Homecast": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Homecast na satelit": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Humax": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Humax": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Humax na satelit": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Ineos": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Ineos": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Ineos na satelit": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Inetbox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Inetbox": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Inetbox na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Kaon": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Kaon": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Kaon na satelit": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > LinkBox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > LinkBox": 3
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač LinkBox na satelit": 3
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Mascom": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Mascom": 5
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Mascom na satelit": 5
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Medialink": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Medialink": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Medialink na satelit": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Multibox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Multibox": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Multibox na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Octagon": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Octagon": 11
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Octagon na satelit": 11
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Openbox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Openbox": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Openbox na satelit": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Opensat": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Opensat": 9
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Opensat na satelit": 9
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Optibox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Optibox": 12
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Optibox na satelit": 12
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Opticum": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Opticum": 8
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Opticum na satelit": 8
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Ostatní": {
   "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Polygon": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Polygon": 3
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Polygon na satelit": 3
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Samsung": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Samsung": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Samsung na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > SatElita": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > SatElita": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač SatElita na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Showbox": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Showbox": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Showbox na satelit": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Skytec": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Skytec": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Skytec na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Smart": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Smart": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Smart na satelit": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Strong": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Strong": 13
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Strong na satelit": 13
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Synaps": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Synaps": 3
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Synaps na satelit": 3
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Technisat": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Technisat": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Technisat na satelit": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Tesla": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Tesla": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Tesla na satelit": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Thomson": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Thomson": 3
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Thomson na satelit": 3
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Topfield": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Topfield": 14
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Topfield na satelit": 14
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Vantage": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Vantage": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Vantage na satelit": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Vu+": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Vu+": 3
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Vu+ na satelit": 3
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Zgemma": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Zgemma": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Zgemma na satelit": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Satelitní ovladače > Zircon": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Zircon": 9
+  "TV, audio, video a foto technika > Diaľkové ovládače > Satelitné ovládače > Diaľkový ovládač Zircon na satelit": 9
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > BEKO": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > BEKO": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač BEKO na TV": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Changhong": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Changhong": 16
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač Changhong na TV": 16
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > CHiQ": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > CHiQ": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač CHiQ na TV": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Daewoo": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Daewoo": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač Daewoo na TV": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > ECG": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > ECG": 8
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač ECG na TV": 8
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Finlux": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Finlux": 12
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač Finlux na TV": 12
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Gogen": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Gogen": 16
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač GoGEN na TV": 16
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > GoSat": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > GoSat": 3
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač GoSAT na TV": 3
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Grundig": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Grundig": 7
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač Grundig na TV": 7
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Hisense": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Hisense": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač Hisense na TV": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Hitachi": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Hitachi": 11
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač Hitachi na TV": 11
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Hyundai": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Hyundai": 14
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač Hyundai na TV": 14
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > JVC": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > JVC": 7
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač JVC na TV": 7
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Kruger & Matz": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Kruger & Matz": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač Kruger & Matz na TV": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > LG": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > LG": 102
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač LG na TV": 102
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Luxtronic": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Luxtronic": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkový ovládač Luxtronic na TV": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Orava": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Orava": 8
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Orava na TV": 8
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Ostatní značky": {
   "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > OVP": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > OVP": 6
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače OVP na TV": 6
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Panasonic": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Panasonic": 58
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Panasonic na TV": 58
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Philips": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Philips": 15
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Philips na TV": 15
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Samsung": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Samsung": 66
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Samsung na TV": 66
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Sencor": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Sencor": 33
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Sencor na TV": 33
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Sharp": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Sharp": 15
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Sharp na TV": 15
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Sony": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Sony": 30
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Sony na TV": 30
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > TCL": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > TCL": 4
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače TCL na TV": 4
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Technika": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Technika": 5
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Technika na TV": 5
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Telefunken": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Telefunken": 10
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Telefunken na TV": 10
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Thomson": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Thomson": 3
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Thomson na TV": 3
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Toshiba": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Toshiba": 11
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Toshiba na TV": 11
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Televizní ovladače > Vestel": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Vestel": 5
+  "TV, audio, video a foto technika > Diaľkové ovládače > Televízne ovládače > Diaľkové ovládače Vestel na TV": 5
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Univerzální ovladače > LG": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > LG": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Univerzálne diaľkové ovládače LG": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Univerzální ovladače > Panasonic": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Panasonic": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Univerzálne diaľkové ovládače Panasonic": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Univerzální ovladače > PHILIPS": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > PHILIPS": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Univerzálne diaľkové ovládače Philips": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Univerzální ovladače > Programovatelné": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Programovateľné": 9
+  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Programovateľné univerzálne ovládače": 9
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Univerzální ovladače > Samsung": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Samsung": 2
+  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Univerzálne diaľkové ovládače Samsung": 2
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Univerzální ovladače > Sharp": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Sharp": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Univerzálne diaľkové ovládače Sharp": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Univerzální ovladače > SONY": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > SONY": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Univerzálne diaľkové ovládače Sony": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > Univerzální ovladače > Toshiba": {
-  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Toshiba": 1
+  "TV, audio, video a foto technika > Diaľkové ovládače > Univerzálne ovládače > Univerzálne diaľkové ovládače Toshiba": 1
  },
  "Druhy > ELEKTRO > DÁLKOVÉ OVLADAČE > VIDEO (VCR)": {
   "TV, audio, video a foto technika > Diaľkové ovládače > Video ovládače": 14
@@ -1671,7 +1671,7 @@
   "Domáce spotrebiče a domácnosť > Káva a príprava nápojov": 2
  },
  "Druhy > ELEKTRO > DOMÁCÍ SPOTŘEBIČE > Sendvičovače": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sendvičovače, hriankovače, vaflovače": 4
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Hriankovače, sendvičovače a vaflovače": 4
  },
  "Druhy > ELEKTRO > DOMÁCÍ SPOTŘEBIČE > Sušičky potravin": {
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sušičky potravín": 2
@@ -1680,13 +1680,13 @@
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Vákuovačky a zváračky fólií": 5
  },
  "Druhy > ELEKTRO > DOMÁCÍ SPOTŘEBIČE > Topinkovače": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sendvičovače, hriankovače, vaflovače": 1
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Hriankovače, sendvičovače a vaflovače": 1
  },
  "Druhy > ELEKTRO > DOMÁCÍ SPOTŘEBIČE > Trouby": {
-  "Domáce spotrebiče a domácnosť > Varenie a pečenie > Sporáky a rúry": 1
+  "Domáce spotrebiče a domácnosť > Varenie a pečenie > Elektrické sporáky": 1
  },
  "Druhy > ELEKTRO > DOMÁCÍ SPOTŘEBIČE > Vaflovače": {
-  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Sendvičovače, hriankovače, vaflovače": 2
+  "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Hriankovače, sendvičovače a vaflovače": 2
  },
  "Druhy > ELEKTRO > DOMÁCÍ SPOTŘEBIČE > Vařiče": {
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče": 4
@@ -1848,37 +1848,37 @@
   "TV, audio, video a foto technika > Televízory": 3
  },
  "Druhy > ELEKTRO > TV stolky a držáky > Držáky monitorů": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 7
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 7
  },
  "Druhy > ELEKTRO > TV stolky a držáky > Držáky projektorů": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 2
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 2
  },
  "Druhy > ELEKTRO > TV stolky a držáky > Držáky reproduktorů": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 1
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 1
  },
  "Druhy > ELEKTRO > TV stolky a držáky > Držáky soundbarů": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 1
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 1
  },
  "Druhy > ELEKTRO > TV stolky a držáky > Nástěnné police": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 1
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 1
  },
  "Druhy > ELEKTRO > TV stolky a držáky > Pevné": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 2
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 2
  },
  "Druhy > ELEKTRO > TV stolky a držáky > Pojízdné": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 1
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 1
  },
  "Druhy > ELEKTRO > TV stolky a držáky > Příslušenství": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 1
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 1
  },
  "Druhy > ELEKTRO > TV stolky a držáky > Pro prohnuté televize": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 2
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 2
  },
  "Druhy > ELEKTRO > TV stolky a držáky > S náklonem": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 10
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 10
  },
  "Druhy > ELEKTRO > TV stolky a držáky > S odsazením a náklonem": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 20
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 20
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Elektroměry a spínací technika": {
   "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Elektromery a spínacia technika": 3
@@ -2499,16 +2499,16 @@
   "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Domové ventilátory": 1
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Gravitační žaluzie a klapky > Gravitační klapky bez kruhového nástavce": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 1
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 1
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Gravitační žaluzie a klapky > Gravitační žaluzie bez nástavce (na omítku)": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 12
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 12
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Gravitační žaluzie a klapky > Gravitační žaluzie s nástavcem (na omítku)": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 3
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 3
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Gravitační žaluzie a klapky > Kovová gravitační žaluzie s nástavcem z hliníku": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 1
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 1
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Krbové ventilátory > Příslušenství pro krbové ventilátory": {
   "Elektro, Smart Home a osvetlenie > Vzduchotechnika": 1
@@ -2517,31 +2517,31 @@
   "Elektro, Smart Home a osvetlenie > Vzduchotechnika": 2
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Mřížky": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 1
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 1
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Mřížky > Kovové mřížky": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 8
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 8
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Mřížky > Mřížka kruhová s nástavcem": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 5
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 5
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Mřížky > Mřížka kruhová s regulovatelným nástavcem": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 2
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 2
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Mřížky > Mřížka se síťkou bez nástavce": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 5
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 5
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Mřížky > Mřížka se síťkou bez nástavce s regulací": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 1
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 1
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Mřížky > Mřížka se síťkou s nástavcem": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 4
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 4
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Mřížky > Mřížka se síťkou s nástavcem a s regulací": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 2
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 2
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Mřížky > Plastové mřížky do dveří": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 1
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 1
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Osoušeče rukou": {
   "Elektro, Smart Home a osvetlenie > Vzduchotechnika": 1
@@ -2601,13 +2601,13 @@
   "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Priemyselné ventilátory": 3
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Talířové ventily a difuzéry > Kovové talířové ventily": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 1
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 1
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Talířové ventily a difuzéry > Plastové talířové difuzéry": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 2
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 2
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Talířové ventily a difuzéry > Plastové talířové ventily": {
-  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Mriežky, žalúzie a klapky": 2
+  "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky": 2
  },
  "Druhy > ELEKTROINSTALAČNÍ MATERIÁL > Ventilační technika > Vzduchovody": {
   "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vzduchovody a tvarovky": 3
@@ -2937,19 +2937,19 @@
   "Energia a napájanie > Fotovoltaika": 38
  },
  "Druhy > FOTOVOLTAIKA > Kabely pro fotovoltaiku > Chráničky": {
-  "Energia a napájanie > Fotovoltaika > Káble a konektory pre fotovoltaiku": 7
+  "Energia a napájanie > Fotovoltaika > Solárne káble a konektory": 7
  },
  "Druhy > FOTOVOLTAIKA > Kabely pro fotovoltaiku > Fotovoltaické kabely": {
-  "Energia a napájanie > Fotovoltaika > Káble a konektory pre fotovoltaiku": 55
+  "Energia a napájanie > Fotovoltaika > Solárne káble a konektory": 55
  },
  "Druhy > FOTOVOLTAIKA > Kabely pro fotovoltaiku > Silové kabely": {
-  "Energia a napájanie > Fotovoltaika > Káble a konektory pre fotovoltaiku": 26
+  "Energia a napájanie > Fotovoltaika > Solárne káble a konektory": 26
  },
  "Druhy > FOTOVOLTAIKA > Konektory pro fotovoltaiku > Kabelová očka": {
-  "Energia a napájanie > Fotovoltaika > Káble a konektory pre fotovoltaiku": 1
+  "Energia a napájanie > Fotovoltaika > Solárne káble a konektory": 1
  },
  "Druhy > FOTOVOLTAIKA > Konektory pro fotovoltaiku > Konektory MC4": {
-  "Energia a napájanie > Fotovoltaika > Káble a konektory pre fotovoltaiku": 17
+  "Energia a napájanie > Fotovoltaika > Solárne káble a konektory": 17
  },
  "Druhy > FOTOVOLTAIKA > Konstrukce pro solární panely > Doplňky a příslušenství": {
   "Energia a napájanie > Fotovoltaika > Konštrukcie pre solárne panely": 13
@@ -3198,28 +3198,28 @@
   "Dielňa, náradie a záhrada > Dielenské vybavenie > Sťahovacie pásky a drobné príslušenstvo": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Baterie k AKU nářadí": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Lepiace a horúcovzdušné pištole": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Nabíječky k AKU nářadí": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Lepiace a horúcovzdušné pištole": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Nůžky AKU": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Lepiace a horúcovzdušné pištole": 2
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 2
  },
  "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Pily > Pily přímočaré": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Lepiace a horúcovzdušné pištole": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Pistole lepící a horkovzdušné > Horkovzdušné pistole": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Lepiace a horúcovzdušné pištole": 3
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 3
  },
  "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Pistole lepící a horkovzdušné > Příslušenství pro tavné pistole": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Lepiace a horúcovzdušné pištole": 3
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 3
  },
  "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Rázové utahováky": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Lepiace a horúcovzdušné pištole": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Vrtačky, akušroubováky": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Lepiace a horúcovzdušné pištole": 2
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 2
  },
  "Druhy > NÁŘADÍ  DÍLNA > Elektronické součástky > Arduino a moduly > Příslušenství Arduino": {
   "Dielňa, náradie a záhrada > Elektronické súčiastky": 28
@@ -3441,94 +3441,94 @@
   "Dielňa, náradie a záhrada > Meracia technika > Testery a skúšačky": 38
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Brusivo > Brusné kotouče": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 7
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 7
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Brusivo > Brusné papíry": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 2
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 2
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Brusivo > Příslušenství": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Drátěné kartáče": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 3
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 3
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Kotouče řezací, pilové, brusné > Kotouče brusné": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 5
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 5
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Kotouče řezací, pilové, brusné > Kotouče lamelové": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 10
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 10
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Kotouče řezací, pilové, brusné > Kotouče lamelové na stopce": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 3
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 3
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Kotouče řezací, pilové, brusné > Kotouče řezací diamantové": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 7
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 7
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Kotouče řezací, pilové, brusné > Kotouče řezací na kov": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 14
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 14
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Nůžky > Nůžky na plech": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Ostatní": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 16
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 16
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Pilníky": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 4
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 4
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Pily > Pilové kotouče na dřevo": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Pily > Pilové kotouče na hliník": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Pily > Pily na dřevo": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 2
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 2
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Pily > Pily na kov": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 2
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 2
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Rotační kartáče": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Vrtáky > Sady vrtáků": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 9
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 9
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Vrtáky > Vrtací korunky": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 6
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 6
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Vrtáky > Vrtáky do betonu": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 3
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 3
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Vrtáky > Vrtáky do dřeva": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 5
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 5
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Vrtáky > Vrtáky do skla": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 3
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 3
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Vrtáky > Vrtáky na kov": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 6
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 6
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Vrtáky > Vykružovací vrtáky": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Závitníky, příslušenství": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 4
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 4
  },
  "Druhy > NÁŘADÍ  DÍLNA > Ochranné pomůcky a oděvy > Brýle": {
-  "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pomôcky a odevy": 2
+  "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pracovné pomôcky": 2
  },
  "Druhy > NÁŘADÍ  DÍLNA > Ochranné pomůcky a oděvy > Chrániče sluchu": {
-  "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pomôcky a odevy": 1
+  "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pracovné pomôcky": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Ochranné pomůcky a oděvy > Kukly a štíty": {
-  "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pomôcky a odevy": 13
+  "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pracovné pomôcky": 13
  },
  "Druhy > NÁŘADÍ  DÍLNA > Ochranné pomůcky a oděvy > Pracovní rukavice": {
-  "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pomôcky a odevy": 17
+  "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pracovné pomôcky": 17
  },
  "Druhy > NÁŘADÍ  DÍLNA > Ochranné pomůcky a oděvy > Reflexní doplňky": {
-  "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pomôcky a odevy": 34
+  "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pracovné pomôcky": 34
  },
  "Druhy > NÁŘADÍ  DÍLNA > Ostatní": {
   "Dielňa, náradie a záhrada > Dielenské vybavenie": 11
@@ -3879,19 +3879,19 @@
   "Cestovanie, šport a outdoor > Posilňovanie a fitness": 21
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Trenažéry > Běžecké pásy": {
-  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Trenažéry": 13
+  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Rotopedy a kardio trenažéry": 13
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Trenažéry > Eliptické trenažéry": {
-  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Trenažéry": 1
+  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Rotopedy a kardio trenažéry": 1
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Trenažéry > Rotopedy": {
-  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Trenažéry": 9
+  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Rotopedy a kardio trenažéry": 9
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Trenažéry > Spinningová kola": {
-  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Trenažéry": 2
+  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Rotopedy a kardio trenažéry": 2
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Trenažéry > Veslařské trenažéry": {
-  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Trenažéry": 1
+  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Rotopedy a kardio trenažéry": 1
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Vibrační plošiny": {
   "Cestovanie, šport a outdoor > Posilňovanie a fitness": 8

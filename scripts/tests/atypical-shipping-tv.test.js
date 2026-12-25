@@ -26,7 +26,7 @@ test('príslušenstvo a produkty mimo kategórie ostanú bez zmeny', () => {
     item('Finlux napájecí kabel 12V', [TV]),
     item('Projektor Kruger&Matz', [TV]),
     item('Sada na čištění obrazovek', [TV]),
-    item('Držiak TV na stenu', ['TV, audio, video a foto technika > TV stolíky a držiaky']),
+    item('Držiak TV na stenu', ['TV, audio, video a foto technika > Držiaky a stojany na TV']),
     item('LED televízor v inej kategórii', ['Iná > Kategória']),
   );
   const { out, count } = applyToXml(xml);
