@@ -1,0 +1,22 @@
+{
+ "id": "Z-20261225-filtre-nove",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "Martin 25. 12.: vyriešiť väčšie veci",
+ "system": "shoptet",
+ "zhrnutie": "28 nových filtrov a 9 rozšírených v kategóriách (chladničky, práčky, umývačky, filamenty, autorádiá, routery, switche, elektrické stanice a ďalšie).",
+ "polozky": [
+  {
+   "typ": "nastavenie",
+   "kod": "parametricke filtre",
+   "url": "https://www.premiumstore.sk/chladnicky/",
+   "polia": {
+    "filtre": {
+     "pred": "záloha eshop-agents/zaloha-2026-12-25-filtre/parametricke-filtre-pred.json",
+     "po": "37 uložených nastavení filtrov"
+    }
+   }
+  }
+ ],
+ "overenie": { "stav": "ok", "kedy": "2026-12-25", "poznamka": "Filtre overené na webe v deviatich kategóriách." }
+}

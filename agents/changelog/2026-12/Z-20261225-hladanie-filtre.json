@@ -1,0 +1,22 @@
+{
+ "id": "Z-20261225-hladanie-filtre",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "Martin 25. 12.: vyriešiť väčšie veci",
+ "system": "sablona",
+ "zhrnutie": "Výsledky hľadania majú filter značky, ceny, skladu, bez príslušenstva a zoradenie.",
+ "polozky": [
+  {
+   "typ": "skript",
+   "kod": "assets/ux/premiumstore-search-rank-20261222.js",
+   "url": "https://www.premiumstore.sk/vyhladavanie/?string=samsung",
+   "polia": {
+    "lišta filtrov": {
+     "pred": "bez filtrov",
+     "po": "značka, cena, zoradenie, iba skladom, bez príslušenstva"
+    }
+   }
+  }
+ ],
+ "overenie": { "stav": "caka", "kedy": "", "poznamka": "" }
+}
