@@ -1,0 +1,37 @@
+{
+ "id": "Z-20261225-kontrola-webu",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Opravy z kontroly celého webu: prázdna kategória má jasnú správu a tlačidlá Hľadať a Zavolať, úvod kategórie začína jej vlastným popisom, popis sa neopakuje dole, obrázok zmazaný na serveri dodávateľa sa v popise nezobrazí, odkazy Zobraziť všetko v hľadaní majú na mobile výšku 44 px.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "dizajn-2027/dizajn.js",
+   "url": "https://www.premiumstore.sk/podvodne-skutre/",
+   "polia": {
+    "úvod a prázdna kategória": {
+     "pred": "prázdne miesto, úvod z textu na konci stránky",
+     "po": "správa s tlačidlami, úvod z popisu kategórie"
+    }
+   }
+  },
+  {
+   "typ": "subor",
+   "kod": "dizajn-2027/dizajn.css",
+   "url": "https://www.premiumstore.sk/vyhladavanie/?string=termostat",
+   "polia": {
+    "odkazy Zobraziť všetko": {
+     "pred": "výška 22 px",
+     "po": "výška 44 px na mobile"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-26",
+  "poznamka": "Pred nasadením: 390 a 1440 px, tri prázdne kategórie, bežné kategórie, hľadanie, výrobok, homepage."
+ }
+}

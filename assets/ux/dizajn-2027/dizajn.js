@@ -305,9 +305,10 @@
   /* ---------- kategória ---------- */
   var RADA_KAT = { '/zavazacie-lodky/': ['Neviete, ktorú loďku vybrať?', 'Povedzte nám, kde chytáte a akú máte vzdialenosť. Prejdeme s vami dosah, nosnosť aj GPS.'] };
   function sklonuj(n) { return n + (n === 1 ? ' produkt' : n > 1 && n < 5 ? ' produkty' : ' produktov'); }
+  function bezSkoku(t) { return t.replace(/\s*Prejsť na produkty\s*↓?\s*$/, ''); }
   function veta(e) {
     var p = e && ($('.pa-intro', e) || $$('p', e).filter(function (x) { return txt(x).length > 30; })[0]);
-    var t = txt(p);
+    var t = bezSkoku(txt(p));
     if (t.length <= 200) return t;
     var v = t.match(/^.{40,200}?[.!?](?=\s)/);
     return v ? v[0] : '';
@@ -350,7 +351,7 @@
       z.sort(function (a, b) { return b[2] - a[2]; });
       if (z.length > 1) ob.parentNode.insertBefore(uzol('<nav class="d7-w d7-cip" aria-label="Príbuzné kategórie">' + z.slice(0, 12).map(function (x) { return '<a href="' + esc(x[1]) + '"' + (x[2] ? ' aria-current="page"' : '') + '>' + esc(x[0]) + '</a>'; }).join('') + '</nav>'), ob);
     }
-    var texty = [druhy, rozc ? null : perex].filter(function (x) { return x && txt(x).length > 60; });
+    var texty = [druhy, rozc || bezSkoku(txt(perex)) === uvod ? null : perex].filter(function (x) { return x && txt(x).length > 60; });
     if (texty.length) {
       var g = uzol('<section class="d7-guide"><div class="d7-w"></div></section>');
       texty.forEach(function (x) { $('.d7-w', g).appendChild(x); });

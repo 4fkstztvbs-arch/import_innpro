@@ -6,7 +6,21 @@
  "system": "sablona",
  "zhrnutie": "Spodné menu na mobile v novom dizajne (Martin schválil 25. 12.): biele, nižšie, modrá len pri aktuálnej stránke. Na výrobku už nezakrýva lištu s tlačidlom Do košíka. Položky a funkcie sú bez zmeny.",
  "polozky": [
-  { "typ": "subor", "kod": "dizajn-2027/dizajn.css", "url": "https://www.premiumstore.sk/", "polia": { "spodné menu": { "pred": "čierna plávajúca lišta 68 px, 12 px od okraja", "po": "biela lišta 58 px na okraji; návrat zmazaním bloku spodné menu na konci súboru" } } }
+  {
+   "typ": "subor",
+   "kod": "dizajn-2027/dizajn.css",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "spodné menu": {
+     "pred": "čierna plávajúca lišta 68 px, 12 px od okraja",
+     "po": "biela lišta 58 px na okraji; návrat zmazaním bloku spodné menu na konci súboru"
+    }
+   }
+  }
  ],
- "overenie": { "stav": "caka", "kedy": "2026-12-25", "poznamka": "Pred nasadením: 320, 390, 820 a 1440 px, úvod, kategória, hľadanie, výrobok, účet, pätička, cookies, panely Kategórie a Hľadať." }
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-25",
+  "poznamka": "Pred nasadením: 320, 390, 820 a 1440 px, úvod, kategória, hľadanie, výrobok, účet, pätička, cookies, panely Kategórie a Hľadať. Živý web overený 25. 12."
+ }
 }
