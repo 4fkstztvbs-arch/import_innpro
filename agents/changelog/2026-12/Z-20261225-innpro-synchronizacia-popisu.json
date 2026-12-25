@@ -1,0 +1,26 @@
+{
+ "id": "Z-20261225-innpro-synchronizacia-popisu",
+ "datum": "2026-12-25",
+ "rola": "obsah",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "V automatickom importe INNPRO vypnutá synchronizácia dlhého popisu (Martin 25. 12.), aby import neprepisoval upravené popisy. Ostatní dodávatelia ju už mali vypnutú.",
+ "polozky": [
+  {
+   "typ": "nastavenie",
+   "kod": "automatický import INNPRO",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "Zahrnúť do aktualizácie: Popis": {
+     "pred": "zapnuté",
+     "po": "vypnuté"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-25",
+  "poznamka": "Po uložení a novom načítaní je vypnutý len Popis, ostatné polia bez zmeny."
+ }
+}
