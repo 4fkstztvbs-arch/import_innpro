@@ -1,0 +1,26 @@
+{
+ "id": "Z-20261225-hladanie-rozcestniky",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Hľadanie: pri 24 bežných výrazoch, kde výsledky nesedeli alebo chýbali (elektrobicykel, predlžovačka, nabíjačka na mobil, hodinky, stojan na tv), sa hore ukáže odkaz na správnu kategóriu.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "premiumstore-search-assist-20261222.js",
+   "url": "https://www.premiumstore.sk/vyhladavanie/?string=elektrobicykel",
+   "polia": {
+    "rozcestník": {
+     "pred": "0 výsledkov a návrh Elektronické súčiastky",
+     "po": "odkaz na Elektrobicykle a cyklotrenažéry"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-26",
+  "poznamka": "Pred nasadením: 40 výrazov, 390 a 1440 px, našeptávač aj stránka výsledkov, všetky cieľové adresy odpovedajú 200."
+ }
+}
