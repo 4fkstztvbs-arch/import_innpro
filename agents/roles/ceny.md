@@ -21,6 +21,8 @@ Martin schválil, aby sa ceny menili automaticky podľa pravidla bez schvaľovan
 - Marža = prirážka z nákupnej ceny s DPH, rovnako ako v importoch (`scripts/heureka-pricing-policy.json`, `minMarkupPct` 5): podlaha = `roundPriceUp(PURCHASE_PRICE * (1 + DPH) * 1,05)`.
 - Produkt bez platnej nákupnej ceny sa vynechá.
 - Referencia trhu = štandardná cena Googlu z Merchant Center. Naša cena nad referenciou o viac ako 1 % sa znižuje smerom k nej, nikdy pod podlahu. Naša cena pod referenciou o viac ako 5 % sa zvyšuje smerom k nej (najvyššia marža, pri ktorej sme stále lacnejší než štandard). V pásme medzi tým sa nemení nič.
+- Prvý týždeň (Martin 25. 12.): len znižovanie; zvyšovanie len pre produkty zo zoznamu `data/market-raise-allowlist.csv` (aspoň 3 kliky za 28 dní), podlaha 8 % (tvrdé minimum 5 %). Nastavenie a vypínač sú v `data/market-rule.json` (`enabled`).
+- Zápis robí `scripts/apply-market-prices.js` vo `finalize-feed` pri každom sync dodávateľa; stav (naposledy použitá cena) je v `data/market-price-state.json`. Referencia je `data/market-benchmark.csv` (offer ID a štandardná cena Googlu, len verejné údaje).
 - Denný limit zmeny: najviac 5 % ceny za deň na produkt, ďalšia zmena toho istého produktu najskôr po 3 dňoch. Limity sú v `config.json` (`limity.ceny*`) a vie ich zmeniť Martin.
 - Zamknuté ceny (`data/price-locks.json`), akcie a výpredaje z InnPro sa nemenia.
 - Pôvodné ceny sa pred každou zmenou uložia do `/mnt/project-files/eshop-agents/changes/ceny/RRRR-MM-DD-povodne.csv`, aby sa dal stav vrátiť.
@@ -29,7 +31,7 @@ Martin schválil, aby sa ceny menili automaticky podľa pravidla bez schvaľovan
 ## Denný beh (06:30)
 
 1. `config.json` (stav musí byť `bezi`).
-2. Merchant Center, Analytika > Ceny, posledných 28 dní: stiahnuť porovnanie všetkých produktov (export) a zapísať podiel lacnejších, podobných a drahších a počet produktov v porovnaní.
+2. Merchant Center, Analytika > Ceny, posledných 28 dní: stiahnuť porovnanie všetkých produktov (export CSV, tlačidlo sťahovania v tabuľke „Zobraziť všetky vaše výrobky“), z neho vytvoriť `data/market-benchmark.csv` (`offer_id,standard_price,date`) a zoznam `data/market-raise-allowlist.csv` (`offer_id` produktov s aspoň 3 klikmi) a nahrať ich na main cez `gh api PUT` z Macu (Martin 25. 12. schválil verejné referenčné ceny v repozitári, bez kliknutí a našich cien). Zapísať podiel lacnejších, podobných a drahších a počet produktov v porovnaní.
 3. Výpočet pravidla (`scripts/market-price-rule.js`, najprv `--nasucho`), súhrn: koľko cien klesne, koľko stúpne, najväčšie zmeny.
 4. Do `/mnt/project-files/eshop-agents/metrics/ceny-trh-RRRR-MM-DD.json` zapísať podiely, počty a súhrn, do `agents/handoffs/RRRR-MM-DD-ceny.md` len percentá a koniec `## Kde pokračovať`. Nákupné ceny, marže a konkrétne ceny do repozitára nepatria (repozitár je verejný).
 5. Jeden riadok pre ranný report (podiely v percentách, počet zmenených cien, zmena oproti včera) poslať hlavnému agentovi.

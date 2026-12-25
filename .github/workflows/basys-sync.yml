@@ -79,6 +79,9 @@ jobs:
       - name: Normalize valid supplier GTINs to EAN-13
         run: node scripts/normalize-truncated-ean.js output/basys.xml
 
+      - name: Pravidlo cien podľa trhu (data/market-rule.json, štandardne vypnuté)
+        run: node scripts/apply-market-prices.js --xml=output/basys.xml
+
       - name: Heureka konverzné pravidlá (scripts/heureka-conversion-rules.json)
         run: node scripts/apply-heureka-conversion-rules.js --xml=output/basys.xml
 
