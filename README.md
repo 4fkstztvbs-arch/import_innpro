@@ -30,7 +30,6 @@ Presné časy behov sú v `on.schedule` jednotlivých workflowov (zdroj pravdy).
 
 ## Dokumentácia (`docs/`)
 - [dodavatelia.md](docs/dodavatelia.md) – nastavenie, secrets, obrázky cez proxy, filtre, Bose/WiiM/ATOS/Penta špecifiká
-- [heureka.md](docs/heureka.md) – automatické ceny a recenzie
 - [omega.md](docs/omega.md) – faktúry, príjemky, naskladnenie, Omega cards API
 - [dns-premiumstore.md](docs/dns-premiumstore.md) – DNS a rollback
 - [audit-fixes-20261003.md](docs/audit-fixes-20261003.md), [vypredajovy-agent-pilot.md](docs/vypredajovy-agent-pilot.md)
