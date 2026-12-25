@@ -14,6 +14,11 @@ on:
         description: 'Počet produktov od začiatku zoznamu (prázdne = všetky)'
         required: false
         default: '50'
+      model:
+        description: 'Model (skuska = oba modely, výsledok bokom, strop platí pre každý)'
+        type: choice
+        options: [skuska, haiku, sonnet]
+        default: skuska
 
 permissions:
   contents: write
@@ -38,7 +43,15 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           USD: ${{ inputs.usd }}
           PRODUKTY: ${{ inputs.produkty }}
-        run: node scripts/preklad-popisov.js prelozit "--usd=$USD" ${PRODUKTY:+"--produkty=$PRODUKTY"}
+          MODEL: ${{ inputs.model }}
+        run: |
+          if [ "$MODEL" = skuska ]; then
+            for m in haiku sonnet; do
+              node scripts/preklad-popisov.js prelozit "--usd=$USD" "--model=$m" --skuska ${PRODUKTY:+"--produkty=$PRODUKTY"}
+            done
+          else
+            node scripts/preklad-popisov.js prelozit "--usd=$USD" "--model=$MODEL" ${PRODUKTY:+"--produkty=$PRODUKTY"}
+          fi
       - name: Uložiť preklady
         if: always() && steps.preklad.outcome != 'skipped'
         run: |
