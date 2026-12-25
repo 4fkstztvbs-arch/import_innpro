@@ -25,8 +25,15 @@ function rewriteBlock(block, tag, wrapTag, stats) {
     p.values.map((v) => `    <VALUE>${cdata(v)}</VALUE>\n`).join('') + `  </${tag}>`).join('\n');
 }
 
+// Zástupné texty dodávateľov (poľské „brak_long_desc“, „Slovenský obsah sa pripravuje“) zákazníkovi nič nepovedia.
+const PLACEHOLDER = /<div class="long_desc">\s*brak_long_desc\s*<\/div>|brak_(?:long|short)_desc|Popis produktu je momentálne k dispozícii v angličtine\. Slovenský obsah sa pripravuje\./g;
+function cleanPlaceholders(item) {
+  return item.replace(/<(SHORT_DESCRIPTION|DESCRIPTION)>[\s\S]*?<\/\1>/g, (block) => block.replace(PLACEHOLDER, ''));
+}
+
 function normalizeItem(item, stats) {
   let out = item.replace(/<WARRANTY>\s*(\d+)\s*<\/WARRANTY>/, (m, w) => `<WARRANTY>${fixWarranty(w)}</WARRANTY>`);
+  out = cleanPlaceholders(out);
   for (const [wrap, tag] of [['TEXT_PROPERTIES', 'TEXT_PROPERTY'], ['INFORMATION_PARAMETERS', 'INFORMATION_PARAMETER']]) {
     const re = new RegExp(`<${wrap}>([\\s\\S]*?)</${wrap}>`);
     const m = out.match(re);

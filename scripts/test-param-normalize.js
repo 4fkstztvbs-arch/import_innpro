@@ -31,3 +31,20 @@ test('farby sa píšu malými písmenami', () => {
   assert.strictEqual(normalizeValue('Farba', 'Biela'), 'biela');
   assert.strictEqual(normalizeValue('Farba', 'RGBW'), 'RGBW');
 });
+
+test('Pro v názve modelu sa neprekladá, predložka áno', () => {
+  assert.strictEqual(normalizeValue('Kompatibilita', 'iPhone 15 Pro Max'), 'iPhone 15 Pro Max');
+  assert.strictEqual(normalizeValue('Značka', 'Bose Pro'), 'Bose Pro');
+  assert.strictEqual(normalizeValue('Použitie', 'Pro děti'), 'Pre děti');
+  assert.strictEqual(normalizeValue('Použitie', 'kryt pro telefon'), 'kryt pre telefon');
+});
+
+test('poľské názvy a hodnoty sa preložia, interné sa vynechajú', () => {
+  assert.deepStrictEqual(normalizeParams([{ name: 'Moc zasilacza', values: ['Sieciowe'] }, { name: 'Pobierz instrukcję', values: ['https://x'] }, { name: 'Druh', values: ['Przewodnictwo_kostne'] }]),
+    [{ name: 'Typ napájania', values: ['Sieťové'] }, { name: 'Druh', values: ['Kostné vedenie'] }]);
+});
+
+test('zástupné texty dodávateľov sa do feedu nedostanú', () => {
+  const out = normalizeItem('<SHOPITEM><SHORT_DESCRIPTION>brak_long_desc</SHORT_DESCRIPTION><DESCRIPTION><div class="long_desc">\nbrak_long_desc\n</div><p>Text</p></DESCRIPTION></SHOPITEM>', { before: 0, after: 0 });
+  assert.strictEqual(out, '<SHOPITEM><SHORT_DESCRIPTION></SHORT_DESCRIPTION><DESCRIPTION><p>Text</p></DESCRIPTION></SHOPITEM>');
+});
