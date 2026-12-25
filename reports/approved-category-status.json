@@ -2,7 +2,7 @@
   "minimum": 8,
   "totalProducts": 33567,
   "matchedRules": 1817,
-  "changedProducts": 114,
+  "changedProducts": 113,
   "rejected": [
     {
       "supplier": "atos",
@@ -4414,22 +4414,8 @@
   ],
   "categoryDrifts": [
     {
-      "supplier": "innpro",
-      "code": "073522",
-      "reason": "Reviewed product moved outside its approved scope",
-      "feedCategories": [
-        "Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony"
-      ],
-      "approvedCurrent": [
-        "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery"
-      ],
-      "approvedProposed": [
-        "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery"
-      ]
-    },
-    {
       "supplier": "penta",
-      "code": "65526100",
+      "code": "65526105",
       "reason": "Reviewed product moved outside its approved scope",
       "feedCategories": [
         "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
@@ -4443,7 +4429,7 @@
     },
     {
       "supplier": "penta",
-      "code": "65526105",
+      "code": "65526100",
       "reason": "Reviewed product moved outside its approved scope",
       "feedCategories": [
         "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
@@ -4485,7 +4471,7 @@
     },
     {
       "supplier": "penta",
-      "code": "65526109",
+      "code": "65526108",
       "reason": "Reviewed product moved outside its approved scope",
       "feedCategories": [
         "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
@@ -4499,7 +4485,7 @@
     },
     {
       "supplier": "penta",
-      "code": "65526108",
+      "code": "65526109",
       "reason": "Reviewed product moved outside its approved scope",
       "feedCategories": [
         "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače"
