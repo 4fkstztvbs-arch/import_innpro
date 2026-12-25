@@ -12,6 +12,7 @@ Systém sa spúšťa slovom **ZACNI** od Martina a zastavuje slovom **STOP** (po
 | SEO | Organické vyhľadávanie: titulky, meta, kategórie, interné prelinkovanie, technické SEO, poradňa | [roles/seo.md](roles/seo.md) |
 | Obsah | Produktové stránky: názvy, popisy, parametre, fotografie, FAQ | [roles/obsah.md](roles/obsah.md) |
 | Šéfredaktor | Poradňa: pravidelné SEO a AI články (čo kúpiť v mesiaci, novinky, recenzie, návody) | [roles/sefredaktor.md](roles/sefredaktor.md) |
+| Ceny | Denné porovnanie cien s trhom (Merchant Center) a úprava cien podľa pravidla s minimálnou maržou | [roles/ceny.md](roles/ceny.md) |
 | UX a konverzie | Správanie zákazníkov, šablóna, košík, A/B testy na webe | [roles/ux-cro.md](roles/ux-cro.md) |
 | Reklama | Heureka, Shoptet kampane a Google Ads: analýza a návrhy na schválenie | [roles/reklama.md](roles/reklama.md) |
 | Meranie | Nezávislé čísla, poistky, vyhodnotenie experimentov, kontrola trvanlivosti zápisov | [roles/meranie.md](roles/meranie.md) |

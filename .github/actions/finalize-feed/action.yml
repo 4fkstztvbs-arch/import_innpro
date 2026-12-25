@@ -16,6 +16,12 @@ runs:
       shell: bash
       run: node scripts/check-feed-size.js
 
+    - name: Pravidlo cien podľa trhu (data/market-rule.json, štandardne vypnuté)
+      shell: bash
+      env:
+        SUPPLIER: ${{ inputs.supplier }}
+      run: node scripts/apply-market-prices.js --xml="output/$SUPPLIER.xml"
+
     - name: Apply supplier-aware CTR SEO overrides (inactive by default)
       shell: bash
       run: node scripts/apply-seo-overrides.js --write
