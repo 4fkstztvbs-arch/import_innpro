@@ -1,0 +1,17 @@
+{
+ "id": "Z-20261225-hladanie-prekrytie",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Oprava hladania v novom dizajne: siva vrstva Shoptetu (body.search-focused::before) lezala nad vysledkami a nedalo sa na ne kliknut. Vrstva je vypnuta, nasepkavac ma farby noveho dizajnu. Navrat: odstranit cast nasepkavac v dizajn-2027/dizajn.css.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "dizajn-2027/dizajn.css",
+   "url": "https://www.premiumstore.sk/",
+   "polia": { "styl": { "pred": "vrstva stmavenia nad vysledkami hladania", "po": "bez vrstvy, vysledky sa daju stlacit" } }
+  }
+ ],
+ "overenie": { "stav": "caka", "kedy": "2026-12-25", "poznamka": "Po nasadeni vyskusat klik na produkt, kategoriu a vsetky vysledky na mobile a pocitaci." }
+}
