@@ -146,7 +146,17 @@ for (const file of fs.readdirSync(OUT_DIR).filter((f) => f.endsWith('.xml'))) {
         seen.add(key);
         return `${indent}<CATEGORY><![CDATA[${target}]]></CATEGORY>\n`;
       });
-    return changed ? rebuilt : item;
+    // Hlavná kategória musí ukazovať na tú istú preloženú cestu, inak by ju import založil znova.
+    const sHlavnou = rebuilt.replace(/(<DEFAULT_CATEGORY(?:\s[^>]*)?><!\[CDATA\[)([\s\S]*?)(\]\]><\/DEFAULT_CATEGORY>)/,
+      (whole, start, raw, end) => {
+        const category = raw.trim();
+        const prelozene = known.has(normalize(category)) ? null : prelozit(category);
+        if (!prelozene) return whole;
+        changed = true;
+        totalTranslated++;
+        return start + prelozene + end;
+      });
+    return changed ? sHlavnou : item;
   });
 
   if (out !== xml) fs.writeFileSync(filePath, out);

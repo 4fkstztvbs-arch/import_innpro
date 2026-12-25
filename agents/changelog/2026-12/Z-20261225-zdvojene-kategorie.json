@@ -1,0 +1,12 @@
+{
+ "id": "Z-20261225-zdvojene-kategorie",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "Zlúčenie 186 zdvojených kategórií do pôvodných (Martin schválil 25. 12.). Feedy používajú názvy pôvodných kategórií, zdvojené sa skryjú a ich adresy presmerujú. Nič sa nemaže.",
+ "polozky": [
+  { "typ": "kategoria", "kod": "175 premenovaných ciest vo feedoch", "url": "https://www.premiumstore.sk/ventilatory/", "polia": { "cesta kategórie": { "pred": "data/stary-novy-strom.json (kľúče)", "po": "data/stary-novy-strom.json (hodnoty)" } } }
+ ],
+ "overenie": { "stav": "caka", "kedy": "2026-12-26", "poznamka": "Na kópii feedov: zaradenie všetkých 33 804 výrobkov ostalo rovnaké, len pod pôvodným názvom kategórie." }
+}

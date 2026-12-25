@@ -22,13 +22,13 @@
     "Inteligentná domácnosť": "Elektro, Smart Home a osvetlenie",
     "Malé domáce spotrebiče": "Domáce spotrebiče a domácnosť",
     "Náradie": "Dielňa, náradie a záhrada",
-    "Kancelária": "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola",
+    "Kancelária": "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelárske a školské potreby",
     "Príslušenstvo pre automobily": "Auto-moto",
     "Záhrada": "Dielňa, náradie a záhrada",
     "Energia": "Energia a napájanie",
     "Zdravie a krása": "Zdravie a starostlivosť",
     "Zvieratá": "Chovateľské potreby",
-    "Matka a dieťa": "Zdravie a starostlivosť > Matka a dieťa",
+    "Matka a dieťa": "Zdravie a starostlivosť > Odsávačky mlieka a pomôcky na kŕmenie",
     "šport": "Cestovanie, šport a outdoor",
     "Outdoor": "Cestovanie, šport a outdoor > Turistika a outdoor",
     "Hračky": "Cestovanie, šport a outdoor > Hračky",
@@ -51,11 +51,11 @@
     "Malé domáce spotrebiče > Fritézy": "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Horúcovzdušné fritézy a multifunkčné hrnce",
     "Malé domáce spotrebiče > Mixéry": "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače",
     "Malé domáce spotrebiče > Elektrické kanvice": "Domáce spotrebiče a domácnosť > Káva a príprava nápojov",
-    "Malé domáce spotrebiče > Ventilátory": "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Ventilátory",
-    "Malé domáce spotrebiče > Zvlhčovače vzduchu > Zvlhčovače vzduchu": "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu",
-    "Malé domáce spotrebiče > Zvlhčovače vzduchu > Náhradné diely": "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu",
-    "Malé domáce spotrebiče > Čističky vzduchu": "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu",
-    "Malé domáce spotrebiče > Vykurovanie a klimatizácia": "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Vykurovanie a ohrev vody > Ohrievače a vykurovacie telesá",
+    "Malé domáce spotrebiče > Ventilátory": "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Ventilátory",
+    "Malé domáce spotrebiče > Zvlhčovače vzduchu > Zvlhčovače vzduchu": "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Čističky a zvlhčovače vzduchu",
+    "Malé domáce spotrebiče > Zvlhčovače vzduchu > Náhradné diely": "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Čističky a zvlhčovače vzduchu",
+    "Malé domáce spotrebiče > Čističky vzduchu": "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Čističky a zvlhčovače vzduchu",
+    "Malé domáce spotrebiče > Vykurovanie a klimatizácia": "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Vykurovanie a ohrev vody > Ohrievače a vykurovacie telesá",
     "Malé domáce spotrebiče > Naparovače odevov": "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Žehličky",
     "Malé domáce spotrebiče > Varné platne": "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče",
     "Malé domáce spotrebiče > Ostatné": "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Ostatné domáce spotrebiče",
@@ -92,7 +92,7 @@
     "Fotovoltaika a energie/Napájacie zdroje/Powerbanky": "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Powerbanky"
   },
   "categorySubRulesByName": {
-    "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna": [
+    "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač": [
       {
         "category": "TPU filamenty",
         "pattern": "(?=.*\\bTPU\\b)(?=.*(?:filament|vlákno))"

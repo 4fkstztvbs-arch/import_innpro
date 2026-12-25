@@ -90,10 +90,10 @@
   "Cestovanie, šport a outdoor > Príslušenstvo pre drony": 52
  },
  "Energia > Elektrické stanice > Elektrické stanice": {
-  "Energia a napájanie > Prenosné elektrické stanice": 20
+  "Energia a napájanie > Prenosné nabíjacie stanice": 20
  },
  "Energia > Elektrické stanice > Príslušenstvo": {
-  "Energia a napájanie > Prenosné elektrické stanice": 19
+  "Energia a napájanie > Prenosné nabíjacie stanice": 19
  },
  "Energia > Fotovoltaické panely > Balkónové systémy": {
   "Energia a napájanie > Fotovoltaika": 1
@@ -375,7 +375,7 @@
   "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Dokovacie stanice": 8
  },
  "IT príslušenstvo > Držiaky na TV": {
-  "TV, audio, video a foto technika > TV stolíky a držiaky": 17
+  "TV, audio, video a foto technika > Držiaky a stojany na TV": 17
  },
  "IT príslušenstvo > Externé zvukové karty": {
   "Počítače, mobily a tablety > Monitory a PC periférie > PC periférie": 5
@@ -414,7 +414,7 @@
   "Počítače, mobily a tablety > Disky a pamäťové médiá > USB kľúče": 12
  },
  "IT príslušenstvo > Predlžovacie káble": {
-  "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Predlžovacie a rozbočovacie zásuvky k PC": 3
+  "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Rozbočovacie zásuvky s USB portmi": 3
  },
  "IT príslušenstvo > Prenosné monitory": {
   "Počítače, mobily a tablety > Monitory a PC periférie > Monitory > Prenosné monitory": 82
@@ -450,13 +450,13 @@
   "Počítače, mobily a tablety > Monitory a PC periférie > Webkamery": 46
  },
  "Kancelária > Fototlačiarne": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 17
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelárske a školské potreby": 17
  },
  "Kancelária > Tlačiarne štítkov > Štítky": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 28
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelárske a školské potreby": 28
  },
  "Kancelária > Tlačiarne štítkov > Tlačiarne štítkov": {
-  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelária a škola": 14
+  "Počítače, mobily a tablety > Tlačiarne a kancelárske vybavenie > Kancelárske a školské potreby": 14
  },
  "Kreatívne technológie > 3D skenery": {
   "3D tlač a digitálna výroba > 3D skenery": 34
@@ -474,7 +474,7 @@
   "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Príslušenstvo k 3D tlačiarňam": 102
  },
  "Kreatívne technológie > 3D tlač > Vlákna": {
-  "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna": 697
+  "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač": 697
  },
  "Kreatívne technológie > 3D tlač > Živice": {
   "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Živice pre 3D tlač": 34
@@ -489,7 +489,7 @@
   "3D tlač a digitálna výroba > Laserové gravírovacie a rezacie stroje": 33
  },
  "Kreatívne technológie > Potlač textilu": {
-  "3D tlač a digitálna výroba > Tlačiarne a lisy na potlač textilu": 79
+  "3D tlač a digitálna výroba > Lisy na potlač textilu": 79
  },
  "Kreatívne technológie > Príslušenstvo pre 3D skenery": {
   "(bez pravidla)": 3
@@ -501,7 +501,7 @@
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Upratovacie pomôcky": 15
  },
  "Malé domáce spotrebiče > Čističky vzduchu": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 13
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Čističky a zvlhčovače vzduchu": 13
  },
  "Malé domáce spotrebiče > Fritézy": {
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Horúcovzdušné fritézy a multifunkčné hrnce": 4
@@ -537,7 +537,7 @@
   "Domáce spotrebiče a domácnosť > Varenie a pečenie > Varné dosky": 5
  },
  "Malé domáce spotrebiče > Pre dieťa": {
-  "Zdravie a starostlivosť > Matka a dieťa": 5
+  "Zdravie a starostlivosť > Odsávačky mlieka a pomôcky na kŕmenie": 5
  },
  "Malé domáce spotrebiče > Teplomery": {
   "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Teplomery": 19
@@ -546,7 +546,7 @@
   "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Grily, pekárne, variče": 15
  },
  "Malé domáce spotrebiče > Ventilátory": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Ventilátory": 5
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Ventilátory": 5
  },
  "Malé domáce spotrebiče > Vysávače > Náhradné diely": {
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 176
@@ -564,25 +564,25 @@
   "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače": 26
  },
  "Malé domáce spotrebiče > Zvlhčovače vzduchu > Náhradné diely": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 14
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Čističky a zvlhčovače vzduchu": 14
  },
  "Malé domáce spotrebiče > Zvlhčovače vzduchu > Zvlhčovače vzduchu": {
-  "Domáce spotrebiče a domácnosť > Klíma, vzduch a vykurovanie > Čističky a zvlhčovače vzduchu": 3
+  "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Čističky a zvlhčovače vzduchu": 3
  },
  "Matka a dieťa > Detská izba > Osvetlenie": {
-  "Zdravie a starostlivosť > Matka a dieťa": 2
+  "Zdravie a starostlivosť > Odsávačky mlieka a pomôcky na kŕmenie": 2
  },
  "Matka a dieťa > Elektronické príslušenstvo > Slúchadlá a reproduktory": {
-  "Zdravie a starostlivosť > Matka a dieťa": 3
+  "Zdravie a starostlivosť > Odsávačky mlieka a pomôcky na kŕmenie": 3
  },
  "Matka a dieťa > Kŕmenie dieťaťa": {
-  "Zdravie a starostlivosť > Matka a dieťa": 6
+  "Zdravie a starostlivosť > Odsávačky mlieka a pomôcky na kŕmenie": 6
  },
  "Matka a dieťa > Odsávačky mlieka a masážne prístroje > Odsávačky mlieka": {
-  "Zdravie a starostlivosť > Matka a dieťa": 3
+  "Zdravie a starostlivosť > Odsávačky mlieka a pomôcky na kŕmenie": 3
  },
  "Náradie > Brúsky": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 1
  },
  "Náradie > Meracie nástroje": {
   "Dielňa, náradie a záhrada > Meracia technika": 324
@@ -591,7 +591,7 @@
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie": 19
  },
  "Náradie > Rezacie nástroje": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 3
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 3
  },
  "Náradie > Skrutkovače": {
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie > Skrutkovače, bity a imbusy": 6
@@ -603,10 +603,10 @@
   "Dielňa, náradie a záhrada > Dielenské vybavenie": 4
  },
  "Náradie > Vrtáky a skrutkovače": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Náradie pre brúsenie, vŕtanie, rezanie a pilovanie": 2
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 2
  },
  "Náradie > Výtlačné a kartušové pištole": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Lepiace a horúcovzdušné pištole": 1
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 1
  },
  "Náradie > Wykrywacze metalu": {
   "Dielňa, náradie a záhrada > Meracia technika > Detektory a lokátory": 9
@@ -837,7 +837,7 @@
   "Cestovanie, šport a outdoor > Posilňovanie a fitness > Elektrické bežecké pásy": 31
  },
  "šport > Elektrické bicykle": {
-  "Cestovanie, šport a outdoor > Elektrické bicykle a cyklotrenažéry": 11
+  "Cestovanie, šport a outdoor > Elektrobicykle a cyklotrenažéry": 11
  },
  "šport > Exoskelety": {
   "(bez pravidla)": 1
@@ -873,10 +873,10 @@
   "Cestovanie, šport a outdoor > Príslušenstvo pre bicykle": 4
  },
  "šport > Stacionárne Bicykle": {
-  "Cestovanie, šport a outdoor > Stacionárne bicykle": 8
+  "Cestovanie, šport a outdoor > Rotopedy a stacionárne bicykle": 8
  },
  "šport > SUP dosky": {
-  "Cestovanie, šport a outdoor > SUP dosky": 19
+  "Cestovanie, šport a outdoor > Paddleboardy a SUP dosky": 19
  },
  "šport > Turizmus": {
   "Cestovanie, šport a outdoor > Turistika a outdoor": 1
@@ -888,7 +888,7 @@
   "Dielňa, náradie a záhrada > Záhrada a bazén": 12
  },
  "Záhrada > Zariadenia na čistenie bazénov": {
-  "Dielňa, náradie a záhrada > Záhrada a bazén > Zariadenia na čistenie bazénov": 31
+  "Dielňa, náradie a záhrada > Záhrada a bazén > Roboty na čistenie bazénov": 31
  },
  "Záhrada > Zavlažovacie systémy": {
   "Dielňa, náradie a záhrada > Záhrada a bazén > Záhradné zavlažovacie systémy": 54

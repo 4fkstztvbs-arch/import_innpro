@@ -43,7 +43,7 @@ test('all InnPro TPU filaments retain their approved subcategory in nightly corr
  const cfg=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/product-category-corrections.json'),'utf8'));
  const known=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/known-categories.json'),'utf8'));
  const codes=['079801','079802','079803','079804','079805','085247','086696','086697','086698','086699','086700','086701','086702','086703','086704'];
- const parent='3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna';
+ const parent='3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač';
  const target=parent+' > TPU filamenty';
  const rules=cfg.products.filter(r=>r.supplier==='innpro'&&codes.includes(r.code));
  assert.deepEqual(rules.map(r=>r.code).sort(),codes.slice().sort());
@@ -60,7 +60,7 @@ test('new InnPro filament SKUs are classified by material; ambiguous or unknown 
  const source=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/product-category-corrections.json'),'utf8'));
  const known=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/known-categories.json'),'utf8'));
  const automaticCategoryRules=source.automaticCategoryRules;
- const parent='3D tlač a digitálna výroba > 3D tlačiarne a materiály > Tlačové struny a vlákna';
+ const parent='3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač';
  const target=material=>parent+' > '+material;
  const products=[
   ['NEW-TPU','9000000000001','New TPU filament 95A','TPU filamenty'],
