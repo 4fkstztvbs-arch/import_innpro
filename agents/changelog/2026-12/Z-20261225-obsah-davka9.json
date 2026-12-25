@@ -1,0 +1,83 @@
+{
+ "id": "Z-20261225-obsah-davka9",
+ "datum": "2026-12-25",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad českých popisov troch produktov z úlohy ux-cro (TP-Link AX12, TCL 32S5L, Avenli 24175EU)",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "KB_100001956886",
+   "guid": "76cf4dd6-e792-11f1-bb9e-bc24110eff41",
+   "model": "TP-Link Archer AX12",
+   "polia": {
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "KB_100002206315",
+   "guid": "879d02f6-e85b-11f1-998e-bc2411e8af0e",
+   "model": "TCL 32S5L",
+   "polia": {
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_LEC-24175EU",
+   "guid": "54fcfe60-93dc-11f1-8393-bc2411833e01",
+   "model": "Avenli 24175EU",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "xmlFeedName": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "K-B produkty (AX12, TCL) overiť po nočnom importe, môže prepísať popis",
+ "navrat": "pôvodné hodnoty v histórii Shoptetu"
+}
