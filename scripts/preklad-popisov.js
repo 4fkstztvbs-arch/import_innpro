@@ -1,14 +1,18 @@
 // Preloží chýbajúce bloky českých popisov cez Claude API (dávkové spracovanie) a uloží ich do pamäte prekladov.
 //   node scripts/preklad-popisov.js stav                              – koľko blokov chýba (nič neplatí)
-//   node scripts/preklad-popisov.js prelozit --usd=5 [--produkty=50]  – preloží, kým neminie strop
+//   node scripts/preklad-popisov.js prelozit --usd=5 [--model=haiku|sonnet] [--produkty=50] [--skuska]  – preloží, kým neminie strop
 // Kódy produktov sú v data/preklady/kody.json (najprv najnavštevovanejšie, potom skladom, potom ostatné), texty sa berú z output/atos.xml a output/kb.xml.
 const fs = require('fs');
 const path = require('path');
 const P = require('./lib/preklad-popisov');
 
 const ROOT = path.join(__dirname, '..');
-const MODEL = 'claude-sonnet-5-6';
-const PRICE = { in: 1 / 1e6, out: 5 / 1e6 }; // USD za token v dávkovom režime
+// Ceny v USD za milión tokenov v dávkovom režime.
+const MODELS = {
+  haiku: { id: 'claude-haiku-5-5', in: 0.05, out: 0.25 },
+  sonnet: { id: 'claude-sonnet-5-6', in: 1, out: 5 },
+};
+let model = MODELS.sonnet;
 const CHUNK = 5000; // znakov zdrojového textu na požiadavku
 
 const SYSTEM = `Si odborný prekladateľ z češtiny do slovenčiny pre internetový obchod s elektronikou, náradím a domácimi potrebami.
@@ -76,7 +80,7 @@ function chunk(texts, size = CHUNK) {
 const request = (id, texts) => ({
   custom_id: id,
   params: {
-    model: MODEL,
+    model: model.id,
     max_tokens: 16000,
     output_config: { effort: 'low', format: { type: 'json_schema', schema: SCHEMA } },
     system: SYSTEM,
@@ -87,7 +91,7 @@ const request = (id, texts) => ({
 // Horný odhad ceny požiadavky pred odoslaním (čeština má asi 2,2 znaku na token, k výstupu rezerva na úvahu).
 const estimate = (texts) => {
   const tok = texts.reduce((a, t) => a + t.length / 2.2 + 12, 0);
-  return (tok + 1100) * PRICE.in + tok * 1.3 * PRICE.out;
+  return ((tok + 1100) * model.in + tok * 1.3 * model.out) / 1e6;
 };
 
 // Zapíše dobré preklady do pamäte, vráti zoznam zamietnutých s dôvodom.
@@ -124,7 +128,7 @@ async function runBatch(client, groups, mem) {
       continue;
     }
     const u = r.result.message.usage;
-    usd += (u.input_tokens + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0)) * PRICE.in + u.output_tokens * PRICE.out;
+    usd += (u.input_tokens + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0)) * model.in / 1e6 + u.output_tokens * model.out / 1e6;
     bad.push(...accept(g, r.result.message, mem));
   }
   return { bad, usd };
@@ -136,7 +140,12 @@ async function main() {
   const feeds = readFeeds();
   let codes = JSON.parse(fs.readFileSync(path.join(P.DIR, 'kody.json'), 'utf8')).filter((c) => feeds.has(c));
   if (opt.produkty) codes = codes.slice(0, +opt.produkty);
-  const mem = P.loadMemory();
+  if (opt.model && !MODELS[opt.model]) throw new Error(`Neznámy model ${opt.model}`);
+  model = MODELS[opt.model || 'sonnet'];
+  // --skuska uloží výsledok bokom, do spoločnej pamäte sa nedostane.
+  const outDir = 'skuska' in opt ? path.join(P.DIR, 'skuska', opt.model || 'sonnet') : P.DIR;
+  const memDir = 'skuska' in opt ? outDir : path.join(P.DIR, 'pamat');
+  const mem = P.loadMemory(memDir);
   let todo = missingBlocks(codes, feeds, P.makeLookup(mem));
   console.log(`Produkty: ${codes.length}, chýbajúce bloky: ${todo.length}, znaky: ${todo.reduce((a, t) => a + t.length, 0)}, horný odhad: ${chunk(todo).reduce((a, g) => a + estimate(g), 0).toFixed(2)} USD`);
   if (cmd !== 'prelozit') return;
@@ -160,13 +169,14 @@ async function main() {
       spent += usd;
       rejected.push(...bad);
       groups = groups.slice(n);
-      P.saveMemory(mem);
+      P.saveMemory(mem, memDir);
       console.log(`Minuté ${spent.toFixed(2)} USD, v pamäti ${mem.size} blokov, zamietnuté ${rejected.length}`);
       if (bad.length > 200 && bad.length > 0.5 * todo.length) throw new Error(`Väčšina blokov zamietnutá: ${bad[0].err.join(', ')}`);
     }
     todo = rejected.map((x) => x.src);
   }
-  fs.writeFileSync(path.join(P.DIR, 'zamietnute.json'), `${JSON.stringify(rejected.slice(0, 3000), null, 1)}\n`);
+  fs.mkdirSync(outDir, { recursive: true });
+  fs.writeFileSync(path.join(outDir, 'zamietnute.json'), `${JSON.stringify(rejected.slice(0, 3000), null, 1)}\n`);
 }
 
 module.exports = { chunk, accept, missingBlocks, readFeeds, request, estimate };
