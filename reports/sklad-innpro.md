@@ -1,9 +1,9 @@
 # Sklad — InnPro
 
-Kontrola z 2026-12-25 20:59 UTC.
+Kontrola z 2026-12-25 23:31 UTC.
 
-Produktov v full.xml: **7833**, z toho 6157 má záznam aj v light.xml.
-Dostupnosť: Skladom 6139, ostatné 1694 (tie sa do XML nezapisujú, INNPRO_EXCLUDE_UNAVAILABLE=1).
+Produktov v full.xml: **7833**, z toho 6159 má záznam aj v light.xml.
+Dostupnosť: Skladom 6141, ostatné 1692 (tie sa do XML nezapisujú, INNPRO_EXCLUDE_UNAVAILABLE=1).
 
 ## quantity="-1" — 0 produktov
 
@@ -26,7 +26,7 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `018690` | Vodotesný batoh na fotoaparát Puluz PU5011B (čierny) | Skladom | 201 | 31.12.2026 |
 | `018800` | Baterka Superfire F3-L2 – 570 lm, 260 m, 5 režimov, fun | Skladom | 13 | 08.02.2027 |
 | `019895` | Duálna inteligentná zástrčka WiFi Gosund SP211 3500W, T | Dostupné od 09.02.2027 | null | 09.02.2027 |
-| `019498` | Sada nálepiek a držiakov Puluz pre bodové kamery (vráta | Skladom | 280 | 01.03.2027 |
+| `019498` | Sada nálepiek a držiakov Puluz pre bodové kamery (vráta | Skladom | 279 | 01.03.2027 |
 | `019497` | Čelenka Puluz s držiakom športovej kamery (napr. Osmo A | Skladom | 146 | 01.03.2027 |
 | `019499` | Držiak J-Hook Puluz pre športové kamery (DJI, GoPro, In | Skladom | 92 | 08.02.2027 |
 | `019505` | Skladacie mäkké svetlo s bleskom Puluz PU5120 20cm | Skladom | 48 | 21.01.2027 |
@@ -35,7 +35,7 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `019511` | LED lampa Puluz pre fotoaparát 860 lúmenov | Skladom | 57 | 31.12.2026 |
 | `019954` | Príslušenstvo Puluz Ultimate Combo Kits pre športové ka | Skladom | 91 | 31.12.2026 |
 | `019957` | Sada 20 kusov príslušenstva Puluz pre športové kamery ( | Skladom | 11 | 31.12.2026 |
-| `020510` | Nočné svetlo so senzorom Yeelight Sensor Plug-in | Skladom | 6121 | 11.03.2027 |
+| `020510` | Nočné svetlo so senzorom Yeelight Sensor Plug-in | Skladom | 6117 | 11.03.2027 |
 | `020292` | Príslušenstvo Puluz Ultimate Combo Kits pre športové ka | Skladom | 17 | 21.01.2027 |
 | `022727` | Fotografický beztienový svetelný panel Puluz PU5138 100 | Skladom | 88 | 31.12.2026 |
 | `022737` | Mikrofón Puluz PU425 1,5 m USB-C / Type-C | Skladom | 71 | 08.02.2027 |
@@ -182,12 +182,12 @@ a podmienka v transform-innpro.js sa musí zmeniť.
 | `036073` | Čelovka Superfire HL58 – 350 lm, USB, 3 režimy, 200 m | Dostupné od 31.12.2026 | null | 31.12.2026 |
 | `036077` | Čelovka Superfire HL23 – 220 lm, USB-C, powerbanka | Skladom | 40 | 08.02.2027 |
 | `036059` | Baterka Superfire L6-U – 1480 lm, 330 m, 5 režimov, 20W | Skladom | 8 | 09.02.2027 |
-| `035184` | Misky pre psy a mačky Petkit Fresh Nano | Skladom | 501 | 01.03.2027 |
+| `035184` | Misky pre psy a mačky Petkit Fresh Nano | Skladom | 500 | 01.03.2027 |
 | `037393` | Pristávacia podložka Sunnylife pre drony 75 cm (DJI-TJP | Skladom | 260 | 05.01.2027 |
 | `037394` | Pristávacia podložka Sunnylife pre drony 50 cm geografi | Skladom | 150 | 05.01.2027 |
 | `037396` | Pristávacia podložka pre drony Sunnylife 55 cm šesťhran | Skladom | 4 | 05.01.2027 |
 | `037421` | Hliníkové paličky na ovládače Sunnylife pre  DJI RC / D | Skladom | 152 | 05.01.2027 |
-| `038333` | ZigBee 3.0 Gateway Plus-E SONOFF ZBDongle-E Dongle (Hom | Skladom | 4085 | 29.12.2026 |
+| `038333` | ZigBee 3.0 Gateway Plus-E SONOFF ZBDongle-E Dongle (Hom | Skladom | 4084 | 29.12.2026 |
 | `038339` | Inteligentný WiFi spínač na monitorovanie teploty a vlh | Skladom | 548 | 16.02.2027 |
 | `038341` | Inteligentný WiFi spínač na monitorovanie teploty a vlh | Dostupné od 16.02.2027 | null | 16.02.2027 |
 | `038489` | Inteligentný spínač/merač spotreby WiFi Sonoff POWR316D | Skladom | 190 | 24.04.2027 |
