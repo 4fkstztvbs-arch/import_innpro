@@ -37,7 +37,7 @@ Martin chce šetriť limit: dlhá história vlákna zdražuje každý beh. Preto
 |---|---|---|
 | seo | vlakno | Beh v tom istom vlákne, všetky nástroje vrátane Chrome na Macu (Martin 16. 11.) |
 | obsah | vlakno | Beh v tom istom vlákne, všetky nástroje vrátane Chrome na Macu (Martin 16. 11.) |
-| sefredaktor | novy-beh | Nepotrebuje Chrome, stav je v `content/redakcny-plan.md` a handoffoch |
+| sefredaktor | vlakno | Meta titulok a popis článku sa dajú nastaviť len v administrácii cez Chrome na Macu (Martin 16. 11.: každý beh má mať všetky nástroje) |
 | ux-cro | vlakno | Potrebuje Chrome na Martinovom Macu (Remote Control), ktorý vie otvoriť len vlákno |
 | reklama | vlakno | Číta živé čísla kampaní cez Chrome na Macu (Remote Control) |
 | meranie | vlakno | Clarity a Chrome idú cez Mac; je to lacný beh na Haiku |
