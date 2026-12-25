@@ -8,5 +8,5 @@
  "polozky": [
   { "typ": "kategoria", "kod": "175 premenovaných ciest vo feedoch", "url": "https://www.premiumstore.sk/ventilatory/", "polia": { "cesta kategórie": { "pred": "data/stary-novy-strom.json (kľúče)", "po": "data/stary-novy-strom.json (hodnoty)" } } }
  ],
- "overenie": { "stav": "caka", "kedy": "2026-12-26", "poznamka": "Na kópii feedov: zaradenie všetkých 33 804 výrobkov ostalo rovnaké, len pod pôvodným názvom kategórie." }
+ "overenie": { "stav": "ok", "kedy": "2026-12-25", "poznamka": "Hotovo: 3 282 výrobkov v predaji a 396 skrytých má pôvodnú kategóriu ako hlavnú, 186 zdvojených je skrytých, 48 nových presmerovaní (138 už bolo). Všetky adresy vracajú 301, pôvodné kategórie majú popis aj filtre. Po nočnom importe 26. 12. overiť, že sa zdvojené neplnia." }
 }

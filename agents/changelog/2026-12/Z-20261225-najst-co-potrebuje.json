@@ -51,9 +51,5 @@
    }
   }
  ],
- "overenie": {
-  "stav": "caka",
-  "kedy": "2026-12-25",
-  "poznamka": "Po nasadeni vyskusat filter na mobile, hladanie reklamacia a tri vypredane produkty."
- }
+ "overenie": { "stav": "ok", "kedy": "2026-12-25", "poznamka": "Na webe: filter na mobile, hľadanie reklamácia (odkazy na informácie) a náhrady na troch výrobkoch v testovacom prehliadači." }
 }
