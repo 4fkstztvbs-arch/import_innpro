@@ -1,0 +1,63 @@
+{
+ "id": "Z-20261225-obsah-davka7",
+ "datum": "2026-12-25",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad českých popisov Sixtol JACK PAD 19T a 24T (Tesla) do slovenčiny v AI štýle",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX3314",
+   "guid": "bf862914-f9c6-11f1-8b1c-bc24110eff41",
+   "model": "Sixtol JACK PAD 19T",
+   "polia": {
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX3315",
+   "guid": "bf864c3c-f9c6-11f1-ad5f-bc24110eff41",
+   "model": "Sixtol JACK PAD 24T",
+   "polia": {
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe Atos",
+ "navrat": "pôvodné hodnoty v histórii Shoptetu"
+}
