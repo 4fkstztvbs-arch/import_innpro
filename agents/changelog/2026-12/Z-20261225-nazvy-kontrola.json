@@ -4,7 +4,7 @@
  "rola": "obsah",
  "uloha": "",
  "system": "shoptet",
- "zhrnutie": "Názvy a popisy pre Google z kontroly celého webu: odstránené čiarové kódy a opakované slová z názvov, preložené anglické a české názvy, titulky v češtine a chýbajúce alebo české meta popisy. Adresy, ceny, viditeľnosť a sklad sa nemenia.",
+ "zhrnutie": "Názvy a popisy pre Google z kontroly celého webu: odstránené čiarové kódy a opakované slová z názvov, preložené anglické a české názvy, titulky v češtine a chýbajúce alebo české meta popisy. Doplnený druh výrobku v názvoch, kde bola len značka a kód, opravené výrobky so zameneným názvom alebo popisom a doplnené chýbajúce popisy. Adresy, ceny, viditeľnosť a sklad sa nemenia.",
  "polozky": [
   {
    "typ": "subor",
@@ -19,8 +19,8 @@
   }
  ],
  "overenie": {
-  "stav": "caka",
-  "kedy": "2026-12-26",
-  "poznamka": "Hromadný import po častiach, po každej časti kontrola na webe."
+  "stav": "ok",
+  "kedy": "2026-12-25",
+  "poznamka": "Tri časti importu, 843 + 344 + 655 výrobkov (časť výrobkov dvakrát), každá časť skontrolovaná na webe bez chyby."
  }
 }
