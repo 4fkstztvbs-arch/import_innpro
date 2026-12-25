@@ -145,6 +145,7 @@ function polish(t) {
     voc('v', '[vf]\\p{Ll}', 'vo'),
     voc('k', '[kg]\\p{Ll}', 'ku'),
     (x) => x.replace(/(?<=\p{Ll}{2} ?(?:⟦\d+⟧)?) i (?=(?:⟦\d+⟧)?\p{Ll}{2})/gu, ' aj '),
+    (x) => x.replace(/(?<=\d ?(?:GHz|MHz|V|W|A)) i (?=\d)/g, ' aj '),
   ].reduce((x, f) => f(x), t);
 }
 
