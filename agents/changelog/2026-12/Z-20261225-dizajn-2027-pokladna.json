@@ -1,0 +1,22 @@
+{
+ "id": "Z-20261225-dizajn-2027-pokladna",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Kosik s tovarom a pokladna (doprava a platba, udaje) v novom dizajne 2027 pre vsetkych zakaznikov. Meni len vzhlad, nadpisy a pomocne texty, polia a odosielanie objednavky ostavaju. Navrat: v assets/ux/premiumstore-pokladna-2027.js nastavit REZIM 'vypnute' a spustit node scripts/build-ux-js-bundle.js. Na jednom prehliadaci ?ps-pokladna=0.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "premiumstore-bundle-20261009.js",
+   "url": "https://www.premiumstore.sk/kosik/",
+   "polia": {
+    "skript": {
+     "pred": "bez premiumstore-pokladna-2027.js",
+     "po": "s premiumstore-pokladna-2027.js, REZIM 'zapnute'; styly dizajn-2027/pokladna.css v premiumstore-all-20261009.css"
+    }
+   }
+  }
+ ],
+ "overenie": { "stav": "caka", "kedy": "2026-12-25", "poznamka": "Po nasadeni prejst kosik a pokladnu na mobile a pocitaci po posledny krok bez odoslania objednavky." }
+}
