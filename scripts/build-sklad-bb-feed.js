@@ -5,6 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const he = require('he');
 const { validateState } = require('./lib/vypredaj-core');
+const { fixWarrantyInCache } = require('./lib/min-warranty');
 
 const ROOT = path.join(__dirname, '..');
 const STATE_PATH = path.join(ROOT, 'data', 'vypredaj.json');
@@ -134,6 +135,7 @@ function main() {
   const state = validateState(readJson(STATE_PATH, null));
   const cache = readJson(CACHE_PATH, {});
   if (!cache || typeof cache !== 'object' || Array.isArray(cache)) throw new Error('Neplatný data/sklbb-source-items.json.');
+  fixWarrantyInCache(cache);
   const feeds = fs.readdirSync(SOURCE_DIR).filter((name) => name.endsWith('.xml')).sort()
     .map((name) => ({ name, file: path.join(SOURCE_DIR, name), xml: fs.readFileSync(path.join(SOURCE_DIR, name), 'utf8') }));
   if (!feeds.length) throw new Error('Chýbajú zdrojové XML v output/.');
