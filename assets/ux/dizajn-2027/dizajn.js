@@ -316,9 +316,9 @@
     var ob = $('#content-wrapper'), h1 = $('#content h1.category-title');
     if (!h1) return;
     if ($('.d7-kh')) { h1.remove(); return; }
-    var perex = $('.category-perex'), druhy = $('.category__secondDescription');
+    var perex = $('.category-perex:not(.empty-content)'), druhy = $('.category__secondDescription');
     var rozc = perex && $('.pa-grid', perex) ? perex : null;
-    var uvod = veta(druhy) && !rozc ? veta(druhy) : veta(perex);
+    var uvod = veta(perex) || veta(druhy);
     var im = $('#products .product a.image img'), src = im && (im.getAttribute('data-src') || im.getAttribute('src'));
     var omr = $('#content-wrapper .breadcrumbs');
     var hlavna = KAT.filter(function (x) { return x[2] === location.pathname; })[0];
@@ -356,7 +356,18 @@
       texty.forEach(function (x) { $('.d7-w', g).appendChild(x); });
       ob.parentNode.insertBefore(g, ob.nextSibling);
     }
+    prazdnaKat();
   }
+  /* kategória bez výrobkov: jasná správa a cesta ďalej namiesto prázdneho miesta */
+  function prazdnaKat() {
+    var e = $('.empty-content-category');
+    if (!e || $('.d7-prazdno')) return;
+    var s = uzol('<section class="d7-prazdno d7-prazdno-k"><h2>Momentálne tu nemáme žiadny tovar</h2><p>Pozrite si ' + ($('.d7-cip') ? 'príbuzné kategórie vyššie' : 'ostatné kategórie') + ', vyhľadajte tovar podľa názvu alebo nám zavolajte. Zistíme, či ho vieme objednať.</p><p class="d7-tls"><button type="button" class="d7-tl">' + ik('hladat', 20) + 'Hľadať v obchode</button>' + tl(ik('telefon', 20) + TEL, TELH, 'obrys') + '</p></section>');
+    $('button', s).addEventListener('click', hladajHore);
+    e.parentNode.insertBefore(s, e);
+    e.classList.add('d7-skryte');
+  }
+  function hladajHore() { var p = $('.d7-hladaj input.js-search-input'); if (p) { window.scrollTo(0, 0); p.focus(); } }
   function listaKat() {
     var cw = $('.category-content-wrapper'), pr = $('#products', cw || document);
     if (!cw || !pr || $('.d7-lista', cw)) return;
@@ -454,6 +465,11 @@
     var inner = $('.p-detail-inner'), data = $('.p-data-wrapper'), form = $('#product-detail-form'), hlava = $('.p-detail-inner-header', data || document);
     if (!inner || !data || !form || !hlava || $('.d7-gal')) return;
     galeria($('.p-image-wrapper', inner));
+    /* obrázok v popise, ktorý už na serveri dodávateľa nie je, sa neukáže ako prázdny rámik */
+    $$('.basic-description img').forEach(function (i) {
+      function skry() { i.classList.add('d7-skryte'); }
+      if (i.complete && i.getAttribute('src') && !i.naturalWidth && i.loading !== 'lazy') skry(); else i.addEventListener('error', skry);
+    });
 
     /* značka nad názvom */
     var zn = $('.brand-wrapper a', hlava);
@@ -568,7 +584,7 @@
   function rozcestnik(nadpis, text) {
     var s = uzol('<section class="d7-prazdno"><h1>' + nadpis + '</h1><p>' + text + '</p><p class="d7-tls"><button type="button" class="d7-tl">' + ik('hladat', 20) + 'Hľadať v obchode</button>' + tl(ik('telefon', 20) + TEL, TELH, 'obrys') + '</p><h2>Vyberte si kategóriu</h2><div class="d7-s-kat">' +
       KAT.map(function (k) { return '<a href="' + k[2] + '">' + obr(foto(k[0]), '') + '<span>' + esc(k[1]) + '</span></a>'; }).join('') + '</div></section>');
-    $('button', s).addEventListener('click', function () { var p = $('.d7-hladaj input.js-search-input'); if (p) { window.scrollTo(0, 0); p.focus(); } });
+    $('button', s).addEventListener('click', hladajHore);
     return s;
   }
   function prazdnyKosik() {

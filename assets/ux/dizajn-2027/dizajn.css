@@ -288,7 +288,7 @@ html.d27 .d7-cip{display:flex;flex-wrap:wrap;gap:8px;padding-top:24px}
 html.d27 .d7-cip a{flex:none;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--ctl);border-radius:var(--pill);background:#fff;color:var(--ink);font-size:14px;font-weight:600;white-space:nowrap;text-decoration:none}
 html.d27 .d7-cip a:hover{border-color:var(--ink)}
 html.d27 .d7-cip a[aria-current]{background:var(--ink);border-color:var(--ink);color:#fff}
-html.d27 .type-category:has(.d7-kh) #content :is(.category-perex,.category__secondDescription){display:none!important}
+html.d27 .type-category:has(.d7-kh) #content :is(.category-perex:not(.empty-content),.category__secondDescription){display:none!important}
 html.d27 .d7-rozc{padding-top:32px}
 html.d27 .d7-rozc .category-perex{margin:0!important;padding:0!important;max-width:none!important}
 html.d27 .d7-rozc :is(.pa-intro,.pa-skip){display:none!important}
@@ -852,3 +852,8 @@ html.d27 .ps-alt+*{margin-top:20px}
   html.d27 #pmb-sheet{padding-bottom:calc(58px + var(--pmb-b,0px) + env(safe-area-inset-bottom))}
   html.d27 body.pmb-on:not(.pmb-hid) .ps-buybar{bottom:calc(58px + var(--pmb-b,0px) + env(safe-area-inset-bottom))!important}
 }
+
+/* prázdna kategória a drobnosti z kontroly 25. 12. 2026 */
+html.d27 .d7-prazdno.d7-prazdno-k{padding:0 0 8px!important}
+html.d27 .d7-prazdno.d7-prazdno-k h2{margin:0!important}
+@media (max-width:767px){html.d27 .display-results-group{display:inline-flex!important;align-items:center;min-height:44px}}
