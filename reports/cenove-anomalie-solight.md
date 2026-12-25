@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — solight — 2026-12-24
+# Cenové anomálie vynechané z feedu — solight — 2026-12-25
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
