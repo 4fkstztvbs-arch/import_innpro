@@ -1,0 +1,43 @@
+{
+ "id": "Z-20261225-obsah-davka2",
+ "datum": "2026-12-25",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad českých odizolovacích klieští Yato do slovenčiny v AI štýle",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_CMP-YT-2268",
+   "guid": "e2a8437e-de45-11f1-bebd-bc2411e8af0e",
+   "model": "Yato YT-2268",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe Atos",
+ "navrat": "pôvodné hodnoty v histórii Shoptetu"
+}
