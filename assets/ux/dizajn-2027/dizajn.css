@@ -72,6 +72,41 @@ html.d27 .d7-hladaj .search-button:hover{background-color:var(--ice2)!important}
 html.d27 .d7-hladaj:not(.d7-pise) .searchWhisperer{display:none!important}
 html.d27 .d7-hladaj .searchWhisperer{left:auto!important;right:0!important;top:calc(100% + 6px)!important;width:max(100%,820px)!important;min-width:0!important;max-width:none!important;margin:0!important;border-radius:var(--r2)!important;z-index:20}
 
+/* Shoptet pri písaní do hľadania stmaví celú stránku vrstvou nad hlavičkou; výsledky potom nešlo stlačiť */
+html.d27 body.search-focused::before,html.d27 body.navigation-hovered::before{content:none!important;display:none!important}
+
+/* našepkávač */
+html.d27 .d7-hladaj .searchWhisperer{background:#fff!important;border:1px solid var(--line2)!important;box-shadow:0 18px 44px rgba(23,40,60,.2)!important;color:var(--ink)!important;text-align:left}
+html.d27 .d7-hladaj .searchWhisperer>.ps-short{grid-column:1/-1;display:flex!important;align-items:center;justify-content:space-between;gap:12px;width:auto!important;max-width:none!important;min-height:48px;margin:14px 16px!important;padding:0 18px!important;border:0!important;border-radius:var(--r2)!important;background:var(--ice)!important;color:var(--brand)!important;font-size:15px!important;font-weight:700!important;text-decoration:none!important;box-sizing:border-box}
+html.d27 .d7-hladaj .searchWhisperer>.ps-short:hover{background:var(--ice2)!important}
+html.d27 .d7-hladaj .searchWhisperer>.ps-short *{color:inherit!important}
+html.d27 .d7-hladaj .searchWhisperer__additionalResults{background:var(--ice)!important}
+html.d27 .d7-hladaj :is(.searchWhisperer__products__heading,.searchWhisperer__additionalResults__heading){font-size:0!important;line-height:0!important;letter-spacing:0!important;color:var(--ink)!important}
+html.d27 .d7-hladaj .searchWhisperer__additionalResults__heading::before{display:none!important}
+html.d27 .d7-hladaj :is(.searchWhisperer__products__heading,.searchWhisperer__additionalResults__heading)::after{font-size:16px;line-height:24px;font-weight:700}
+html.d27 .d7-hladaj .searchWhisperer__products__heading::after{content:'Produkty'}
+html.d27 .d7-hladaj .searchWhisperer__additionalResults__heading::after{content:'Kategórie'}
+html.d27 .d7-hladaj .searchWhisperer__additionalResults__heading--brand::after{content:'Značky'}
+html.d27 .d7-hladaj .searchWhisperer__additionalResults__listItem{padding-left:0!important}
+html.d27 .d7-hladaj .searchWhisperer__additionalResults__listItem::before{content:none!important}
+html.d27 .d7-hladaj .searchWhisperer__additionalResults__link{color:var(--brand)!important;font-weight:600!important;font-size:15px!important;line-height:22px!important}
+html.d27 .d7-hladaj .searchWhisperer__additionalResults__link:hover{color:var(--brand-h)!important}
+html.d27 .d7-hladaj .searchWhisperer__product{color:var(--ink)!important}
+html.d27 .d7-hladaj .searchWhisperer__product:hover{background:var(--ice)!important}
+html.d27 .d7-hladaj .searchWhisperer__product__name{font-weight:600}
+html.d27 .d7-hladaj .searchWhisperer__product__price{color:var(--ink)!important}
+html.d27 .d7-hladaj .searchWhisperer__product__availability .availability-label{color:var(--stock)!important}
+html.d27 .d7-hladaj .searchWhisperer__button{background:var(--brand)!important;text-transform:none!important;letter-spacing:0!important;font-size:15px!important;min-height:48px!important}
+html.d27 .d7-hladaj .searchWhisperer__button:hover{background:var(--brand-h)!important}
+html.d27 .d7-hladaj .ps-bs__tag{padding:4px 10px!important;background:var(--ink)!important;color:#fff!important}
+html.d27 .d7-hladaj .ps-bs__stock{color:var(--stock)!important}
+html.d27 .d7-hladaj .searchWhisperer:has(>.searchWhisperer__content--empty){border-color:var(--line2)!important;border-radius:var(--r2)!important}
+@media (max-width:991px){
+  html.d27 .d7-hladaj .searchWhisperer>.ps-short{order:-2;align-self:stretch;margin:0 0 12px!important}
+  html.d27 .d7-hladaj .searchWhisperer__additionalResults__heading{padding-left:0!important}
+  html.d27 .d7-hladaj .searchWhisperer__additionalResults{background:none!important}
+}
+
 /* ---------- menu Produkty ---------- */
 html.d27 .d7-menu{position:absolute;left:0;right:0;top:100%;background:#fff;border-top:1px solid var(--line2);border-bottom:1px solid var(--line2);box-shadow:0 12px 28px rgba(23,40,60,.14);max-height:calc(100vh - 60px);overflow:auto}
 html.d27 .d7-menu>.d7-w{display:grid;grid-template-columns:300px minmax(0,1fr) 240px;gap:36px;padding-top:20px;padding-bottom:28px}
