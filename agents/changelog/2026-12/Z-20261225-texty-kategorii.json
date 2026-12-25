@@ -1,0 +1,26 @@
+{
+ "id": "Z-20261225-texty-kategorii",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "Úvodné popisy kategórií bez strojových viet: 142 kategórií má nový text (data/kategorie-uvodne-texty.json), z približne 250 ďalších sú odstránené vety o náhodnom výrobku a zvyšky češtiny. Ostatné časti popisov, názvy, adresy a meta údaje sú bez zmeny.",
+ "polozky": [
+  {
+   "typ": "kategoria",
+   "kod": "popis",
+   "url": "https://www.premiumstore.sk/prichytky-a-pasky/",
+   "polia": {
+    "popis": {
+     "pred": "strojová veta „Vzorka … uvádza …“",
+     "po": "krátka rada, podľa čoho vyberať; pôvodné texty sú v súkromnej zálohe zaloha-2026-12-25-texty-kategorii"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-26",
+  "poznamka": "Po dokončení zápisu skontrolovať všetky kategórie."
+ }
+}

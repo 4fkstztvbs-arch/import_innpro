@@ -6,7 +6,21 @@
  "system": "sablona",
  "zhrnutie": "Produkty na homepage podľa predajov za 60 dní a sezóny, odteraz výmena každý pondelok ráno (Martin 25. 12.).",
  "polozky": [
-  { "typ": "subor", "kod": "dizajn-2027/zoznam.json", "url": "https://www.premiumstore.sk/", "polia": { "výber": { "pred": "ručný výber z 24. 12.", "po": "9 nových produktov, postup v agents/postupy/homepage-vyber.md" } } }
+  {
+   "typ": "subor",
+   "kod": "dizajn-2027/zoznam.json",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "výber": {
+     "pred": "ručný výber z 24. 12.",
+     "po": "9 nových produktov, postup v agents/postupy/homepage-vyber.md"
+    }
+   }
+  }
  ],
- "overenie": { "stav": "caka", "kedy": "2026-12-25", "poznamka": "" }
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-25",
+  "poznamka": " Živý web overený 25. 12."
+ }
 }

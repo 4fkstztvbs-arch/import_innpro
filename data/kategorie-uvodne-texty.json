@@ -1,0 +1,570 @@
+{
+ "50403": {
+  "kategoria": "TV, audio, video a foto technika > Audio technika > Rádiá",
+  "popis": "Rádiá vyberajte podľa miesta použitia: do kuchyne, do dielne alebo na cesty. Porovnajte príjem FM a DAB+, spôsob napájania a či potrebujete Bluetooth alebo budík."
+ },
+ "50415": {
+  "kategoria": "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Živice pre 3D tlač",
+  "popis": "Živicu vyberajte podľa vlnovej dĺžky vašej tlačiarne, najčastejšie 405 nm. Potom zvoľte farbu a vlastnosti podľa toho, či tlačíte modely, funkčné diely alebo detailné figúrky."
+ },
+ "50427": {
+  "kategoria": "Auto-moto > Garáž, dielňa, servis > Elektroinštalačný materiál pre auto",
+  "popis": "Poistky, konektory, káble a ďalší elektroinštalačný materiál do auta. Pred nákupom si overte napätie 12 alebo 24 V, prúd a typ konektora či poistky vo vašom vozidle."
+ },
+ "50439": {
+  "kategoria": "Auto-moto > Príslušenstvo do auta > Autopoťahy a ochrana sedadiel",
+  "popis": "Autopoťahy a ochranu sedadiel vyberajte podľa typu sedadla. Overte si delenie zadnej lavice, opierky hlavy a to, či poťah nezakrýva bočný airbag."
+ },
+ "50451": {
+  "kategoria": "Auto-moto > Príslušenstvo do auta > Stierače",
+  "popis": "Stierače vyberajte podľa dĺžky oboch líšt a typu uchytenia na ramienku. Porovnajte aj rok výroby vozidla, uchytenie sa medzi generáciami toho istého modelu môže líšiť."
+ },
+ "50463": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Inštalačné príslušenstvo > Káblové spojky a očká",
+  "popis": "Káblové spojky a očká vyberajte podľa prierezu vodiča a priemeru skrutky. Na lisovanie použite kliešte určené pre daný typ spojky."
+ },
+ "50475": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Kamerové systémy > Kamery 4v1",
+  "popis": "Kamery 4v1 prepínajú medzi signálmi AHD, TVI, CVI a CVBS, preto sa hodia aj k staršiemu záznamníku. Pri výbere porovnajte rozlíšenie, uhol záberu, dosvit v tme a krytie do exteriéru."
+ },
+ "50487": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Montážne skrine a rozvádzače > Rozvádzače prázdne",
+  "popis": "Prázdne rozvádzače vyberajte podľa počtu modulov, spôsobu montáže a stupňa krytia IP. Nechajte si rezervu niekoľkých modulov na neskoršie rozšírenie."
+ },
+ "50499": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Osvetlenie > LED osvetlenie > LED pásiky a príslušenstvo",
+  "popis": "LED pásiky vyberajte podľa napätia, výkonu na meter, farby svetla a krytia IP. K pásiku potrebujete zdroj s rovnakým napätím a s výkonovou rezervou približne 20 %."
+ },
+ "50511": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Predlžovacie káble a vidlice > Priemyselné vidlice a zásuvky",
+  "popis": "Priemyselné vidlice a zásuvky vyberajte podľa prúdu (16, 32 alebo 63 A), počtu pólov a krytia IP. Vidlica a zásuvka musia mať rovnaké vyhotovenie."
+ },
+ "50523": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Rozvádzačové prvky > DIN lišty a modulárne komponenty",
+  "popis": "DIN lišty a modulárne komponenty na osadenie rozvádzača. Overte si šírku lišty, počet modulov a menovitý prúd prístrojov."
+ },
+ "50535": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vetracie mriežky, žalúzie a klapky",
+  "popis": "Vetracie mriežky, žalúzie a klapky vyberajte podľa rozmeru otvoru alebo priemeru potrubia. Do exteriéru zvoľte vyhotovenie so sieťkou proti hmyzu alebo so spätnou klapkou."
+ },
+ "50547": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Vzduchovody a tvarovky",
+  "popis": "Vzduchovody a tvarovky vyberajte podľa priemeru alebo rozmeru potrubia, ktorý musí sedieť s ventilátorom aj mriežkou. Kratšia trasa s menším počtom kolien znamená menší odpor a tichšiu prevádzku."
+ },
+ "50559": {
+  "kategoria": "Energia a napájanie > Akumulátory a batérie > Olovené akumulátory",
+  "popis": "Olovené akumulátory vyberajte podľa napätia, kapacity v Ah, rozmerov a typu svoriek. Na zálohovanie sa hodia bezúdržbové AGM, na časté vybíjanie gélové alebo trakčné modely."
+ },
+ "50571": {
+  "kategoria": "Energia a napájanie > Fotovoltaika > Rozvádzače a ochrana FV inštalácií",
+  "popis": "Rozvádzače, poistky a prepäťové ochrany pre fotovoltické inštalácie. Overte si maximálne napätie DC strany, počet stringov a menovitý prúd; zapojenie zverte elektrikárovi."
+ },
+ "50583": {
+  "kategoria": "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC > Herné podložky a mikrofóny",
+  "popis": "Herné podložky a mikrofóny k počítaču. Pri podložke rozhoduje rozmer a povrch, pri mikrofóne spôsob pripojenia a to, či ho postavíte na stôl alebo upevníte na rameno."
+ },
+ "50595": {
+  "kategoria": "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Držiaky na mobily",
+  "popis": "Držiaky na mobily do auta, na stôl aj na bicykel. Overte si spôsob uchytenia, podporovanú šírku telefónu a pri magnetických držiakoch kompatibilitu s MagSafe."
+ },
+ "50607": {
+  "kategoria": "TV, audio, video a foto technika > Antény a satelity > Koaxiálne káble a konektory",
+  "popis": "Koaxiálne káble a konektory na rozvod televízneho a satelitného signálu. Vyberajte podľa impedancie, priemeru kábla a typu konektora; do exteriéru zvoľte kábel s odolným plášťom."
+ },
+ "50631": {
+  "kategoria": "TV, audio, video a foto technika > Antény a satelity > Napájacie zdroje a výhybky",
+  "popis": "Napájacie zdroje a výhybky do anténnych rozvodov. Overte si výstupné napätie a prúd zdroja, pri výhybke frekvenčné pásma a počet vstupov."
+ },
+ "50643": {
+  "kategoria": "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie > Kľúče",
+  "popis": "Kľúče vyberajte podľa rozmeru a typu skrutky. Na bežné práce postačí sada očko-vidlicových kľúčov, na presné utiahnutie potrebujete momentový kľúč so správnym rozsahom Nm."
+ },
+ "51054": {
+  "kategoria": "Chovateľské potreby > Venčenie a transport",
+  "popis": "Vôdzky, obojky, postroje a prepravky pre psy a mačky. Vyberajte podľa hmotnosti a obvodu hrudníka zvieraťa, pri prepravke podľa jeho dĺžky a výšky."
+ },
+ "51117": {
+  "kategoria": "Cestovanie, šport a outdoor > Bojové športy > Chrániče pre bojové športy",
+  "popis": "Chrániče vyberajte podľa športu, veľkosti a úrovne tréningu. Majú pevne sedieť, neobmedzovať pohyb a pri sparingu chrániť celú namáhanú plochu."
+ },
+ "51129": {
+  "kategoria": "Chovateľské potreby > Pelechy, škrabadlá a klietky > Škrabadlá pre mačky",
+  "popis": "Škrabadlá pre mačky vyberajte podľa veľkosti mačky a miesta v byte. Vyššie škrabadlo potrebuje široký podstavec alebo prichytenie k stene."
+ },
+ "50394": {
+  "kategoria": "TV, audio, video a foto technika > Audio technika > Slúchadlá > Drôtové slúchadlá",
+  "popis": "Drôtové slúchadlá vyberajte podľa tvaru a konektora: jack 3,5 mm, 6,3 mm alebo USB-C. Na hovory a hranie potrebujete model s mikrofónom."
+ },
+ "50406": {
+  "kategoria": "3D tlač a digitálna výroba > 3D tlačiarne a materiály > 3D tlačiarne",
+  "popis": "3D tlačiareň vyberajte podľa technológie a veľkosti tlačového priestoru. FDM tlačí z filamentu a hodí sa na väčšie a funkčné diely, živicová tlačiareň zvládne jemnejšie detaily."
+ },
+ "50418": {
+  "kategoria": "Auto-moto > Garáž, dielňa, servis > Autodiagnostika",
+  "popis": "Diagnostiku do auta vyberajte podľa značky vozidla a toho, čo chcete robiť. Na čítanie a mazanie chýb stačí základné OBD zariadenie, na servisné funkcie potrebujete pokročilejší model."
+ },
+ "50430": {
+  "kategoria": "Auto-moto > Garáž, dielňa, servis > Heváky a zdviháky",
+  "popis": "Heváky a zdviháky vyberajte podľa nosnosti, najnižšej výšky a výšky zdvihu. Zdvihnuté vozidlo vždy zaistite podperami, samotný zdvihák na prácu pod autom nestačí."
+ },
+ "50442": {
+  "kategoria": "Auto-moto > Príslušenstvo do auta > Cestovné doplnky",
+  "popis": "Praktické doplnky na dlhšie cesty autom, ktoré zvýšia pohodlie posádky a poriadok v kabíne. Pred nákupom si overte rozmery a spôsob uchytenia."
+ },
+ "50454": {
+  "kategoria": "Cestovanie, šport a outdoor > Posilňovanie a fitness > Činky a závažia",
+  "popis": "Činky a závažia vyberajte podľa hmotnosti a priemeru otvoru. Pri nastaviteľných činkách porovnajte rozsah a krok hmotnosti, pri kotúčoch priemer tyče."
+ },
+ "50466": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Inštalačné príslušenstvo > Príchytky, pásky a hmoždinky",
+  "popis": "Príchytky, pásky a hmoždinky na uchytenie káblov, rúrok a zariadení. Hmoždinku vyberajte podľa materiálu steny a záťaže, príchytku podľa priemeru kábla."
+ },
+ "50478": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Kamerové systémy > Príslušenstvo ku kamerovým systémom",
+  "popis": "Držiaky, montážne krabice, zdroje a ďalšie príslušenstvo ku kamerovým systémom. Overte si kompatibilitu s modelom kamery, pri zdroji napätie a prúd."
+ },
+ "50490": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Montážne skrine a rozvádzače > Zásuvkové skrine",
+  "popis": "Zásuvkové skrine vyberajte podľa počtu a typu zásuviek, vstavaného istenia a krytia IP. Na stavbu a do exteriéru zvoľte odolné vyhotovenie s vyšším krytím."
+ },
+ "50514": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Predlžovacie káble a vidlice > Spínacie a časové zásuvky",
+  "popis": "Spínacie a časové zásuvky a relé zapínajú spotrebiče podľa času, napätia alebo na diaľku. Porovnajte maximálne zaťaženie, spôsob programovania a použitie v interiéri alebo exteriéri."
+ },
+ "50526": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Rozvádzačové prvky > Prepojovacie lišty a mostíky",
+  "popis": "Prepojovacie lišty a mostíky na spojenie ističov a ďalších prístrojov v rozvádzači. Vyberajte podľa počtu fáz, počtu modulov, prierezu a tvaru kontaktov."
+ },
+ "50538": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Priemyselné ventilátory",
+  "popis": "Priemyselné ventilátory vyberajte podľa výkonu v m³ za hodinu, priemeru a hlučnosti. Overte si napájanie a to, či je model určený na trvalú prevádzku."
+ },
+ "50562": {
+  "kategoria": "Energia a napájanie > Fotovoltaika > Elektromery pre fotovoltiku",
+  "popis": "Elektromery pre fotovoltiku merajú spotrebu a prebytky. Overte si počet fáz, maximálny prúd, komunikáciu a hlavne kompatibilitu s vaším striedačom."
+ },
+ "50574": {
+  "kategoria": "Energia a napájanie > Fotovoltaika > Solárne panely",
+  "popis": "Solárne panely vyberajte podľa výkonu vo wattoch, rozmerov a napätia. Pri zapájaní do série alebo k prenosnej stanici overte, či výsledné napätie zodpovedá vstupu zariadenia."
+ },
+ "50598": {
+  "kategoria": "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Puzdrá na mobilné telefóny",
+  "popis": "Puzdro vyberajte podľa presného modelu telefónu, aj podobné modely majú iné výrezy pre fotoaparát. Pri bezdrôtovom nabíjaní overte podporu MagSafe."
+ },
+ "50610": {
+  "kategoria": "TV, audio, video a foto technika > Antény a satelity > LNB konvertory",
+  "popis": "LNB konvertory vyberajte podľa počtu pripojených prijímačov a družíc. Single je pre jeden prijímač, Twin pre dva a Quad pre štyri; Monoblock prijíma dve družice naraz."
+ },
+ "50622": {
+  "kategoria": "TV, audio, video a foto technika > Antény a satelity > Satelitné príslušenstvo",
+  "popis": "Príslušenstvo k satelitnému príjmu: motory, prepínače, držiaky a meracie pomôcky. Overte si kompatibilitu s parabolou, konvertorom aj prijímačom."
+ },
+ "50634": {
+  "kategoria": "TV, audio, video a foto technika > Antény a satelity > Anténne zosilňovače",
+  "popis": "Anténne zosilňovače pomáhajú pri slabom signáli alebo dlhom rozvode. Vyberajte podľa zisku v dB, pásma, počtu výstupov a spôsobu napájania; silný signál zosilňovač zbytočne preťaží."
+ },
+ "50649": {
+  "kategoria": "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie > Skrutkovače, bity a imbusy",
+  "popis": "Skrutkovače, bity a imbusy vyberajte podľa typu a veľkosti hlavy skrutky. Na prácu na elektrických zariadeniach použite izolované skrutkovače s označením 1 000 V."
+ },
+ "51108": {
+  "kategoria": "Auto-moto > Elektronika do auta > Kamery do auta",
+  "popis": "Kamery do auta vyberajte podľa rozlíšenia, uhla záberu a počtu kanálov. Dvojkanálová kamera nahráva aj zadný výhľad, parkovací režim potrebuje trvalé napájanie."
+ },
+ "51120": {
+  "kategoria": "Cestovanie, šport a outdoor > Príslušenstvo pre drony > Filtre pre drony",
+  "popis": "Filtre pre drony vyberajte podľa presného modelu dronu. ND filter znižuje množstvo svetla a pomáha plynulému videu, CPL obmedzuje odlesky na vode a skle."
+ },
+ "51132": {
+  "kategoria": "Chovateľské potreby > Fontány a napájačky > Filtre a čerpadlá do fontán",
+  "popis": "Náhradné filtre a čerpadlá do fontán pre zvieratá. Vyberajte podľa presného modelu fontány, filter pravidelne meňte podľa pokynov výrobcu."
+ },
+ "50385": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Súpravy príslušenstva pre akčné kamery",
+  "popis": "Súpravy príslušenstva pre akčné kamery spájajú najpoužívanejšie držiaky v jednom balení. Overte si kompatibilitu s vašou kamerou a obsah súpravy."
+ },
+ "50409": {
+  "kategoria": "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Príslušenstvo k 3D tlačiarňam",
+  "popis": "Náhradné diely a príslušenstvo k 3D tlačiarňam: trysky, podložky, sušičky filamentu a ďalšie. Vyberajte podľa presného modelu tlačiarne."
+ },
+ "50421": {
+  "kategoria": "Auto-moto > Garáž, dielňa, servis > Autonáradie a doplnky",
+  "popis": "Náradie a doplnky na bežnú údržbu a opravy auta. Pri kľúčoch a hlaviciach si overte rozmer, pri špeciálnych prípravkoch značku a typ motora."
+ },
+ "50433": {
+  "kategoria": "Auto-moto > Garáž, dielňa, servis > Špeciálne náradie a prípravky",
+  "popis": "Špeciálne náradie a prípravky na konkrétne servisné úkony, napríklad na brzdy, rozvody alebo ložiská. Pred nákupom si overte zoznam podporovaných vozidiel."
+ },
+ "50445": {
+  "kategoria": "Auto-moto > Príslušenstvo do auta > Clony, roletky a poistky",
+  "popis": "Clony, roletky a poistky do auta chránia pred slnkom a zlepšujú pohodlie detí. Zmerajte si okno a overte spôsob uchytenia."
+ },
+ "50457": {
+  "kategoria": "Cestovanie, šport a outdoor > Posilňovanie a fitness > Posilňovacie lavice a podložky",
+  "popis": "Posilňovacie lavice a podložky na domáce cvičenie. Pri lavici porovnajte nosnosť a polohy operadla, pri podložke hrúbku, rozmery a protišmykový povrch."
+ },
+ "50469": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Inštalačné príslušenstvo > Rúrky a chráničky",
+  "popis": "Rúrky a chráničky na ochranu káblov v stene, v zemi aj na povrchu. Vyberajte podľa priemeru, mechanickej odolnosti a prostredia, do exteriéru zvoľte vyhotovenie odolné voči UV žiareniu."
+ },
+ "50481": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Kamerové systémy > Videorekordéry NVR a DVR",
+  "popis": "Záznamníky NVR sú pre IP kamery, DVR pre analógové. Vyberajte podľa počtu kanálov, podporovaného rozlíšenia a kapacity disku; pri NVR si overte, či napája kamery cez PoE."
+ },
+ "50493": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Osvetlenie > Baterky a ručné svietidlá",
+  "popis": "Baterky a ručné svietidlá vyberajte podľa svetelného toku, dosvitu a výdrže. Na prácu sa hodí široký kužeľ svetla a magnet, na cesty kompaktný model s nabíjaním cez USB."
+ },
+ "50517": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Predlžovacie káble a vidlice > Vidlice, zásuvky a redukcie",
+  "popis": "Vidlice, zásuvky a redukcie na opravu a doplnenie predlžovacích káblov. Overte si menovitý prúd, prierez vodiča a krytie IP."
+ },
+ "50529": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Rozvádzačové prvky > Prepojovacie a rozbočovacie svorky",
+  "popis": "Prepojovacie a rozbočovacie svorky vyberajte podľa prierezu a typu vodiča, počtu pólov a menovitého prúdu. Rozlišujte svorky pre pevný a pre lankový vodič."
+ },
+ "50541": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Príslušenstvo k ventilátorom",
+  "popis": "Príslušenstvo k ventilátorom: regulátory otáčok, časové spínače, spony a tlmiče. Overte si priemer potrubia a výkon ventilátora, ktorý má regulátor ovládať."
+ },
+ "50553": {
+  "kategoria": "Energia a napájanie > Akumulátory a batérie > Nabíjacie batérie a gombíkové články",
+  "popis": "Nabíjacie batérie a gombíkové články vyberajte podľa veľkosti, napätia a kapacity v mAh. Pri gombíkových článkoch rozhoduje presné označenie, napríklad CR2032 alebo LR44."
+ },
+ "50589": {
+  "kategoria": "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Počítačové skrine",
+  "popis": "Počítačové skrine vyberajte podľa formátu základnej dosky. Overte si aj maximálnu dĺžku grafickej karty, výšku chladiča a miesta na ventilátory alebo vodné chladenie."
+ },
+ "50601": {
+  "kategoria": "Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Tvrdené sklá a fólie",
+  "popis": "Tvrdené sklá a fólie vyberajte podľa presného modelu telefónu alebo hodiniek. Ak používate puzdro, zvoľte sklo, ktoré nezasahuje až po okraj displeja."
+ },
+ "50613": {
+  "kategoria": "TV, audio, video a foto technika > Antény a satelity > Satelitné paraboly",
+  "popis": "Satelitné paraboly vyberajte podľa priemeru a družice, ktorú chcete prijímať. Väčší priemer znamená väčšiu rezervu signálu v zlom počasí, ale vyžaduje aj pevnejší držiak."
+ },
+ "50625": {
+  "kategoria": "TV, audio, video a foto technika > Antény a satelity > Stožiare, konzoly a uzemnenie",
+  "popis": "Stožiare, konzoly a uzemnenie na bezpečnú montáž antén a parabol. Vyberajte podľa priemeru rúrky, vzdialenosti od steny a hmotnosti zariadenia vrátane zaťaženia vetrom."
+ },
+ "50637": {
+  "kategoria": "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie > Gola sady a nástrčné hlavice",
+  "popis": "Gola sady a nástrčné hlavice vyberajte podľa veľkosti štvorhranu (1/4\", 3/8\" alebo 1/2\") a rozsahu hlavíc. Menší štvorhran je na jemné práce, 1/2\" na pevne utiahnuté spoje."
+ },
+ "51060": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Dezinfekčné UV lampy",
+  "popis": "Dezinfekčné UV lampy vyberajte podľa výkonu a veľkosti miestnosti. UV-C žiarenie poškodzuje oči a pokožku, preto počas prevádzky nesmú byť v miestnosti ľudia ani zvieratá."
+ },
+ "51087": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Príslušenstvo k vysávačom",
+  "popis": "Vrecká, filtre, kefy a hubice k vysávačom. Vyberajte podľa presného typového označenia vysávača, ktoré nájdete na jeho štítku."
+ },
+ "51111": {
+  "kategoria": "Cestovanie, šport a outdoor > Bojové športy > Boxerské rukavice",
+  "popis": "Boxerské rukavice vyberajte podľa hmotnosti v unciach a účelu. Na vrece a lapy stačia ľahšie, na sparing sa bežne používajú ťažšie rukavice s hrubšou výplňou."
+ },
+ "51123": {
+  "kategoria": "Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony",
+  "popis": "Tašky a kufre pre drony vyberajte podľa presného modelu dronu a ovládača. Na bežné cesty stačí mäkká taška, na náročnejšiu prepravu zvoľte pevný kufor."
+ },
+ "50388": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Kuchynské vybavenie > Kuchynské pomôcky > Kuchynské váhy",
+  "popis": "Pri kuchynskej váhe porovnajte nosnosť a presnosť s tým, čo vážite. Na bežné varenie stačí krok 1 g, na kávu, korenie alebo droždie sa hodí 0,1 g."
+ },
+ "50424": {
+  "kategoria": "Auto-moto > Garáž, dielňa, servis > Autoplachty a ochranné kryty",
+  "popis": "Autoplachty a ochranné kryty vyberajte podľa dĺžky, šírky a výšky vozidla. Sieť na prívesný vozík má byť o niečo väčšia ako ložná plocha."
+ },
+ "50436": {
+  "kategoria": "Auto-moto > Príslušenstvo do auta > Autokoberce",
+  "popis": "Autokoberce vyberajte podľa presnej značky, modelu a generácie vozidla. Porovnajte uvedené roky výroby, tvar podlahy a spôsob uchytenia."
+ },
+ "50448": {
+  "kategoria": "Auto-moto > Príslušenstvo do auta > Osviežovače vzduchu",
+  "popis": "Osviežovače vzduchu do auta aj domácnosti. Vyberajte podľa vône, spôsobu použitia a výdrže; prípravky do klimatizácie zároveň odstraňujú zápach z ventilácie."
+ },
+ "50460": {
+  "kategoria": "Cestovanie, šport a outdoor > Posilňovanie a fitness > Rotopedy a kardio trenažéry",
+  "popis": "Rotopedy a kardio trenažéry vyberajte podľa nosnosti, spôsobu odporu a miesta doma. Magnetický odpor je tichší, výškovo nastaviteľné sedadlo je dôležité, ak cvičí viac ľudí."
+ },
+ "50472": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Kamerové systémy > IP sieťové kamery",
+  "popis": "IP sieťové kamery vyberajte podľa rozlíšenia, uhla záberu a nočného videnia. Napájanie cez PoE vyžaduje len jeden kábel; overte si kompatibilitu so záznamníkom."
+ },
+ "50484": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Montážne skrine a rozvádzače > Rozvádzače osadené",
+  "popis": "Osadené rozvádzače majú istiace prvky už vo vnútri. Vyberajte podľa počtu a typu zásuviek, istenia, krytia IP a spôsobu použitia; pripojenie zverte elektrikárovi."
+ },
+ "50496": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Osvetlenie > LED osvetlenie > LED panely a podhľadové svietidlá",
+  "popis": "LED panely a podhľadové svietidlá vyberajte podľa rozmeru, svetelného toku a farby svetla. Do kancelárie sa hodí neutrálna biela okolo 4000 K, do obývačky teplá do 3000 K."
+ },
+ "50508": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Predlžovacie káble a vidlice > Predlžovacie prívody",
+  "popis": "Predlžovacie prívody vyberajte podľa dĺžky, počtu zásuviek a maximálneho zaťaženia. K elektronike sa hodí prepäťová ochrana, vonku použite len kábel určený do exteriéru."
+ },
+ "50520": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Elektroinštalácia > Rozvádzačové prvky > Bloky pre rozdelenie fáz",
+  "popis": "Bloky na rozdelenie fáz vyberajte podľa menovitého prúdu, počtu pólov a prierezu vstupných a výstupných vodičov."
+ },
+ "50532": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Domové ventilátory",
+  "popis": "Ventilátory do kúpeľne, WC a kuchyne vyberajte podľa priemeru potrubia, výkonu v m³ za hodinu a hlučnosti. Do kúpeľne sa hodí časový dobeh alebo snímač vlhkosti."
+ },
+ "50544": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Vzduchotechnika > Revízne dvierka",
+  "popis": "Revízne dvierka vyberajte podľa rozmeru otvoru a materiálu. Plastové sú vhodné do vlhkých priestorov, kovové tam, kde treba vyššiu odolnosť."
+ },
+ "50556": {
+  "kategoria": "Energia a napájanie > Akumulátory a batérie > Káblové očká, fastóny a dutinky",
+  "popis": "Káblové očká, fastóny a dutinky vyberajte podľa prierezu vodiča, pri očkách aj podľa priemeru skrutky. Na spoľahlivý spoj použite správne lisovacie kliešte."
+ },
+ "50568": {
+  "kategoria": "Energia a napájanie > Fotovoltaika > Konštrukcie pre solárne panely",
+  "popis": "Háky, profily a úchyty na montáž solárnych panelov. Vyberajte podľa typu strešnej krytiny, hrúbky rámu panelu a počtu panelov v rade."
+ },
+ "50580": {
+  "kategoria": "Počítače, mobily a tablety > Počítače, notebooky a komponenty > Chladenie počítača",
+  "popis": "Chladenie počítača vyberajte podľa pätice procesora, jeho spotreby a miesta v skrini. Pri vzduchovom chladiči rozhoduje výška, pri vodnom veľkosť radiátora."
+ },
+ "50592": {
+  "kategoria": "Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC > VR okuliare a príslušenstvo",
+  "popis": "VR okuliare a príslušenstvo na hranie a zábavu. Overte si, či okuliare fungujú samostatne alebo potrebujú počítač, a pri príslušenstve presný model."
+ },
+ "50604": {
+  "kategoria": "TV, audio, video a foto technika > Antény a satelity > Antény",
+  "popis": "Antény na príjem DVB-T2 vyberajte podľa vzdialenosti od vysielača. Pri silnom signáli stačí izbová anténa, vo väčšej vzdialenosti zvoľte vonkajšiu smerovú s vyšším ziskom."
+ },
+ "50616": {
+  "kategoria": "TV, audio, video a foto technika > Antény a satelity > Pasívne prvky a rozbočovače",
+  "popis": "Rozbočovače, odbočovače a ďalšie pasívne prvky na rozdelenie televízneho signálu. Vyberajte podľa počtu výstupov, frekvenčného rozsahu a útlmu."
+ },
+ "50628": {
+  "kategoria": "TV, audio, video a foto technika > Antény a satelity > Účastnícke zásuvky",
+  "popis": "Účastnícke zásuvky na TV, rádio a satelit vyberajte podľa počtu výstupov a miesta v rozvode. Koncová zásuvka patrí na koniec vedenia, priebežná medzi ďalšie zásuvky."
+ },
+ "50640": {
+  "kategoria": "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie > Kliešte",
+  "popis": "Kliešte vyberajte podľa práce: kombinované na bežné použitie, štiepacie na strihanie a lisovacie na dutinky a konektory. Na elektroinštaláciu použite izolované do 1 000 V."
+ },
+ "51063": {
+  "kategoria": "Chovateľské potreby > Starostlivosť o zvieratá",
+  "popis": "Pomôcky na česanie, strihanie a hygienu psov a mačiek. Vyberajte podľa dĺžky a typu srsti, pri strojčekoch aj podľa hlučnosti."
+ },
+ "51075": {
+  "kategoria": "Chovateľské potreby > Inteligentné toalety pre zvieratá",
+  "popis": "Pri samočistiacej toalete porovnajte vonkajšie rozmery, veľkosť vstupu a objem nádoby. Overte si aj odporúčanú hmotnosť mačky a dostupnosť vreciek a filtrov."
+ },
+ "51090": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Sušiaky na bielizeň",
+  "popis": "Sušiaky na bielizeň vyberajte podľa dĺžky sušiacej plochy, nosnosti a rozmerov po zložení. Do malého bytu sa hodí skladací alebo závesný model."
+ },
+ "51102": {
+  "kategoria": "Auto-moto > Autobatérie, nabíjačky a štartovacie boxy > Nabíjačky autobatérií",
+  "popis": "Nabíjačky autobatérií vyberajte podľa napätia 6, 12 alebo 24 V, typu a kapacity batérie. AGM a lítiové batérie vyžadujú nabíjačku s príslušným režimom."
+ },
+ "51114": {
+  "kategoria": "Cestovanie, šport a outdoor > Bojové športy > MMA rukavice",
+  "popis": "MMA rukavice majú otvorené prsty, aby sa dalo uchopovať aj udierať. Vyberajte podľa veľkosti ruky a účelu; na sparing zvoľte hrubšiu výplň."
+ },
+ "51126": {
+  "kategoria": "Chovateľské potreby > Pelechy, škrabadlá a klietky > Pelechy pre psy a mačky",
+  "popis": "Pelech vyberajte podľa dĺžky zvieraťa, keď leží vystreté, a pridajte približne 20 cm. Porovnajte aj výplň a či sa dá poťah vybrať a vyprať."
+ },
+ "51141": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Kuchynské roboty",
+  "popis": "Kuchynské roboty a príslušenstvo k nim. Robot vyberajte podľa príkonu, objemu misy a nadstavcov, náhradný diel podľa presného označenia vášho robota."
+ },
+ "51153": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Vreckové a bezvreckové vysávače",
+  "popis": "Pri vreckovom vysávači prach ostane vo vrecku, pri bezvreckovom neplatíte za vrecká, ale čistíte nádobu. Porovnajte objem, filter, hlučnosť, dĺžku kábla a hubice v balení."
+ },
+ "51417": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart senzory > Senzory teploty a vlhkosti",
+  "popis": "Senzory teploty a vlhkosti vyberajte podľa toho, či vám stačí displej, alebo chcete údaje v mobile a automatizácie. Pri smart modeloch overte protokol a potrebu huba."
+ },
+ "51189": {
+  "kategoria": "TV, audio, video a foto technika > Audio technika > Prenosné Bluetooth reproduktory",
+  "popis": "Prenosný Bluetooth reproduktor vyberajte podľa veľkosti, výdrže batérie a odolnosti proti vode. Na cesty sa hodí kompaktný model, na záhradu väčší s vyšším výkonom."
+ },
+ "51213": {
+  "kategoria": "Zdravie a starostlivosť > Starostlivosť o zuby > Náhradné hlavice na zubné kefky",
+  "popis": "Náhradné hlavice vyberajte podľa značky a série vašej kefky. Porovnajte aj tvrdosť štetín a počet kusov v balení; hlavicu sa odporúča meniť približne každé tri mesiace."
+ },
+ "51249": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Filtre > Efektové a difúzne filtre",
+  "popis": "Efektové a difúzne filtre zjemňujú svetlo a dodajú záberom filmový vzhľad. Vyberajte podľa presného modelu kamery alebo priemeru závitu objektívu a sily efektu."
+ },
+ "51261": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Fotoateliér > Fotografické a video svetlá",
+  "popis": "Blesky a svetlá na fotografovanie aj video. Pri blesku overte kompatibilitu so značkou fotoaparátu, pri trvalom svetle výkon, teplotu farby a spôsob napájania."
+ },
+ "51273": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné kryty a klietky pre kamery",
+  "popis": "Kryty a klietky chránia kameru pred nárazom a poškriabaním, klietka navyše pridá miesta na mikrofón alebo svetlo. Vyberajte podľa presného modelu kamery."
+ },
+ "51285": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Statívy, držiaky a upevnenie pre kamery > Selfie tyče pre kamery",
+  "popis": "Selfie tyč vyberajte podľa dĺžky, hmotnosti a typu uchytenia kamery. Do vody zvoľte plávajúcu rukoväť, na zábery z odstupu dlhšiu teleskopickú tyč."
+ },
+ "51345": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Osvetlenie > Interiérové svietidlá",
+  "popis": "Interiérové svietidlá do obývačky, kuchyne, chodby aj skrine. Porovnajte svetelný tok, farbu svetla, päticu alebo vstavané LED a spôsob napájania."
+ },
+ "51144": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Mixéry a šľahače",
+  "popis": "Mixéry a šľahače vyberajte podľa toho, čo pripravujete: stolný na smoothie, tyčový na polievky, ručný šľahač na cestá. Porovnajte príkon, objem nádoby a príslušenstvo."
+ },
+ "51156": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Robotické vysávače",
+  "popis": "Robotický vysávač vyberajte podľa navigácie, výšky a funkcií stanice. Ak máte koberce aj tvrdú podlahu, overte si zdvíhanie mopu; pri zvieratách sa hodí samovyprázdňovanie."
+ },
+ "51180": {
+  "kategoria": "Profesionálna audio technika > Pódium, diskotéka, DJ > DI boxy a audio izolátory",
+  "popis": "DI box prispôsobí signál z nástroja mixážnemu pultu, audio izolátor odstraňuje brum. Vyberajte podľa počtu kanálov, konektorov a toho, či potrebujete aktívny alebo pasívny model."
+ },
+ "51192": {
+  "kategoria": "TV, audio, video a foto technika > Audio technika > Príslušenstvo k audio technike",
+  "popis": "Káble, držiaky, náhradné diely a ďalšie príslušenstvo k audio technike. Pred nákupom si overte presný model zariadenia, typ konektorov a potrebnú dĺžku."
+ },
+ "51204": {
+  "kategoria": "Zdravie a starostlivosť > Starostlivosť o vlasy > Fény a teplovzdušné kefy",
+  "popis": "Fén vyberajte podľa príkonu, nastavenia teploty a nadstavcov, teplovzdušnú kefu podľa priemeru a dĺžky vlasov. Ionizácia pomáha obmedziť elektrizovanie."
+ },
+ "51216": {
+  "kategoria": "Zdravie a starostlivosť > Starostlivosť o zuby > Elektrické zubné kefky",
+  "popis": "Elektrickú zubnú kefku vyberajte podľa technológie čistenia, režimov a výdrže batérie. Užitočný je časovač a kontrola tlaku; overte si aj cenu a dostupnosť náhradných hlavíc."
+ },
+ "51240": {
+  "kategoria": "Energia a napájanie > Fotovoltaika > Solárne káble a konektory > Fotovoltaické konektory",
+  "popis": "Fotovoltické konektory vyberajte podľa typu, prierezu kábla a menovitého prúdu. Spájajte len vzájomne kompatibilné konektory a nikdy ich nerozpájajte pod záťažou."
+ },
+ "51252": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Filtre > ND a variabilné ND filtre",
+  "popis": "ND filtre znižujú množstvo svetla a pomáhajú plynulému videu na slnku. Vyberajte podľa modelu kamery alebo priemeru závitu; variabilný filter nahradí niekoľko pevných."
+ },
+ "51264": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Fotoateliér > Fotostany a fotoboxy",
+  "popis": "Fotostany a fotoboxy na rovnomerne nasvietené fotografie produktov. Box má byť väčší ako fotografovaný predmet; porovnajte aj výkon osvetlenia a farby pozadí."
+ },
+ "51288": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Statívy, držiaky a upevnenie pre kamery > Statívy pre fotoaparáty a kamery",
+  "popis": "Statívy a hlavy vyberajte podľa nosnosti, výšky a rozmeru po zložení. Na video sa hodí fluidná hlava, na fotografovanie guľová; overte si typ rýchloupínacej dosky."
+ },
+ "51348": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Osvetlenie > Priemyselné osvetlenie",
+  "popis": "Priemyselné osvetlenie do hál, skladov a dielní. Vyberajte podľa výšky stropu, svetelného toku, uhla vyžarovania a krytia IP."
+ },
+ "51372": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Osvetlenie > LED osvetlenie > LED trubice",
+  "popis": "LED trubice vyberajte podľa dĺžky, pätice a svetelného toku. Pred výmenou žiarivky overte, či je trubica vhodná pre vaše svietidlo a predradník."
+ },
+ "51135": {
+  "kategoria": "Chovateľské potreby > Fontány a napájačky > Fontány pre psy a mačky",
+  "popis": "Fontána so stále čistou vodou podporuje pitný režim psov a mačiek. Vyberajte podľa objemu, hlučnosti, spôsobu napájania a dostupnosti náhradných filtrov."
+ },
+ "51147": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Filtračné kanvice",
+  "popis": "Filtračnú kanvicu vyberajte podľa objemu filtrovanej vody, typu filtra a miesta v chladničke. Overte si dostupnosť náhradných filtrov a ako dlho vydržia."
+ },
+ "51159": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače > Tyčové vysávače",
+  "popis": "Tyčový vysávač vyberajte podľa výdrže v režime, ktorý budete naozaj používať, hmotnosti a objemu nádoby. Na zvieracie chlpy sa hodí turbokefa, na podlahu model s mopom."
+ },
+ "51414": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart termostaty a hlavice",
+  "popis": "Smart termostaty a hlavice na úsporné vykurovanie po miestnostiach. Pri hlavici overte závit ventilu, pri termostate typ kotla a napájanie; niektoré modely vyžadujú hub."
+ },
+ "51183": {
+  "kategoria": "Profesionálna audio technika > Pódium, diskotéka, DJ > Mikrofónové a reproduktorové stojany",
+  "popis": "Mikrofónové a reproduktorové stojany vyberajte podľa nosnosti, rozsahu výšky a typu uchytenia. Na pódium zvoľte stabilnú základňu, na stôl krátky stojan alebo rameno."
+ },
+ "51207": {
+  "kategoria": "Zdravie a starostlivosť > Starostlivosť o vlasy > Kulmy na vlasy",
+  "popis": "Kulmu vyberajte podľa priemeru: užšia vytvorí drobné kučery, širšia voľné vlny. Dôležitá je regulácia teploty, jemné vlasy potrebujú nižšiu."
+ },
+ "51219": {
+  "kategoria": "Zdravie a starostlivosť > Starostlivosť o zuby > Ústne sprchy",
+  "popis": "Ústnu sprchu vyberajte podľa objemu nádržky, počtu režimov a trysiek. Cestovný model je bezdrôtový, stolný má väčšiu nádržku."
+ },
+ "51231": {
+  "kategoria": "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač > TPU filamenty",
+  "popis": "TPU je pružný filament na puzdrá, tesnenia a ďalšie ohybné diely. Overte si priemer struny, tvrdosť a to, či vaša tlačiareň zvládne podávať pružný materiál."
+ },
+ "51243": {
+  "kategoria": "Energia a napájanie > Fotovoltaika > Solárne káble a konektory > Fotovoltaické káble",
+  "popis": "Fotovoltické káble znášajú UV žiarenie aj vysoké napätie na strane panelov. Vyberajte podľa prierezu, dĺžky a konektorov; dlhšia trasa potrebuje väčší prierez."
+ },
+ "51255": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Filtre > Polarizačné CPL filtre",
+  "popis": "Polarizačné CPL filtre obmedzujú odlesky na vode a skle a zvýraznia oblohu. Vyberajte podľa priemeru závitu objektívu alebo presného modelu kamery."
+ },
+ "51267": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Fotoateliér > Softboxy a modifikátory svetla",
+  "popis": "Softboxy a modifikátory zjemňujú svetlo a tiene pri portrétoch aj produktoch. Vyberajte podľa veľkosti, tvaru a uchytenia na vašom svetle, napríklad Bowens."
+ },
+ "51279": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Statívy, držiaky a upevnenie pre kamery > Držiaky a montážne úchyty pre kamery",
+  "popis": "Držiaky a úchyty na bicykel, prilbu, sklo, krk aj statív. Vyberajte podľa miesta upevnenia, hmotnosti kamery a typu závitu či adaptéra."
+ },
+ "51387": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart senzory",
+  "popis": "Smart senzory sledujú teplotu, pohyb, otvorenie dverí alebo únik vody a spúšťajú automatizácie. Vyberajte podľa protokolu (Wi-Fi, Zigbee, Matter), aplikácie a výdrže batérie."
+ },
+ "51351": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Osvetlenie > Stolové a stojacie lampy",
+  "popis": "Stolové a stojacie lampy na čítanie, prácu aj príjemné svetlo v izbe. Porovnajte päticu alebo vstavané LED, stmievanie, farbu svetla a výšku."
+ },
+ "51138": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Krájače potravín",
+  "popis": "Krájač vyberajte podľa toho, čo krájate: na zeleninu s nadstavcami, na chlieb a údeniny s kotúčom. Porovnajte príkon, materiál nožov a jednoduchosť čistenia."
+ },
+ "51390": {
+  "kategoria": "Domáce spotrebiče a domácnosť > Káva a príprava nápojov > Rýchlovarné kanvice",
+  "popis": "Rýchlovarnú kanvicu vyberajte podľa objemu, materiálu a príkonu. Na čaj a kávu sa hodí regulácia teploty, pre deti bezpečnejší dvojitý plášť."
+ },
+ "51402": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart senzory > Senzory pohybu a otvorenia",
+  "popis": "Senzory pohybu a otvorenia dverí či okien na alarm aj automatické svetlo. Vyberajte podľa dosahu, uhla snímania, protokolu a kompatibility s vašou aplikáciou alebo hubom."
+ },
+ "51174": {
+  "kategoria": "Počítače, mobily a tablety > Siete a dátové úložiská > WiFi routery a sieťové karty > Sieťové switche",
+  "popis": "Sieťový switch vyberajte podľa počtu portov, rýchlosti a napájania PoE pre kamery a prístupové body. Na rozdelenie siete na VLAN potrebujete spravovateľný model."
+ },
+ "51186": {
+  "kategoria": "Profesionálna audio technika > Pódium, diskotéka, DJ > Mixážne pulty",
+  "popis": "Mixážny pult vyberajte podľa počtu mikrofónových a linkových vstupov, efektov a výstupov. Na nahrávanie a streamovanie sa hodí model s USB."
+ },
+ "51198": {
+  "kategoria": "TV, audio, video a foto technika > Audio technika > Príslušenstvo k slúchadlám",
+  "popis": "Náhradné náušníky, káble, puzdrá a adaptéry k slúchadlám. Vyberajte podľa presného modelu slúchadiel, podobné rady môžu mať iné rozmery."
+ },
+ "51210": {
+  "kategoria": "Zdravie a starostlivosť > Starostlivosť o vlasy > Žehličky na vlasy",
+  "popis": "Žehličku na vlasy vyberajte podľa povrchu platní, rozsahu teploty a šírky. Jemné vlasy potrebujú nižšiu teplotu, na dlhé a husté sú praktickejšie širšie platne."
+ },
+ "51234": {
+  "kategoria": "Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače > Digitálne multimetre",
+  "popis": "Digitálny multimeter vyberajte podľa meraných veličín, rozsahov a bezpečnostnej kategórie CAT. Na prácu so sieťou zvoľte minimálne CAT III, na nepravidelný priebeh model True RMS."
+ },
+ "51258": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Filtre > Súpravy fotografických filtrov",
+  "popis": "Súpravy spájajú viac filtrov v jednom balení, zvyčajne ND, CPL alebo ich kombinácie. Vyberajte podľa presného modelu kamery alebo priemeru závitu a silu filtrov podľa svetla."
+ },
+ "51270": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Batérie a nabíjačky pre kamery",
+  "popis": "Náhradné batérie a nabíjačky ku kamerám. Vyberajte podľa presného modelu kamery a označenia batérie; dvojitá nabíjačka ušetrí čas pri dlhšom natáčaní."
+ },
+ "51282": {
+  "kategoria": "TV, audio, video a foto technika > Foto a príslušenstvo > Statívy, držiaky a upevnenie pre kamery > Popruhy a postroje pre kamery",
+  "popis": "Hrudné, hlavové a ramenné popruhy na zábery z vlastného pohľadu. Overte si typ uchytenia kamery, nastaviteľný rozsah a stabilitu pri pohybe."
+ },
+ "51342": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Osvetlenie > Bodové a lištové osvetlenie",
+  "popis": "Bodové a lištové svietidlá zvýraznia pracovnú plochu, obraz alebo časť miestnosti. Porovnajte päticu, maximálny výkon žiarovky, nastaviteľný smer a pri lište typ systému."
+ },
+ "51354": {
+  "kategoria": "Elektro, Smart Home a osvetlenie > Osvetlenie > Vonkajšie a záhradné osvetlenie",
+  "popis": "Vonkajšie osvetlenie k vchodu, na terasu aj do záhrady. Vyberajte podľa krytia IP, svetelného toku a napájania; pri ceste k domu pomôže snímač pohybu."
+ }
+}
