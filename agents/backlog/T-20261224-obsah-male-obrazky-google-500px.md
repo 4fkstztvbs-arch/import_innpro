@@ -29,3 +29,4 @@ Dodávateľ (pulsepro.audio) má max. 640x480, väčší variant neexistuje. Tre
 
 ## Priebeh
 - 2026-12-24: meranie, časť A spustená (6 hotových), časť B pripravená, časť C čaká na rozhodnutie.
+- 2026-12-25 (obsah): OVERENÉ, ČASŤ A NEFUNGUJE. Ranný import K-B (cca 11:05 predošlého dňa) galériu vrátil do pôvodného stavu: u Gorenje H45W (KB_100002121611) aj Canon 6496B001 (KB_410210355221) sú nové fotky preč a hlavnou je opäť malá. Zápisy cez product_images_add sa teda neudržia. Zastavené po 23 produktoch (spracované do KB_100002202996). Treba zmenu v importe K-B (hlavný obrázok zo zoznamu data/obrazky/galeria-na-prve-miesto-2026-12-24.json), nie ručné zápisy.
