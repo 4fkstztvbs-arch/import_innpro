@@ -64,12 +64,12 @@ function missingBlocks(codes, feeds, lookup) {
   return [...seen];
 }
 
-function chunk(texts, size = CHUNK) {
+function chunk(texts, size = CHUNK, max = 80) {
   const out = [];
   let cur = [];
   let n = 0;
   for (const t of texts) {
-    if (cur.length && (n + t.length > size || cur.length >= 80)) { out.push(cur); cur = []; n = 0; }
+    if (cur.length && (n + t.length > size || cur.length >= max)) { out.push(cur); cur = []; n = 0; }
     cur.push(t);
     n += t.length;
   }
@@ -134,6 +134,30 @@ async function runBatch(client, groups, mem) {
   return { bad, usd };
 }
 
+// Preklad cez agentov: bloky sa zapíšu do súborov cs-001.tsv (číslo, tabulátor, text), agent vytvorí sk-001.tsv.
+function splitFiles(todo, opt) {
+  fs.mkdirSync(opt.dir, { recursive: true });
+  const groups = chunk(todo, Number(opt.znaky || 20000), 400);
+  groups.forEach((g, k) => fs.writeFileSync(path.join(opt.dir, `cs-${String(k + 1).padStart(3, '0')}.tsv`), `${g.map((t, i) => `${i + 1}\t${t}`).join('\n')}\n`));
+  console.log(`Súbory: ${groups.length}`);
+}
+function readFiles(mem, memDir, opt) {
+  const rows = (f) => fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map((l) => { const i = l.indexOf('\t'); return [l.slice(0, i).trim(), l.slice(i + 1).trim()]; });
+  const bad = [];
+  let ok = 0;
+  for (const f of fs.readdirSync(opt.dir).filter((x) => /^sk-\d+\.tsv$/.test(x)).sort()) {
+    const sk = new Map(rows(path.join(opt.dir, f)));
+    for (const [i, src] of rows(path.join(opt.dir, f.replace('sk-', 'cs-')))) {
+      const err = sk.has(i) ? P.check(src, sk.get(i)) : ['chýba'];
+      if (err.length) bad.push({ f, i, src, out: sk.get(i), err });
+      else { mem.set(P.keyOf(src), sk.get(i)); ok += 1; }
+    }
+  }
+  P.saveMemory(mem, memDir);
+  fs.writeFileSync(path.join(opt.dir, 'zamietnute.json'), JSON.stringify(bad, null, 1));
+  console.log(`Prijaté: ${ok}, zamietnuté: ${bad.length}`);
+}
+
 async function main() {
   const [cmd = 'stav', ...rest] = process.argv.slice(2);
   const opt = Object.fromEntries(rest.map((a) => a.replace(/^--/, '').split('=')));
@@ -148,6 +172,8 @@ async function main() {
   const mem = P.loadMemory(memDir);
   let todo = missingBlocks(codes, feeds, P.makeLookup(mem));
   console.log(`Produkty: ${codes.length}, chýbajúce bloky: ${todo.length}, znaky: ${todo.reduce((a, t) => a + t.length, 0)}, horný odhad: ${chunk(todo).reduce((a, g) => a + estimate(g), 0).toFixed(2)} USD`);
+  if (cmd === 'rozdelit') return splitFiles(todo, opt);
+  if (cmd === 'nacitat') return readFiles(mem, memDir, opt);
   if (cmd !== 'prelozit') return;
 
   const cap = Number(opt.usd);

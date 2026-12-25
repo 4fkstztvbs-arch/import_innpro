@@ -1,0 +1,37 @@
+{
+ "id": "Z-20261225-poradime-box",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Zo stránky výrobku odstránený riadok „Poradíme s výberom“ s telefónom pod blokom Do košíka (Martin 25. 12.). Telefón ostáva v hlavičke, pätičke a na kontaktoch. Text pod nadpisom na homepage je všeobecnejší (Martin 25. 12.).",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "dizajn-2027/dizajn.js",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "stránka výrobku": {
+     "pred": "odkaz .d7-zavolaj „Poradíme s výberom, +421 48 4151999“ pod nákupným blokom",
+     "po": "bez odkazu"
+    }
+   }
+  },
+  {
+   "typ": "subor",
+   "kod": "dizajn-2027/uvod.js a dizajn.js",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "text pod nadpisom homepage": {
+     "pred": "Od zavážacích lodiek po mini PC. Vyberte podľa toho, čo riešite, alebo zavolajte do našej predajne v Banskej Bystrici.",
+     "po": "Do domácnosti, dielne, auta aj na voľný čas. Nájdite si, čo potrebujete, alebo zavolajte do našej predajne v Banskej Bystrici."
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-25",
+  "poznamka": "Pred nasadením skontrolované na 390 a 1440 px, po zlúčení overiť na živom webe."
+ }
+}

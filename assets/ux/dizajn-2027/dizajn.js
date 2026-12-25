@@ -253,7 +253,7 @@
     var fakty = [['miesto', 'Výdajné miesto od 4,90 €', 'Packeta, pošta, Balíkobox, Alzabox'], ['dom', 'Osobný odber zadarmo', 'Národná 2, Banská Bystrica'], ['spat', 'Vrátenie do 14 dní online', 'Formulár priamo pri objednávke'], ['karta', 'Platba bez poplatku', 'Karta, Apple Pay, Google Pay, QR']];
 
     var m = uzol('<main class="d7-home" id="d7-obsah">' +
-      '<section class="d7-uvod"><div class="d7-w d7-uvod-m"><div class="d7-uvod-t"><p>Od zavážacích lodiek po mini PC. Vyberte podľa toho, čo riešite, alebo zavolajte do našej predajne v Banskej Bystrici.</p><div class="d7-tls">' +
+      '<section class="d7-uvod"><div class="d7-w d7-uvod-m"><div class="d7-uvod-t"><p>Do domácnosti, dielne, auta aj na voľný čas. Nájdite si, čo potrebujete, alebo zavolajte do našej predajne v Banskej Bystrici.</p><div class="d7-tls">' +
         (potreby.length ? tl('Vybrať podľa potreby', '#potreby') : tl('Pozrieť kategórie', '#kategorie')) + tl(ik('telefon', 19) + TEL, TELH, 'obrys') + '</div></div>' +
         (uvod.length === 3 ? '<div class="d7-uvod-p">' + uvod.map(function (p, i) { return '<a href="' + esc(p.url) + '" class="' + (i ? '' : 'velka') + '">' + obr(foto(p.foto), '', '', true) + '<span>' + esc(p.nazov) + '</span><strong>' + cena(p) + '</strong></a>'; }).join('') + '</div>' : '') + '</div>' +
         '<ul class="d7-fakty"><li hidden></li>' + fakty.map(function (f) { return '<li>' + ik(f[0], 28) + '<span><strong>' + f[1] + '</strong>' + f[2] + '</span></li>'; }).join('') + '</ul></section>' +
@@ -504,8 +504,6 @@
     var ul = uzol('<ul class="d7-dor">' + r.map(function (x) { return '<li>' + ik(x[0], 23) + (x[3] ? '<button type="button">' + x[1] + '</button>' : '<span>' + x[1] + '</span>') + '<strong>' + esc(x[2]) + '</strong></li>'; }).join('') + '</ul>');
     $$('button', ul).forEach(function (b) { b.addEventListener('click', function () { var c = lod || nat; if (c) c.click(); else location.href = '/doprava-a-platba/'; }); });
     form.appendChild(ul);
-    var zav = uzol('<a class="d7-zavolaj" href="' + TELH + '">' + ik('telefon', 24) + '<span><strong>Poradíme s výberom, ' + TEL + '</strong>Po až pia 9:00 – 17:00</span></a>');
-    form.parentNode.insertBefore(zav, form.nextSibling);
 
     popis(par);
     podobne();
