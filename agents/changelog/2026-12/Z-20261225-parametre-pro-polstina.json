@@ -1,0 +1,26 @@
+{
+ "id": "Z-20261225-parametre-pro-polstina",
+ "datum": "2026-12-25",
+ "rola": "obsah",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "Parametre v importe: „Pro“ v názve modelu sa už neprekladá na „Pre“ (iPhone 15 Pro, DJI Mini 5 Pro, Bose Pro), poľské názvy a hodnoty parametrov sa prekladajú do slovenčiny, interné parametre dodávateľa sa vynechajú a zástupné texty „brak_long_desc“ sa do popisov nedostanú.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "scripts/param-dict-sk.json",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "parametre produktov": {
+     "pred": "iPhone 15 Pre Max, Moc zasilacza: Sieciowe",
+     "po": "iPhone 15 Pro Max, Typ napájania: Sieťové"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-26",
+  "poznamka": "Prejaví sa po nočnom importe, skontrolovať parametre na webe."
+ }
+}

@@ -8,6 +8,7 @@ const cfg = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'param-dict-sk
 const NAME_MAP = cfg.names;        // celý názov (malými) -> kanonický názov
 const DROP = new Set(cfg.drop);    // názvy (malými), ktoré sa nemajú dostať do feedu
 const WORDS = cfg.words;           // slovo (malými) -> slovenské slovo
+const VALUES = cfg.values || {};   // celá hodnota (malými, bez podčiarkovníkov) -> slovenská hodnota
 const COLORS = cfg.colors;         // farebný základ (malými) -> slovenská farba
 
 const cap = (s) => (s ? s.charAt(0).toUpperCase() + s.slice(1) : s);
@@ -19,7 +20,9 @@ const matchCase = (src, out) => {
 const wordRe = /[\p{L}]+/gu;
 
 function translateWords(s, map) {
-  return s.replace(wordRe, (w) => {
+  return s.replace(wordRe, (w, off) => {
+    // „Pro“ v názve modelu (iPhone 15 Pro, Bose Pro) nie je česká predložka, tá sa píše malým alebo stojí na začiatku pred malým písmenom.
+    if (w !== 'pro' && w.toLowerCase() === 'pro' && !(off === 0 && /^Pro\s+\p{Ll}/u.test(s))) return w;
     const t = map[w.toLowerCase()];
     return t === undefined ? w : matchCase(w, t);
   });
@@ -61,6 +64,8 @@ function normalizeValue(name, raw) {
   const l = v.toLowerCase();
   if (l === 'ano' || l === 'áno' || l === 'yes' || l === 'tak') return 'Áno';
   if (l === 'ne' || l === 'nie' || l === 'no' || l === 'nei') return 'Nie';
+  const whole = VALUES[l.replace(/_/g, ' ')];
+  if (whole !== undefined) return whole;
   if (isColorName(name)) return lowerFirstWord(translateColor(v));
   return translateWords(v, WORDS);
 }
