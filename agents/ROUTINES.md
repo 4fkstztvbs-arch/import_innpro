@@ -11,7 +11,7 @@ Zdroj pravdy je `agents/config.json`, časť `beh`. Tabuľka je jej opis.
 | seo | po–pi každú hodinu 08:10 až 17:10 (od 18. 12., Martin) | Sonnet 5.5 | medium | Dáta z vyhľadávania sa menia pomaly; texty idú naživo do e-shopu |
 | obsah | denne každú hodinu 08:25 až 17:25 (od 18. 12., Martin; 10 behov) | Sonnet 5.5 | medium | Kvalita textov rozhoduje, tu sa nešetrí na modeli, ale na veľkosti dávky |
 | sefredaktor | utorok a štvrtok 09:17 (2 články týždenne, od 25. 12., Martin) | Sonnet 5.5 | medium | Článok je dlhý text s overovaním faktov; počet článkov riadi `limity.clankovTyzdenne` |
-| ux-cro | po–pi 8:40, 10:40, 12:40, 14:40, 16:40, 18:40 (od 18. 12., Martin; 6 behov) | Sonnet 5.6 (skúška od 22. 12., Martin) | medium | Správanie sa hodnotí po dňoch; zmeny šablóny sú rizikové |
+| ux-cro | po–pi 8:40, 10:40, 12:40, 14:40, 16:40, 18:40 (od 18. 12., Martin; 6 behov) | Sonnet 5.6 (skúška od 22. 12., Martin) | medium | Správanie sa hodnotí po dňoch; zmeny šablóny sú rizikové. V pondelok o 8:40 najprv výmena produktov na homepage (`postupy/homepage-vyber.md`) |
 | reklama | po, št 12:40 | Sonnet 5.5 | low | Reklama sa hodnotí na 14 dňoch dát a bez schválenia nič nemení |
 
 Fable 5.2 sa používa len na zmeny samotnej kostry, keď o to Martin požiada. Bežné behy na ňom nebežia (kontroluje to `tools/check.js`).

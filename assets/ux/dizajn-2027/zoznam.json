@@ -1,10 +1,11 @@
 {
+ "vyber": "2026-12-25",
  "uvod": [
+  "prosinus1000",
+  "avatto",
+  "viture",
   "v060",
   "ottocast",
-  "prosinus1000",
-  "v802",
-  "avatto",
   "kobrax"
  ],
  "potreby": [
@@ -15,11 +16,11 @@
    "url": "/auto-moto/",
    "produkty": [
     "ottocast",
+    "carlinkit",
     "ddpai",
     "utrai",
     "obd",
-    "ddpai4g",
-    "obd100"
+    "ddpai4g"
    ]
   },
   {
@@ -29,9 +30,11 @@
    "url": "/zalozne-zdroje-a-ups/",
    "produkty": [
     "prosinus1000",
-    "prosinus800",
+    "prosinus500",
+    "km0837",
+    "superfire",
     "geti",
-    "km0837"
+    "prosinus800"
    ]
   },
   {
@@ -41,8 +44,10 @@
    "url": "/elektro-smart-home-a-osvetlenie/",
    "produkty": [
     "avatto",
+    "moes",
     "trvzb",
-    "nspanel",
+    "konvektor",
+    "sonoffcam",
     "tapo"
    ]
   },
@@ -86,12 +91,13 @@
  ],
  "najpredavanejsie": [
   "abs",
-  "avatto",
-  "v060",
   "km0837",
-  "ut15b",
-  "niimbot",
-  "trvzb"
+  "gamesirx5",
+  "v060",
+  "moes",
+  "dospel",
+  "superfire",
+  "ut15b"
  ],
  "akcia": [
   "merach"
@@ -241,6 +247,51 @@
    "nazov": "Stacionárny bicykel Merach MR-S26B2",
    "url": "/merach-spinningove-kolo-mr-s26b2-eu--cierne-/",
    "foto": "merach"
+  },
+  "gamesirx5": {
+   "nazov": "Herný ovládač na mobil GameSir X5 Lite",
+   "url": "/gamesir-x5-lite-bk---mobilny-herny-ovladac-usb-c--cierny/",
+   "foto": "gamesirx5"
+  },
+  "moes": {
+   "nazov": "Smart termostat Moes BHT-002",
+   "url": "/moes-bht-002-wi-fi-lcd-termostat/",
+   "foto": "moes"
+  },
+  "dospel": {
+   "nazov": "Kúpeľňový ventilátor Dospel Polo 4, 100 mm",
+   "url": "/ventilator-dospel-polo-4-100-az-s-automatickou-zaluzii/",
+   "foto": "dospel"
+  },
+  "viture": {
+   "nazov": "XR okuliare VITURE Pro 2",
+   "url": "/okuliare-viture-pro-2-xr/",
+   "foto": "viture"
+  },
+  "superfire": {
+   "nazov": "Baterka s powerbankou Superfire M9-E",
+   "url": "/prieskumna-baterka-superfire-m9-e---900-lm--473-m--6000-mah--5-h-prevadzky--powerbanka-3/",
+   "foto": "superfire"
+  },
+  "prosinus500": {
+   "nazov": "Záložný zdroj Kemot PROsinus 500 s batériou",
+   "url": "/zdroj-zalozni-kemot-prosinus--500-urz3404-lfp4--300w-12v-baterie/",
+   "foto": "prosinus500"
+  },
+  "sonoffcam": {
+   "nazov": "Vonkajšia Wi-Fi kamera SONOFF CAM-B1P",
+   "url": "/sonoff-cam-b1p-2k-vonkajsia-wifi-inteligentna-kamera/",
+   "foto": "sonoffcam"
+  },
+  "carlinkit": {
+   "nazov": "Adaptér Carlinkit 2AIR-T pre CarPlay",
+   "url": "/bezdrotovy-adapter-carlinkit-2air-t-pre-carplay-android-auto/",
+   "foto": "carlinkit"
+  },
+  "konvektor": {
+   "nazov": "Konvektor Solight 520 W s termostatom",
+   "url": "/solight-teplovzdusny-konvektor-520-w--nastavitelny-termostat/",
+   "foto": "konvektor"
   }
  }
 }
