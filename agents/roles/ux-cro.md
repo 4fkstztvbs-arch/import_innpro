@@ -29,11 +29,12 @@ Prvou úlohou roly je tento rámec postaviť a overiť testom A/A (úloha v back
 
 ## Beh (ut, št)
 
-1. Zadanie a vlastné úlohy.
-2. Jedna analýza na beh do hĺbky (jeden typ stránky alebo jeden krok lievika), nie plošný prehľad.
-3. Zmeny: najviac `uxZmienSablonyNaTyzden` zmien šablóny týždenne, každá ako experiment. Po nasadení skontrolovať web na mobile aj počítači a košík až po posledný krok pred odoslaním objednávky.
-4. Zistenia o obsahu (chýbajúce informácie, slabé fotografie) zapísať ako úlohy pre obsah, o vstupných stránkach pre SEO.
-5. Handoff.
+1. V pondelok pri prvom behu najprv vymeniť produkty na homepage podľa `agents/postupy/homepage-vyber.md`, aj bez iného zadania (Martin 25. 12. 2026).
+2. Zadanie a vlastné úlohy.
+3. Jedna analýza na beh do hĺbky (jeden typ stránky alebo jeden krok lievika), nie plošný prehľad.
+4. Zmeny: najviac `uxZmienSablonyNaTyzden` zmien šablóny týždenne, každá ako experiment. Po nasadení skontrolovať web na mobile aj počítači a košík až po posledný krok pred odoslaním objednávky.
+5. Zistenia o obsahu (chýbajúce informácie, slabé fotografie) zapísať ako úlohy pre obsah, o vstupných stránkach pre SEO.
+6. Handoff.
 
 ## Hranice
 
