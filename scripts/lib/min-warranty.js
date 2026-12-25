@@ -20,4 +20,15 @@ function fixWarrantyParam(param) {
   };
 }
 
-module.exports = { MIN_MONTHS, fixWarranty, fixWarrantyParam };
+// Uložené položky výpredaja obchádzajú úpravu parametrov, preto sa záruka opravuje priamo v ich XML.
+function fixWarrantyInXml(xml) {
+  return String(xml).replace(/<WARRANTY>\s*(\d+)\s*<\/WARRANTY>/g, (m, w) => `<WARRANTY>${fixWarranty(w)}</WARRANTY>`);
+}
+
+// Pamäť výpredaja (data/sklbb-source-items.json): kód -> { sourceFile, block }
+function fixWarrantyInCache(cache) {
+  for (const entry of Object.values(cache)) if (entry && entry.block) entry.block = fixWarrantyInXml(entry.block);
+  return cache;
+}
+
+module.exports = { MIN_MONTHS, fixWarranty, fixWarrantyParam, fixWarrantyInXml, fixWarrantyInCache };

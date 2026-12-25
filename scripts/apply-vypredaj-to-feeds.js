@@ -7,6 +7,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const he = require('he');
 const { validateState } = require('./lib/vypredaj-core');
+const { fixWarrantyInCache } = require('./lib/min-warranty');
 
 const ROOT = path.join(__dirname, '..');
 const STATE_PATH = path.join(ROOT, 'data', 'vypredaj.json');
@@ -112,7 +113,7 @@ function updateBlock(block, item, productCode) {
 }
 function main() {
   const state = validateState(JSON.parse(fs.readFileSync(STATE_PATH, 'utf8')));
-  const cache = fs.existsSync(CACHE_PATH) ? JSON.parse(fs.readFileSync(CACHE_PATH, 'utf8')) : {};
+  const cache = fixWarrantyInCache(fs.existsSync(CACHE_PATH) ? JSON.parse(fs.readFileSync(CACHE_PATH, 'utf8')) : {});
   const files = fs.readdirSync(OUTPUT_DIR).filter((f) => f.endsWith('.xml')).sort();
   if (!files.length) throw new Error('Chýbajú výstupné XML feedy.');
   const feeds = new Map(files.map((name) => [name, fs.readFileSync(path.join(OUTPUT_DIR, name), 'utf8')]));

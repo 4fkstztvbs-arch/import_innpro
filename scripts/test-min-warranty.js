@@ -1,6 +1,7 @@
 const test = require('node:test');
 const assert = require('node:assert');
 const { normalizeItem } = require('./normalize-feed-params');
+const { fixWarrantyInCache } = require('./lib/min-warranty');
 
 const item = (warranty, name, value) => `<SHOPITEM><WARRANTY>${warranty}</WARRANTY><TEXT_PROPERTIES><TEXT_PROPERTY><NAME><![CDATA[${name}]]></NAME><VALUE><![CDATA[${value}]]></VALUE></TEXT_PROPERTY></TEXT_PROPERTIES></SHOPITEM>`;
 const run = (...a) => normalizeItem(item(...a), { before: 0, after: 0 });
@@ -23,4 +24,13 @@ test('24 mesiacov a dlhšia záruka ostáva', () => {
 
 test('iné parametre s mesiacmi sa nemenia', () => {
   assert.ok(run('24', 'Odporúčaný vek', '12 mesiacov').includes('CDATA[12 mesiacov]'));
+});
+
+test('uložené položky výpredaja majú aspoň 24 mesiacov', () => {
+  const cache = fixWarrantyInCache({
+    A: { sourceFile: 'innpro.xml', block: '<SHOPITEM><WARRANTY>12</WARRANTY></SHOPITEM>' },
+    B: { sourceFile: 'penta.xml', block: '<SHOPITEM><WARRANTY>60</WARRANTY></SHOPITEM>' },
+  });
+  assert.match(cache.A.block, /<WARRANTY>24</);
+  assert.match(cache.B.block, /<WARRANTY>60</);
 });

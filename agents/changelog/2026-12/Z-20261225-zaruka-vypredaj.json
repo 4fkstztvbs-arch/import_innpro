@@ -1,0 +1,17 @@
+{
+ "id": "Z-20261225-zaruka-vypredaj",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Zaruka aspon 24 mesiacov plati aj pre polozky vypredaja z predajne, ktore sa brali z ulozenej kopie (napr. 072034). Na produkte sa k cislu zaruky doplni slovo mesiacov.",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "072034",
+   "url": "https://www.premiumstore.sk/ejeas-e1pro-bluetooth-helmet-mounted-headphone/",
+   "polia": { "zaruka": { "pred": "12", "po": "24" } }
+  }
+ ],
+ "overenie": { "stav": "caka", "kedy": "", "poznamka": "" }
+}

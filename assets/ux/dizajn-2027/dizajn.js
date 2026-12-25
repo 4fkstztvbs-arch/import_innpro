@@ -451,6 +451,12 @@
     var nadpis = $('h1', hlava);
     if (nadpis && !nadpis.children.length) nadpis.textContent = pevne(txt(nadpis));
 
+    /* dodávatelia posielajú záruku len ako číslo, doplní sa jednotka */
+    $$('.row-header-label').forEach(function (l) {
+      var r = l.closest('tr'), b = r && /^záruka/i.test(txt(l)) && $('td', r);
+      if (b && /^\d+$/.test(txt(b))) b.textContent = txt(b) + ' mesiacov';
+    });
+
     /* hlavné parametre */
     var par = parametre(), nie = /^(kategória|záruka|hmotnosť|ean|značka|výrobca|model|farba|kód|typ produktu|materiál|stav|certifik|balenie|v balení|rozmery)/i;
     var hlavne = /dosah|rozsah|výkon|príkon|kapacit|napätie|napájan|rozlíšen|batéri|výdrž|prevádzk|nosnos|objem|uhlopriečk|rýchlos|hlučnos|pripojen|konektiv|svietiv|svetelný|procesor|pamäť|úložisk|kompatib|veľkos|priemer|počet|frekvenc|krytie|zóny|citlivos/i;
