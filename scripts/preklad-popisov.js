@@ -1,6 +1,9 @@
 // Preloží chýbajúce bloky českých popisov cez Claude API (dávkové spracovanie) a uloží ich do pamäte prekladov.
 //   node scripts/preklad-popisov.js stav                              – koľko blokov chýba (nič neplatí)
 //   node scripts/preklad-popisov.js prelozit --usd=5 [--model=haiku|sonnet] [--produkty=50] [--skuska]  – preloží, kým neminie strop
+//   node scripts/preklad-popisov.js rozdelit --dir=X [--produkty=50]  – chýbajúce bloky do súborov cs-001.tsv pre prekladateľov
+//   node scripts/preklad-popisov.js nacitat --dir=X                  – skontroluje sk-001.tsv a uloží do pamäte
+//   node scripts/preklad-popisov.js csv --zive=zive.json --dir=X     – CSV na import do Shoptetu
 // Kódy produktov sú v data/preklady/kody.json (najprv najnavštevovanejšie, potom skladom, potom ostatné), texty sa berú z output/atos.xml a output/kb.xml.
 const fs = require('fs');
 const path = require('path');
@@ -105,7 +108,7 @@ function accept(texts, message, mem) {
     const out = byI.get(i);
     const err = out === undefined ? [`chýba (${message.stop_reason})`] : P.check(src, out);
     if (err.length) bad.push({ src, out, err });
-    else mem.set(P.keyOf(src), out.trim());
+    else mem.set(P.keyOf(src), P.polish(out.trim()));
   });
   return bad;
 }
@@ -150,12 +153,47 @@ function readFiles(mem, memDir, opt) {
     for (const [i, src] of rows(path.join(opt.dir, f.replace('sk-', 'cs-')))) {
       const err = sk.has(i) ? P.check(src, sk.get(i)) : ['chýba'];
       if (err.length) bad.push({ f, i, src, out: sk.get(i), err });
-      else { mem.set(P.keyOf(src), sk.get(i)); ok += 1; }
+      else { mem.set(P.keyOf(src), P.polish(sk.get(i))); ok += 1; }
     }
   }
   P.saveMemory(mem, memDir);
   fs.writeFileSync(path.join(opt.dir, 'zamietnute.json'), JSON.stringify(bad, null, 1));
   console.log(`Prijaté: ${ok}, zamietnuté: ${bad.length}`);
+}
+
+// Zostaví CSV na import do Shoptetu. zive.json = {kód: {h1, d}} stiahnuté z webu; produkt, ktorého popis na webe
+// už nie je pôvodný popis z feedu, alebo mu chýba preklad, sa vynechá a vypíše.
+function plain(html) { return P.unescapeHtml(html.replace(/<[^>]*>/g, '')).replace(/[^\p{L}\p{N}]+/gu, ''); }
+// České popisky obrázkov nahradí názvom výrobku, prázdne odkazy na e-mail dodávateľa odstráni.
+function tidyAttributes(html, name) {
+  const safe = name.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  return html
+    .replace(/(\s(?:alt|title)=)("[^"]*"|'[^']*')/gi, (a, k, v) => (/[^\x00-\x7f]|&[a-z]+;/i.test(v) && !P.isSlovak(P.unescapeHtml(v.slice(1, -1))) ? `${k}"${safe}"` : a))
+    .replace(/<a\b[^>]*href="mailto:[^"]*atoselektro[^"]*"[^>]*>([\s\S]*?)<\/a>/gi, '$1');
+}
+function buildCsv(codes, feeds, lookup, live) {
+  const q = (v) => `"${v.replace(/"/g, '""')}"`;
+  const rows = [];
+  const skipped = {};
+  for (const code of codes) {
+    const src = feeds.get(code);
+    const page = live[code];
+    if (!page || !page.h1) { skipped[code] = 'nie je na webe'; continue; }
+    if (plain(page.d) !== plain(src)) { skipped[code] = 'iný popis na webe'; continue; }
+    const { html, missing } = P.translateHtml(src, lookup);
+    if (missing.length) { skipped[code] = `chýba ${missing.length} blokov`; continue; }
+    rows.push([code, '', page.h1, tidyAttributes(html, page.h1)].map(q).join(';'));
+  }
+  return { rows, skipped };
+}
+function writeCsv(codes, feeds, lookup, opt) {
+  const { rows, skipped } = buildCsv(codes, feeds, lookup, JSON.parse(fs.readFileSync(opt.zive, 'utf8')));
+  fs.mkdirSync(opt.dir, { recursive: true });
+  const size = Number(opt.kusov || 500);
+  for (let i = 0; i < rows.length; i += size) {
+    fs.writeFileSync(path.join(opt.dir, `popisy-${String(i / size + 1).padStart(2, '0')}.csv`), `\ufeffcode;pairCode;name;description\n${rows.slice(i, i + size).join('\n')}\n`);
+  }
+  console.log(`V CSV: ${rows.length}, vynechané: ${JSON.stringify(skipped)}`);
 }
 
 async function main() {
@@ -174,6 +212,7 @@ async function main() {
   console.log(`Produkty: ${codes.length}, chýbajúce bloky: ${todo.length}, znaky: ${todo.reduce((a, t) => a + t.length, 0)}, horný odhad: ${chunk(todo).reduce((a, g) => a + estimate(g), 0).toFixed(2)} USD`);
   if (cmd === 'rozdelit') return splitFiles(todo, opt);
   if (cmd === 'nacitat') return readFiles(mem, memDir, opt);
+  if (cmd === 'csv') return writeCsv(codes, feeds, P.makeLookup(mem), opt);
   if (cmd !== 'prelozit') return;
 
   const cap = Number(opt.usd);
@@ -205,5 +244,5 @@ async function main() {
   fs.writeFileSync(path.join(outDir, 'zamietnute.json'), `${JSON.stringify(rejected.slice(0, 3000), null, 1)}\n`);
 }
 
-module.exports = { chunk, accept, missingBlocks, readFeeds, request, estimate };
+module.exports = { tidyAttributes, buildCsv, chunk, accept, missingBlocks, readFeeds, request, estimate };
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });

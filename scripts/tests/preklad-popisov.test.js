@@ -49,3 +49,21 @@ test('odpoveď modelu: dobré bloky do pamäte, zlé a chýbajúce sa zamietnu',
   assert.equal(accept(src, { ...msg, stop_reason: 'max_tokens' }, new Map()).length, 3);
   assert.deepEqual(chunk(['aaa', 'bbb', 'c'], 4), [['aaa'], ['bbb', 'c']]);
 });
+test('„v balení“ prejde, české „balení“ nie', () => {
+  assert.deepEqual(P.check('Vše v jednom balení', 'Všetko v jednom balení'), []);
+  assert.deepEqual(P.check('Vysoká bezpečnost při použití', 'Vysoká bezpečnosť pri použití'), []);
+  assert.ok(P.check('Obsah balení', 'Obsah balení').includes('české slovo'));
+  assert.ok(P.check('Snadné použití', 'Ľahké použití').includes('české slovo'));
+});
+test('polish opraví predložky a české „i“', () => {
+  assert.equal(P.polish('ovládač s vstavaným mikrofónom, z Slovenska, v viacerých, k káblu'), 'ovládač so vstavaným mikrofónom, zo Slovenska, vo viacerých, ku káblu');
+  assert.equal(P.polish('nabitie za 5 s snímania'), 'nabitie za 5 s snímania');
+  assert.equal(P.polish('doma i vonku, Core i 5'), 'doma aj vonku, Core i 5');
+  assert.equal(P.polish('2,4 GHz i 5 GHz'), '2,4 GHz aj 5 GHz');
+  assert.equal(P.polish('s ⟦1⟧senzorom⟦2⟧'), 'so ⟦1⟧senzorom⟦2⟧');
+});
+test('český popisok obrázka nahradí názov výrobku', () => {
+  const { tidyAttributes } = require('../preklad-popisov');
+  assert.equal(tidyAttributes('<img alt="Přehled funkcí" src="a.jpg">', 'Termostat 5"'), '<img alt="Termostat 5&quot;" src="a.jpg">');
+  assert.equal(tidyAttributes('<img alt="AB 740" src="a.jpg">', 'X'), '<img alt="AB 740" src="a.jpg">');
+});
