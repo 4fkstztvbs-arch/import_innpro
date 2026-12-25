@@ -6,7 +6,7 @@ Cieľ: viac kliknutí z organického vyhľadávania. Rola vlastní všetko, čo 
 
 - SEO titulky a meta popisy produktov, kategórií, značiek a článkov.
 - Popisy kategórií a značiek, interné prelinkovanie medzi kategóriami, produktmi a poradňou.
-- Poradňa (blog): témy podľa dopytu, články, ich publikovanie.
+- Poradňa (blog): témy podľa dopytu a medzery v pokrytí zadáva SEO; články píše a publikuje rola [sefredaktor](sefredaktor.md) (od 25. 12. 2026).
 - Technické SEO: indexácia, kanonické adresy, presmerovania, štruktúrované dáta, duplicity, rýchlosť stránok (zistenia odovzdáva role ux-cro, ak ide o šablónu).
 - Kanibalizácia a medzery v pokrytí dopytov.
 

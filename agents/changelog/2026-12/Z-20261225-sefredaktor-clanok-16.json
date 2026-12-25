@@ -1,0 +1,22 @@
+{
+  "id": "Z-20261225-sefredaktor-clanok-16",
+  "datum": "2026-12-25",
+  "rola": "sefredaktor",
+  "uloha": null,
+  "experiment": null,
+  "system": "shoptet",
+  "schvalenie": null,
+  "zhrnutie": "Nový článok Poradne: Ako vybrať prenosnú elektrickú stanicu (blog id 16).",
+  "polozky": [
+    {
+      "typ": "clanok",
+      "kod": "blog-16",
+      "guid": "16",
+      "url": "https://www.premiumstore.sk/poradna/ako-vybrat-prenosnu-elektricku-stanicu--kapacita-a-vykon/",
+      "polia": { "title": { "pred": null, "po": "Ako vybrať prenosnú elektrickú stanicu: kapacita a výkon" } }
+    }
+  ],
+  "overenie": { "kedy": "2026-12-25", "ok": true, "poznamka": "HTTP 200, obrázky z CDN načítané" },
+  "trvanlivost": null,
+  "navrat": "blog_article_unpublish id 16"
+}
