@@ -9,7 +9,8 @@
     "obsah",
     "ux-cro",
     "reklama",
-    "meranie"
+    "meranie",
+    "sefredaktor"
   ],
   "beh": {
     "meranie": {
@@ -97,6 +98,16 @@
         6
       ],
       "sedenie": "vlakno"
+    },
+    "sefredaktor": {
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "cron": "CRON_TZ=Europe/Bratislava 17 9 * * 2,4",
+      "dni": [
+        2,
+        4
+      ],
+      "sedenie": "novy-beh"
     }
   },
   "limity": {
@@ -107,7 +118,8 @@
     "novychExperimentovNaTyzden": 3,
     "openSeoKreditovDenne": 30,
     "meranieVzorkaTrvanlivostiDenne": 10,
-    "meranieVzorkaKvalityTyzdenne": 50
+    "meranieVzorkaKvalityTyzdenne": 50,
+    "clankovTyzdenne": 2
   },
   "poistky": {
     "poklesPozicieStranky": 2,

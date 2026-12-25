@@ -1,0 +1,13 @@
+# Redakčný plán Poradne
+
+Stav: `navrh` / `napisane` / `publikovane`. Priorita 1 je najvyššia. Čísla o výkone sa dopĺňajú po 14 a 28 dňoch.
+
+| Téma | Typ | Termín | Stav | Priorita | URL / poznámka |
+|---|---|---|---|---|---|
+| Čo kúpiť v januári: zdravá domácnosť, home office, silvestrovské zvyšky | co-kupit | 2026-12-28 | navrh | 1 | |
+| Ako vybrať prenosnú elektrickú stanicu (kapacita Wh, výkon W) | navod | 2026-12-25 | publikovane | 1 | id 16, /poradna/ako-vybrat-prenosnu-elektricku-stanicu--kapacita-a-vykon/. Kontrola výkonu 2027-01-08 a 2027-01-22 |
+| Smart domácnosť pre začiatočníkov: od čoho začať | navod | 2027-01 | navrh | 2 | |
+| Čo kúpiť vo februári: Valentín, zimné športy | co-kupit | 2027-01-25 | navrh | 2 | |
+| Novinky v ponuke (aktuálne značky a nové produkty) | novinky | mesačne | navrh | 2 | |
+
+Existujúce články: STVR a DVB-T2 (id 3), Čo kúpiť v novembri (id 8), Chytrá Wi-Fi zásuvka (id 11), Rádio s powerbankou Albrecht DR 112 (id 14). Čo kúpiť v decembri chýba.
