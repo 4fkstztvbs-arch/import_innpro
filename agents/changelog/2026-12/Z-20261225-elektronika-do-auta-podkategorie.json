@@ -1,0 +1,13 @@
+{
+ "id": "Z-20261225-elektronika-do-auta-podkategorie",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "Elektronika do auta: nove podkategorie (Autoreproduktory, Subwoofery a zosilnovace, Adaptery CarPlay a Android Auto, Drziaky telefonu do auta, Nabijacky a zasuvky do auta), doplnene Autoradia a Kamery do auta. Lodky Flytec maju hlavnu kategoriu Zavazacie lodky. Vyrobky zaradi import z feedov. Poziadavka Martina 25. 12. Navrat: odstranit pravidla keepOthers z data/product-category-corrections.json.",
+ "polozky": [
+  { "typ": "kategoria", "kod": "elektronika-do-auta", "url": "https://www.premiumstore.sk/elektronika-do-auta/", "polia": { "podkategorie": { "pred": "Autoradia, Kamery do auta", "po": "7 podkategorii" } } },
+  { "typ": "kategoria", "kod": "zavazacie-lodky", "url": "https://www.premiumstore.sk/zavazacie-lodky/", "polia": { "hlavnaKategoria": { "pred": "Turistika a outdoor", "po": "Zavazacie lodky" } } }
+ ],
+ "overenie": { "stav": "caka", "kedy": "2026-12-26", "poznamka": "Po nocnom importe skontrolovat pocty vyrobkov a omrvinky, potom nove kategorie ukazat zakaznikom." }
+}

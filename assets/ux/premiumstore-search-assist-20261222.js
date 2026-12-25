@@ -9,10 +9,14 @@
 
   // Pravidlá pre konkrétne výrazy. test = regulárny výraz na text bez diakritiky a malými písmenami.
   var RULES = [
+    { test: /reklamac|\bzaruk|zarucn|vraten|vratit|odstupen|vymena tovar/, href: '/vratenie-a-reklamacie/', eyebrow: 'Informácie', title: 'Vrátenie a reklamácie', text: 'Ako vrátiť tovar do 14 dní, uplatniť záruku alebo reklamáciu.', cta: 'Zobraziť postup' },
+    { test: /objednavk|sledovan\w* zasiel|stav zasiel|kde je (moj|zasiel|balik)/, href: '/moja-objednavka/', eyebrow: 'Informácie', title: 'Kde je moja objednávka', text: 'Stav a podrobnosti objednávky.', cta: 'Zistiť stav' },
+    { test: /^kontakt|predajn|otvarac|telefonne cislo|zakaznick\w* (servis|linka)|osobn\w* odber/, href: '/kontakty/', eyebrow: 'Informácie', title: 'Kontakty a predajňa', text: 'Telefón, e-mail, adresa a otváracie hodiny v Banskej Bystrici.', cta: 'Zobraziť kontakty' },
+    { test: /obchodn\w* podmien/, href: '/obchodne-podmienky/', eyebrow: 'Informácie', title: 'Obchodné podmienky', text: 'Práva a povinnosti pri nákupe.', cta: 'Zobraziť' },
     { test: /^tv$|televiz|smart tv|oled|qled/, href: '/televizory/', eyebrow: 'Rozcestník', title: 'Televízory', text: 'Vyberte podľa uhlopriečky a typu displeja.', cta: 'Zobraziť televízory' },
     { test: /powerbank|power bank|powerbanka/, href: '/powerbanky/', eyebrow: 'Rozcestník', title: 'Powerbanky', text: 'Mobilné batérie rôznych kapacít a výkonov.', cta: 'Zobraziť powerbanky' },
     { test: /slucha|earbuds|airpods|tws/, href: '/sluchadla/', eyebrow: 'Rozcestník', title: 'Slúchadlá', text: 'Drôtové, bezdrôtové, TWS aj náhlavné.', cta: 'Zobraziť slúchadlá' },
-    { test: /doprav|dodani|postovn|platb/, href: '/doprava-a-platba/', eyebrow: 'Informácie', title: 'Doprava a platba', text: 'Spôsoby dopravy, ceny a možnosti platby.', cta: 'Zobraziť' }
+    { test: /doprav|doruc|dodani|postovn|platb|dobierk/, href: '/doprava-a-platba/', eyebrow: 'Informácie', title: 'Doprava a platba', text: 'Spôsoby dopravy, ceny a možnosti platby.', cta: 'Zobraziť' }
   ];
 
   function norm(s) {

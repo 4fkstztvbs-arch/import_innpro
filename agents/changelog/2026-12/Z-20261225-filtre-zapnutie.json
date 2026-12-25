@@ -1,0 +1,26 @@
+{
+ "id": "Z-20261225-filtre-zapnutie",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "Martin 25. 12.: vyriešiť väčšie veci",
+ "system": "shoptet",
+ "zhrnutie": "Parametrické filtre zapnuté aj v novších kategóriách, ktoré import založil popri pôvodných (186 dvojíc). Filter sa pridal len tam, kde ho má pôvodná kategória; nič sa neodobralo.",
+ "polozky": [
+  {
+   "typ": "nastavenie",
+   "kod": "parametricke-filtre",
+   "url": "https://www.premiumstore.sk/smart-zasuvky/",
+   "polia": {
+    "kategorie filtrov": {
+     "pred": "záloha eshop-agents/zaloha-2026-12-25-filtre/parametricke-filtre-pred.json",
+     "po": "pridané kategórie podľa dvojíc"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-25",
+  "poznamka": "32 filtrov uložených, overené v administrácii aj na webe (smart zásuvky, TV stolíky, PLA filamenty)."
+ }
+}

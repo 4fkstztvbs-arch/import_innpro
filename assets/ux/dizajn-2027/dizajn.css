@@ -307,7 +307,7 @@ html.d27 .d7-zorad{display:flex;flex-wrap:wrap;gap:4px}
 html.d27 .d7-zorad button{min-height:44px;padding:0 16px;border:0;border-radius:var(--pill);background:transparent;color:var(--ink);font:700 14px/20px 'Plus Jakarta Sans',Arial,sans-serif;cursor:pointer}
 html.d27 .d7-zorad button:hover{background:var(--ice)}
 html.d27 .d7-zorad button[aria-pressed=true]{background:var(--ice2);color:var(--brand)}
-html.d27 .d7-filter-tl,html.d27 .d7-zorad-m{display:none}
+html.d27 :is(.d7-filter-tl,.d7-zorad-m,.d7-f-hotovo){display:none}
 html.d27 aside.d7-rada{display:flex;flex-direction:column;background:var(--ink);color:#fff;border-radius:var(--r2);padding:26px;min-width:0;text-align:left}
 html.d27 .d7-rada strong{margin:0 0 10px;font-size:24px;line-height:30px;font-weight:800;letter-spacing:-.4px;text-wrap:balance}
 html.d27 .d7-rada p{margin:0 0 18px;font-size:15px;line-height:23px;color:#dbe4ee}
@@ -319,6 +319,9 @@ html.d27 .loadMore{margin:0!important}
 html.d27 .loadMore__button{min-height:48px!important;height:auto!important;padding:0 24px!important;border:2px solid var(--brand)!important;border-radius:var(--pill)!important;background:var(--brand)!important;color:#fff!important;font-size:15px!important;font-weight:700!important}
 html.d27 .pagination,html.d27 .pagination__list{display:flex!important;align-items:center;gap:6px;margin:0!important;padding:0!important;list-style:none;border:0!important}
 html.d27 .pagination__list li{margin:0!important;padding:0!important}
+html.d27 .pagination__list li:has(.pagination__link--next){order:3}
+html.d27 .pagination__list li:has(.pagination__link--last){display:flex;align-items:center;gap:6px}
+html.d27 .pagination__list li:has(.pagination__link--last)::before{content:"…";color:var(--soft)}
 html.d27 .pagination :is(.pagination__currentPage,.pagination__link){display:flex!important;align-items:center;justify-content:center;width:44px!important;min-width:44px!important;height:44px!important;min-height:0!important;margin:0!important;padding:0!important;border:1px solid var(--ctl)!important;border-radius:50%!important;background-color:#fff!important;color:var(--ink)!important;font-size:15px!important;line-height:20px!important;font-weight:700!important;text-decoration:none!important}
 html.d27 .pagination .pagination__currentPage{background-color:var(--ink)!important;border-color:var(--ink)!important;color:#fff!important}
 html.d27 .d7-guide{background:var(--ice2);font-size:15px;line-height:24px;color:var(--mid)}
@@ -798,3 +801,40 @@ html.d27 .d7-pat a.d7-pat-odst{display:inline-flex;align-items:center;min-height
 }
 html.d27 .d7-s-eu img{border:1px solid var(--line2)}
 html.d27 #footer .footer-bottom .container::before,html.d27 #footer .footer-bottom .container::after{display:none!important}
+
+/* ---------- filter: farby, vybrané hodnoty a na mobile návrat k produktom ---------- */
+@media (max-width:767px){
+  html.d27.dklab-filter-window-active--mobile .dkLab-mobile-window .d7-f-hotovo{display:block;position:fixed;left:0;right:0;bottom:0;z-index:2;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--line2)}
+  html.d27 .d7-f-hotovo button{width:100%;min-height:50px;border:0;border-radius:var(--pill);background:var(--brand);color:#fff;font:700 16px/22px 'Plus Jakarta Sans',Arial,sans-serif}
+  html.d27.dklab-filter-window-active--mobile .dkLab-mobile-window #filters{padding-bottom:96px!important}
+}
+
+/* ---------- stránka výsledkov hľadania a náhrady za vypredaný tovar ---------- */
+html.d27 .ps-sr-rule{border-color:var(--line3);border-radius:var(--r2);background:var(--ice);color:var(--ink)}
+html.d27 .ps-sr-rule:hover{border-color:var(--brand)}
+html.d27 .ps-sr-rule .ps-sr-rule__eyebrow{color:var(--brand);letter-spacing:0;text-transform:none}
+html.d27 .ps-sr-rule .ps-sr-rule__text{color:var(--mid)}
+html.d27 .ps-sr-rule .ps-sr-rule__cta{background:var(--brand);color:#fff}
+html.d27 .ps-noresults{border-color:var(--line3);background:var(--ice)}
+html.d27 .ps-noresults p{color:var(--mid)}
+html.d27 body.type-search :is(.ps-noresults,.search-results-group-list) li a{min-height:44px!important;display:inline-flex!important;align-items:center;border-color:var(--ctl);color:var(--ink)}
+html.d27 body.type-search :is(.ps-noresults,.search-results-group-list) li a:hover{border-color:var(--brand);color:var(--brand)}
+html.d27 body.type-search .search-results-groups .display-results-group{color:var(--brand)!important}
+html.d27 .ps-alt{margin:20px 0 8px;padding:20px;border:0;border-radius:var(--r2);background:var(--ice)}
+html.d27 .ps-alt .ps-alt__title{margin:0 0 14px;font-size:20px;line-height:26px;color:var(--ink)}
+html.d27 .ps-alt .ps-alt__card{padding:12px;border-color:var(--line);border-radius:var(--r2)}
+html.d27 .ps-alt .ps-alt__card:hover{border-color:var(--brand)}
+html.d27 .ps-alt .ps-alt__name{font-size:14px;line-height:19px;min-height:57px;color:var(--ink)}
+html.d27 .ps-alt .ps-alt__price{margin-top:auto;padding-top:6px;color:var(--ink)}
+html.d27 .ps-alt .ps-alt__stock{font-size:13px;font-weight:600;color:var(--stock)}
+html.d27 .ps-alt .ps-alt__more{color:var(--brand);text-decoration:underline}
+@media (max-width:767px){html.d27 .ps-alt{padding:16px 12px}}
+html.d27 body.type-search .ps-rank-more{min-height:48px!important;height:auto!important;padding:0 28px!important;border:2px solid var(--brand)!important;border-radius:var(--pill)!important;background:#fff!important;color:var(--brand)!important;font-size:15px!important;font-weight:700!important}
+html.d27 body.type-search .ps-rank-more:hover{background:var(--brand)!important;color:#fff!important}
+html.d27 .ui-slider .ui-slider-range{background:var(--brand)!important}
+html.d27 .ui-slider .ui-slider-handle{border-color:var(--brand)!important}
+html.d27 .dkLab-filters-button__in{display:flex;flex-wrap:wrap;gap:8px}
+html.d27 .dkLab-filters-button__item{display:inline-flex!important;align-items:center;gap:6px;min-height:44px!important;margin:0!important;padding:0 16px!important;border:1px solid var(--brand)!important;border-radius:var(--pill)!important;background-color:var(--brand)!important;color:#fff!important;font-size:14px!important;font-weight:600!important}
+html.d27 .dkLab-filters-button__item--cancel{border-color:var(--ctl)!important;background-color:#fff!important;color:var(--ink)!important}
+html.d27 body #filters .ui-slider .ui-slider-handle.ui-state-default{border-color:var(--brand)!important}
+html.d27 .ps-alt+*{margin-top:20px}

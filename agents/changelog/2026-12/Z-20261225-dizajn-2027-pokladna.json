@@ -18,5 +18,9 @@
    }
   }
  ],
- "overenie": { "stav": "caka", "kedy": "2026-12-25", "poznamka": "Po nasadeni prejst kosik a pokladnu na mobile a pocitaci po posledny krok bez odoslania objednavky." }
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-25",
+  "poznamka": "Na webe overené na šírke 390 aj 1440: košík, doprava, platba, údaje bez odoslania; hľadanie sa dá klikať."
+ }
 }

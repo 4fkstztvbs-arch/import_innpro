@@ -22624,6 +22624,300 @@
           ]
         }
       ]
+    },
+    {
+      "supplier": "atos",
+      "sourceCategory": "Auto-moto > Elektronika do auta",
+      "keepOthers": true,
+      "note": "Elektronika do auta sa delí podľa názvu výrobku (Martin 25. 12. 2026). Ostatné kategórie výrobku ostávajú (keepOthers); čo sa nedá jednoznačne zaradiť, ostáva v Elektronike do auta.",
+      "families": [
+        {
+          "target": "Auto-moto > Elektronika do auta > Kamery do auta",
+          "patterns": [
+            "^(?!.*(obd|cloudov|radarov|monitor|displej|display|displeja|parkovac)).*(autokamer|palubn\\S* kamer|dash ?cam|VREC-|ND-(BC|RC|DVR)|couvac|cúvac|kamera .*(niceboy|do auta))"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Autorádiá",
+          "patterns": [
+            "autor[aá]di(o|á|a)\\b(?!.*(adapt|ovl[aá]da))",
+            "\\b(DEH|MVH|SPH|AVH|DMH)-(?!.*(tlačidlo|diaľkov|do auta pre))"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Autoreproduktory",
+          "patterns": [
+            "^(?!.*(subwoofer|bezdr|zosil|zesil)).*(reproduktor|\\bTS-(?!W|A\\d+(LD|S4|D4|LS)|D1|Z10|A\\d*0S)[A-Z0-9]+)"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Subwoofery a zosilňovače",
+          "patterns": [
+            "subwoofer",
+            "\\bGM-[ADME]\\S+",
+            "zosil[nň]ova[cč]|zesilova[cč]"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Adaptéry CarPlay a Android Auto",
+          "patterns": [
+            "^(?!.*(monitor|LCD|displej|autor|autokam|dash vue)).*(carlinkit|ottocast.*(adapt|aibox|ca\\d|p3|cp8|play2)|(adapt[eé]r).*carplay|carplay.*adapt)",
+            "adapt[eé]r\\S* do auta ottocast"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Držiaky telefónu do auta",
+          "patterns": [
+            "dr[zž][aá]k\\S* telef",
+            "dr[zž]iak\\S* (na |pre )?(telef|smartf|mobil)",
+            "(patka|pätka) z\\d+"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Nabíjačky a zásuvky do auta",
+          "patterns": [
+            "^(?!.*(dr[zž][aá]k|dr[zž]iak|TV do karavanu)).*(autoadapt|auto z[aá]s(tr|uv)|(do|z) auto ?zapalova[cč]|zapalova[cč] compass|konektor do auto|adapt[eé]r autobaterie|r[yý]chla nab[ií]ja[cč]ka)"
+          ]
+        }
+      ]
+    },
+    {
+      "supplier": "basys",
+      "sourceCategory": "Auto-moto > Elektronika do auta",
+      "keepOthers": true,
+      "note": "Elektronika do auta sa delí podľa názvu výrobku (Martin 25. 12. 2026). Ostatné kategórie výrobku ostávajú (keepOthers); čo sa nedá jednoznačne zaradiť, ostáva v Elektronike do auta.",
+      "families": [
+        {
+          "target": "Auto-moto > Elektronika do auta > Kamery do auta",
+          "patterns": [
+            "^(?!.*(obd|cloudov|radarov|monitor|displej|display|displeja|parkovac)).*(autokamer|palubn\\S* kamer|dash ?cam|VREC-|ND-(BC|RC|DVR)|couvac|cúvac|kamera .*(niceboy|do auta))"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Autorádiá",
+          "patterns": [
+            "autor[aá]di(o|á|a)\\b(?!.*(adapt|ovl[aá]da))",
+            "\\b(DEH|MVH|SPH|AVH|DMH)-(?!.*(tlačidlo|diaľkov|do auta pre))"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Autoreproduktory",
+          "patterns": [
+            "^(?!.*(subwoofer|bezdr|zosil|zesil)).*(reproduktor|\\bTS-(?!W|A\\d+(LD|S4|D4|LS)|D1|Z10|A\\d*0S)[A-Z0-9]+)"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Subwoofery a zosilňovače",
+          "patterns": [
+            "subwoofer",
+            "\\bGM-[ADME]\\S+",
+            "zosil[nň]ova[cč]|zesilova[cč]"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Adaptéry CarPlay a Android Auto",
+          "patterns": [
+            "^(?!.*(monitor|LCD|displej|autor|autokam|dash vue)).*(carlinkit|ottocast.*(adapt|aibox|ca\\d|p3|cp8|play2)|(adapt[eé]r).*carplay|carplay.*adapt)",
+            "adapt[eé]r\\S* do auta ottocast"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Držiaky telefónu do auta",
+          "patterns": [
+            "dr[zž][aá]k\\S* telef",
+            "dr[zž]iak\\S* (na |pre )?(telef|smartf|mobil)",
+            "(patka|pätka) z\\d+"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Nabíjačky a zásuvky do auta",
+          "patterns": [
+            "^(?!.*(dr[zž][aá]k|dr[zž]iak|TV do karavanu)).*(autoadapt|auto z[aá]s(tr|uv)|(do|z) auto ?zapalova[cč]|zapalova[cč] compass|konektor do auto|adapt[eé]r autobaterie|r[yý]chla nab[ií]ja[cč]ka)"
+          ]
+        }
+      ]
+    },
+    {
+      "supplier": "innpro",
+      "sourceCategory": "Auto-moto > Elektronika do auta",
+      "keepOthers": true,
+      "note": "Elektronika do auta sa delí podľa názvu výrobku (Martin 25. 12. 2026). Ostatné kategórie výrobku ostávajú (keepOthers); čo sa nedá jednoznačne zaradiť, ostáva v Elektronike do auta.",
+      "families": [
+        {
+          "target": "Auto-moto > Elektronika do auta > Kamery do auta",
+          "patterns": [
+            "^(?!.*(obd|cloudov|radarov|monitor|displej|display|displeja|parkovac)).*(autokamer|palubn\\S* kamer|dash ?cam|VREC-|ND-(BC|RC|DVR)|couvac|cúvac|kamera .*(niceboy|do auta))"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Autorádiá",
+          "patterns": [
+            "autor[aá]di(o|á|a)\\b(?!.*(adapt|ovl[aá]da))",
+            "\\b(DEH|MVH|SPH|AVH|DMH)-(?!.*(tlačidlo|diaľkov|do auta pre))"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Autoreproduktory",
+          "patterns": [
+            "^(?!.*(subwoofer|bezdr|zosil|zesil)).*(reproduktor|\\bTS-(?!W|A\\d+(LD|S4|D4|LS)|D1|Z10|A\\d*0S)[A-Z0-9]+)"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Subwoofery a zosilňovače",
+          "patterns": [
+            "subwoofer",
+            "\\bGM-[ADME]\\S+",
+            "zosil[nň]ova[cč]|zesilova[cč]"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Adaptéry CarPlay a Android Auto",
+          "patterns": [
+            "^(?!.*(monitor|LCD|displej|autor|autokam|dash vue)).*(carlinkit|ottocast.*(adapt|aibox|ca\\d|p3|cp8|play2)|(adapt[eé]r).*carplay|carplay.*adapt)",
+            "adapt[eé]r\\S* do auta ottocast"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Držiaky telefónu do auta",
+          "patterns": [
+            "dr[zž][aá]k\\S* telef",
+            "dr[zž]iak\\S* (na |pre )?(telef|smartf|mobil)",
+            "(patka|pätka) z\\d+"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Nabíjačky a zásuvky do auta",
+          "patterns": [
+            "^(?!.*(dr[zž][aá]k|dr[zž]iak|TV do karavanu)).*(autoadapt|auto z[aá]s(tr|uv)|(do|z) auto ?zapalova[cč]|zapalova[cč] compass|konektor do auto|adapt[eé]r autobaterie|r[yý]chla nab[ií]ja[cč]ka)"
+          ]
+        }
+      ]
+    },
+    {
+      "supplier": "kb",
+      "sourceCategory": "Auto-moto > Elektronika do auta",
+      "keepOthers": true,
+      "note": "Elektronika do auta sa delí podľa názvu výrobku (Martin 25. 12. 2026). Ostatné kategórie výrobku ostávajú (keepOthers); čo sa nedá jednoznačne zaradiť, ostáva v Elektronike do auta.",
+      "families": [
+        {
+          "target": "Auto-moto > Elektronika do auta > Kamery do auta",
+          "patterns": [
+            "^(?!.*(obd|cloudov|radarov|monitor|displej|display|displeja|parkovac)).*(autokamer|palubn\\S* kamer|dash ?cam|VREC-|ND-(BC|RC|DVR)|couvac|cúvac|kamera .*(niceboy|do auta))"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Autorádiá",
+          "patterns": [
+            "autor[aá]di(o|á|a)\\b(?!.*(adapt|ovl[aá]da))",
+            "\\b(DEH|MVH|SPH|AVH|DMH)-(?!.*(tlačidlo|diaľkov|do auta pre))"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Autoreproduktory",
+          "patterns": [
+            "^(?!.*(subwoofer|bezdr|zosil|zesil)).*(reproduktor|\\bTS-(?!W|A\\d+(LD|S4|D4|LS)|D1|Z10|A\\d*0S)[A-Z0-9]+)"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Subwoofery a zosilňovače",
+          "patterns": [
+            "subwoofer",
+            "\\bGM-[ADME]\\S+",
+            "zosil[nň]ova[cč]|zesilova[cč]"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Adaptéry CarPlay a Android Auto",
+          "patterns": [
+            "^(?!.*(monitor|LCD|displej|autor|autokam|dash vue)).*(carlinkit|ottocast.*(adapt|aibox|ca\\d|p3|cp8|play2)|(adapt[eé]r).*carplay|carplay.*adapt)",
+            "adapt[eé]r\\S* do auta ottocast"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Držiaky telefónu do auta",
+          "patterns": [
+            "dr[zž][aá]k\\S* telef",
+            "dr[zž]iak\\S* (na |pre )?(telef|smartf|mobil)",
+            "(patka|pätka) z\\d+"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Nabíjačky a zásuvky do auta",
+          "patterns": [
+            "^(?!.*(dr[zž][aá]k|dr[zž]iak|TV do karavanu)).*(autoadapt|auto z[aá]s(tr|uv)|(do|z) auto ?zapalova[cč]|zapalova[cč] compass|konektor do auto|adapt[eé]r autobaterie|r[yý]chla nab[ií]ja[cč]ka)"
+          ]
+        }
+      ]
+    },
+    {
+      "supplier": "penta",
+      "sourceCategory": "Auto-moto > Elektronika do auta",
+      "keepOthers": true,
+      "note": "Elektronika do auta sa delí podľa názvu výrobku (Martin 25. 12. 2026). Ostatné kategórie výrobku ostávajú (keepOthers); čo sa nedá jednoznačne zaradiť, ostáva v Elektronike do auta.",
+      "families": [
+        {
+          "target": "Auto-moto > Elektronika do auta > Kamery do auta",
+          "patterns": [
+            "^(?!.*(obd|cloudov|radarov|monitor|displej|display|displeja|parkovac)).*(autokamer|palubn\\S* kamer|dash ?cam|VREC-|ND-(BC|RC|DVR)|couvac|cúvac|kamera .*(niceboy|do auta))"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Autorádiá",
+          "patterns": [
+            "autor[aá]di(o|á|a)\\b(?!.*(adapt|ovl[aá]da))",
+            "\\b(DEH|MVH|SPH|AVH|DMH)-(?!.*(tlačidlo|diaľkov|do auta pre))"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Autoreproduktory",
+          "patterns": [
+            "^(?!.*(subwoofer|bezdr|zosil|zesil)).*(reproduktor|\\bTS-(?!W|A\\d+(LD|S4|D4|LS)|D1|Z10|A\\d*0S)[A-Z0-9]+)"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Subwoofery a zosilňovače",
+          "patterns": [
+            "subwoofer",
+            "\\bGM-[ADME]\\S+",
+            "zosil[nň]ova[cč]|zesilova[cč]"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Adaptéry CarPlay a Android Auto",
+          "patterns": [
+            "^(?!.*(monitor|LCD|displej|autor|autokam|dash vue)).*(carlinkit|ottocast.*(adapt|aibox|ca\\d|p3|cp8|play2)|(adapt[eé]r).*carplay|carplay.*adapt)",
+            "adapt[eé]r\\S* do auta ottocast"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Držiaky telefónu do auta",
+          "patterns": [
+            "dr[zž][aá]k\\S* telef",
+            "dr[zž]iak\\S* (na |pre )?(telef|smartf|mobil)",
+            "(patka|pätka) z\\d+"
+          ]
+        },
+        {
+          "target": "Auto-moto > Elektronika do auta > Nabíjačky a zásuvky do auta",
+          "patterns": [
+            "^(?!.*(dr[zž][aá]k|dr[zž]iak|TV do karavanu)).*(autoadapt|auto z[aá]s(tr|uv)|(do|z) auto ?zapalova[cč]|zapalova[cč] compass|konektor do auto|adapt[eé]r autobaterie|r[yý]chla nab[ií]ja[cč]ka)"
+          ]
+        }
+      ]
+    },
+    {
+      "supplier": "innpro",
+      "sourceCategory": "Cestovanie, šport a outdoor > Turistika a outdoor",
+      "keepOthers": true,
+      "note": "Loďky Flytec a ich príslušenstvo majú vlastnú kategóriu.",
+      "families": [
+        {
+          "target": "Cestovanie, šport a outdoor > Zavážacie loďky",
+          "patterns": [
+            "\\bflytec\\b"
+          ]
+        }
+      ]
     }
   ]
 }

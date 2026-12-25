@@ -1,0 +1,59 @@
+{
+ "id": "Z-20261225-najst-co-potrebuje",
+ "datum": "2026-12-25",
+ "rola": "ux-cro",
+ "uloha": "T-20261222-ux-cro-vypredane-lepsie-alternativy",
+ "system": "sablona",
+ "zhrnutie": "Prehliadka eshopu, opravy: filter na mobile (tlacidlo Zobrazit N produktov, zrusenie filtrov), poradie strankovania, rozcestnik na informacie vo vyhladavani, farby stranky vysledkov, nahrady za vypredany tovar podla typu, znacky a ceny.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "dizajn-2027/dizajn.css",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "spravanie": {
+     "pred": "zelene zvysky, posledna strana pred sipkou",
+     "po": "modre prvky, spravne poradie"
+    }
+   }
+  },
+  {
+   "typ": "subor",
+   "kod": "dizajn-2027/dizajn.js",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "spravanie": {
+     "pred": "okno filtra len s krizikom",
+     "po": "tlacidlo Zobrazit N produktov"
+    }
+   }
+  },
+  {
+   "typ": "subor",
+   "kod": "premiumstore-search-assist-20261222.js",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "spravanie": {
+     "pred": "reklamacia ponukla autokameru",
+     "po": "odkaz na Vratenie a reklamacie, objednavku, kontakty a podmienky"
+    }
+   }
+  },
+  {
+   "typ": "subor",
+   "kod": "premiumstore-pdp-soldout-20261008.js",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "spravanie": {
+     "pred": "nahrady len podla ceny",
+     "po": "najprv typ, potom znacka a cena, bez prislusenstva"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-25",
+  "poznamka": "Po nasadeni vyskusat filter na mobile, hladanie reklamacia a tri vypredane produkty."
+ }
+}

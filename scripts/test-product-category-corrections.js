@@ -86,3 +86,29 @@ test('new InnPro filament SKUs are classified by material; ambiguous or unknown 
  assert.equal(again.report.automaticCategoryChanges,0);
  assert.equal(again.files[0].text,result.files[0].text);
 });
+
+test('elektronika do auta: delenie podľa názvu zachová ostatné kategórie, nejasné ostáva v rodičovi',()=>{
+ const fs=require('node:fs'),path=require('node:path');
+ const source=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/product-category-corrections.json'),'utf8'));
+ const known=JSON.parse(fs.readFileSync(path.join(__dirname,'../data/known-categories.json'),'utf8'));
+ const parent='Auto-moto > Elektronika do auta',other='Auto-moto > Karavany a obytné autá';
+ const products=[
+  ['Pioneer TS-G1020F reproduktor do auta','Autoreproduktory'],
+  ['Pioneer TS-WX130EA aktívny subwoofer do auta','Subwoofery a zosilňovače'],
+  ['Bezdrôtový adaptér Carlinkit MINI ULTRA 5 pre CarPlay/Android Auto','Adaptéry CarPlay a Android Auto'],
+  ['Držák telefonu LUKE-A red','Držiaky telefónu do auta'],
+  ['Autoadaptér KRUGER & MATZ KM0018 2x USB','Nabíjačky a zásuvky do auta'],
+  ['Autokamera SJCAM M60 3CH (čierna)','Kamery do auta'],
+  ['Pioneer DEH-S520BT','Autorádiá'],
+  ['OTTOCAST OTTOAIBOX N95 Monitor do auta',null]
+ ];
+ const items=products.map(([name],i)=>'<SHOPITEM><CODE>E'+i+'</CODE><EAN></EAN><NAME>'+name+'</NAME><CATEGORIES><CATEGORY><![CDATA['+parent+']]></CATEGORY><CATEGORY><![CDATA['+other+']]></CATEGORY></CATEGORIES></SHOPITEM>').join('');
+ const config={schemaVersion:source.schemaVersion,products:[],automaticCategoryRules:source.automaticCategoryRules};
+ const result=apply([{name:'atos',text:'<SHOP>'+items+'</SHOP>'}],config,known);
+ products.forEach(([name,child],i)=>{
+  const cats=categories(result.files[0].text.split('<SHOPITEM>').find(x=>field(x,'CODE')==='E'+i));
+  assert.equal(cats[0],child?parent+' > '+child:parent,name);
+  assert.ok(cats.includes(other)&&cats.includes(parent),name);
+ });
+ assert.equal(apply(result.files,config,known).files[0].text,result.files[0].text);
+});

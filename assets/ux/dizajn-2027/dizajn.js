@@ -361,9 +361,9 @@
     var cw = $('.category-content-wrapper'), pr = $('#products', cw || document);
     if (!cw || !pr || $('.d7-lista', cw)) return;
     var ovl = $$('.listSorting__control', cw), spolu = parseInt(txt($('.itemsTotal strong', cw) || $$('.category-header-pagination strong', cw).pop()).replace(/\D/g, ''), 10);
-    var filter = $('#filters');
+    var filter = $('#filters'), vybrane = filter ? $$('input[type="checkbox"]:checked', filter).length : 0;
     var l = uzol('<div class="d7-lista"><strong>' + (spolu ? sklonuj(spolu) : '') + '</strong>' +
-      (filter ? '<button type="button" class="d7-filter-tl">Filtrovať</button>' : '') +
+      (filter ? '<button type="button" class="d7-filter-tl">Filtrovať' + (vybrane ? ' (' + vybrane + ')' : '') + '</button>' : '') +
       (ovl.length ? '<div class="d7-zorad" role="group" aria-label="Zoradiť">' + ovl.map(function (o) { return '<button type="button" aria-pressed="' + o.classList.contains('listSorting__control--current') + '">' + esc(txt(o)) + '</button>'; }).join('') + '</div><label class="d7-zorad-m"><span class="sr-only">Zoradiť</span><select>' + ovl.map(function (o) { return '<option' + (o.classList.contains('listSorting__control--current') ? ' selected' : '') + '>' + esc(txt(o)) + '</option>'; }).join('') + '</select>' + ik('dole', 16) + '</label>' : '') + '</div>');
     function zorad(i) { var o = ovl[i]; if (o && !o.classList.contains('listSorting__control--current')) o.click(); }
     $$('.d7-zorad button', l).forEach(function (b, i) { b.addEventListener('click', function () { zorad(i); }); });
@@ -371,6 +371,13 @@
     var ft = $('.d7-filter-tl', l);
     if (ft) ft.addEventListener('click', function () { var u = $('.unveil-button'); if (u) u.click(); });
     cw.insertBefore(l, cw.firstChild);
+    /* v okne filtra na mobile viditeľné tlačidlo späť k produktom */
+    var okno = filter && filter.closest('.filters-wrapper');
+    if (okno && !$('.d7-f-hotovo', okno)) {
+      var ho = uzol('<div class="d7-f-hotovo"><button type="button">Zobraziť ' + (spolu ? sklonuj(spolu) : 'produkty') + '</button></div>');
+      $('button', ho).addEventListener('click', function () { var x = $('.dkLab-filters-close-button'); if (x) x.click(); });
+      okno.appendChild(ho);
+    }
   }
   function radaKat() {
     var pr = $('#products');
@@ -379,6 +386,10 @@
     if (p.length < 8) return;
     var r = RADA_KAT[location.pathname] || ['Neviete si vybrať?', 'Povedzte nám, na čo to potrebujete. Pomôžeme vám porovnať parametre aj cenu.'];
     pr.insertBefore(uzol('<aside class="d7-rada"><strong>' + r[0] + '</strong><p>' + r[1] + '</p><a href="' + TELH + '">' + ik('telefon', 19) + TEL + '</a></aside>'), p[window.innerWidth < 768 ? 4 : 5]);
+  }
+  function hladanie() {
+    var h = $('#content > h2');
+    if (h && !$('h1')) { h.setAttribute('role', 'heading'); h.setAttribute('aria-level', '1'); }
   }
   function vypis() {
     $$('#products, .products-block, .products-page').forEach(function (x) { if (!x.closest('.d7-podobne')) prerobKarty(x); });
@@ -609,6 +620,6 @@
     var poDom = function () { setTimeout(function () { skus(produkt); hotovo(); }, 0); };
     if (document.readyState === 'complete' || (document.readyState === 'interactive' && window.performance && performance.timing && performance.timing.domContentLoadedEventStart)) poDom(); else document.addEventListener('DOMContentLoaded', poDom);
   } else {
-    skus(vypis); skus(prazdnyKosik); skus(nenajdene); skus(objednavka); hotovo(); sledujVypis();
+    skus(vypis); if (body.classList.contains('type-search')) skus(hladanie); skus(prazdnyKosik); skus(nenajdene); skus(objednavka); hotovo(); sledujVypis();
   }
 })();
