@@ -1,0 +1,173 @@
+// Preloží chýbajúce bloky českých popisov cez Claude API (dávkové spracovanie) a uloží ich do pamäte prekladov.
+//   node scripts/preklad-popisov.js stav                              – koľko blokov chýba (nič neplatí)
+//   node scripts/preklad-popisov.js prelozit --usd=5 [--produkty=50]  – preloží, kým neminie strop
+// Kódy produktov sú v data/preklady/kody.json (najprv najnavštevovanejšie, potom skladom, potom ostatné), texty sa berú z output/atos.xml a output/kb.xml.
+const fs = require('fs');
+const path = require('path');
+const P = require('./lib/preklad-popisov');
+
+const ROOT = path.join(__dirname, '..');
+const MODEL = 'claude-sonnet-5-6';
+const PRICE = { in: 1 / 1e6, out: 5 / 1e6 }; // USD za token v dávkovom režime
+const CHUNK = 5000; // znakov zdrojového textu na požiadavku
+
+const SYSTEM = `Si odborný prekladateľ z češtiny do slovenčiny pre internetový obchod s elektronikou, náradím a domácimi potrebami.
+Dostaneš JSON pole blokov {"i": číslo, "t": text}. Každý blok prelož do prirodzenej, gramaticky správnej slovenčiny a vráť všetky bloky s rovnakým číslom.
+
+Pravidlá:
+- Prekladaj verne. Nič nepridávaj, nevynechávaj, neskracuj a neopravuj údaje.
+- Čísla, jednotky, kódy, modely, značky, normy a adresy nechaj presne tak, ako sú. Číslo zapísané číslicou nepíš slovom ani naopak.
+- Značky ⟦1⟧, ⟦2⟧ zachovaj všetky, v rovnakom poradí, pri zodpovedajúcich slovách.
+- Zachovaj veľkosť písmen, odrážky, emoji a interpunkciu na začiatku a konci bloku. Blok môže byť len časť vety alebo názov parametra.
+- Vo výsledku nesmie ostať české slovo ani písmená ě, ř, ů. Slovenský text a názvy v iných jazykoch nechaj bez zmeny.
+- Zákazníkovi sa vyká.
+
+Slovník: žárovka = žiarovka, patice = pätica, stěrač = stierač, zásuvka = zásuvka, prodlužovací přívod = predlžovací prívod, jistič = istič, proudový chránič = prúdový chránič, rozváděč = rozvádzač, svorka = svorka, dálkový ovladač = diaľkový ovládač, sada = súprava, balení = balenie, krabička = škatuľka, řetěz = reťaz, světelný řetěz = svetelná reťaz, úhel = uhol, jmenovitý = menovitý, provozní = prevádzkový, šroub = skrutka, vrut = skrutka do dreva, matice = matica, hmoždinka = hmoždinka, vrták = vrták, nářadí = náradie, kleště = kliešte, dalekohled = ďalekohľad, kapesní = vreckový, svítilna = svietidlo (ručné: baterka), nerezová ocel = nehrdzavejúca oceľ, stmívatelný = stmievateľný, čidlo = snímač, účiník = účinník, homologace = homologizácia, řada = rad, provedení = vyhotovenie, dětské clonky = detské clonky, síťový = sieťový, vestavěný = vstavaný, dvířka = dvierka, sádrokarton = sadrokartón.`;
+
+const SCHEMA = {
+  type: 'object',
+  additionalProperties: false,
+  required: ['bloky'],
+  properties: {
+    bloky: {
+      type: 'array',
+      items: { type: 'object', additionalProperties: false, required: ['i', 't'], properties: { i: { type: 'integer' }, t: { type: 'string' } } },
+    },
+  },
+};
+
+function readFeeds() {
+  const out = new Map();
+  for (const [file, prefix] of [['atos.xml', 'AT_'], ['kb.xml', 'KB_']]) {
+    const f = path.join(ROOT, 'output', file);
+    if (!fs.existsSync(f)) continue;
+    for (const [b] of fs.readFileSync(f, 'utf8').matchAll(/<SHOPITEM\b[\s\S]*?<\/SHOPITEM>/g)) {
+      const code = b.match(/<CODE>([\s\S]*?)<\/CODE>/);
+      const desc = b.match(/<DESCRIPTION>([\s\S]*?)<\/DESCRIPTION>/);
+      if (!code || !desc) continue;
+      const c = desc[1].match(/^\s*<!\[CDATA\[([\s\S]*)\]\]>\s*$/);
+      out.set(prefix + P.unescapeHtml(code[1]).trim(), c ? c[1].replace(/\]\]\]\]><!\[CDATA\[>/g, ']]>') : P.unescapeHtml(desc[1]));
+    }
+  }
+  return out;
+}
+
+function missingBlocks(codes, feeds, lookup) {
+  const seen = new Set();
+  for (const code of codes) {
+    if (feeds.has(code)) for (const t of P.translateHtml(feeds.get(code), lookup).missing) seen.add(t);
+  }
+  return [...seen];
+}
+
+function chunk(texts, size = CHUNK) {
+  const out = [];
+  let cur = [];
+  let n = 0;
+  for (const t of texts) {
+    if (cur.length && (n + t.length > size || cur.length >= 80)) { out.push(cur); cur = []; n = 0; }
+    cur.push(t);
+    n += t.length;
+  }
+  if (cur.length) out.push(cur);
+  return out;
+}
+
+const request = (id, texts) => ({
+  custom_id: id,
+  params: {
+    model: MODEL,
+    max_tokens: 16000,
+    output_config: { effort: 'low', format: { type: 'json_schema', schema: SCHEMA } },
+    system: SYSTEM,
+    messages: [{ role: 'user', content: JSON.stringify(texts.map((t, i) => ({ i, t }))) }],
+  },
+});
+
+// Horný odhad ceny požiadavky pred odoslaním (čeština má asi 2,2 znaku na token, k výstupu rezerva na úvahu).
+const estimate = (texts) => {
+  const tok = texts.reduce((a, t) => a + t.length / 2.2 + 12, 0);
+  return (tok + 1100) * PRICE.in + tok * 1.3 * PRICE.out;
+};
+
+// Zapíše dobré preklady do pamäte, vráti zoznam zamietnutých s dôvodom.
+function accept(texts, message, mem) {
+  const bad = [];
+  let items = [];
+  const text = message.content.filter((b) => b.type === 'text').map((b) => b.text).join('');
+  if (message.stop_reason === 'end_turn') { try { items = JSON.parse(text).bloky; } catch { items = []; } }
+  const byI = new Map(items.map((x) => [x.i, x.t]));
+  texts.forEach((src, i) => {
+    const out = byI.get(i);
+    const err = out === undefined ? [`chýba (${message.stop_reason})`] : P.check(src, out);
+    if (err.length) bad.push({ src, out, err });
+    else mem.set(P.keyOf(src), out.trim());
+  });
+  return bad;
+}
+
+async function runBatch(client, groups, mem) {
+  const batch = await client.messages.batches.create({ requests: groups.map((g, k) => request(`b${k}`, g)) });
+  console.log(`Dávka ${batch.id}: ${groups.length} požiadaviek`);
+  let b = batch;
+  while (b.processing_status !== 'ended') {
+    await new Promise((r) => setTimeout(r, 30000));
+    b = await client.messages.batches.retrieve(batch.id);
+  }
+  const bad = [];
+  let usd = 0;
+  for await (const r of await client.messages.batches.results(batch.id)) {
+    const g = groups[+r.custom_id.slice(1)];
+    if (r.result.type !== 'succeeded') {
+      const why = r.result.type === 'errored' ? r.result.error.error.message : r.result.type;
+      bad.push(...g.map((src) => ({ src, err: [why] })));
+      continue;
+    }
+    const u = r.result.message.usage;
+    usd += (u.input_tokens + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0)) * PRICE.in + u.output_tokens * PRICE.out;
+    bad.push(...accept(g, r.result.message, mem));
+  }
+  return { bad, usd };
+}
+
+async function main() {
+  const [cmd = 'stav', ...rest] = process.argv.slice(2);
+  const opt = Object.fromEntries(rest.map((a) => a.replace(/^--/, '').split('=')));
+  const feeds = readFeeds();
+  let codes = JSON.parse(fs.readFileSync(path.join(P.DIR, 'kody.json'), 'utf8')).filter((c) => feeds.has(c));
+  if (opt.produkty) codes = codes.slice(0, +opt.produkty);
+  const mem = P.loadMemory();
+  let todo = missingBlocks(codes, feeds, P.makeLookup(mem));
+  console.log(`Produkty: ${codes.length}, chýbajúce bloky: ${todo.length}, znaky: ${todo.reduce((a, t) => a + t.length, 0)}, horný odhad: ${chunk(todo).reduce((a, g) => a + estimate(g), 0).toFixed(2)} USD`);
+  if (cmd !== 'prelozit') return;
+
+  const cap = Number(opt.usd);
+  if (!(cap > 0)) throw new Error('Chýba strop --usd=');
+  const Anthropic = require('@anthropic-ai/sdk');
+  const client = new Anthropic();
+  let spent = 0;
+  let rejected = [];
+  // Druhý prechod skúsi zamietnuté bloky v menších skupinách.
+  for (const size of [CHUNK, 800]) {
+    let groups = chunk(todo, size);
+    rejected = [];
+    while (groups.length) {
+      let est = 0;
+      let n = 0;
+      while (n < groups.length && n < 800 && spent + est + estimate(groups[n]) <= cap) est += estimate(groups[n++]);
+      if (!n) { console.log('Strop dosiahnutý, zvyšok ostáva na ďalší beh.'); break; }
+      const { bad, usd } = await runBatch(client, groups.slice(0, n), mem);
+      spent += usd;
+      rejected.push(...bad);
+      groups = groups.slice(n);
+      P.saveMemory(mem);
+      console.log(`Minuté ${spent.toFixed(2)} USD, v pamäti ${mem.size} blokov, zamietnuté ${rejected.length}`);
+      if (bad.length > 200 && bad.length > 0.5 * todo.length) throw new Error(`Väčšina blokov zamietnutá: ${bad[0].err.join(', ')}`);
+    }
+    todo = rejected.map((x) => x.src);
+  }
+  fs.writeFileSync(path.join(P.DIR, 'zamietnute.json'), `${JSON.stringify(rejected.slice(0, 3000), null, 1)}\n`);
+}
+
+module.exports = { chunk, accept, missingBlocks, readFeeds, request, estimate };
+if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });
