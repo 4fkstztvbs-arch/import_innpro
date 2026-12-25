@@ -235,10 +235,25 @@
 
   /* ---------- homepage ---------- */
   var CLANKY = [
-    ['STVR prešla na DVB-T2: čo robiť, ak vám nejde Jednotka?', '/poradna/stvr-dvb-t2-jednotka-nefunguje/'],
-    ['Chytrá Wi-Fi zásuvka: ovládanie spotrebičov na diaľku aj s meraním spotreby', '/poradna/chytra-wi-fi-zasuvka--ovladanie-spotrebicov-na-dialku-aj-s-meranim-spotreby/'],
-    ['Rádio s powerbankou na výpadok prúdu: čo zvládne Albrecht DR 112', '/poradna/radio-s-powerbankou-na-vypadok-prudu--co-zvladne-albrecht-dr-112/']
+    ['Ako vybrať prenosnú elektrickú stanicu: kapacita a výkon', '/poradna/ako-vybrat-prenosnu-elektricku-stanicu--kapacita-a-vykon/'],
+    ['Rádio s powerbankou na výpadok prúdu: čo zvládne Albrecht DR 112', '/poradna/radio-s-powerbankou-na-vypadok-prudu--co-zvladne-albrecht-dr-112/'],
+    ['Chytrá Wi-Fi zásuvka: ovládanie spotrebičov na diaľku aj s meraním spotreby', '/poradna/chytra-wi-fi-zasuvka--ovladanie-spotrebicov-na-dialku-aj-s-meranim-spotreby/']
   ];
+  /* tri najnovšie články: zoznam /poradna/ je zoradený od najnovšieho, záloha je CLANKY vyššie */
+  function nacitajClanky(koren) {
+    if (!window.fetch) return;
+    fetch('/poradna/', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.text() : ''; }).then(function (t) {
+      if (!t) return;
+      var d = new DOMParser().parseFromString(t, 'text/html');
+      var a = [].slice.call(d.querySelectorAll('a[data-testid="textArticleTitle"]')).slice(0, 3).map(function (x) {
+        return [x.getAttribute('title') || x.textContent.trim(), x.getAttribute('href')];
+      }).filter(function (c) { return c[0] && /^\/poradna\/[^/]+\/$/.test(c[1] || ''); });
+      var box = koren.querySelector('.d7-clanky > div:last-child');
+      if (a.length === 3 && box) {
+        box.innerHTML = a.map(function (c) { return '<a href="' + esc(c[1]) + '">' + esc(c[0]) + '</a>'; }).join('');
+      }
+    }).catch(function () {});
+  }
   var ZNACKY = ['Flytec', 'Telesin', 'RingConn', 'NIIMBOT', 'Ottocast', 'SONOFF', 'Anycubic', 'Creality', 'Edifier', 'GMKtec', 'UNI-T', 'Kemot'];
   var DOPRAVA = [['Packeta, výdajné miesto', '4,90 €'], ['Pošta na adresu', '4,90 €'], ['Balíkobox a Alzabox', '4,90 €'], ['Kuriér SPS', '9,90 €'], ['Balíkovo', '9,90 €'], ['Osobný odber v predajni', 'zadarmo']];
 
@@ -270,6 +285,7 @@
         '<div class="d7-predajna"><h3>Predajňa v Banskej Bystrici</h3><p>Národná 2, 974 01 Banská Bystrica<br>Pondelok až piatok 9:00 – 17:00</p><p>Tovar si tu vyzdvihnete zadarmo a radi vám pomôžeme s výberom.</p><a class="d7-odkaz" href="' + esc(MAPA) + '" target="_blank" rel="noopener">Ukázať na mape</a></div></div></div></section>' +
       '<section class="d7-w d7-clanky"><div class="d7-clanky-h"><h2>Z našej poradne</h2><a class="d7-odkaz" href="/poradna/">Všetky rady</a></div><div>' + CLANKY.map(function (c) { return '<a href="' + c[1] + '">' + c[0] + '</a>'; }).join('') + '</div></section></main>');
     $('.d7-fakty li[hidden]', m).remove();
+    nacitajClanky(m);
 
     if (!h1) h1 = document.createElement('h1');
     h1.className = ''; h1.textContent = 'Technika, s ktorou vám vieme aj poradiť.';
