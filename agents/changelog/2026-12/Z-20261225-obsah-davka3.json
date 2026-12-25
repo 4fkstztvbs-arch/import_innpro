@@ -1,0 +1,43 @@
+{
+ "id": "Z-20261225-obsah-davka3",
+ "datum": "2026-12-25",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština)",
+ "zhrnutie": "Preklad českej gumovej podložky Sixtol SX340001 do slovenčiny v AI štýle (viditeľnosť nezmenená)",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "AT_TOC-SX340001",
+   "guid": "bb12d8e6-f9c6-11f1-8c77-bc24110eff41",
+   "model": "Sixtol SX340001",
+   "polia": {
+    "name": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaTitle": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "metaDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "shortDescription": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    },
+    "description": {
+     "pred": "české znenie",
+     "po": "slovenský AI štýl"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields; v tabuľke opravený preklep </th>",
+ "trvanlivost": "overiť po nočnom importe Atos",
+ "navrat": "pôvodné hodnoty v histórii Shoptetu"
+}
