@@ -177,30 +177,41 @@ function tidyAttributes(html, name) {
     .replace(/(\s(?:alt|title)=)("[^"]*"|'[^']*')/gi, (a, k, v) => (/[^\x00-\x7f]|&[a-z]+;/i.test(v) && !P.isSlovak(P.unescapeHtml(v.slice(1, -1))) ? `${k}"${safe}"` : a))
     .replace(/<a\b[^>]*href="mailto:[^"]*atoselektro[^"]*"[^>]*>([\s\S]*?)<\/a>/gi, '$1');
 }
+// Popis z webu bez obalu šablóny a bez hodnotenia; ak ho šablóna mení (odložené obrázky), vráti null.
+function liveBody(html) {
+  const m = html.match(/^[\s\S]*?<div class="basic-description">([\s\S]*?)<\/div>\s*(?:<div class="(?:rating|extended)[\s\S]*)?$/);
+  if (!m || /data-src=|Priemerné hodnotenie/.test(m[1])) return null;
+  return m[1].trim();
+}
 function buildCsv(codes, feeds, lookup, live) {
   const q = (v) => `"${v.replace(/"/g, '""')}"`;
   const rows = [];
   const skipped = {};
+  const extra = new Set();
   for (const code of codes) {
     const src = feeds.get(code);
     const page = live[code];
     if (!page || !page.h1) { skipped[code] = 'nie je na webe'; continue; }
-    if (plain(page.d) !== plain(src)) { skipped[code] = 'iný popis na webe'; continue; }
-    const { html, missing } = P.translateHtml(src, lookup);
-    if (missing.length) { skipped[code] = `chýba ${missing.length} blokov`; continue; }
+    // Ak sa text na webe líši od feedu (napríklad upravené odkazy), prekladá sa text z webu.
+    const text = plain(page.d) === plain(src) ? src : liveBody(page.d);
+    if (!text) { skipped[code] = 'iný popis na webe'; continue; }
+    const { html, missing } = P.translateHtml(text, lookup);
+    if (missing.length) {
+      if (text !== src) missing.forEach((t) => extra.add(t)); skipped[code] = `chýba ${missing.length} blokov`; continue; }
     if (/\bKč/.test(html)) { skipped[code] = 'cena v Kč'; continue; }
     rows.push([code, '', page.h1, tidyAttributes(html, page.h1)].map(q).join(';'));
   }
-  return { rows, skipped };
+  return { rows, skipped, extra: [...extra] };
 }
 function writeCsv(codes, feeds, lookup, opt) {
-  const { rows, skipped } = buildCsv(codes, feeds, lookup, JSON.parse(fs.readFileSync(opt.zive, 'utf8')));
+  const { rows, skipped, extra } = buildCsv(codes, feeds, lookup, JSON.parse(fs.readFileSync(opt.zive, 'utf8')));
   fs.mkdirSync(opt.dir, { recursive: true });
   const size = Number(opt.kusov || 500);
   for (let i = 0; i < rows.length; i += size) {
     fs.writeFileSync(path.join(opt.dir, `popisy-${String(i / size + 1).padStart(2, '0')}.csv`), `\ufeffcode;pairCode;name;description\n${rows.slice(i, i + size).join('\n')}\n`);
   }
   fs.writeFileSync(path.join(opt.dir, 'vynechane.json'), JSON.stringify(skipped, null, 1));
+  fs.writeFileSync(path.join(opt.dir, 'chybajuce.json'), JSON.stringify(extra, null, 1));
   const why = {};
   for (const r of Object.values(skipped)) why[r.replace(/\d+/, 'N')] = (why[r.replace(/\d+/, 'N')] || 0) + 1;
   console.log(`V CSV: ${rows.length}, vynechané: ${JSON.stringify(why)}`);
