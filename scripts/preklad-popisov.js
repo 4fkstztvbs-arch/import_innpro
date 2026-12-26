@@ -149,9 +149,15 @@ function readFiles(mem, memDir, opt) {
   const bad = [];
   let ok = 0;
   for (const f of fs.readdirSync(opt.dir).filter((x) => /^sk-\d+\.tsv$/.test(x)).sort()) {
-    const sk = new Map(rows(path.join(opt.dir, f)));
-    for (const [i, src] of rows(path.join(opt.dir, f.replace('sk-', 'cs-')))) {
-      const err = sk.has(i) ? P.check(src, sk.get(i)) : ['chýba'];
+    // Niektoré preklady majú číslo riadka dvakrát, iným chýba; pri rovnakom počte riadkov platí poradie.
+    const cs = rows(path.join(opt.dir, f.replace('sk-', 'cs-')));
+    const lines = fs.readFileSync(path.join(opt.dir, f), 'utf8').split('\n').filter((l) => l.trim());
+    const sk = new Map(lines.map((l, k) => {
+      const m = l.match(/^\s*(\d+)\t(?:\1\t)?(.*)$/);
+      return m ? [m[1], m[2].trim()] : [lines.length === cs.length ? cs[k][0] : '', l.trim()];
+    }));
+    for (const [i, src] of cs) {
+      const err = sk.has(i) ? P.check(src, P.polish(sk.get(i))) : ['chýba'];
       if (err.length) bad.push({ f, i, src, out: sk.get(i), err });
       else { mem.set(P.keyOf(src), P.polish(sk.get(i))); ok += 1; }
     }
@@ -171,29 +177,51 @@ function tidyAttributes(html, name) {
     .replace(/(\s(?:alt|title)=)("[^"]*"|'[^']*')/gi, (a, k, v) => (/[^\x00-\x7f]|&[a-z]+;/i.test(v) && !P.isSlovak(P.unescapeHtml(v.slice(1, -1))) ? `${k}"${safe}"` : a))
     .replace(/<a\b[^>]*href="mailto:[^"]*atoselektro[^"]*"[^>]*>([\s\S]*?)<\/a>/gi, '$1');
 }
+// Odkazy do e-shopov dodávateľa (kalkulačka, magazín, kategórie) a ponuka nákupu na splátky, ktorý nemáme, do popisu nepatria.
+function dropSupplierOffers(html) {
+  return html
+    .replace(/<h[23][^>]*>(?:(?!<\/h[23]>)[\s\S])*splátk(?:(?!<\/h[23]>)[\s\S])*<\/h[23]>[\s\S]*?(?=<hr\b|<h[23]\b|$)/gi, '')
+    .replace(/[^<>.]*<a\b[^>]*href="[^"]*atoselektro\.cz[^"]*"[^>]*>(?:\s|<span[^>]*>)*(?:našom magazíne|článku)[\s\S]*?<\/a>\.?/gi, '')
+    .replace(/<a\b[^>]*href="[^"]*(?:atoselektro|hityshop)\.cz(?![^"]*\.pdf)[^"]*"[^>]*>([\s\S]*?)<\/a>/gi, (a, t) => (/kalkulacka|splatky|kliknite|&gt;&gt;/i.test(a) ? '' : t));
+}
+// Popis z webu bez obalu šablóny a bez hodnotenia; ak ho šablóna mení (odložené obrázky), vráti null.
+function liveBody(html) {
+  const m = html.match(/^[\s\S]*?<div class="basic-description">([\s\S]*?)<\/div>\s*(?:<div class="(?:rating|extended)[\s\S]*)?$/);
+  if (!m || /data-src=|Priemerné hodnotenie/.test(m[1])) return null;
+  return m[1].trim();
+}
 function buildCsv(codes, feeds, lookup, live) {
   const q = (v) => `"${v.replace(/"/g, '""')}"`;
   const rows = [];
   const skipped = {};
+  const extra = new Set();
   for (const code of codes) {
     const src = feeds.get(code);
     const page = live[code];
     if (!page || !page.h1) { skipped[code] = 'nie je na webe'; continue; }
-    if (plain(page.d) !== plain(src)) { skipped[code] = 'iný popis na webe'; continue; }
-    const { html, missing } = P.translateHtml(src, lookup);
-    if (missing.length) { skipped[code] = `chýba ${missing.length} blokov`; continue; }
-    rows.push([code, '', page.h1, tidyAttributes(html, page.h1)].map(q).join(';'));
+    // Ak sa text na webe líši od feedu (napríklad upravené odkazy), prekladá sa text z webu.
+    const text = plain(page.d) === plain(src) ? src : liveBody(page.d);
+    if (!text) { skipped[code] = 'iný popis na webe'; continue; }
+    const { html, missing } = P.translateHtml(dropSupplierOffers(text), lookup);
+    if (missing.length) {
+      if (text !== src) missing.forEach((t) => extra.add(t)); skipped[code] = `chýba ${missing.length} blokov`; continue; }
+    if (/\bKč/.test(html)) { skipped[code] = 'cena v Kč'; continue; }
+    rows.push([code, '', page.h1, dropSupplierOffers(tidyAttributes(html, page.h1))].map(q).join(';'));
   }
-  return { rows, skipped };
+  return { rows, skipped, extra: [...extra] };
 }
 function writeCsv(codes, feeds, lookup, opt) {
-  const { rows, skipped } = buildCsv(codes, feeds, lookup, JSON.parse(fs.readFileSync(opt.zive, 'utf8')));
+  const { rows, skipped, extra } = buildCsv(codes, feeds, lookup, JSON.parse(fs.readFileSync(opt.zive, 'utf8')));
   fs.mkdirSync(opt.dir, { recursive: true });
   const size = Number(opt.kusov || 500);
   for (let i = 0; i < rows.length; i += size) {
     fs.writeFileSync(path.join(opt.dir, `popisy-${String(i / size + 1).padStart(2, '0')}.csv`), `\ufeffcode;pairCode;name;description\n${rows.slice(i, i + size).join('\n')}\n`);
   }
-  console.log(`V CSV: ${rows.length}, vynechané: ${JSON.stringify(skipped)}`);
+  fs.writeFileSync(path.join(opt.dir, 'vynechane.json'), JSON.stringify(skipped, null, 1));
+  fs.writeFileSync(path.join(opt.dir, 'chybajuce.json'), JSON.stringify(extra, null, 1));
+  const why = {};
+  for (const r of Object.values(skipped)) why[r.replace(/\d+/, 'N')] = (why[r.replace(/\d+/, 'N')] || 0) + 1;
+  console.log(`V CSV: ${rows.length}, vynechané: ${JSON.stringify(why)}`);
 }
 
 async function main() {
@@ -201,6 +229,7 @@ async function main() {
   const opt = Object.fromEntries(rest.map((a) => a.replace(/^--/, '').split('=')));
   const feeds = readFeeds();
   let codes = JSON.parse(fs.readFileSync(path.join(P.DIR, 'kody.json'), 'utf8')).filter((c) => feeds.has(c));
+  if (opt.kody) codes = JSON.parse(fs.readFileSync(opt.kody, 'utf8')).filter((c) => feeds.has(c));
   if (opt.produkty) codes = codes.slice(0, +opt.produkty);
   if (opt.model && !MODELS[opt.model]) throw new Error(`Neznámy model ${opt.model}`);
   model = MODELS[opt.model || 'sonnet'];
@@ -244,5 +273,5 @@ async function main() {
   fs.writeFileSync(path.join(outDir, 'zamietnute.json'), `${JSON.stringify(rejected.slice(0, 3000), null, 1)}\n`);
 }
 
-module.exports = { tidyAttributes, buildCsv, chunk, accept, missingBlocks, readFeeds, request, estimate };
+module.exports = { tidyAttributes, dropSupplierOffers, buildCsv, chunk, accept, missingBlocks, readFeeds, request, estimate };
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });

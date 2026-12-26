@@ -119,22 +119,27 @@ const holders = (s) => (s.match(/⟦\d+⟧/g) || []).join('');
 const codes = (s) => (s.replace(/⟦\d+⟧/g, ' ').match(/(?<![\p{L}\d])(?=[A-Z\d-]*[A-Z])(?=[A-Z\d-]*\d)[A-Z\d]+(?:-[A-Z\d]+)*(?![\p{L}\d])/gu) || []);
 const LEFTOVER = word('nebo|jsou|který|která|které|kterou|kterým|kteří|není|lze|pouze|díky|nejsou|dle|skrze|barva|délka|šířka|stěrač|stěrače|žárovka|napájení|zajišťuje|splňuje|je-li|např|ovládání|připojení|měření|osvětlení');
 // „v balení“ a „pri použití“ je správna slovenčina, „balení“ a „použití“ inde je čeština.
-const LOCATIVE = /(?<![\p{L}])(?<!(?:v|vo|pri|po|o)\s(?:⟦\d+⟧\s?)?(?:[\p{L}\d]+\s){0,2}(?:⟦\d+⟧)?)(?:balení|použití)(?![\p{L}])/iu;
+const LOCATIVE = /(?<![\p{L}])(?<!(?:v|vo|pri|po|o|škálu|škála|množstvo|spektrum)\s(?:⟦\d+⟧\s?)?(?:[\p{L}\d]+\s){0,2}(?:⟦\d+⟧)?)(?:balení|použití)(?![\p{L}])/iu;
+// „3 stran“ v zmysle tretích strán sa smie napísať slovom.
+// Medzera v tisícoch (3 680 W) sa neporovnáva.
+const ordinal = (x) => x.replace(/(?<=(?<!\d)\d{1,3})[ \u00a0](?=\d{3}(?!\d))/g, '').replace(/(?<!\d)3\.? str[aá]n(?!\p{L})/giu, 'tretích strán');
 function check(src, out) {
   const e = [];
   if (!out || !out.trim()) return ['prázdny preklad'];
   if (CZ.test(out)) e.push('česká hláska');
   if (LEFTOVER.test(out) || LOCATIVE.test(out)) e.push('české slovo');
   if (holders(src) !== holders(out)) e.push('značky HTML');
-  if (numbers(src) !== numbers(out)) e.push('čísla');
-  const missing = codes(src).filter((c) => !out.includes(c));
+  if (numbers(ordinal(src)) !== numbers(ordinal(out))) e.push('čísla');
+  // „12V“ a „12 V“, spojovník a pomlčka sú to isté.
+  const tight = (x) => x.replace(/[\s\u00a0]+/g, '').replace(/[–—]/g, '-');
+  const have = tight(out);
+  const missing = codes(src).filter((c) => !have.includes(tight(c)));
   if (missing.length) e.push(`kód ${missing[0]}`);
   const r = out.length / src.length;
   if (src.length > 40 && (r < 0.6 || r > 1.6)) e.push('dĺžka');
   return e;
 }
 
-// Preloží celý popis. Vráti { html, missing } – missing sú bloky bez prekladu.
 // Drobné opravy častých chýb prekladu: vokalizácia predložiek a české „i“ vo význame „aj“.
 function polish(t) {
   const m = '((?:⟦\\d+⟧)*)';
@@ -145,10 +150,12 @@ function polish(t) {
     voc('v', '[vf]\\p{Ll}', 'vo'),
     voc('k', '[kg]\\p{Ll}', 'ku'),
     (x) => x.replace(/(?<=\p{Ll}{2} ?(?:⟦\d+⟧)?) i (?=(?:⟦\d+⟧)?\p{Ll}{2})/gu, ' aj '),
+    (x) => x.replace(/hýždě/g, 'sedacie svaly').replace(/Hýždě/g, 'Sedacie svaly'),
     (x) => x.replace(/(?<=\d ?(?:GHz|MHz|V|W|A)) i (?=\d)/g, ' aj '),
   ].reduce((x, f) => f(x), t);
 }
 
+// Preloží celý popis. Vráti { html, missing } – missing sú bloky bez prekladu.
 function translateHtml(html, lookup) {
   const missing = [];
   let out = '';
