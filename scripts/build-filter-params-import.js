@@ -16,6 +16,7 @@ const usable = (v) => v.length <= 30 && !/neuv[aáe]d|nezad[aá]n|neuveden/i.tes
 const shoptetCode = (prefix, code) => prefix + ((prefix === 'AT_' || prefix === 'BAS_') ? code.trim() : code.trim().replace(/\s+/g, '_'));
 
 const { hodnotaFiltra, bezDiakritiky } = require('./lib/filter-values');
+const { normalizeName } = require('./lib/param-normalize');
 const { pravidla } = require('../data/filter-params/odvodene.js');
 const rows = [];
 for (const [supplier, prefix] of Object.entries(cfg.prefixy)) {
@@ -37,7 +38,8 @@ for (const [supplier, prefix] of Object.entries(cfg.prefixy)) {
     for (const k of cfg.kategorie) {
       if (!cats.includes(k.kategoria)) continue;
       for (const [feedName, filterName] of Object.entries(k.filtre)) {
-        const v = params[feedName] && usable(params[feedName]) ? hodnotaFiltra(filterName, params[feedName]) : '';
+        const hodnota = params[feedName] || params[normalizeName(feedName)];
+        const v = hodnota && usable(hodnota) ? hodnotaFiltra(filterName, hodnota) : '';
         if (v) row[filterName] = v;
       }
     }

@@ -1390,7 +1390,7 @@
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[78 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -1430,7 +1430,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -2447,7 +2447,7 @@
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[78 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -2487,7 +2487,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -2975,7 +2975,7 @@
     <VALUE><![CDATA[Zacvakávacie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet trubicových častí]]></NAME>
+    <NAME><![CDATA[Počet rúrkových častí]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -3478,7 +3478,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Protisklzové nožičky]]></NAME>
+    <NAME><![CDATA[Protišmykové nožičky]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -5127,7 +5127,7 @@
     <VALUE><![CDATA[Filipíny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -5289,7 +5289,7 @@
     <VALUE><![CDATA[5.4]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dozsah bezdrôtového spojenia]]></NAME>
+    <NAME><![CDATA[Dosah bezdrôtového spojenia]]></NAME>
     <VALUE><![CDATA[10 m]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -8856,7 +8856,7 @@
     <VALUE><![CDATA[X-Pert 3.60 RH6921 RH6921WO, X-PERT 3.60 (RH6933) RH6933WO, X-PERT 1.60 (RH7233) RH7233WO, X-PERT 3.60 (RH6974) RH6974WO, X-PERT 1.60 (RH7221) RH7221WO]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -10384,7 +10384,7 @@
     <VALUE><![CDATA[8,1 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -12061,7 +12061,7 @@
     <VALUE><![CDATA[6 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -12543,7 +12543,7 @@
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[79 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -12571,7 +12571,7 @@
     <VALUE><![CDATA[208 min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia dodatočného pláchania]]></NAME>
+    <NAME><![CDATA[Funkcia dodatočného oplachovania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -12623,7 +12623,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -13948,8 +13948,8 @@
     <VALUE><![CDATA[Steba]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Konstrukce grilu]]></NAME>
-    <VALUE><![CDATA[stolní grilPříkon elektrického grilu (W): 2200Druh gril]]></VALUE>
+    <NAME><![CDATA[Konštrukcia grilu]]></NAME>
+    <VALUE><![CDATA[stolný gril]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -14348,7 +14348,7 @@
     <VALUE><![CDATA[PIXMA TS5350\nPIXMA TS5351\nPIXMA TS5352]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -15307,7 +15307,7 @@
     <VALUE><![CDATA[Hliník]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Protipachový filter]]></NAME>
+    <NAME><![CDATA[Protiprachový filter]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -16167,7 +16167,7 @@
     <VALUE><![CDATA[11 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -16221,7 +16221,7 @@
     <VALUE><![CDATA[2,3 l]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita přefiltrované vody]]></NAME>
+    <NAME><![CDATA[Kapacita prefiltrovanej vody]]></NAME>
     <VALUE><![CDATA[1,2 l]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -16229,11 +16229,11 @@
     <VALUE><![CDATA[Bi-flux]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Životnosť jednoho filtru]]></NAME>
+    <NAME><![CDATA[Životnosť jedného filtra]]></NAME>
     <VALUE><![CDATA[150l/30dní]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indikátor stavu filtru]]></NAME>
+    <NAME><![CDATA[Indikátor stavu filtra]]></NAME>
     <VALUE><![CDATA[mechanický]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -16274,7 +16274,7 @@
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Ostatní]]></VALUE>
+    <VALUE><![CDATA[Ostatné]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -17037,7 +17037,7 @@
     <VALUE><![CDATA[18 mesiace]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet náhradných nožov v balenia]]></NAME>
+    <NAME><![CDATA[Počet náhradných nožov v balení]]></NAME>
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -18961,8 +18961,8 @@
     <VALUE><![CDATA[lusky]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pohotovostní funkce]]></NAME>
-    <VALUE><![CDATA[udržování teploty po dobu 30 minut]]></VALUE>
+    <NAME><![CDATA[Pohotovostná funkcia]]></NAME>
+    <VALUE><![CDATA[udržiavanie teploty po dobu 30 minút]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -19591,7 +19591,7 @@
     <VALUE><![CDATA[3,6 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -19675,11 +19675,11 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotne izolovaný plášť]]></NAME>
+    <NAME><![CDATA[Tepelne izolovaný plášť]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Protipachový filter]]></NAME>
+    <NAME><![CDATA[Protiprachový filter]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -21027,7 +21027,7 @@
     <VALUE><![CDATA[9 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Odstřeďování]]></NAME>
+    <NAME><![CDATA[Odstreďovanie]]></NAME>
     <VALUE><![CDATA[1400 ot./min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -21047,7 +21047,7 @@
     <VALUE><![CDATA[49l/cyklus]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlučnost odstřeďovaní]]></NAME>
+    <NAME><![CDATA[Hlučnosť odstreďovania]]></NAME>
     <VALUE><![CDATA[75 dBa]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -22184,7 +22184,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Obsahuje prašný filter]]></NAME>
+    <NAME><![CDATA[Obsahuje prachový filter]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -22928,7 +22928,7 @@
     <VALUE><![CDATA[64 - 105 g/m²]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Duplexom podporovaná váha médiá]]></NAME>
+    <NAME><![CDATA[Duplexom podporovaná váha médií]]></NAME>
     <VALUE><![CDATA[275 g/m²]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -22960,7 +22960,7 @@
     <VALUE><![CDATA[WEP, WPA-PSK, WPA2-PSK]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Intgrovaná čítačka kariet]]></NAME>
+    <NAME><![CDATA[Integrovaná čítačka kariet]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -23159,12 +23159,12 @@
     <VALUE><![CDATA[Laica]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[HRÚBKA 4VRSTVÉ FÓLIE]]></NAME>
+    <NAME><![CDATA[HRÚBKA 4-VRSTVOVEJ FÓLIE]]></NAME>
     <VALUE><![CDATA[90 µm (hladká]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[100% bez BPA]]></NAME>
-    <VALUE><![CDATA[Vonkajší vrstva POLYAMID PA (zajišťuje nepropustnost)]]></VALUE>
+    <VALUE><![CDATA[Vonkajšia vrstva POLYAMID PA (zabezpečuje nepriepustnosť)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -23427,7 +23427,7 @@
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[70 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -23455,7 +23455,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -24606,7 +24606,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -25017,11 +25017,11 @@
     <VALUE><![CDATA[43l]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavná funkce]]></NAME>
+    <NAME><![CDATA[Hlavná funkcia]]></NAME>
     <VALUE><![CDATA[odložený start]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Speciální technologie]]></NAME>
+    <NAME><![CDATA[Špeciálne technológie]]></NAME>
     <VALUE><![CDATA[6]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -25708,7 +25708,7 @@
     <VALUE><![CDATA[Beko]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkce]]></NAME>
+    <NAME><![CDATA[Funkcie]]></NAME>
     <VALUE><![CDATA[časovač]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -27647,7 +27647,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotne izolovaný plášť]]></NAME>
+    <NAME><![CDATA[Tepelne izolovaný plášť]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -29330,7 +29330,7 @@
     <VALUE><![CDATA[2200 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -29342,7 +29342,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -29967,15 +29967,15 @@
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Trieda účinnosti osvetlenie]]></NAME>
+    <NAME><![CDATA[Trieda účinnosti osvetlenia]]></NAME>
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Trieda účinnosti filtrace tuků]]></NAME>
+    <NAME><![CDATA[Trieda účinnosti filtrácie tukov]]></NAME>
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[V běžném prevádzky]]></NAME>
+    <NAME><![CDATA[V bežnej prevádzke]]></NAME>
     <VALUE><![CDATA[228 m3/h]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -30184,7 +30184,7 @@
     <VALUE><![CDATA[18 mesiace]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet náhradných nožov v balenia]]></NAME>
+    <NAME><![CDATA[Počet náhradných nožov v balení]]></NAME>
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -32962,15 +32962,15 @@
     <VALUE><![CDATA[Tefal]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[3 režimy tlakového vaření]]></NAME>
-    <VALUE><![CDATA[expresní]]></VALUE>
+    <NAME><![CDATA[3 režimy tlakového varenia]]></NAME>
+    <VALUE><![CDATA[expresný]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nízký 2 režimy napařování]]></NAME>
+    <NAME><![CDATA[Nízky 2 režimy parenia]]></NAME>
     <VALUE><![CDATA[rychlý]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Mírný 3 režimy opékání]]></NAME>
+    <NAME><![CDATA[Mierny 3 režimy opekania]]></NAME>
     <VALUE><![CDATA[vysoký]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -34312,7 +34312,7 @@
     <VALUE><![CDATA[0,8 L]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Priemer plniacej trubice]]></NAME>
+    <NAME><![CDATA[Priemer plniacej rúrky]]></NAME>
     <VALUE><![CDATA[4,5 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -34618,15 +34618,15 @@
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Trieda účinnosti osvetlenie]]></NAME>
+    <NAME><![CDATA[Trieda účinnosti osvetlenia]]></NAME>
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Trieda účinnosti filtrace tuků]]></NAME>
+    <NAME><![CDATA[Trieda účinnosti filtrácie tukov]]></NAME>
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[V běžném prevádzky]]></NAME>
+    <NAME><![CDATA[V bežnej prevádzke]]></NAME>
     <VALUE><![CDATA[228 m3/h]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -34897,7 +34897,7 @@
     <VALUE><![CDATA[224 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[4 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -36882,7 +36882,7 @@
     <VALUE><![CDATA[1,3 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -38985,7 +38985,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál zásobníku]]></NAME>
+    <NAME><![CDATA[Materiál zásobníka]]></NAME>
     <VALUE><![CDATA[Smaltovaný]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -39384,7 +39384,7 @@
     <VALUE><![CDATA[30 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[36 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -39681,7 +39681,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Materiál]]></NAME>
-    <VALUE><![CDATA[nerezová ocel 18/10]]></VALUE>
+    <VALUE><![CDATA[nerezová oceľ 18/10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
@@ -39771,8 +39771,8 @@
     <VALUE><![CDATA[Russell Hobbs]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Přerušení; Nastavení]]></NAME>
-    <VALUE><![CDATA[6 možností opékání; Vybavení: tác na drobky]]></VALUE>
+    <NAME><![CDATA[Prerušenie; Nastavenie]]></NAME>
+    <VALUE><![CDATA[6 možností opekania; Vybavenie: tác na drobky]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -41014,7 +41014,7 @@
     <VALUE><![CDATA[Filipíny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -41955,7 +41955,7 @@
     <VALUE><![CDATA[48 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -42082,15 +42082,15 @@
     <VALUE><![CDATA[Girmi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Priemer otočného talíře]]></NAME>
+    <NAME><![CDATA[Priemer otočného taniera]]></NAME>
     <VALUE><![CDATA[24,4 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Výkon pri mikrovlnném režimu]]></NAME>
+    <NAME><![CDATA[Výkon pri mikrovlnnom režime]]></NAME>
     <VALUE><![CDATA[700 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Výkon pri grilování]]></NAME>
+    <NAME><![CDATA[Výkon pri grilovaní]]></NAME>
     <VALUE><![CDATA[800 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -42527,7 +42527,7 @@
     <VALUE><![CDATA[860 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -43018,7 +43018,7 @@
     <VALUE><![CDATA[48 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -43126,11 +43126,11 @@
     <VALUE><![CDATA[Domo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna otáčky sekáčku]]></NAME>
+    <NAME><![CDATA[Maximálne otáčky sekáčika]]></NAME>
     <VALUE><![CDATA[7000 ot./min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Odměrka na boku nádoby]]></NAME>
+    <NAME><![CDATA[Odmerka na boku nádoby]]></NAME>
     <VALUE><![CDATA[0,5 l (po 100 ml)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -43479,7 +43479,7 @@
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -43535,7 +43535,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Vlastnosti]]></NAME>
-    <VALUE><![CDATA[- vysavač - čistič matrací- 400 W- sací výkon: 12 kPa - vibrace: 12 000 ot./min]]></VALUE>
+    <VALUE><![CDATA[- vysávač - čistič matracov- 400 W- sací výkon: 12 kPa - vibrácie: 12 000 ot./min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
@@ -43850,7 +43850,7 @@
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[69 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -43878,7 +43878,7 @@
     <VALUE><![CDATA[228 min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia dodatočného pláchania]]></NAME>
+    <NAME><![CDATA[Funkcia dodatočného oplachovania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -43906,7 +43906,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -44649,7 +44649,7 @@
     <VALUE><![CDATA[45 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[36,5 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -44937,7 +44937,7 @@
     <VALUE><![CDATA[PIXMA iP2850, PIXMA MG2450, PIXMA MG2550, PIXMA MG2950, PIXMA MX495, PIXMA MG3050, PIXMA MG3051, PIXMA MG3052, PIXMA MG3053, PIXMA MG2550S, PIXMA MG2555S, PIXMA TS3150, PIXMA TS3151, PIXMA TS305, PIXMA TS205, PIXMA TR4550, PIXMA TR4551, PIXMA TS3350, PIXMA TS3351, PIXMA TS3352, PIXMA TS3355, PIXMA TS3450, PIXMA TS3451, PIXMA TR4650, PIXMA TR4651]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45045,7 +45045,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Žiarovka do auta]]></NAME>
-    <VALUE><![CDATA[svetlo do kufra, svetlo na tabuľku poznávacej značky, Prkovacie svetlo, zadné svetlo, zadné svetlo]]></VALUE>
+    <VALUE><![CDATA[svetlo do kufra, svetlo na tabuľku poznávacej značky, Parkovacie svetlo, zadné svetlo, zadné svetlo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Základný typ]]></NAME>
@@ -45076,7 +45076,7 @@
     <VALUE><![CDATA[67 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45241,7 +45241,7 @@
     <VALUE><![CDATA[1,43 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45621,7 +45621,7 @@
     <VALUE><![CDATA[170 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[4 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45774,7 +45774,7 @@
     <VALUE><![CDATA[4]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -45876,7 +45876,7 @@
     <VALUE><![CDATA[18 mesiace]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet náhradných nožov v balenia]]></NAME>
+    <NAME><![CDATA[Počet náhradných nožov v balení]]></NAME>
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -47564,7 +47564,7 @@
     <VALUE><![CDATA[My Pro Twist & Style]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -48577,7 +48577,7 @@
     <VALUE><![CDATA[128 GB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Intgrovaná čítačka kariet]]></NAME>
+    <NAME><![CDATA[Integrovaná čítačka kariet]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -48723,7 +48723,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Súčasťou balenia]]></NAME>
-    <VALUE><![CDATA[držák na zabetonování a ochranný obal]]></VALUE>
+    <VALUE><![CDATA[držiak na zabetónovanie a ochranný obal]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
@@ -50798,7 +50798,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Materiál]]></NAME>
-    <VALUE><![CDATA[nerezová ocel]]></VALUE>
+    <VALUE><![CDATA[nerezová oceľ]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -52175,7 +52175,7 @@
     <VALUE><![CDATA[85 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -52525,7 +52525,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -52718,7 +52718,7 @@
     <VALUE><![CDATA[55 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[38 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -53215,7 +53215,7 @@
     <VALUE><![CDATA[55 - 215,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vlastná dĺžka médiá]]></NAME>
+    <NAME><![CDATA[Vlastná dĺžka média]]></NAME>
     <VALUE><![CDATA[89 - 676 mm]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -53781,7 +53781,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Výkon]]></NAME>
-    <VALUE><![CDATA[800 W · Planetární míchání]]></VALUE>
+    <VALUE><![CDATA[800 W · Planetárne miešanie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -54219,7 +54219,7 @@
     <VALUE><![CDATA[55 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[14,1 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -54422,7 +54422,7 @@
     <VALUE><![CDATA[Zacvakávacie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet trubicových častí]]></NAME>
+    <NAME><![CDATA[Počet rúrkových častí]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -55492,7 +55492,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -56894,7 +56894,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Skrytý výhrevné teleso]]></NAME>
+    <NAME><![CDATA[Skryté výhrevné teleso]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -57002,7 +57002,7 @@
     <VALUE><![CDATA[1,67 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -57687,7 +57687,7 @@
     <VALUE><![CDATA[60 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -59070,7 +59070,7 @@
     <VALUE><![CDATA[1,2 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -59186,7 +59186,7 @@
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -61273,7 +61273,7 @@
     <VALUE><![CDATA[Japonsko]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -62185,7 +62185,7 @@
     <VALUE><![CDATA[85 - 215,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vlastná dĺžka médiá]]></NAME>
+    <NAME><![CDATA[Vlastná dĺžka média]]></NAME>
     <VALUE><![CDATA[127 - 676 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -62339,7 +62339,7 @@
     <VALUE><![CDATA[Japonsko]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -62399,7 +62399,7 @@
     <VALUE><![CDATA[PIXMA TS3550i, PIXMA TS3551i, PIXMA TR4750i, PIXMA TR4751i]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -63170,8 +63170,8 @@
     <VALUE><![CDATA[1,5 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dvojitý filtrační systém]]></NAME>
-    <VALUE><![CDATA[HEPA vstupné filtr a výstupné houba]]></VALUE>
+    <NAME><![CDATA[Dvojitý filtračný systém]]></NAME>
+    <VALUE><![CDATA[HEPA vstupný filter a výstupná hubka]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
@@ -64100,7 +64100,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -64262,7 +64262,7 @@
     <VALUE><![CDATA[0,8 L]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Priemer plniacej trubice]]></NAME>
+    <NAME><![CDATA[Priemer plniacej rúrky]]></NAME>
     <VALUE><![CDATA[4,5 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -65196,11 +65196,11 @@
     <VALUE><![CDATA[ETA]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[ŽEHLÍCÍ PLOCHA]]></NAME>
+    <NAME><![CDATA[ŽEHLIACA PLOCHA]]></NAME>
     <VALUE><![CDATA[Eloxium]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[PARNÍ ŠOK]]></NAME>
+    <NAME><![CDATA[PARNÝ ŠOK]]></NAME>
     <VALUE><![CDATA[130 g/min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -68174,7 +68174,7 @@
     <VALUE><![CDATA[Apple AirPrint, Epson Connect]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Intgrovaná čítačka kariet]]></NAME>
+    <NAME><![CDATA[Integrovaná čítačka kariet]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -70086,8 +70086,8 @@
     <VALUE><![CDATA[Russell Hobbs]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Samočištění; Nastavení]]></NAME>
-    <VALUE><![CDATA[teplota a pára; Design: pestrobarevný povrch]]></VALUE>
+    <NAME><![CDATA[Samočistenie; Nastavenie]]></NAME>
+    <VALUE><![CDATA[teplota a para; Design: pestrofarebný povrch]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -70851,7 +70851,7 @@
     <VALUE><![CDATA[270 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -70943,7 +70943,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Vlastnosti]]></NAME>
-    <VALUE><![CDATA[- objem: 150 ml na šlehání a 300 ml na ohřívání- 3 funkce: šlehání za tepla]]></VALUE>
+    <VALUE><![CDATA[- objem: 150 ml na šľahanie a 300 ml na ohrievanie- 3 funkcie: šľahanie za tepla]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Výkon]]></NAME>
@@ -74093,7 +74093,7 @@
     <VALUE><![CDATA[Scanpart]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Priemer míčku]]></NAME>
+    <NAME><![CDATA[Priemer loptičky]]></NAME>
     <VALUE><![CDATA[7 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -75159,7 +75159,7 @@
     <VALUE><![CDATA[9,23 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -76142,7 +76142,7 @@
     <VALUE><![CDATA[370 x 230 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet dosiek / stojany]]></NAME>
+    <NAME><![CDATA[Počet dosiek / stojanov]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -77364,7 +77364,7 @@
     <VALUE><![CDATA[1 zone(s)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet dosiek / stojany]]></NAME>
+    <NAME><![CDATA[Počet dosiek / stojanov]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -77813,7 +77813,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Materiál]]></NAME>
-    <VALUE><![CDATA[nerezová ocel 18/10]]></VALUE>
+    <VALUE><![CDATA[nerezová oceľ 18/10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
@@ -78639,7 +78639,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotne izolovaný plášť]]></NAME>
+    <NAME><![CDATA[Tepelne izolovaný plášť]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -79556,7 +79556,7 @@
     <VALUE><![CDATA[52,5 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Výška sokla (max)]]></NAME>
+    <NAME><![CDATA[Výška soklu (max)]]></NAME>
     <VALUE><![CDATA[6 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -79640,7 +79640,7 @@
     <VALUE><![CDATA[Dual Force 2-in-1 RH6737 RH6737WH, Dual Force 2-in-1 RH6751 RH6751WO, Cordless Dual Force 2in1 21.6V RH6756WO, RH6735WH]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -79691,11 +79691,11 @@
     <VALUE><![CDATA[čierna + nerez]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materál]]></NAME>
+    <NAME><![CDATA[Materiál]]></NAME>
     <VALUE><![CDATA[keramika a sklo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet porcí jídla]]></NAME>
+    <NAME><![CDATA[Počet porcií jedla]]></NAME>
     <VALUE><![CDATA[10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -79751,7 +79751,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[- Vhodné pre]]></NAME>
-    <VALUE><![CDATA[žehličky a žehličky všech značek se samostatnými parními generátory]]></VALUE>
+    <VALUE><![CDATA[žehličky a žehličky všetkých značiek so samostatnými parnými generátormi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Obsah balenia]]></NAME>
@@ -80050,7 +80050,7 @@
     <VALUE><![CDATA[1 zone(s)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet dosiek / stojany]]></NAME>
+    <NAME><![CDATA[Počet dosiek / stojanov]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -81154,7 +81154,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál mriežky sporáku]]></NAME>
+    <NAME><![CDATA[Materiál mriežky sporáka]]></NAME>
     <VALUE><![CDATA[liatina]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -81435,7 +81435,7 @@
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -81847,7 +81847,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Obsahuje prašný filter]]></NAME>
+    <NAME><![CDATA[Obsahuje prachový filter]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -81999,19 +81999,19 @@
     <VALUE><![CDATA[G3Ferrari]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkce chladničky]]></NAME>
+    <NAME><![CDATA[Funkcia chladničky]]></NAME>
     <VALUE><![CDATA[až 16 °C pod pokojovou teplotou]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkce ohrevu]]></NAME>
-    <VALUE><![CDATA[přibližně 55 °C]]></VALUE>
+    <NAME><![CDATA[Funkcia ohrevu]]></NAME>
+    <VALUE><![CDATA[približne 55 °C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Duální napájanie]]></NAME>
+    <NAME><![CDATA[Duálne napájanie]]></NAME>
     <VALUE><![CDATA[AC 230V a DC 12V]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[2 prevádzková výkony]]></NAME>
+    <NAME><![CDATA[2 prevádzkové výkony]]></NAME>
     <VALUE><![CDATA[Eco a Max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -82157,7 +82157,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[4 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -82620,7 +82620,7 @@
     <VALUE><![CDATA[1200 ml]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál boilera / ohrievača]]></NAME>
+    <NAME><![CDATA[Materiál bojlera / ohrievača]]></NAME>
     <VALUE><![CDATA[Nerezová oceľ]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -83271,18 +83271,18 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Príkon]]></NAME>
-    <VALUE><![CDATA[ECO motor o příkonu 700 W]]></VALUE>
+    <VALUE><![CDATA[ECO motor s príkonom 700 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[SACÍ VÝKON]]></NAME>
     <VALUE><![CDATA[200 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[FILTRACE]]></NAME>
+    <NAME><![CDATA[Filtrácia]]></NAME>
     <VALUE><![CDATA[HEPA filtr č]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[AKČNÍ RÁDIUS]]></NAME>
+    <NAME><![CDATA[Akčný rádius]]></NAME>
     <VALUE><![CDATA[11 m]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -83934,7 +83934,7 @@
     <VALUE><![CDATA[800 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[AKČNÍ RÁDIUS]]></NAME>
+    <NAME><![CDATA[Akčný rádius]]></NAME>
     <VALUE><![CDATA[10 m]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -84680,7 +84680,7 @@
     <VALUE><![CDATA[35 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[38 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -85101,7 +85101,7 @@
     <VALUE><![CDATA[72 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -86615,7 +86615,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Príslušenstvo]]></NAME>
-    <VALUE><![CDATA[prodlužovací hadice]]></VALUE>
+    <VALUE><![CDATA[predlžovacia hadica]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -86935,7 +86935,7 @@
     <VALUE><![CDATA[55 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[60 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -88148,7 +88148,7 @@
     <VALUE><![CDATA[Spojené kráľovstvo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -88847,7 +88847,7 @@
     <VALUE><![CDATA[PIXMA MG5750, PIXMA MG5751, PIXMA MG5752, PIXMA MG5753, PIXMA MG6850, PIXMA MG6851, PIXMA MG6852, PIXMA MG6853, PIXMA MG7750, PIXMA MG7751, PIXMA MG7752, PIXMA MG7753, PIXMA TS5050, PIXMA TS5055, PIXMA TS5053, PIXMA TS5051, PIXMA TS6050, PIXMA TS6052, PIXMA TS6051, PIXMA TS8050, PIXMA TS8051, PIXMA TS8052, PIXMA TS8053, PIXMA TS9050, PIXMA TS9055]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -89188,7 +89188,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Skrytý výhrevné teleso]]></NAME>
+    <NAME><![CDATA[Skryté výhrevné teleso]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -89502,11 +89502,11 @@
     <VALUE><![CDATA[9 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlučnost]]></NAME>
+    <NAME><![CDATA[Hlučnosť]]></NAME>
     <VALUE><![CDATA[72 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Rýchlosť odstřeďování]]></NAME>
+    <NAME><![CDATA[Rýchlosť odstreďovania]]></NAME>
     <VALUE><![CDATA[1300 ot./min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -90690,7 +90690,7 @@
     <VALUE><![CDATA[12 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Špachtľa v balenia]]></NAME>
+    <NAME><![CDATA[Špachtľa v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -90863,7 +90863,7 @@
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -92386,7 +92386,7 @@
     <VALUE><![CDATA[Zelmer]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dělení]]></NAME>
+    <NAME><![CDATA[Delenie]]></NAME>
     <VALUE><![CDATA[1g ; Jednotky: g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -92398,7 +92398,7 @@
     <VALUE><![CDATA[oz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Oz ; Velikost LCD]]></NAME>
+    <NAME><![CDATA[Oz ; Veľkosť LCD]]></NAME>
     <VALUE><![CDATA[60 x 45 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -92507,7 +92507,7 @@
     <VALUE><![CDATA[3,5 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -92587,11 +92587,11 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotne izolovaný plášť]]></NAME>
+    <NAME><![CDATA[Tepelne izolovaný plášť]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Protipachový filter]]></NAME>
+    <NAME><![CDATA[Protiprachový filter]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -93957,7 +93957,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Magnet na prach]]></NAME>
-    <VALUE><![CDATA[Přitahuje prach a vlasy jako magnet]]></VALUE>
+    <VALUE><![CDATA[Priťahuje prach a vlasy ako magnet]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -94373,7 +94373,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -95890,7 +95890,7 @@
     <VALUE><![CDATA[12 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Špachtľa v balenia]]></NAME>
+    <NAME><![CDATA[Špachtľa v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -96541,7 +96541,7 @@
     <VALUE><![CDATA[Filipíny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -97531,7 +97531,7 @@
     <VALUE><![CDATA[56,8 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[38 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -97662,7 +97662,7 @@
     <VALUE><![CDATA[X-plorer Serie 60 Allergy Connect\nX-plorer Serie 60 Animal Connect\nX-plorer Serie 60 Connect]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -98051,7 +98051,7 @@
     <VALUE><![CDATA[TEKA]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkce]]></NAME>
+    <NAME><![CDATA[Funkcie]]></NAME>
     <VALUE><![CDATA[Power Plus]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -98885,7 +98885,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia nekrčivé]]></NAME>
+    <NAME><![CDATA[Funkcia nemačkavé]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -98897,7 +98897,7 @@
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[80 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -98917,7 +98917,7 @@
     <VALUE><![CDATA[44%]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -99271,7 +99271,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Vlastnosti]]></NAME>
-    <VALUE><![CDATA[- digitální kuchyňská váha- presnosť vážení: 1 gr / max]]></VALUE>
+    <VALUE><![CDATA[- digitálna kuchynská váha- presnosť vážení: 1 gr / max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -99850,7 +99850,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -101116,12 +101116,12 @@
     <VALUE><![CDATA[Domo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[3 stupně filtrace]]></NAME>
+    <NAME><![CDATA[3 stupne filtrácie]]></NAME>
     <VALUE><![CDATA[cyklónový systém/prachový filtr/EPA filtr]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[V balenia]]></NAME>
-    <VALUE><![CDATA[kartáček na čištění prístroje]]></VALUE>
+    <NAME><![CDATA[V balení]]></NAME>
+    <VALUE><![CDATA[kefka na čistenie prístroja]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Výkon]]></NAME>
@@ -101301,7 +101301,7 @@
     <VALUE><![CDATA[56,8 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[38 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -101865,7 +101865,7 @@
     <VALUE><![CDATA[2,4 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -103407,7 +103407,7 @@
     <VALUE><![CDATA[55 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[38 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -104004,7 +104004,7 @@
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -104371,7 +104371,7 @@
     <VALUE><![CDATA[Box]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -104414,7 +104414,7 @@
     <VALUE><![CDATA[Tefal]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Velikosti]]></NAME>
+    <NAME><![CDATA[Veľkosti]]></NAME>
     <VALUE><![CDATA[22,5 x 16,3 x 6,3 cm (0.8 l / 27.05 fl]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -106191,7 +106191,7 @@
     <VALUE><![CDATA[1,43 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -107130,7 +107130,7 @@
     <VALUE><![CDATA[Súprava na vyprážanie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Zapekacia misa v balenia]]></NAME>
+    <NAME><![CDATA[Zapekacia misa v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -107460,7 +107460,7 @@
     <VALUE><![CDATA[29 x 23 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet dosiek / stojany]]></NAME>
+    <NAME><![CDATA[Počet dosiek / stojanov]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -110610,7 +110610,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[(mm)]]></NAME>
-    <VALUE><![CDATA[847x597x636x660; Motor: Ökoinvertor motor se zárukou 10 let; Displej: Velk]]></VALUE>
+    <VALUE><![CDATA[847x597x636x660; Motor: Ökoinvertor motor so zárukou 10 let; Displej: Velk]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -110897,7 +110897,7 @@
     <VALUE><![CDATA[64 MB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Intgrovaná čítačka kariet]]></NAME>
+    <NAME><![CDATA[Integrovaná čítačka kariet]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -111974,7 +111974,7 @@
     <VALUE><![CDATA[450 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -112653,7 +112653,7 @@
     <VALUE><![CDATA[X-Plorer Serie 50\nExplorer 40 Animal Connect\nX-Plorer 40 Animal + Connect]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -112809,7 +112809,7 @@
     <VALUE><![CDATA[56 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[59 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -113832,7 +113832,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Materiál]]></NAME>
-    <VALUE><![CDATA[nerezová ocel 18/10]]></VALUE>
+    <VALUE><![CDATA[nerezová oceľ 18/10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
@@ -115417,7 +115417,7 @@
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -116004,7 +116004,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[návlek* Bílé třásně: 100% Microfibre]]></VALUE>
+    <VALUE><![CDATA[návlek* Biele strapce: 100% Microfibre]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -117013,7 +117013,7 @@
     <VALUE><![CDATA[4]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -118120,26 +118120,26 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Celkový čistý objem]]></NAME>
-    <VALUE><![CDATA[322 litrů]]></VALUE>
+    <VALUE><![CDATA[322 litrov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Čistý objem chlazení]]></NAME>
-    <VALUE><![CDATA[226 litrů]]></VALUE>
+    <NAME><![CDATA[Čistý objem chladenia]]></NAME>
+    <VALUE><![CDATA[226 litrov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Čistý objem mrazení]]></NAME>
-    <VALUE><![CDATA[96 litrů]]></VALUE>
+    <NAME><![CDATA[Čistý objem mrazenia]]></NAME>
+    <VALUE><![CDATA[96 litrov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Roční spotreba energie]]></NAME>
+    <NAME><![CDATA[Ročná spotreba energie]]></NAME>
     <VALUE><![CDATA[155,85 kWh]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Mrazící výkon]]></NAME>
+    <NAME><![CDATA[Mraziaci výkon]]></NAME>
     <VALUE><![CDATA[8 kg/24h]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlučnost]]></NAME>
+    <NAME><![CDATA[Hlučnosť]]></NAME>
     <VALUE><![CDATA[37 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -119096,7 +119096,7 @@
     <VALUE><![CDATA[Apple AirPrint]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Intgrovaná čítačka kariet]]></NAME>
+    <NAME><![CDATA[Integrovaná čítačka kariet]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -119634,7 +119634,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka hadice]]></NAME>
-    <VALUE><![CDATA[1,65 m Dĺžka napájecího kábla: 5 m Príslušenstvo: 2x kartáčová hubice]]></VALUE>
+    <VALUE><![CDATA[1,65 m Dĺžka napájacieho kábla: 5 m Príslušenstvo: 2x kefová hubica]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -120659,16 +120659,16 @@
     <VALUE><![CDATA[Ninja]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkce 4 v 1]]></NAME>
-    <VALUE><![CDATA[Pečení (Air Fry]]></VALUE>
+    <NAME><![CDATA[Funkcie 4 v 1]]></NAME>
+    <VALUE><![CDATA[Pečenie (Air Fry]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Praktický design]]></NAME>
-    <VALUE><![CDATA[Dvě velikosti nádob (1,4 l a 3,8 l) na vaření]]></VALUE>
+    <VALUE><![CDATA[Dve veľkosti nádob (1,4 l a 3,8 l) na varenie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Snadné čištění]]></NAME>
-    <VALUE><![CDATA[Nádoby a víka jsou vhodné do myčky nádobí]]></VALUE>
+    <NAME><![CDATA[Jednoduché čistenie]]></NAME>
+    <VALUE><![CDATA[Nádoby a veká sú vhodné do umývačky riadu]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -121700,7 +121700,7 @@
     <VALUE><![CDATA[Čierna, Strieborná]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotne izolovaný plášť]]></NAME>
+    <NAME><![CDATA[Tepelne izolovaný plášť]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -123453,12 +123453,12 @@
     <VALUE><![CDATA[Tefal]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[VYDRŽÍ DLOUHO]]></NAME>
-    <VALUE><![CDATA[Zesílený nylon s 15% skelných vláken odolává ohýbání]]></VALUE>
+    <NAME><![CDATA[VYDRŽÍ DLHO]]></NAME>
+    <VALUE><![CDATA[Zosilnený nylón s 15% sklenených vlákien odoláva ohýbaniu]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[BEZPEČNÝ CHYTRÝ KROUŽEK]]></NAME>
-    <VALUE><![CDATA[Chytrý kroužek se pevně zavěsí za pánve alebo mísy]]></VALUE>
+    <NAME><![CDATA[BEZPEČNÝ CHYTRÝ KRÚŽOK]]></NAME>
+    <VALUE><![CDATA[Chytrý krúžok sa pevne zavesí za panvice alebo misy]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -123505,7 +123505,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Príslušenstvo]]></NAME>
-    <VALUE><![CDATA[odměrka]]></VALUE>
+    <VALUE><![CDATA[odmerka]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Výkon]]></NAME>
@@ -123660,15 +123660,15 @@
     <VALUE><![CDATA[Laica]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Filtry Laica redukují]]></NAME>
-    <VALUE><![CDATA[vodní kámen]]></VALUE>
+    <NAME><![CDATA[Filtry Laica redukujú]]></NAME>
+    <VALUE><![CDATA[vodný kameň]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[filtry Bi-Flux jsou vhodné pre filtrační konvice Laica]]></VALUE>
+    <VALUE><![CDATA[filtre Bi-Flux sú vhodné pre filtračné kanvice Laica]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Životnosť filtru]]></NAME>
+    <NAME><![CDATA[Životnosť filtra]]></NAME>
     <VALUE><![CDATA[150l alebo 30 dní]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -124508,7 +124508,7 @@
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[79 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -124540,7 +124540,7 @@
     <VALUE><![CDATA[800 kPa]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -124921,11 +124921,11 @@
     <VALUE><![CDATA[Electrolux]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[1800/2800W/170x265mm; Funkce]]></NAME>
-    <VALUE><![CDATA[Automatické rychlé zahřátí]]></VALUE>
+    <NAME><![CDATA[1800/2800W/170x265mm; Funkcie]]></NAME>
+    <VALUE><![CDATA[Automatické rýchle zahriatie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Detský zámek; Instalace]]></NAME>
+    <NAME><![CDATA[Detský zámok; Inštalácia]]></NAME>
     <VALUE><![CDATA[VxŠxH 38x560x490 mm; Max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -127666,7 +127666,7 @@
     <VALUE><![CDATA[Coca Cola]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Různé režimy ohrevu]]></NAME>
+    <NAME><![CDATA[Rôzne režimy ohrevu]]></NAME>
     <VALUE><![CDATA[Vypnuto – Teplé – Vysoké]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -128287,7 +128287,7 @@
     <VALUE><![CDATA[3,13 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -128587,7 +128587,7 @@
     <VALUE><![CDATA[2,97 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Štetec v balenia]]></NAME>
+    <NAME><![CDATA[Štetec v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -128603,7 +128603,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Predlžovacie trubice]]></NAME>
+    <NAME><![CDATA[Predlžovacie rúrky]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -129476,7 +129476,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Skrytý výhrevné teleso]]></NAME>
+    <NAME><![CDATA[Skryté výhrevné teleso]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -129580,7 +129580,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia dodatočného pláchania]]></NAME>
+    <NAME><![CDATA[Funkcia dodatočného oplachovania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -130219,7 +130219,7 @@
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[72 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -130251,7 +130251,7 @@
     <VALUE><![CDATA[198 min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia dodatočného pláchania]]></NAME>
+    <NAME><![CDATA[Funkcia dodatočného oplachovania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -130291,7 +130291,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -132075,7 +132075,7 @@
     <VALUE><![CDATA[10 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -132970,7 +132970,7 @@
     <VALUE><![CDATA[MP240/250/260/280/495]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -133332,7 +133332,7 @@
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[74 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -133364,7 +133364,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -133607,7 +133607,7 @@
     <VALUE><![CDATA[1,42 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Štetec v balenia]]></NAME>
+    <NAME><![CDATA[Štetec v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -133793,7 +133793,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotné čidlo]]></NAME>
+    <NAME><![CDATA[Teplotný snímač]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -135443,11 +135443,11 @@
     <VALUE><![CDATA[11 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplovzdorná podložka v balenia]]></NAME>
+    <NAME><![CDATA[Teplovzdorná podložka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -135803,7 +135803,7 @@
     <VALUE><![CDATA[2,2 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -136321,7 +136321,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotne izolovaný plášť]]></NAME>
+    <NAME><![CDATA[Tepelne izolovaný plášť]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -137260,20 +137260,20 @@
     <VALUE><![CDATA[Lavazza]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Složení]]></NAME>
+    <NAME><![CDATA[Zloženie]]></NAME>
     <VALUE><![CDATA[100% Arabica]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Původ]]></NAME>
-    <VALUE><![CDATA[Střední Afrika]]></VALUE>
+    <NAME><![CDATA[Pôvod]]></NAME>
+    <VALUE><![CDATA[Stredná Afrika]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Tóny]]></NAME>
     <VALUE><![CDATA[Čokoláda]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pražení]]></NAME>
-    <VALUE><![CDATA[Střední]]></VALUE>
+    <NAME><![CDATA[Praženie]]></NAME>
+    <VALUE><![CDATA[Stredné]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Intenzita]]></NAME>
@@ -137592,7 +137592,7 @@
     <VALUE><![CDATA[256 GB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Intgrovaná čítačka kariet]]></NAME>
+    <NAME><![CDATA[Integrovaná čítačka kariet]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -137814,7 +137814,7 @@
     <VALUE><![CDATA[570 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -137887,23 +137887,23 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Príkon]]></NAME>
-    <VALUE><![CDATA[ECO motor o příkonu 800W]]></VALUE>
+    <VALUE><![CDATA[ECO motor s príkonom 800W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[SACÍ VÝKON]]></NAME>
     <VALUE><![CDATA[210W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[FILTRACE]]></NAME>
+    <NAME><![CDATA[Filtrácia]]></NAME>
     <VALUE><![CDATA[HEPA 13]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[AKČNÍ RÁDIUS]]></NAME>
+    <NAME><![CDATA[Akčný rádius]]></NAME>
     <VALUE><![CDATA[9m]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[PRÍSLUŠENSTVO]]></NAME>
-    <VALUE><![CDATA[Univerzální podlahová hubice]]></VALUE>
+    <VALUE><![CDATA[Univerzálna podlahová hubica]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Výkon]]></NAME>
@@ -139903,7 +139903,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Skrytý výhrevné teleso]]></NAME>
+    <NAME><![CDATA[Skryté výhrevné teleso]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -139947,7 +139947,7 @@
     <VALUE><![CDATA[50 Hz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -141186,7 +141186,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Protisklzové nožičky]]></NAME>
+    <NAME><![CDATA[Protišmykové nožičky]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -141747,7 +141747,7 @@
     <VALUE><![CDATA[18 mesiace]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet náhradných nožov v balenia]]></NAME>
+    <NAME><![CDATA[Počet náhradných nožov v balení]]></NAME>
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -141909,7 +141909,7 @@
     <VALUE><![CDATA[Niceboy]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkce]]></NAME>
+    <NAME><![CDATA[Funkcie]]></NAME>
     <VALUE><![CDATA[TARE]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -142497,7 +142497,7 @@
     <VALUE><![CDATA[1000 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prevádzková tlak]]></NAME>
+    <NAME><![CDATA[Prevádzkový tlak]]></NAME>
     <VALUE><![CDATA[3 bary]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -142990,7 +142990,7 @@
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[72 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -143018,7 +143018,7 @@
     <VALUE><![CDATA[238 min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia dodatočného pláchania]]></NAME>
+    <NAME><![CDATA[Funkcia dodatočného oplachovania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -143054,7 +143054,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -145800,7 +145800,7 @@
     <VALUE><![CDATA[55 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[38 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -146611,7 +146611,7 @@
     <VALUE><![CDATA[Pixma MG575x, MG685x, MG775x]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -146862,7 +146862,7 @@
     <VALUE><![CDATA[55 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[58,5 cm]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -147498,7 +147498,7 @@
     <VALUE><![CDATA[36 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[38 cm]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -148997,7 +148997,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -149275,12 +149275,12 @@
     <VALUE><![CDATA[Tefal]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[VYDRŽÍ DLOUHO]]></NAME>
-    <VALUE><![CDATA[Zesílený nylon s 15% skelných vláken odolává ohýbání]]></VALUE>
+    <NAME><![CDATA[VYDRŽÍ DLHO]]></NAME>
+    <VALUE><![CDATA[Zosilnený nylón s 15% sklenených vlákien odoláva ohýbaniu]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[BEZPEČNÝ CHYTRÝ KROUŽEK]]></NAME>
-    <VALUE><![CDATA[Chytrý kroužek se pevně zavěsí za pánve alebo mísy]]></VALUE>
+    <NAME><![CDATA[BEZPEČNÝ CHYTRÝ KRÚŽOK]]></NAME>
+    <VALUE><![CDATA[Chytrý krúžok sa pevne zavesí za panvice alebo misy]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -150383,7 +150383,7 @@
     <VALUE><![CDATA[PIXMA TS7550i, PIXMA TS6550i, PIXMA TS4150i]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -150597,7 +150597,7 @@
     <VALUE><![CDATA[51,5 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -150982,7 +150982,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Obsahuje prašný filter]]></NAME>
+    <NAME><![CDATA[Obsahuje prachový filter]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -151322,7 +151322,7 @@
     <VALUE><![CDATA[1 zone(s)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet dosiek / stojany]]></NAME>
+    <NAME><![CDATA[Počet dosiek / stojanov]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -152122,7 +152122,7 @@
     <VALUE><![CDATA[56 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[58,5 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -152271,7 +152271,7 @@
     <VALUE><![CDATA[2,32 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -152463,8 +152463,8 @@
     <VALUE><![CDATA[Rowenta]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[PŮSOBIVÉ POKRYTÍ PLOCHY]]></NAME>
-    <VALUE><![CDATA[Zvláště dlouhý dosah až 12 m pokryje i]]></VALUE>
+    <NAME><![CDATA[PÔSOBIVÉ POKRYTIE PLOCHY]]></NAME>
+    <VALUE><![CDATA[Zvlášť dlhý dosah až 12 m pokryje aj]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Výkon]]></NAME>
@@ -153767,7 +153767,7 @@
     <VALUE><![CDATA[Leifheit]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka šňůr]]></NAME>
+    <NAME><![CDATA[Dĺžka šnúr]]></NAME>
     <VALUE><![CDATA[60 m = až 6 praček prádla,uhlopriečka: 2,79 m]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -154056,18 +154056,18 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Príkon]]></NAME>
-    <VALUE><![CDATA[ECO motor o příkonu 700 W]]></VALUE>
+    <VALUE><![CDATA[ECO motor s príkonom 700 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[SACÍ VÝKON]]></NAME>
     <VALUE><![CDATA[170 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[FILTRACE]]></NAME>
+    <NAME><![CDATA[Filtrácia]]></NAME>
     <VALUE><![CDATA[HEPA 12]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Akční rádius]]></NAME>
+    <NAME><![CDATA[Akčný rádius]]></NAME>
     <VALUE><![CDATA[8 m]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -155832,7 +155832,7 @@
     <VALUE><![CDATA[1 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -155960,7 +155960,7 @@
     <VALUE><![CDATA[6 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -156040,7 +156040,7 @@
     <VALUE><![CDATA[MFC-L2922DW, MFC-L2862DW, MFC-L2802DN, MFC-L2802DW]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -157296,7 +157296,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -157864,7 +157864,7 @@
     <VALUE><![CDATA[1,2 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -158744,7 +158744,7 @@
     <VALUE><![CDATA[RH7324WO\nRH9086WO\nRH9081WO\nRH7329WO\nRH9089WO\nRH9059WO\nRH9086WO\nRH9079WO\nRH9057WO\nRH9051WO\nRH9051WO\nRH9057WO\nRH9079WO]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -159695,12 +159695,12 @@
     <VALUE><![CDATA[Laica]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[HRÚBKA 4VRSTVÉ FÓLIE]]></NAME>
+    <NAME><![CDATA[HRÚBKA 4-VRSTVOVEJ FÓLIE]]></NAME>
     <VALUE><![CDATA[90 µm (hladká]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[100% bez BPA]]></NAME>
-    <VALUE><![CDATA[Vonkajší vrstva POLYAMID PA (zajišťuje nepropustnost)]]></VALUE>
+    <VALUE><![CDATA[Vonkajšia vrstva POLYAMID PA (zabezpečuje nepriepustnosť)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -160079,7 +160079,7 @@
     <VALUE><![CDATA[56 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Instalačná výška oddielu]]></NAME>
+    <NAME><![CDATA[Inštalačná výška oddielu]]></NAME>
     <VALUE><![CDATA[59 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -161313,7 +161313,7 @@
     <VALUE><![CDATA[55 - 216 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vlastná dĺžka médiá]]></NAME>
+    <NAME><![CDATA[Vlastná dĺžka média]]></NAME>
     <VALUE><![CDATA[89 - 1200 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -161988,7 +161988,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Skrytý výhrevné teleso]]></NAME>
+    <NAME><![CDATA[Skryté výhrevné teleso]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163107,7 +163107,7 @@
     <VALUE><![CDATA[8,1 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -163395,7 +163395,7 @@
     <VALUE><![CDATA[2,32 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -164381,7 +164381,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Použitie]]></NAME>
-    <VALUE><![CDATA[Vložte obsah tyčinky do nádoby na mléko a nechte protékat teplou vodu]]></VALUE>
+    <VALUE><![CDATA[Vložte obsah tyčinky do nádoby na mlieko a nechajte pretekať teplú vodu]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Obsah]]></NAME>
@@ -164673,7 +164673,7 @@
     <VALUE><![CDATA[1,56 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -164911,7 +164911,7 @@
     <VALUE><![CDATA[Black-Decker]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Memory• Různé textury]]></NAME>
+    <NAME><![CDATA[Memory• Rôzne textúry]]></NAME>
     <VALUE><![CDATA[kompot]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -165697,7 +165697,7 @@
     <VALUE><![CDATA[630 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -166254,7 +166254,7 @@
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[72 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -166294,7 +166294,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -167212,7 +167212,7 @@
     <VALUE><![CDATA[10 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -169023,7 +169023,7 @@
     <VALUE><![CDATA[100 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Špachtľa v balenia]]></NAME>
+    <NAME><![CDATA[Špachtľa v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -169173,8 +169173,8 @@
     <VALUE><![CDATA[1ks filtr]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Životnosť filtru]]></NAME>
-    <VALUE><![CDATA[2 mesiace anebo když se přístroj nepoužívá po dobu 3 týdnů]]></VALUE>
+    <NAME><![CDATA[Životnosť filtra]]></NAME>
+    <VALUE><![CDATA[2 mesiace alebo keď sa prístroj nepoužíva počas 3 týždňov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -169588,7 +169588,7 @@
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[72 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -169616,7 +169616,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -170134,7 +170134,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -170425,7 +170425,7 @@
     <VALUE><![CDATA[870 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Štetec v balenia]]></NAME>
+    <NAME><![CDATA[Štetec v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -170437,7 +170437,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vrátane závesného vešiaku]]></NAME>
+    <NAME><![CDATA[Vrátane závesného vešiaka]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -172290,7 +172290,7 @@
     <VALUE><![CDATA[4]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál mriežky sporáku]]></NAME>
+    <NAME><![CDATA[Materiál mriežky sporáka]]></NAME>
     <VALUE><![CDATA[Sklo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -172575,7 +172575,7 @@
     <VALUE><![CDATA[PIXMA MG3550\nPIXMA MG2250\nPIXMA MX515\nPIXMA MG4150\nPIXMA MG4250\nPIXMA MX475\nPIXMA TS5151\nPIXMA MG3250\nPIXMA MG2150\nPIXMA MX455\nPIXMA MX375\nPIXMA MG3650\nPIXMA MX535\nPIXMA MG3150\nPIXMA MX525\nPIXMA MX435\nPIXMA MX435\nPIXMA MG3650S\nPIXMA TS5150]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -173220,7 +173220,7 @@
     <VALUE><![CDATA[48 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -173543,7 +173543,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -174124,7 +174124,7 @@
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[72 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -174160,7 +174160,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -175110,7 +175110,7 @@
     <VALUE><![CDATA[Filipíny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -176244,7 +176244,7 @@
     <VALUE><![CDATA[Zacvakávacie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet trubicových častí]]></NAME>
+    <NAME><![CDATA[Počet rúrkových častí]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -176404,8 +176404,8 @@
     <VALUE><![CDATA[Rowenta]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[VÝJIMEČNÁ FILTRACE]]></NAME>
-    <VALUE><![CDATA[3-úrovňový filtrační systém zachytí až 99]]></VALUE>
+    <NAME><![CDATA[VÝNIMOČNÁ FILTRÁCIA]]></NAME>
+    <VALUE><![CDATA[3-úrovňový filtračný systém zachytí až 99]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Výkon]]></NAME>
@@ -177925,7 +177925,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Vlastnosti]]></NAME>
-    <VALUE><![CDATA[Díky pohodlné a praktické karafě ji lze používat na různých místech: v kanceláři]]></VALUE>
+    <VALUE><![CDATA[Vďaka pohodlnej a praktickej karafe ju možno používať na rôznych miestach: v kancelárii]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Objem]]></NAME>
@@ -178168,7 +178168,7 @@
     <VALUE><![CDATA[1 zone(s)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet dosiek / stojany]]></NAME>
+    <NAME><![CDATA[Počet dosiek / stojanov]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -180466,7 +180466,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -181153,7 +181153,7 @@
     <VALUE><![CDATA[482 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -183520,7 +183520,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[4 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -183657,7 +183657,7 @@
     <VALUE><![CDATA[Canon PIXMA MG5450]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -183967,7 +183967,7 @@
     <VALUE><![CDATA[700 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -184472,7 +184472,7 @@
     <VALUE><![CDATA[1 zone(s)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet dosiek / stojany]]></NAME>
+    <NAME><![CDATA[Počet dosiek / stojanov]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -185059,11 +185059,11 @@
     <VALUE><![CDATA[Lavazza]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Složení]]></NAME>
+    <NAME><![CDATA[Zloženie]]></NAME>
     <VALUE><![CDATA[Arabica a Robusta]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Původ]]></NAME>
+    <NAME><![CDATA[Pôvod]]></NAME>
     <VALUE><![CDATA[Latinská Amerika]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -185071,8 +185071,8 @@
     <VALUE><![CDATA[Čokoláda]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pražení]]></NAME>
-    <VALUE><![CDATA[Střední]]></VALUE>
+    <NAME><![CDATA[Praženie]]></NAME>
+    <VALUE><![CDATA[Stredné]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Intenzita]]></NAME>
@@ -185760,7 +185760,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Protisklzové nožičky]]></NAME>
+    <NAME><![CDATA[Protišmykové nožičky]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -187670,7 +187670,7 @@
     <VALUE><![CDATA[-18 ~ -35 °C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[3 funkce]]></NAME>
+    <NAME><![CDATA[3 funkcie]]></NAME>
     <VALUE><![CDATA[zmrzlina]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -188666,7 +188666,7 @@
     <VALUE><![CDATA[4,2 L]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -189948,7 +189948,7 @@
     <VALUE><![CDATA[8,1 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -190224,7 +190224,7 @@
     <VALUE><![CDATA[Maxxo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[V balenia]]></NAME>
+    <NAME><![CDATA[V balení]]></NAME>
     <VALUE><![CDATA[2ks]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -190363,7 +190363,7 @@
     <VALUE><![CDATA[12450 cm³]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -190478,7 +190478,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Obsahuje prašný filter]]></NAME>
+    <NAME><![CDATA[Obsahuje prachový filter]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -190736,7 +190736,7 @@
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -191932,7 +191932,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[VŠESTRANNÉ MOŽNOSTI]]></NAME>
-    <VALUE><![CDATA[Všestrannost 6v1 a nekonečné možnosti se 3 mřížkami a navíc nástavci na klobásy]]></VALUE>
+    <VALUE><![CDATA[Všestrannosť 6v1 a nekonečné možnosti s 3 mriežkami a navyše nadstavcom na klobásy]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Výkon]]></NAME>
@@ -192317,7 +192317,7 @@
     <VALUE><![CDATA[5.4]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dozsah bezdrôtového spojenia]]></NAME>
+    <NAME><![CDATA[Dosah bezdrôtového spojenia]]></NAME>
     <VALUE><![CDATA[10 m]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -192917,7 +192917,7 @@
     <VALUE><![CDATA[TCP/IPv4, TCP/IPv6, SNMP, HTTP, DHCP, APIPA, DDNS, mDNS, Ping, SLP, WSD, LLTD, IPP, LDP, Port 9100, WSD]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Intgrovaná čítačka kariet]]></NAME>
+    <NAME><![CDATA[Integrovaná čítačka kariet]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -194324,7 +194324,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Flame control]]></NAME>
-    <VALUE><![CDATA[přesná regulace plamene]]></VALUE>
+    <VALUE><![CDATA[presná regulácia plameňa]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
@@ -194417,7 +194417,7 @@
     <VALUE><![CDATA[560 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[8 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -195428,7 +195428,7 @@
     <VALUE><![CDATA[89 - 215,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vlastná dĺžka médiá]]></NAME>
+    <NAME><![CDATA[Vlastná dĺžka média]]></NAME>
     <VALUE><![CDATA[127 - 297 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -195790,7 +195790,7 @@
     <VALUE><![CDATA[600 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -197052,7 +197052,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Protipachový filter]]></NAME>
+    <NAME><![CDATA[Protiprachový filter]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -197459,7 +197459,7 @@
     <VALUE><![CDATA[1 gr / 5 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Měrné jednotky]]></NAME>
+    <NAME><![CDATA[Merné jednotky]]></NAME>
     <VALUE><![CDATA[g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -198917,12 +198917,12 @@
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[72 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Programy na umývanie]]></NAME>
-    <VALUE><![CDATA[Farba, Bavlna, jemné / hodváb, Eko, Hygienické / antialergické, rifle/denim, Mix, Plákanie a odstreďovanie, Točenie, Syntetika, Vlna]]></VALUE>
+    <VALUE><![CDATA[Farba, Bavlna, jemné / hodváb, Eko, Hygienické / antialergické, rifle/denim, Mix, Oplachovanie a odstreďovanie, Točenie, Syntetika, Vlna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Doba cyklu (max)]]></NAME>
@@ -198937,7 +198937,7 @@
     <VALUE><![CDATA[53%]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -199618,11 +199618,11 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Sada obsahuje]]></NAME>
-    <VALUE><![CDATA[3 vysoce kvalitní HEPA filtry]]></VALUE>
+    <VALUE><![CDATA[3 vysoko kvalitné HEPA filtre]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[Sada je vhodná pre typy vysavačů iRobot Roomba e5]]></VALUE>
+    <VALUE><![CDATA[Sada je vhodná pre typy vysávačov iRobot Roomba e5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -200239,7 +200239,7 @@
     <VALUE><![CDATA[770 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[15 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -200577,7 +200577,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Excite; Teleskopické výsuvy]]></NAME>
-    <VALUE><![CDATA[Áno; Teplotní sonda: Nie; SoftClosing: Áno; Farba: Nie]]></VALUE>
+    <VALUE><![CDATA[Áno; Teplotná sonda: Nie; SoftClosing: Áno; Farba: Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -201030,7 +201030,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -201876,7 +201876,7 @@
     <VALUE><![CDATA[Pixma MG575x, MG685x, MG775x]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -202688,7 +202688,7 @@
     <VALUE><![CDATA[7 L]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -203253,11 +203253,11 @@
     <VALUE><![CDATA[hrúbka 50 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nastavení velkého plotny]]></NAME>
+    <NAME><![CDATA[Nastavenie veľkej varnej dosky]]></NAME>
     <VALUE><![CDATA[výkon 200-1800 W - teplota: 60-240°C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nastavení malého plotny]]></NAME>
+    <NAME><![CDATA[Nastavenie malej varnej dosky]]></NAME>
     <VALUE><![CDATA[výkon 200-1300 W - teplota 60-240°C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -203820,7 +203820,7 @@
     <VALUE><![CDATA[63 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia nekrčivé]]></NAME>
+    <NAME><![CDATA[Funkcia nemačkavé]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -203844,7 +203844,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -204096,11 +204096,11 @@
     <VALUE><![CDATA[ETA]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[ŽEHLÍCÍ PLOCHA]]></NAME>
+    <NAME><![CDATA[ŽEHLIACA PLOCHA]]></NAME>
     <VALUE><![CDATA[Keramika]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[PARNÍ ŠOK]]></NAME>
+    <NAME><![CDATA[PARNÝ ŠOK]]></NAME>
     <VALUE><![CDATA[120 g/min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -204616,7 +204616,7 @@
     <VALUE><![CDATA[1,36 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -206113,11 +206113,11 @@
     <VALUE><![CDATA[6,5 bar]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Parní ráz]]></NAME>
+    <NAME><![CDATA[Parný ráz]]></NAME>
     <VALUE><![CDATA[330 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Průběžné množství páry]]></NAME>
+    <NAME><![CDATA[Priebežné množstvo pary]]></NAME>
     <VALUE><![CDATA[150 g/min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -206765,7 +206765,7 @@
     <VALUE><![CDATA[GU5.3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Tvra žiarovky]]></NAME>
+    <NAME><![CDATA[Tvar žiarovky]]></NAME>
     <VALUE><![CDATA[Reflektor]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -207859,8 +207859,8 @@
     <VALUE><![CDATA[Leifheit]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pre intenzivní čištění]]></NAME>
-    <VALUE><![CDATA[Perfektní absopce nečistot díky systému 2 typů mikrovláken]]></VALUE>
+    <NAME><![CDATA[Pre intenzívne čistenie]]></NAME>
+    <VALUE><![CDATA[Perfektná absorpcia nečistôt vďaka systému 2 typov mikrovlákien]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -208149,7 +208149,7 @@
     <VALUE><![CDATA[8]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -210677,15 +210677,15 @@
     <VALUE><![CDATA[Girmi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Priemer otočného talíře]]></NAME>
+    <NAME><![CDATA[Priemer otočného taniera]]></NAME>
     <VALUE><![CDATA[24,4 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Výkon pri mikrovlnném režimu]]></NAME>
+    <NAME><![CDATA[Výkon pri mikrovlnnom režime]]></NAME>
     <VALUE><![CDATA[700 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Výkon pri grilování]]></NAME>
+    <NAME><![CDATA[Výkon pri grilovaní]]></NAME>
     <VALUE><![CDATA[800 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -211508,7 +211508,7 @@
     <VALUE><![CDATA[Qrevo, Qrevo MaxV, Qrevo Master, Qrevo S]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[4 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -213180,7 +213180,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[4 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -213571,7 +213571,7 @@
     <VALUE><![CDATA[565 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -213874,7 +213874,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -214075,7 +214075,7 @@
     <VALUE><![CDATA[55 - 215,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vlastná dĺžka médiá]]></NAME>
+    <NAME><![CDATA[Vlastná dĺžka média]]></NAME>
     <VALUE><![CDATA[89 - 676 mm]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -214126,7 +214126,7 @@
     <VALUE><![CDATA[2,3 l]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita přefiltrované vody]]></NAME>
+    <NAME><![CDATA[Kapacita prefiltrovanej vody]]></NAME>
     <VALUE><![CDATA[1,2 l]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -214134,11 +214134,11 @@
     <VALUE><![CDATA[Bi-flux]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Životnosť jednoho filtru]]></NAME>
+    <NAME><![CDATA[Životnosť jedného filtra]]></NAME>
     <VALUE><![CDATA[150l/30dní]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indikátor stavu filtru]]></NAME>
+    <NAME><![CDATA[Indikátor stavu filtra]]></NAME>
     <VALUE><![CDATA[mechanický]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -214447,7 +214447,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -215021,7 +215021,7 @@
     <VALUE><![CDATA[3,51 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Štetec v balenia]]></NAME>
+    <NAME><![CDATA[Štetec v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -216911,7 +216911,7 @@
     <VALUE><![CDATA[480 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -217116,7 +217116,7 @@
     <VALUE><![CDATA[1,5 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -217413,7 +217413,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotné čidlo]]></NAME>
+    <NAME><![CDATA[Teplotný snímač]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -219229,7 +219229,7 @@
     <VALUE><![CDATA[16 L]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -219305,11 +219305,11 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotne izolovaný plášť]]></NAME>
+    <NAME><![CDATA[Tepelne izolovaný plášť]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Protipachový filter]]></NAME>
+    <NAME><![CDATA[Protiprachový filter]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -219545,15 +219545,15 @@
     <VALUE><![CDATA[Girmi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Priemer otočného talíře]]></NAME>
+    <NAME><![CDATA[Priemer otočného taniera]]></NAME>
     <VALUE><![CDATA[24,4 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Výkon pri mikrovlnném režimu]]></NAME>
+    <NAME><![CDATA[Výkon pri mikrovlnnom režime]]></NAME>
     <VALUE><![CDATA[700 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Výkon pri grilování]]></NAME>
+    <NAME><![CDATA[Výkon pri grilovaní]]></NAME>
     <VALUE><![CDATA[800 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -221480,7 +221480,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[2 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -221796,7 +221796,7 @@
     <VALUE><![CDATA[870 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Štetec v balenia]]></NAME>
+    <NAME><![CDATA[Štetec v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -221808,7 +221808,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vrátane závesného vešiaku]]></NAME>
+    <NAME><![CDATA[Vrátane závesného vešiaka]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -222373,7 +222373,7 @@
     <VALUE><![CDATA[8 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -222759,7 +222759,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[4 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -223216,20 +223216,20 @@
     <VALUE><![CDATA[Lavazza]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Složení]]></NAME>
+    <NAME><![CDATA[Zloženie]]></NAME>
     <VALUE><![CDATA[Arabica a Robusta]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Původ]]></NAME>
-    <VALUE><![CDATA[Střední Afrika]]></VALUE>
+    <NAME><![CDATA[Pôvod]]></NAME>
+    <VALUE><![CDATA[Stredná Afrika]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Tóny]]></NAME>
-    <VALUE><![CDATA[Med a koření]]></VALUE>
+    <VALUE><![CDATA[Med a korenie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pražení]]></NAME>
-    <VALUE><![CDATA[Střední]]></VALUE>
+    <NAME><![CDATA[Praženie]]></NAME>
+    <VALUE><![CDATA[Stredné]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Intenzita]]></NAME>
@@ -223288,7 +223288,7 @@
     <VALUE><![CDATA[11 L]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -223384,7 +223384,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotne izolovaný plášť]]></NAME>
+    <NAME><![CDATA[Tepelne izolovaný plášť]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -223392,7 +223392,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Protipachový filter]]></NAME>
+    <NAME><![CDATA[Protiprachový filter]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -224064,7 +224064,7 @@
     <VALUE><![CDATA[RO3171EA, \nRR8585WH, \nRR8587WH, \nRO6136EA, \nRO4933EA, \nRO6189EA, \nRO3955EA, \nRO6821EA, \nRO6885EA, \nRO7755EA, \nRO3153EA, \nRO3142EA, \nRO3125EA, \nRO3126EA, \nRO7740EA, \nRO6821EA, \nRO6859EA, \nRO6835EA, \nRO6899EA]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -224255,7 +224255,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Materiál]]></NAME>
-    <VALUE><![CDATA[nerezová ocel 18/10]]></VALUE>
+    <VALUE><![CDATA[nerezová oceľ 18/10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
@@ -225022,7 +225022,7 @@
     <VALUE><![CDATA[Beko IndyFlex]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál mriežky sporáku]]></NAME>
+    <NAME><![CDATA[Materiál mriežky sporáka]]></NAME>
     <VALUE><![CDATA[Sklo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -225289,7 +225289,7 @@
     <VALUE><![CDATA[Maxxo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[V balenia]]></NAME>
+    <NAME><![CDATA[V balení]]></NAME>
     <VALUE><![CDATA[2ks]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -225706,7 +225706,7 @@
     <VALUE><![CDATA[PIXMA TS5350\nPIXMA TS5351\nPIXMA TS5352]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -226702,7 +226702,7 @@
     <VALUE><![CDATA[4,2 L]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -226905,8 +226905,8 @@
     <VALUE><![CDATA[1,25 l]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indikátor použitie]]></NAME>
-    <VALUE><![CDATA[manuální]]></VALUE>
+    <NAME><![CDATA[Indikátor použitia]]></NAME>
+    <VALUE><![CDATA[manuálny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -227316,7 +227316,7 @@
     <VALUE><![CDATA[72 l]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet funkcí]]></NAME>
+    <NAME><![CDATA[Počet funkcií]]></NAME>
     <VALUE><![CDATA[13]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -227420,7 +227420,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[4 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -227636,7 +227636,7 @@
     <VALUE><![CDATA[Filipíny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -228660,7 +228660,7 @@
     <VALUE><![CDATA[MY PRO TWIST & STYLE]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -228833,7 +228833,7 @@
     <VALUE><![CDATA[22,5 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -230373,7 +230373,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál nádrže na uvarenú kávu]]></NAME>
+    <NAME><![CDATA[Materiál nádoby na uvarenú kávu]]></NAME>
     <VALUE><![CDATA[Sklo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -230871,7 +230871,7 @@
     <VALUE><![CDATA[5 L]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -230939,7 +230939,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotne izolovaný plášť]]></NAME>
+    <NAME><![CDATA[Tepelne izolovaný plášť]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -231003,7 +231003,7 @@
     <VALUE><![CDATA[6 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -231825,7 +231825,7 @@
     <VALUE><![CDATA[B]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[75 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -231857,7 +231857,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -232515,7 +232515,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[8 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -233727,7 +233727,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Skrytý výhrevné teleso]]></NAME>
+    <NAME><![CDATA[Skryté výhrevné teleso]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -233763,7 +233763,7 @@
     <VALUE><![CDATA[AC]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -234104,7 +234104,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Skrytý výhrevné teleso]]></NAME>
+    <NAME><![CDATA[Skryté výhrevné teleso]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -234168,7 +234168,7 @@
     <VALUE><![CDATA[2,32 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -234286,7 +234286,7 @@
     <VALUE><![CDATA[Maxxo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[V balenia]]></NAME>
+    <NAME><![CDATA[V balení]]></NAME>
     <VALUE><![CDATA[1ks]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -234608,7 +234608,7 @@
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -234931,7 +234931,7 @@
     <VALUE><![CDATA[110 - 240 V]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -236872,7 +236872,7 @@
     <VALUE><![CDATA[1,43 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -236944,7 +236944,7 @@
     <VALUE><![CDATA[Beko]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -237568,11 +237568,11 @@
     <VALUE><![CDATA[7,5 bar]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Parní ráz]]></NAME>
+    <NAME><![CDATA[Parný ráz]]></NAME>
     <VALUE><![CDATA[450 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Průběžné množství páry]]></NAME>
+    <NAME><![CDATA[Priebežné množstvo pary]]></NAME>
     <VALUE><![CDATA[160 g/min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -237853,7 +237853,7 @@
     <VALUE><![CDATA[210 g/m²]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Listov v balenia]]></NAME>
+    <NAME><![CDATA[Listov v balení]]></NAME>
     <VALUE><![CDATA[100 listy]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -238456,7 +238456,7 @@
     <VALUE><![CDATA[22 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -238673,7 +238673,7 @@
     <VALUE><![CDATA[RH6431WO, \nRH6837WO, \nRH6821WO, \nRH6879WO, \nRH6877WO, \nRH6838WO, \nRH6878WO, \nRH6848WO, \nRH6822WO, \nGZ3039WO, \nGZ3038WO, \nRH9637WO, \nRH6876WO, \nRH9690WO, \nRH9678WO, \nRH9677WO, \nRH9679WO, \nRH9639WO, \nRH6820WO]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -239013,7 +239013,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Skrytý výhrevné teleso]]></NAME>
+    <NAME><![CDATA[Skryté výhrevné teleso]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -239121,7 +239121,7 @@
     <VALUE><![CDATA[1,67 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -239807,7 +239807,7 @@
     <VALUE><![CDATA[890 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -240452,8 +240452,8 @@
     <VALUE><![CDATA[Russell Hobbs]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Přerušení opékání; Nastavení]]></NAME>
-    <VALUE><![CDATA[6 možností opékání; Extra: tác na drobky]]></VALUE>
+    <NAME><![CDATA[Prerušenie opekania; Nastavenie]]></NAME>
+    <VALUE><![CDATA[6 možností opekania; Extra: tác na drobky]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -240674,7 +240674,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Materiál]]></NAME>
-    <VALUE><![CDATA[nerezová ocel]]></VALUE>
+    <VALUE><![CDATA[nerezová oceľ]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -240964,7 +240964,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Poloha horáku pre Wok]]></NAME>
+    <NAME><![CDATA[Poloha horáka pre Wok]]></NAME>
     <VALUE><![CDATA[Vľavo vpredu]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -241332,7 +241332,7 @@
     <VALUE><![CDATA[RH99C3WO, \nRH9990WO, \nRH98C0WO, \nRH98A0WO, \nRH98A7WO, \nRH99C0WO, \nRH9959WO, \nRH9958WO, \nRH99F1WO, \nRH9889WO, \nRH9898WO, \nRH9890WO, \nRH9877WO, \nRH9879WO, \nRH9878WO, \nRH9829WO, \nRH98A8WO, \nRH9958WA]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -241995,12 +241995,12 @@
     <VALUE><![CDATA[Russell Hobbs]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vyjímatelné plotýnky]]></NAME>
-    <VALUE><![CDATA[3 kusy; Nepřilnavý povrch: snadné čištění]]></VALUE>
+    <NAME><![CDATA[Vyberateľné platničky]]></NAME>
+    <VALUE><![CDATA[3 kusy; Nepriľnavý povrch: ľahké čistenie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Mytí v myčce; Design]]></NAME>
-    <VALUE><![CDATA[prémiový; Skladování: snadné; Extra: rukojeť pre přenášení]]></VALUE>
+    <NAME><![CDATA[Umývanie v umývačke; Design]]></NAME>
+    <VALUE><![CDATA[prémiový; Skladovanie: jednoduché; Extra: rukoväť na prenášanie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -244677,7 +244677,7 @@
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka batérie v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka batérie v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -244913,7 +244913,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -245425,7 +245425,7 @@
     <VALUE><![CDATA[Filipíny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -246088,8 +246088,8 @@
     <VALUE><![CDATA[Russell Hobbs]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Rychlé zahřátí; Extra]]></NAME>
-    <VALUE><![CDATA[Snadné čištění]]></VALUE>
+    <NAME><![CDATA[Rýchle zahriatie; Extra]]></NAME>
+    <VALUE><![CDATA[Ľahké čistenie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -246465,7 +246465,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Flame control]]></NAME>
-    <VALUE><![CDATA[přesná regulace plamene]]></VALUE>
+    <VALUE><![CDATA[presná regulácia plameňa]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
@@ -248112,7 +248112,7 @@
     <VALUE><![CDATA[PIXMA TS3550i, PIXMA TS3551i, PIXMA TR4750i, PIXMA TR4751i]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -248684,7 +248684,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Materiál]]></NAME>
-    <VALUE><![CDATA[tři vrstvy z nerezi a hliníku]]></VALUE>
+    <VALUE><![CDATA[tri vrstvy z nerezovej ocele a hliníka]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Priemer]]></NAME>
@@ -249752,7 +249752,7 @@
     <VALUE><![CDATA[RH99C3WO, \nRH9990WO, \nRH98C0WO, \nRH98A0WO, \nRH98A7WO, \nRH99C0WO, \nRH9959WO, \nRH9958WO, \nRH99F1WO, \nRH9889WO, \nRH9898WO, \nRH9890WO, \nRH9877WO, \nRH9879WO, \nRH9878WO, \nRH9829WO, \nRH98A8WO, \nRH9958WA]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -250346,7 +250346,7 @@
     <VALUE><![CDATA[Kefa, Curlingová kefa, Skladovacia taška, Nadstavec na žehlenie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -250708,7 +250708,7 @@
     <VALUE><![CDATA[6 L]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -250833,7 +250833,7 @@
     <VALUE><![CDATA[Niceboy]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkce]]></NAME>
+    <NAME><![CDATA[Funkcie]]></NAME>
     <VALUE><![CDATA[TARE]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -251740,7 +251740,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Skrytý výhrevné teleso]]></NAME>
+    <NAME><![CDATA[Skryté výhrevné teleso]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -251820,7 +251820,7 @@
     <VALUE><![CDATA[1,86 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -252136,7 +252136,7 @@
     <VALUE><![CDATA[Box]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -252358,7 +252358,7 @@
     <VALUE><![CDATA[LTE-TDD & LTE-FDD]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Intgrovaná čítačka kariet]]></NAME>
+    <NAME><![CDATA[Integrovaná čítačka kariet]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -252922,10 +252922,10 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Vyhotovenie]]></NAME>
-    <VALUE><![CDATA[volně stojící]]></VALUE>
+    <VALUE><![CDATA[voľne stojace]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Horní plnenie; kapacita]]></NAME>
+    <NAME><![CDATA[Horné plnenie; kapacita]]></NAME>
     <VALUE><![CDATA[6 kg; energetická trieda: A; max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -253728,7 +253728,7 @@
     <VALUE><![CDATA[300 ml]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prodloužený přívodní kábel]]></NAME>
+    <NAME><![CDATA[Predĺžený prívodný kábel]]></NAME>
     <VALUE><![CDATA[1,95 m]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -253781,7 +253781,7 @@
     <VALUE><![CDATA[Maxxo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[V balenia]]></NAME>
+    <NAME><![CDATA[V balení]]></NAME>
     <VALUE><![CDATA[1ks]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -254017,7 +254017,7 @@
     <VALUE><![CDATA[Tefal]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Velikosti]]></NAME>
+    <NAME><![CDATA[Veľkosti]]></NAME>
     <VALUE><![CDATA[16,7 x 9,5 cm (1,0 l / 33,82 fl]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -254204,10 +254204,10 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Vyhotovenie 2 v 1]]></NAME>
-    <VALUE><![CDATA[samostatně stojící tyčový a ruční vysavač]]></VALUE>
+    <VALUE><![CDATA[samostatne stojaci tyčový a ručný vysávač]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Doba nabíjení]]></NAME>
+    <NAME><![CDATA[Doba nabíjania]]></NAME>
     <VALUE><![CDATA[4-6 hodin]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -255336,7 +255336,7 @@
     <VALUE><![CDATA[64 GB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Intgrovaná čítačka kariet]]></NAME>
+    <NAME><![CDATA[Integrovaná čítačka kariet]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -255348,7 +255348,7 @@
     <VALUE><![CDATA[2 TB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Početr zabudovaných reproduktorov]]></NAME>
+    <NAME><![CDATA[Počet zabudovaných reproduktorov]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -255957,7 +255957,7 @@
     <VALUE><![CDATA[650 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -256105,12 +256105,12 @@
     <VALUE><![CDATA[Laica]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[HRÚBKA 4VRSTVÉ FÓLIE]]></NAME>
+    <NAME><![CDATA[HRÚBKA 4-VRSTVOVEJ FÓLIE]]></NAME>
     <VALUE><![CDATA[90 µm (hladká]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[100% bez BPA]]></NAME>
-    <VALUE><![CDATA[Vonkajší vrstva POLYAMID PA (zajišťuje nepropustnost)]]></VALUE>
+    <VALUE><![CDATA[Vonkajšia vrstva POLYAMID PA (zabezpečuje nepriepustnosť)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -256254,7 +256254,7 @@
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -256398,7 +256398,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Objem]]></NAME>
-    <VALUE><![CDATA[70 ml s průhlednou nádrží]]></VALUE>
+    <VALUE><![CDATA[70 ml s priehľadnou nádržou]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -257039,7 +257039,7 @@
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Hlavice kefky dodávané v balenia]]></NAME>
+    <NAME><![CDATA[Hlavice kefky dodávané v balení]]></NAME>
     <VALUE><![CDATA[4 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -257248,7 +257248,7 @@
     <VALUE><![CDATA[48 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -257836,7 +257836,7 @@
     <VALUE><![CDATA[Candy, Hoover]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -259090,7 +259090,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotne izolovaný plášť]]></NAME>
+    <NAME><![CDATA[Tepelne izolovaný plášť]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -259837,7 +259837,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -260574,7 +260574,7 @@
     <VALUE><![CDATA[6 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -260797,7 +260797,7 @@
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -263065,7 +263065,7 @@
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[71 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -263097,7 +263097,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia dodatočného pláchania]]></NAME>
+    <NAME><![CDATA[Funkcia dodatočného oplachovania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -263113,7 +263113,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -264166,7 +264166,7 @@
     <VALUE><![CDATA[48 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -264313,7 +264313,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál mriežky sporáku]]></NAME>
+    <NAME><![CDATA[Materiál mriežky sporáka]]></NAME>
     <VALUE><![CDATA[Sklo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -264970,11 +264970,11 @@
     <VALUE><![CDATA[Domo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Rýchlosť otáčok nožů]]></NAME>
+    <NAME><![CDATA[Rýchlosť otáčok nožov]]></NAME>
     <VALUE><![CDATA[až 25825 ot./min]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[V balenia 3 nádoby]]></NAME>
+    <NAME><![CDATA[V balení 3 nádoby]]></NAME>
     <VALUE><![CDATA[2x 530ml]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -265459,7 +265459,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Teplotné čidlo]]></NAME>
+    <NAME><![CDATA[Teplotný snímač]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -266693,7 +266693,7 @@
     <VALUE><![CDATA[15]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia nekrčivé]]></NAME>
+    <NAME><![CDATA[Funkcia nemačkavé]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -266721,7 +266721,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -266830,7 +266830,7 @@
     <VALUE><![CDATA[2000 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[3 úrovně výkonu]]></NAME>
+    <NAME><![CDATA[3 úrovne výkonu]]></NAME>
     <VALUE><![CDATA[studený vzduch]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -267514,7 +267514,7 @@
     <VALUE><![CDATA[My Pro Twist & Style Modular Curling Iron Base]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -267650,7 +267650,7 @@
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -267803,7 +267803,7 @@
     <VALUE><![CDATA[7 L]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcia vysmážania]]></NAME>
+    <NAME><![CDATA[Funkcia vyprážania]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -268199,7 +268199,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Početr zabudovaných reproduktorov]]></NAME>
+    <NAME><![CDATA[Počet zabudovaných reproduktorov]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -268825,7 +268825,7 @@
     <VALUE><![CDATA[18 mesiace]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet náhradných nožov v balenia]]></NAME>
+    <NAME><![CDATA[Počet náhradných nožov v balení]]></NAME>
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -269449,7 +269449,7 @@
     <VALUE><![CDATA[C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[79 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -269477,7 +269477,7 @@
     <VALUE><![CDATA[800 kPa]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Indkácia zostávajúceho času]]></NAME>
+    <NAME><![CDATA[Indikácia zostávajúceho času]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -269732,7 +269732,7 @@
     <VALUE><![CDATA[61 mAh]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita batérie vľavo slúchadla]]></NAME>
+    <NAME><![CDATA[Kapacita batérie ľavého slúchadla]]></NAME>
     <VALUE><![CDATA[61 mAh]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -270589,7 +270589,7 @@
     <VALUE><![CDATA[Filipíny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -270746,31 +270746,31 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ prístroje]]></NAME>
-    <VALUE><![CDATA[Elektrický rotační čistič]]></VALUE>
+    <VALUE><![CDATA[Elektrický rotačný čistič]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet nástavců]]></NAME>
+    <NAME><![CDATA[Počet nadstavcov]]></NAME>
     <VALUE><![CDATA[7 + odnímatelná teleskopická tyč]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rýchlosti otáčok]]></NAME>
-    <VALUE><![CDATA[2 úrovně]]></VALUE>
+    <VALUE><![CDATA[2 úrovne]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Doba prevádzky]]></NAME>
     <VALUE><![CDATA[až 60 minut]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Doba nabíjení]]></NAME>
-    <VALUE><![CDATA[přibližně 2,5 hodiny]]></VALUE>
+    <NAME><![CDATA[Doba nabíjania]]></NAME>
+    <VALUE><![CDATA[približne 2,5 hodiny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita batéria]]></NAME>
+    <NAME><![CDATA[Kapacita batérie]]></NAME>
     <VALUE><![CDATA[2500 mAh]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Napájanie]]></NAME>
-    <VALUE><![CDATA[5V / 1A (USB-C),Vodeodolnosť: IPX6]]></VALUE>
+    <VALUE><![CDATA[5V / 1A (USB-C),Vodotesnosť: IPX6]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Konektivita]]></NAME>
@@ -272534,7 +272534,7 @@
     <VALUE><![CDATA[40 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Výška sokla (max)]]></NAME>
+    <NAME><![CDATA[Výška soklu (max)]]></NAME>
     <VALUE><![CDATA[5 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -272984,7 +272984,7 @@
     <VALUE><![CDATA[30 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -273166,7 +273166,7 @@
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Úroveň hluku (pri točení)]]></NAME>
+    <NAME><![CDATA[Úroveň hluku (pri otáčaní)]]></NAME>
     <VALUE><![CDATA[72 dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -273653,7 +273653,7 @@
     <VALUE><![CDATA[Japonsko]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -275156,7 +275156,7 @@
     <VALUE><![CDATA[175 g]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -275219,12 +275219,12 @@
     <VALUE><![CDATA[Argo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna obvod otvoru]]></NAME>
+    <NAME><![CDATA[Maximálny obvod otvoru]]></NAME>
     <VALUE><![CDATA[600 cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[pre balkonové / francouzské dvere]]></VALUE>
+    <VALUE><![CDATA[pre balkónové / francúzske dvere]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Materiál]]></NAME>
@@ -275232,7 +275232,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[univerzální]]></VALUE>
+    <VALUE><![CDATA[Univerzálny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -275534,7 +275534,7 @@
     <VALUE><![CDATA[85 - 215,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vlastná dĺžka médiá]]></NAME>
+    <NAME><![CDATA[Vlastná dĺžka média]]></NAME>
     <VALUE><![CDATA[127 - 676 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -276645,7 +276645,7 @@
     <VALUE><![CDATA[BOLERO Z 5003, CE POWER ZCE 1800, 2200, FILIO Z 1905.1, 1905.2, 2940, 2950, 5305, POWER BOOST Z 6050, POWER PLUS Z 4410, 4411 / S, 4412, 4430, 4431 / S, 4432, 4435, 4490, 4491 / S, 4492, 4494, 4495, 4499, POWERMAX Z 4520 / T, 4590, SAMBA Z 5002, TANGO Z 5001]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -278485,7 +278485,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Skrytý výhrevné teleso]]></NAME>
+    <NAME><![CDATA[Skryté výhrevné teleso]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -278561,7 +278561,7 @@
     <VALUE><![CDATA[1,67 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -278692,7 +278692,7 @@
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dotykové; Displej]]></NAME>
-    <VALUE><![CDATA[Áno; Hlučnost (dB): 35; Ventilátor: Áno; Nízkoteplotní zásuvka]]></VALUE>
+    <VALUE><![CDATA[Áno; Hlučnosť (dB): 35; Ventilátor: Áno; Nízkoteplotná zásuvka]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -279368,7 +279368,7 @@
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Prenášanie puzdro]]></NAME>
+    <NAME><![CDATA[Prenášacie puzdro]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -280233,7 +280233,7 @@
     <VALUE><![CDATA[PIXMA MG2150, PIXMA MG2250, PIXMA MG3150, PIXMA MG3250, PIXMA MG3550, PIXMA MG4150, PIXMA MG4250, PIXMA MX375, PIXMA MX395, PIXMA MX435, PIXMA MX455, PIXMA MX475, PIXMA MX515, PIXMA MX525, PIXMA MX535, PIXMA MG3650, PIXMA TS5150, PIXMA TS5151, PIXMA MG3650S]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Množstvo v balenia]]></NAME>
+    <NAME><![CDATA[Množstvo v balení]]></NAME>
     <VALUE><![CDATA[1 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>

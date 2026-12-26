@@ -4857,7 +4857,7 @@ Snímač svetla
     <VALUE><![CDATA[Yeelight]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Kolekcja]]></NAME>
+    <NAME><![CDATA[Kolekcia]]></NAME>
     <VALUE><![CDATA[LAMPKA NOCNA LED]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -4894,7 +4894,7 @@ Snímač svetla
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Zdroj svetla]]></NAME>
-    <VALUE><![CDATA[zo zintegrowanym źródłem światła]]></VALUE>
+    <VALUE><![CDATA[s integrovaným svetelným zdrojom]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Energetická trieda]]></NAME>
@@ -6838,7 +6838,7 @@ Prevádzková teplota
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -7045,7 +7045,7 @@ CE / FCC
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -7223,7 +7223,7 @@ Wi-Fi 2,4 GHz 802.11b/g/n
     <VALUE><![CDATA[vyhrievanie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -16770,7 +16770,7 @@ Reproduktory Edifier S2000MKIII 2.0 (hnedé)
     <VALUE><![CDATA[5.0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[45Hz-40KHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -19164,7 +19164,7 @@ PC V0
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -21179,7 +21179,7 @@ Rozsah detekcie
     <VALUE><![CDATA[3.6]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet kusov v balení]]></NAME>
+    <NAME><![CDATA[Počet kusov v balenia]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -22576,7 +22576,7 @@ Výškový reproduktor: 6Ω
     <VALUE><![CDATA[5.1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[50Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -22775,7 +22775,7 @@ Výškový reproduktor: 6Ω
     <VALUE><![CDATA[70]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[38Hz - 200Hz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -23069,7 +23069,7 @@ Výškový reproduktor: 4Ω
     <VALUE><![CDATA[5.1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[42Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -23257,7 +23257,7 @@ Výškový reproduktor: 4Ω
     <VALUE><![CDATA[5.0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[45Hz-40KHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -24137,7 +24137,7 @@ Výškový reproduktor: 6Ω
     <VALUE><![CDATA[5.0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[52Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -25638,7 +25638,7 @@ Obsah balenia
     <VALUE><![CDATA[98_dB]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Charakterystyka mikrofonu]]></NAME>
+    <NAME><![CDATA[Charakteristika mikrofónu]]></NAME>
     <VALUE><![CDATA[Dookólny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -25905,7 +25905,7 @@ Rozmery
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -27873,7 +27873,7 @@ Farba
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ napájania]]></NAME>
-    <VALUE><![CDATA[batéria]]></VALUE>
+    <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Materiál]]></NAME>
@@ -28878,7 +28878,7 @@ Micro USB
     <VALUE><![CDATA[Centralki / Bramki]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -30192,7 +30192,7 @@ Pracovná teplota
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -33955,7 +33955,7 @@ iPhone XS Max / 11 Pro Max
     <VALUE><![CDATA[iPhone XS Max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowane do]]></NAME>
+    <NAME><![CDATA[Dedikované pre]]></NAME>
     <VALUE><![CDATA[Apple]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -34199,7 +34199,7 @@ iPhone XS Max / 11 Pro Max
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -36500,7 +36500,7 @@ Rozsah detekcie
     <VALUE><![CDATA[Akumulátorové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet kusov v balení]]></NAME>
+    <NAME><![CDATA[Počet kusov v balenia]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -37156,7 +37156,7 @@ Obsah balenia
     <VALUE><![CDATA[32]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[98_Hz_-_20_kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -37974,7 +37974,7 @@ Google Assistant, Samsung SmartThings, Amazon Alexa
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45620,7 +45620,7 @@ Rozmery
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45788,7 +45788,7 @@ Rozmery
     <VALUE><![CDATA[vyhrievanie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45960,7 +45960,7 @@ Rozmery
     <VALUE><![CDATA[vyhrievanie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -46140,7 +46140,7 @@ Maximálny záťažový prúd:
     <VALUE><![CDATA[vyhrievanie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -46320,7 +46320,7 @@ Maximálny záťažový prúd:
     <VALUE><![CDATA[vyhrievanie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -46500,7 +46500,7 @@ Maximálny záťažový prúd:
     <VALUE><![CDATA[vyhrievanie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -61144,7 +61144,7 @@ iPhone 14 Plus
     <VALUE><![CDATA[Nauszne]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -62613,7 +62613,7 @@ Univerzálne použiteľné
     <VALUE><![CDATA[Nauszne]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -69146,7 +69146,7 @@ Balenie obsahuje:
     <VALUE><![CDATA[Nauszne]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -70942,7 +70942,7 @@ HUAWEI P40
     <VALUE><![CDATA[iPhone X]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowane do]]></NAME>
+    <NAME><![CDATA[Dedikované pre]]></NAME>
     <VALUE><![CDATA[Huawei]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -71056,7 +71056,7 @@ HUAWEI Changxiang 50 Pro
     <VALUE><![CDATA[iPhone X]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowane do]]></NAME>
+    <NAME><![CDATA[Dedikované pre]]></NAME>
     <VALUE><![CDATA[Huawei]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -71682,7 +71682,7 @@ IEEE 802.11b/g/n 2,4 GHz
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -76065,7 +76065,7 @@ Hmotnosť výrobku
     <VALUE><![CDATA[ružová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -76170,7 +76170,7 @@ Hmotnosť výrobku
     <VALUE><![CDATA[ružová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -76345,7 +76345,7 @@ Prevádzkový čas
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -77221,7 +77221,7 @@ Obsah balenia
     <VALUE><![CDATA[5.2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[45Hz-40KHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -85508,7 +85508,7 @@ Hmotnosť
     <VALUE><![CDATA[0.5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -87293,7 +87293,7 @@ Tuya Smart, Smart Life, Amazon Alexa, Google Assistant
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[Senzor okien a dveří]]></VALUE>
+    <VALUE><![CDATA[Senzor okien a dverí]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Pripojenie]]></NAME>
@@ -88791,10 +88791,10 @@ Ano, verze 4.2
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Konektory]]></NAME>
-    <VALUE><![CDATA[XLR, USB-C, 3,5mm mini jack (sluchátka a streamování z telefonu)]]></VALUE>
+    <VALUE><![CDATA[XLR, USB-C, 3,5mm mini jack (slúchadlá a streamovanie z telefonu)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilní mikrofony]]></NAME>
+    <NAME><![CDATA[Kompatibilné mikrofóny]]></NAME>
     <VALUE><![CDATA[MAONO: PM320S/PD100/PD200X/PD400X/HD300T/PM500, Shure SM7B/MV7/SM58/PGA48/PGA58]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -88802,27 +88802,27 @@ Ano, verze 4.2
     <VALUE><![CDATA[Youtube, Facebook, TikTok, Twitch, Discord, OBS Studio, Streamlabs]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita batéria]]></NAME>
+    <NAME><![CDATA[Kapacita batérie]]></NAME>
     <VALUE><![CDATA[1500 mAh]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Doba nabíjení]]></NAME>
-    <VALUE><![CDATA[Přibližně 2,5 hodiny]]></VALUE>
+    <NAME><![CDATA[Doba nabíjania]]></NAME>
+    <VALUE><![CDATA[približne 2,5 hodiny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pracovní doba]]></NAME>
-    <VALUE><![CDATA[Přibližně 7 hodin]]></VALUE>
+    <NAME><![CDATA[Pracovná doba]]></NAME>
+    <VALUE><![CDATA[Približne 7 hodín]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Frekvencia vzorkování]]></NAME>
-    <VALUE><![CDATA[48 kHz/16 bitů]]></VALUE>
+    <NAME><![CDATA[Frekvencia vzorkovania]]></NAME>
+    <VALUE><![CDATA[48 kHz/16 bitov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Sluchátkový výstup]]></NAME>
+    <NAME><![CDATA[Slúchadlový výstup]]></NAME>
     <VALUE><![CDATA[20mW, 32Ω]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Frekvenční odezva]]></NAME>
+    <NAME><![CDATA[Frekvenčná odozva]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -91139,7 +91139,7 @@ Rozmery
     <VALUE><![CDATA[Senzor teploty a vlhkosti]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -93205,7 +93205,7 @@ USB 3.0 x1, USB 2.0 x2, výstup pre slúchadlá/reproduktory, vstup pre mikrofó
     <VALUE><![CDATA[Insta360]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowane do]]></NAME>
+    <NAME><![CDATA[Dedikované pre]]></NAME>
     <VALUE><![CDATA[Insta360 X3]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -94798,7 +94798,7 @@ HERO 9/10/11
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowane do]]></NAME>
+    <NAME><![CDATA[Dedikované pre]]></NAME>
     <VALUE><![CDATA[Insta360 X3]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -95044,7 +95044,7 @@ Prevádzková nadmorská výška
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -95952,7 +95952,7 @@ Rozmery
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -96189,7 +96189,7 @@ Hmotnosť
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -96280,7 +96280,7 @@ Hmotnosť
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -100575,7 +100575,7 @@ PVC (plášť)
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowane do]]></NAME>
+    <NAME><![CDATA[Dedikované pre]]></NAME>
     <VALUE><![CDATA[Insta360 ONE RS]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -102492,7 +102492,7 @@ zložený: 200 x 118 x 93 mm, rozložené: 198 x 92 x 13 mm
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[Senzor okien a dveří]]></VALUE>
+    <VALUE><![CDATA[Senzor okien a dverí]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Pripojenie]]></NAME>
@@ -105264,7 +105264,7 @@ Rozsah prevádzkových stupňov vlhkosti
     <VALUE><![CDATA[SuperFire]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Kolekcja]]></NAME>
+    <NAME><![CDATA[Kolekcia]]></NAME>
     <VALUE><![CDATA[Little Rabbit]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -105515,7 +105515,7 @@ Obsah balenia
     <VALUE><![CDATA[5.3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[50Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -105764,7 +105764,7 @@ Obsah balenia
     <VALUE><![CDATA[5.3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[50Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -106009,7 +106009,7 @@ Obsah balenia
     <VALUE><![CDATA[5.3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[50Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -108528,7 +108528,7 @@ Niimbot D110/D11/D101
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna počet ventilátorov]]></NAME>
+    <NAME><![CDATA[Maximálny počet ventilátorov]]></NAME>
     <VALUE><![CDATA[8]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -109413,7 +109413,7 @@ zvieratá s hmotnosťou do 35 kg
     <VALUE><![CDATA[Vodotesný senzor teploty]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[RJ9]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -112183,7 +112183,7 @@ Dancing Circle
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -118578,7 +118578,7 @@ Motocykel Losi 1/4 Promoto-MX RTR
     <VALUE><![CDATA[Insta360]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowane do]]></NAME>
+    <NAME><![CDATA[Dedikované pre]]></NAME>
     <VALUE><![CDATA[Insta360 Ace Pro]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -119328,7 +119328,7 @@ Vďaka inteligentnej regulácii teploty sa otoskop Bebird Note 5 Pro neprehrieva
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[Senzor okien a dveří]]></VALUE>
+    <VALUE><![CDATA[Senzor okien a dverí]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Pripojenie]]></NAME>
@@ -119669,7 +119669,7 @@ Vďaka inteligentnej regulácii teploty sa otoskop Bebird Note 5 Pro neprehrieva
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -125140,7 +125140,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[różowo-fialová]]></VALUE>
+    <VALUE><![CDATA[ružovo-fialová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Druh]]></NAME>
@@ -125396,7 +125396,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[przeźroczysty modrá]]></VALUE>
+    <VALUE><![CDATA[priehľadná modrá]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Druh]]></NAME>
@@ -128968,7 +128968,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
     <VALUE><![CDATA[litowo-jonowy]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Filtr]]></NAME>
+    <NAME><![CDATA[Filter]]></NAME>
     <VALUE><![CDATA[Do 0,3 mikrona]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -128980,15 +128980,15 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
     <VALUE><![CDATA[390]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ukazovateľ nabíjania]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Czujniki]]></NAME>
+    <NAME><![CDATA[Snímače]]></NAME>
     <VALUE><![CDATA[antykolizyjny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Opcje czyszczenia]]></NAME>
+    <NAME><![CDATA[Možnosti čistenia]]></NAME>
     <VALUE><![CDATA[czyszczenie intensywne]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -129789,7 +129789,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -131396,7 +131396,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
     <VALUE><![CDATA[vyhrievanie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -132188,7 +132188,7 @@ Inteligentná fontána pre zvieratá Eversweet Max Petkit
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowane do]]></NAME>
+    <NAME><![CDATA[Dedikované pre]]></NAME>
     <VALUE><![CDATA[Insta360 X3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -132258,7 +132258,7 @@ Inteligentná fontána pre zvieratá Eversweet Max Petkit
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowane do]]></NAME>
+    <NAME><![CDATA[Dedikované pre]]></NAME>
     <VALUE><![CDATA[Insta360 ONE RS]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -132335,7 +132335,7 @@ Inteligentná fontána pre zvieratá Eversweet Max Petkit
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowane do]]></NAME>
+    <NAME><![CDATA[Dedikované pre]]></NAME>
     <VALUE><![CDATA[Insta360 ONE RS]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -134176,7 +134176,7 @@ Obsah balenia
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -134204,7 +134204,7 @@ Obsah balenia
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -135662,7 +135662,7 @@ Obsah balenia
     <VALUE><![CDATA[tvrdené sklo]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet kusov v balení]]></NAME>
+    <NAME><![CDATA[Počet kusov v balenia]]></NAME>
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -138434,7 +138434,7 @@ Obsah balenia
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -138458,7 +138458,7 @@ Obsah balenia
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -142347,7 +142347,7 @@ Obsah balenia
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -142544,7 +142544,7 @@ Obsah balenia
     <VALUE><![CDATA[1500]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -143519,7 +143519,7 @@ Obsah balenia
     <VALUE><![CDATA[0.02]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[2000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -143600,7 +143600,7 @@ Obsah balenia
     <VALUE><![CDATA[0.02]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[2000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -154550,7 +154550,7 @@ Balenie obsahuje:
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -155216,11 +155216,11 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[magnetický]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Interaktywny]]></NAME>
+    <NAME><![CDATA[Interaktívny]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcja Smart]]></NAME>
+    <NAME><![CDATA[Funkcia Smart]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -155337,7 +155337,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -155365,7 +155365,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -155471,7 +155471,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -155499,7 +155499,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -155609,7 +155609,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -155637,7 +155637,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -162530,7 +162530,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Plus]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -162627,7 +162627,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -162727,7 +162727,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro Max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -162824,7 +162824,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -162921,7 +162921,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Plus]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163018,7 +163018,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163115,7 +163115,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro Max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163211,7 +163211,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163308,7 +163308,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Plus]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163408,7 +163408,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163511,7 +163511,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro Max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163612,7 +163612,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Plus]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163709,7 +163709,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163806,7 +163806,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro Max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -163903,7 +163903,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -164000,7 +164000,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Plus]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -164097,7 +164097,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -164194,7 +164194,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[16 Pro Max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -164291,7 +164291,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -164388,7 +164388,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Plus]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -164485,7 +164485,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -164582,7 +164582,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Pro Max]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -164679,7 +164679,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Vention]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dedykowany model]]></NAME>
+    <NAME><![CDATA[Dedikovaný model]]></NAME>
     <VALUE><![CDATA[iPhone 16 Plus]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -166434,14 +166434,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Intraaurální]]></VALUE>
+    <VALUE><![CDATA[Intraaurálny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aktívna redukcia hluku ANC]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -166457,7 +166457,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3.7]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -167213,7 +167213,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20000]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -167233,7 +167233,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -167427,7 +167427,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -167451,7 +167451,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -167912,7 +167912,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -167936,7 +167936,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -168087,7 +168087,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Mikrofón, regulácia hlasitosti]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -168278,7 +168278,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Intraaurální]]></VALUE>
+    <VALUE><![CDATA[Intraaurálny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aktívna redukcia hluku ANC]]></NAME>
@@ -168795,7 +168795,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[120]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -168885,7 +168885,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[120]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -168980,7 +168980,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[120]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -171185,7 +171185,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[9]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[timer]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -172501,7 +172501,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Intraaurální]]></VALUE>
+    <VALUE><![CDATA[Intraaurálny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aktívna redukcia hluku ANC]]></NAME>
@@ -172512,7 +172512,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[150]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -173782,7 +173782,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -173871,7 +173871,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -173953,7 +173953,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -179967,7 +179967,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -179995,7 +179995,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -180105,7 +180105,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -180133,7 +180133,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -180338,7 +180338,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -180362,7 +180362,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -180464,7 +180464,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -180488,7 +180488,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -180603,7 +180603,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -180623,7 +180623,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -182323,7 +182323,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -182409,7 +182409,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -183577,7 +183577,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Na uši]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -183803,7 +183803,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -183945,7 +183945,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -184075,7 +184075,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -184205,7 +184205,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -184946,7 +184946,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -185066,7 +185066,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -188147,7 +188147,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -188163,7 +188163,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -191184,7 +191184,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -191277,7 +191277,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -192149,7 +192149,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -192241,7 +192241,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Komunikacja]]></NAME>
+    <NAME><![CDATA[Komunikácia]]></NAME>
     <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -192712,7 +192712,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Mlecí mechanizmus]]></NAME>
+    <NAME><![CDATA[Mliaci mechanizmus]]></NAME>
     <VALUE><![CDATA[mlecie kamene]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -195855,7 +195855,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -198251,7 +198251,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[striebro-čierna]]></VALUE>
+    <VALUE><![CDATA[strieborná-čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
@@ -204512,7 +204512,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Yeelight]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Tematyka, motyw]]></NAME>
+    <NAME><![CDATA[Tematika, motív]]></NAME>
     <VALUE><![CDATA[osvetlenie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -204529,7 +204529,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Zdroj svetla]]></NAME>
-    <VALUE><![CDATA[zo zintegrowanym źródłem światła]]></VALUE>
+    <VALUE><![CDATA[s integrovaným svetelným zdrojom]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Obsahuje batériu]]></NAME>
@@ -207618,7 +207618,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[RCA]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[75Hz-18KHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -208576,7 +208576,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -208600,7 +208600,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -208700,7 +208700,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -208716,7 +208716,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -213318,7 +213318,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[jednodrzwiowa]]></VALUE>
+    <VALUE><![CDATA[jednodverová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Šírka výrobku (cm)]]></NAME>
@@ -216172,7 +216172,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[Série X1, X3, R1, Q3, T15, M9S, P30 (bez kompatibility s Note3, Note5, X0)]]></VALUE>
+    <VALUE><![CDATA[Séria X1, X3, R1, Q3, T15, M9S, P30 (bez kompatibility s Note3, Note5, X0)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
@@ -219174,14 +219174,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Intraaurální]]></VALUE>
+    <VALUE><![CDATA[Intraaurálny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aktívna redukcia hluku ANC]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -219205,7 +219205,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -220933,7 +220933,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[Senzor okien a dveří]]></VALUE>
+    <VALUE><![CDATA[Senzor okien a dverí]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Pripojenie]]></NAME>
@@ -222726,7 +222726,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -222750,7 +222750,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -222838,7 +222838,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[4000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -222944,7 +222944,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -223050,7 +223050,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -223156,7 +223156,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -223523,7 +223523,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -223551,7 +223551,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -223673,7 +223673,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -223701,7 +223701,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -225149,7 +225149,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[2700]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -225224,7 +225224,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -225301,7 +225301,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -226906,7 +226906,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Nabíjanie]]></NAME>
-    <VALUE><![CDATA[Prostredníctvom kábla USB alebo horného solárneho panela]]></VALUE>
+    <VALUE><![CDATA[Prostredníctvom kábla USB alebo horného solárneho panelu]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Konektivita]]></NAME>
@@ -227799,7 +227799,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -227901,7 +227901,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -231516,7 +231516,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Plynová varná doska]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál panelu]]></NAME>
+    <NAME><![CDATA[Materiál panela]]></NAME>
     <VALUE><![CDATA[Nerezová oceľ 201]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -231667,7 +231667,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Bezpečnostný ventil s medeným driekom]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Knoflíky]]></NAME>
+    <NAME><![CDATA[Gombíky]]></NAME>
     <VALUE><![CDATA[Bakelit]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -232384,7 +232384,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[samostatný pre každý horák]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Zapalarka]]></NAME>
+    <NAME><![CDATA[Zapaľovač]]></NAME>
     <VALUE><![CDATA[v otočnom ovládači]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -235250,7 +235250,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Yeelight]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Kolekcja]]></NAME>
+    <NAME><![CDATA[Kolekcia]]></NAME>
     <VALUE><![CDATA[Jupiter]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -235295,7 +235295,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Zdroj svetla]]></NAME>
-    <VALUE><![CDATA[zo zintegrowanym źródłem światła]]></VALUE>
+    <VALUE><![CDATA[s integrovaným svetelným zdrojom]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Napájanie]]></NAME>
@@ -236346,7 +236346,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -236370,7 +236370,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -236465,7 +236465,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -236489,7 +236489,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -241687,7 +241687,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[DJI Osmo 360]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet okuliarov v balenia]]></NAME>
+    <NAME><![CDATA[Počet okuliarov v balení]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -247139,7 +247139,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -247254,7 +247254,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -247353,7 +247353,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5.3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[50Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -247484,7 +247484,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -247512,7 +247512,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -247626,7 +247626,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -247646,7 +247646,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -251578,7 +251578,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[500]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/zeblaze/6946639813915]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -251739,7 +251739,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[500]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/zeblaze/6946639813922]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -254544,7 +254544,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -254568,7 +254568,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -254675,7 +254675,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -254699,7 +254699,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -257460,7 +257460,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.025]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[6000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -261710,7 +261710,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[USB-C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -265602,7 +265602,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -266629,7 +266629,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Mikrofón, regulácia hlasitosti]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -266725,7 +266725,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -268355,7 +268355,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -268505,7 +268505,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -268655,7 +268655,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -268805,7 +268805,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -268955,7 +268955,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -269108,7 +269108,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -269258,7 +269258,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -269411,7 +269411,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -269561,7 +269561,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -269711,7 +269711,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -269864,7 +269864,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -270014,7 +270014,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -270164,7 +270164,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -270317,7 +270317,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -270467,7 +270467,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -270620,7 +270620,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -270772,7 +270772,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -270921,7 +270921,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -271070,7 +271070,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -271220,7 +271220,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -271372,7 +271372,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -271521,7 +271521,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -271670,7 +271670,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota kože / frekvencia dýchania (24/7)]]></VALUE>
+    <VALUE><![CDATA[Srdcová frekvencia / HRV / SpO2 / teplota pokožky (24/7)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
@@ -272084,7 +272084,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Na uši]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -272787,7 +272787,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[USB-C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -274592,7 +274592,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.02]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[1000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -274695,7 +274695,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.02]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[1000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -279145,7 +279145,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie vlastnosti]]></NAME>
-    <VALUE><![CDATA[Bezdrátové nabíjení]]></VALUE>
+    <VALUE><![CDATA[Bezdrôtové nabíjanie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
@@ -287050,7 +287050,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[UREVO FoldiMix 5, FoldiMix 5L (staršia verzia bez stola v balenia)]]></VALUE>
+    <VALUE><![CDATA[UREVO FoldiMix 5, FoldiMix 5L (staršia verzia bez stola v balení)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Objem]]></NAME>
@@ -289781,7 +289781,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -289856,7 +289856,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[ružová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -289931,7 +289931,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -290012,7 +290012,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3900]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -290102,7 +290102,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[600]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -290192,7 +290192,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[600]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -290278,7 +290278,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3000]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -290361,7 +290361,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3000]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -290633,7 +290633,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.02]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[1000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -290717,7 +290717,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.02]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[1000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -292510,7 +292510,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
-    <VALUE><![CDATA[150 x 150 x 51 mm (šírka x dĺžka stranice x výška)]]></VALUE>
+    <VALUE><![CDATA[150 x 150 x 51 mm (šírka x dĺžka strany x výška)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
@@ -292645,7 +292645,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
-    <VALUE><![CDATA[150 x 150 x 51 mm (šírka x dĺžka straníc x výška)]]></VALUE>
+    <VALUE><![CDATA[150 x 150 x 51 mm (šírka x dĺžka strán x výška)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
@@ -292779,7 +292779,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
-    <VALUE><![CDATA[150 x 150 x 51 mm (šírka x dĺžka straníc x výška)]]></VALUE>
+    <VALUE><![CDATA[150 x 150 x 51 mm (šírka x dĺžka strán x výška)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
@@ -292911,7 +292911,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
-    <VALUE><![CDATA[150 x 150 x 51 mm (šírka x dĺžka straníc x výška)]]></VALUE>
+    <VALUE><![CDATA[150 x 150 x 51 mm (šírka x dĺžka strán x výška)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
@@ -294577,7 +294577,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -303393,7 +303393,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.02]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[650mm x 531mm przy 600mm]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -303504,7 +303504,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.02]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[506 mm x  433 mm przy  600]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -303618,7 +303618,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.02]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[397mm x 290mm przy 500]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -310187,7 +310187,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[10A MAX FUSED]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pojistky]]></NAME>
+    <NAME><![CDATA[Poistky]]></NAME>
     <VALUE><![CDATA[10A, 750V AC / 1000V DC]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -312418,7 +312418,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/QiDi/744581223440]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -312610,7 +312610,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál rukoväti]]></NAME>
+    <NAME><![CDATA[Materiál rukoväte]]></NAME>
     <VALUE><![CDATA[TPE]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -312699,7 +312699,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál rukoväti]]></NAME>
+    <NAME><![CDATA[Materiál rukoväte]]></NAME>
     <VALUE><![CDATA[ekologická koža z mikrovlákna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -312813,7 +312813,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[USB-C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -312906,7 +312906,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[USB-C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -313001,7 +313001,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[USB-C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -313099,7 +313099,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[USB-C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -313190,7 +313190,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[oranžová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -313280,7 +313280,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -314331,7 +314331,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[33]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -314453,7 +314453,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[33]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -315245,7 +315245,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Zink, 2×3"]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet listov v balenia]]></NAME>
+    <NAME><![CDATA[Počet listov v balení]]></NAME>
     <VALUE><![CDATA[50 listov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -324551,7 +324551,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ produktu]]></NAME>
-    <VALUE><![CDATA[Digitálny klešťový multimeter s meraním skutočnej efektívnej hodnoty]]></VALUE>
+    <VALUE><![CDATA[Digitálny kliešťový multimeter s meraním skutočnej efektívnej hodnoty]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozsah striedavého prúdu]]></NAME>
@@ -324684,7 +324684,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ produktu]]></NAME>
-    <VALUE><![CDATA[Digitálny klešťový multimeter s meraním skutočnej efektívnej hodnoty (True RMS)]]></VALUE>
+    <VALUE><![CDATA[Digitálny kliešťový multimeter s meraním skutočnej efektívnej hodnoty (True RMS)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozsah striedavého prúdu]]></NAME>
@@ -324809,7 +324809,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ produktu]]></NAME>
-    <VALUE><![CDATA[Digitálny klešťový multimeter s meraním skutočnej efektívnej hodnoty (True RMS)]]></VALUE>
+    <VALUE><![CDATA[Digitálny kliešťový multimeter s meraním skutočnej efektívnej hodnoty (True RMS)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozsah striedavého prúdu]]></NAME>
@@ -325072,7 +325072,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ produktu]]></NAME>
-    <VALUE><![CDATA[Digitálny klešťový multimeter s meraním skutočnej efektívnej hodnoty (True RMS)]]></VALUE>
+    <VALUE><![CDATA[Digitálny kliešťový multimeter s meraním skutočnej efektívnej hodnoty (True RMS)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozsah striedavého prúdu]]></NAME>
@@ -326046,7 +326046,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ produktu]]></NAME>
-    <VALUE><![CDATA[Súprava testeru káblov TDR]]></VALUE>
+    <VALUE><![CDATA[Súprava testera káblov TDR]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Podporované typy káblov]]></NAME>
@@ -331439,7 +331439,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[250 ms]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nastavenie emisiivity]]></NAME>
+    <NAME><![CDATA[Nastavenie emisivity]]></NAME>
     <VALUE><![CDATA[0,1 – 1,0 (5 predvolieb)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -331544,7 +331544,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[250 ms]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nastavenie emisiivity]]></NAME>
+    <NAME><![CDATA[Nastavenie emisivity]]></NAME>
     <VALUE><![CDATA[0,1 – 1,0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -331646,7 +331646,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[250 ms]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nastavenie emisiivity]]></NAME>
+    <NAME><![CDATA[Nastavenie emisivity]]></NAME>
     <VALUE><![CDATA[0,1 – 1,0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -337577,7 +337577,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[MAKERA Carvera]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet v balenia]]></NAME>
+    <NAME><![CDATA[Počet v balení]]></NAME>
     <VALUE><![CDATA[4]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -341532,7 +341532,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[N52]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna sací sila]]></NAME>
+    <NAME><![CDATA[Maximálna sacia sila]]></NAME>
     <VALUE><![CDATA[cca 11,34 kg]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -341804,7 +341804,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5.0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -342045,7 +342045,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5.3]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -342132,7 +342132,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[4.2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -342220,7 +342220,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[4.2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -342302,7 +342302,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5.0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -342383,7 +342383,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5.0]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -345204,7 +345204,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -345220,7 +345220,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -352535,7 +352535,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dodatkowa etykieta]]></NAME>
+    <NAME><![CDATA[Dodatočný štítok]]></NAME>
     <VALUE><![CDATA[x-mas]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -355261,11 +355261,11 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[PC]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál straníc]]></NAME>
+    <NAME><![CDATA[Materiál strán]]></NAME>
     <VALUE><![CDATA[Ultraodolný PC]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka straníc]]></NAME>
+    <NAME><![CDATA[Dĺžka strán]]></NAME>
     <VALUE><![CDATA[132 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -355393,11 +355393,11 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[PC]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál straníc]]></NAME>
+    <NAME><![CDATA[Materiál strán]]></NAME>
     <VALUE><![CDATA[Ultraodolný PC]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka straníc]]></NAME>
+    <NAME><![CDATA[Dĺžka strán]]></NAME>
     <VALUE><![CDATA[132 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -355525,11 +355525,11 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[PC]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál straníc]]></NAME>
+    <NAME><![CDATA[Materiál strán]]></NAME>
     <VALUE><![CDATA[Ultraodolný PC]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka straníc]]></NAME>
+    <NAME><![CDATA[Dĺžka strán]]></NAME>
     <VALUE><![CDATA[132 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -355616,11 +355616,11 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[PC]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál straníc]]></NAME>
+    <NAME><![CDATA[Materiál strán]]></NAME>
     <VALUE><![CDATA[Ultraodolný PC]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka straníc]]></NAME>
+    <NAME><![CDATA[Dĺžka strán]]></NAME>
     <VALUE><![CDATA[132 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -358360,7 +358360,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[16:9]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Premietacie plocha]]></NAME>
+    <NAME><![CDATA[Premietacia plocha]]></NAME>
     <VALUE><![CDATA[2214 × 1245 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -360432,7 +360432,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[1/4”]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet bitov v balenia]]></NAME>
+    <NAME><![CDATA[Počet bitov v balení]]></NAME>
     <VALUE><![CDATA[16]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -361861,7 +361861,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[elektrický mlynček na kávu]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Mlecí mechanizmus]]></NAME>
+    <NAME><![CDATA[Mliaci mechanizmus]]></NAME>
     <VALUE><![CDATA[kužeľové mlecie kamene]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -363412,7 +363412,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -363424,7 +363424,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -371600,7 +371600,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Tlačiarne Anycubic Kobra 2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet v balenia]]></NAME>
+    <NAME><![CDATA[Počet v balení]]></NAME>
     <VALUE><![CDATA[5 kusov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -374218,7 +374218,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/Navee/8885022070222]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -385159,7 +385159,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[1,5 m]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet hadíc v balenia]]></NAME>
+    <NAME><![CDATA[Počet hadíc v balení]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -390285,7 +390285,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[DLP®]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Projektčný pomer]]></NAME>
+    <NAME><![CDATA[Projekčný pomer]]></NAME>
     <VALUE><![CDATA[1,09:1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -406935,7 +406935,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[20 km/h]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/Navee/6975293679162]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -409538,7 +409538,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.03]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[1000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -409626,7 +409626,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.4]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[4000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -412072,7 +412072,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[48 V, 13,5 Ah, 648 Wh]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dojezd]]></NAME>
+    <NAME><![CDATA[Dojazd]]></NAME>
     <VALUE><![CDATA[až 120 km]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -414504,7 +414504,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Na uši]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -414524,7 +414524,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -419833,7 +419833,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/Navee/6975293678769]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -419919,7 +419919,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3600]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -422358,7 +422358,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Kondenzátorový]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Směrová charakteristika]]></NAME>
+    <NAME><![CDATA[Smerová charakteristika]]></NAME>
     <VALUE><![CDATA[Kardioidná]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -428297,7 +428297,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Válček kefy pre elektrickú kefu]]></VALUE>
+    <VALUE><![CDATA[Valček kefy pre elektrickú kefu]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Kompatibilita]]></NAME>
@@ -434055,7 +434055,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Až 10 rokov]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet použitie]]></NAME>
+    <NAME><![CDATA[Počet použití]]></NAME>
     <VALUE><![CDATA[Až 5 000]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -446044,7 +446044,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -446068,7 +446068,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -446310,7 +446310,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -446395,7 +446395,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -447692,7 +447692,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.03]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[2000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -447797,7 +447797,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.03]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[2000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -448159,7 +448159,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Thunderbolt 4, USB4, USB3, DisplayPort 2.1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Podporované zdroja napájania]]></NAME>
+    <NAME><![CDATA[Podporované zdroje napájania]]></NAME>
     <VALUE><![CDATA[ATX / SFX]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -448372,7 +448372,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Až 120 Gb/s]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Obousmerná symetrická šírka pásma]]></NAME>
+    <NAME><![CDATA[Obojsmerná symetrická šírka pásma]]></NAME>
     <VALUE><![CDATA[Až 80 Gb/s]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -448499,7 +448499,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Až 120 Gb/s]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Obousmerná symetrická šírka pásma]]></NAME>
+    <NAME><![CDATA[Obojsmerná symetrická šírka pásma]]></NAME>
     <VALUE><![CDATA[Až 80 Gb/s]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -449640,7 +449640,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/zeblaze/6980064920015]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -449747,7 +449747,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/zeblaze/6980064920022]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -449861,7 +449861,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/zeblaze/6946639814189]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -449975,7 +449975,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/zeblaze/6946639814165]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -451569,7 +451569,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Intraaurální]]></VALUE>
+    <VALUE><![CDATA[Intraaurálny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aktívna redukcia hluku ANC]]></NAME>
@@ -451670,7 +451670,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Intraaurální]]></VALUE>
+    <VALUE><![CDATA[Intraaurálny]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
@@ -451944,7 +451944,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/GL.iNet/6971131382539]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -452155,7 +452155,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/GL.iNet/6971131382362]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -452228,7 +452228,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/GL.iNet/6971131381846]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -452559,7 +452559,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/GL.iNet/6971131384823]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -452647,7 +452647,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/GL.iNet/6971131385110]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -456438,7 +456438,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -457125,7 +457125,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/BESEN/5905156108332]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -457193,7 +457193,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/BESEN/5905156108349]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -460003,7 +460003,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[62 g (s predným krytom) 56 g (bez predného krytu)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nastavenie straníc]]></NAME>
+    <NAME><![CDATA[Nastavenie strán]]></NAME>
     <VALUE><![CDATA[3-stupňové nastavenie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -462892,7 +462892,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -465208,7 +465208,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Maximálna hĺbka]]></NAME>
-    <VALUE><![CDATA[2 metre po dobu až jednej hodiny]]></VALUE>
+    <VALUE><![CDATA[2 metre počas až jednej hodiny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -465308,7 +465308,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Maximálna hĺbka]]></NAME>
-    <VALUE><![CDATA[2 metre po dobu až jednej hodiny]]></VALUE>
+    <VALUE><![CDATA[2 metre počas až jednej hodiny]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Záruka]]></NAME>
@@ -476871,7 +476871,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[GODOX]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vodcovské číslo]]></NAME>
+    <NAME><![CDATA[Vodiace číslo]]></NAME>
     <VALUE><![CDATA[16]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -480830,7 +480830,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Insta360 Luna Ultra]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet filtrov v balenia]]></NAME>
+    <NAME><![CDATA[Počet filtrov v balení]]></NAME>
     <VALUE><![CDATA[8]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -481253,7 +481253,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[DJI Osmo Pocket 4P]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet filtrov v balenia]]></NAME>
+    <NAME><![CDATA[Počet filtrov v balení]]></NAME>
     <VALUE><![CDATA[4]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -482392,7 +482392,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/Navee/6975293674679]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -482479,7 +482479,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.02]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[4000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -525094,7 +525094,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3600]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -525339,7 +525339,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3600]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -525426,7 +525426,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3600]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -525513,7 +525513,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3600]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -525600,7 +525600,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3600]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -525678,7 +525678,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -525757,7 +525757,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -525955,7 +525955,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[3600]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -535311,7 +535311,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[22,6 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka straníc]]></NAME>
+    <NAME><![CDATA[Dĺžka strán]]></NAME>
     <VALUE><![CDATA[138,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -535440,7 +535440,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[22,6 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka straníc]]></NAME>
+    <NAME><![CDATA[Dĺžka strán]]></NAME>
     <VALUE><![CDATA[138,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -535569,7 +535569,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[22,6 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka straníc]]></NAME>
+    <NAME><![CDATA[Dĺžka strán]]></NAME>
     <VALUE><![CDATA[138,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -535699,7 +535699,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[19,5 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka straníc]]></NAME>
+    <NAME><![CDATA[Dĺžka strán]]></NAME>
     <VALUE><![CDATA[138,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -535829,7 +535829,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[19,5 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka straníc]]></NAME>
+    <NAME><![CDATA[Dĺžka strán]]></NAME>
     <VALUE><![CDATA[138,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -535959,7 +535959,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[19,5 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka straníc]]></NAME>
+    <NAME><![CDATA[Dĺžka strán]]></NAME>
     <VALUE><![CDATA[138,9 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -543367,7 +543367,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[8,45 V]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ batérie v balenia]]></NAME>
+    <NAME><![CDATA[Typ batérie v balení]]></NAME>
     <VALUE><![CDATA[Lítium-iónová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -544372,7 +544372,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Vyváženie bielej]]></NAME>
-    <VALUE><![CDATA[Automatické, Denné svetlo, Zamračené, Žiarovka, Zářivka, Potápanie]]></VALUE>
+    <VALUE><![CDATA[Automatické, Denné svetlo, Zamračené, Žiarovka, Žiarivka, Pod vodou]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
@@ -550062,7 +550062,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[horný držiak]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Držiaky na studenú päticu]]></NAME>
+    <NAME><![CDATA[Držiaky na studenú pätku]]></NAME>
     <VALUE><![CDATA[5 (3 vpredu, 2 vzadu)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -552054,7 +552054,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -552157,7 +552157,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-40kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -557758,7 +557758,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005060]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -557828,7 +557828,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005077]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -557894,7 +557894,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005107]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -557960,7 +557960,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005138]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -558026,7 +558026,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005114]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -558092,7 +558092,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005169]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -558158,7 +558158,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005176]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -558224,7 +558224,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005183]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -558294,7 +558294,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005190]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -558360,7 +558360,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005213]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -558426,7 +558426,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005220]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -558492,7 +558492,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005237]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -558554,7 +558554,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005251]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -558616,7 +558616,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Informacje o gromadzeniu danych]]></NAME>
+    <NAME><![CDATA[Informácie o zhromažďovaní údajov]]></NAME>
     <VALUE><![CDATA[https://dataact.innpro.pl/DEPOW/6975828005268]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -559307,7 +559307,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Konštrukcia]]></NAME>
-    <VALUE><![CDATA[Rám zo zliatiny horčíka a hliníka, stranice z titánu leteckej kvality]]></VALUE>
+    <VALUE><![CDATA[Rám zo zliatiny horčíka a hliníka, strany z titánu leteckej kvality]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Optický modul]]></NAME>
@@ -566308,7 +566308,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -571138,7 +571138,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -571224,7 +571224,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -571303,7 +571303,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -573639,7 +573639,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Podporované]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Popruh v balenia]]></NAME>
+    <NAME><![CDATA[Popruh v balení]]></NAME>
     <VALUE><![CDATA[Áno, nastaviteľná dĺžka 820–1360 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -573755,7 +573755,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Podporované]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Popruh v balenia]]></NAME>
+    <NAME><![CDATA[Popruh v balení]]></NAME>
     <VALUE><![CDATA[Áno, nastaviteľná dĺžka 820–1360 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -573871,7 +573871,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Podporované]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Popruh v balenia]]></NAME>
+    <NAME><![CDATA[Popruh v balení]]></NAME>
     <VALUE><![CDATA[Áno, nastaviteľná dĺžka 820–1360 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -573983,7 +573983,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Podporované]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Popruh v balenia]]></NAME>
+    <NAME><![CDATA[Popruh v balení]]></NAME>
     <VALUE><![CDATA[Áno, nastaviteľná dĺžka 820–1360 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -583282,7 +583282,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Režimy]]></NAME>
-    <VALUE><![CDATA[Absorpčný režim / Kolagénový režim / Zpevňovací režim]]></VALUE>
+    <VALUE><![CDATA[Absorpčný režim / Kolagénový režim / Spevňovací režim]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Energetická matica]]></NAME>
@@ -585652,7 +585652,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Doba nabíjania]]></NAME>
-    <VALUE><![CDATA[Približne 1 hodina 50 minút pri použitie nabíjačky 12 V ⎓ 2 A]]></VALUE>
+    <VALUE><![CDATA[Približne 1 hodina 50 minút pri použití nabíjačky 12 V ⎓ 2 A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Konektivita]]></NAME>
@@ -586904,7 +586904,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[M (manuálny), AUTO (automatický)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vodcovské číslo]]></NAME>
+    <NAME><![CDATA[Vodiace číslo]]></NAME>
     <VALUE><![CDATA[GN15 (ISO 100)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -589441,7 +589441,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[Senzor okien a dveří]]></VALUE>
+    <VALUE><![CDATA[Senzor okien a dverí]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Pripojenie]]></NAME>
@@ -589740,7 +589740,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[Moes]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Model detektora v balenia]]></NAME>
+    <NAME><![CDATA[Model detektora v balení]]></NAME>
     <VALUE><![CDATA[NA503B]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -598902,7 +598902,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -599008,7 +599008,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -599122,7 +599122,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -599236,7 +599236,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[strieborná]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -602902,7 +602902,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[4000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -602988,7 +602988,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[0.03]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna rozsah skenovania (mm)]]></NAME>
+    <NAME><![CDATA[Maximálny rozsah skenovania (mm)]]></NAME>
     <VALUE><![CDATA[4000]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -603237,7 +603237,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[TTL / M / Multi]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Vodivé číslo]]></NAME>
+    <NAME><![CDATA[Vodiace číslo]]></NAME>
     <VALUE><![CDATA[87 (ISO 100, v metroch, s vysokovýkonným reflektorom)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -607583,7 +607583,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Pasovna širina]]></NAME>
+    <NAME><![CDATA[Pásová šírka]]></NAME>
     <VALUE><![CDATA[20Hz-20kHz]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -607761,7 +607761,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[oranžová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjačka v balenia]]></NAME>
+    <NAME><![CDATA[Nabíjačka v balení]]></NAME>
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -609409,7 +609409,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Bluetooth verze]]></NAME>
+    <NAME><![CDATA[Verzia Bluetooth]]></NAME>
     <VALUE><![CDATA[5.1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -609417,7 +609417,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[1260]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Złącze ładowania]]></NAME>
+    <NAME><![CDATA[Nabíjací konektor]]></NAME>
     <VALUE><![CDATA[USB-C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -609429,7 +609429,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VALUE><![CDATA[2.5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maksymalna moc ładowarki (W)]]></NAME>
+    <NAME><![CDATA[Maximálny výkon nabíjačky (W)]]></NAME>
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>

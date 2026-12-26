@@ -11,6 +11,9 @@ const WORDS = cfg.words;           // slovo (malými) -> slovenské slovo
 const VALUES = cfg.values || {};   // celá hodnota (malými, bez podčiarkovníkov) -> slovenská hodnota
 const COLORS = cfg.colors;         // farebný základ (malými) -> slovenská farba
 
+// Preložené celé názvy a hodnoty (kľúč = text malými po náhrade slov); dopĺňa ich scripts/preklad-parametrov.js.
+const PHRASES = JSON.parse(fs.readFileSync(path.join(__dirname, '..', '..', 'data', 'preklady', 'parametre.json'), 'utf8'));
+
 const cap = (s) => (s ? s.charAt(0).toUpperCase() + s.slice(1) : s);
 const matchCase = (src, out) => {
   if (src === src.toUpperCase() && src.length > 1) return out.toUpperCase();
@@ -23,6 +26,8 @@ function translateWords(s, map) {
   return s.replace(wordRe, (w, off) => {
     // „Pro“ v názve modelu (iPhone 15 Pro, Bose Pro) nie je česká predložka, tá sa píše malým alebo stojí na začiatku pred malým písmenom.
     if (w !== 'pro' && w.toLowerCase() === 'pro' && !(off === 0 && /^Pro\s+\p{Ll}/u.test(s))) return w;
+    // „NO“ je spínací kontakt relé (NO/NC) alebo kód krajiny, nie anglické „nie“.
+    if (w === 'NO') return w;
     const t = map[w.toLowerCase()];
     return t === undefined ? w : matchCase(w, t);
   });
@@ -38,6 +43,7 @@ function normalizeName(raw) {
   const k2 = s.toLowerCase();
   if (DROP.has(k2)) return '';
   if (NAME_MAP[k2]) return NAME_MAP[k2];
+  if (PHRASES.nazvy[k2] !== undefined) return PHRASES.nazvy[k2];
   return cap(s);
 }
 
@@ -58,6 +64,8 @@ function translateColor(v) {
 // "Biela" a "biela" by Shoptet viedol ako dve hodnoty filtra; farby sa píšu malými písmenami.
 const lowerFirstWord = (s) => (/^\p{Lu}\p{Ll}+(?:[\s,/-]\p{Ll}+)*$/u.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
 
+const phraseKey = (s) => s.toLowerCase().replace(/_/g, ' ');
+
 function normalizeValue(name, raw) {
   let v = String(raw === undefined || raw === null ? '' : raw).trim();
   if (!v) return '';
@@ -66,8 +74,14 @@ function normalizeValue(name, raw) {
   if (l === 'ne' || l === 'nie' || l === 'no' || l === 'nei') return 'Nie';
   const whole = VALUES[l.replace(/_/g, ' ')];
   if (whole !== undefined) return whole;
-  if (isColorName(name)) return lowerFirstWord(translateColor(v));
-  return translateWords(v, WORDS);
+  if (isColorName(name)) {
+    const color = translateColor(v);
+    const phrase = PHRASES.hodnoty[phraseKey(color)];
+    return lowerFirstWord(phrase === undefined ? color : phrase);
+  }
+  const out = translateWords(v, WORDS);
+  const phrase = PHRASES.hodnoty[phraseKey(out)];
+  return phrase === undefined ? out : phrase;
 }
 
 // params: [{name, values: [..]}] -> zjednotené, bez duplicít (vyhráva prvý výskyt), bez prázdnych.
@@ -87,4 +101,4 @@ function normalizeParams(params) {
   return out;
 }
 
-module.exports = { normalizeName, normalizeValue, normalizeParams };
+module.exports = { phraseKey, normalizeName, normalizeValue, normalizeParams };

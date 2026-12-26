@@ -1,5 +1,6 @@
 // Zjednotí hodnoty filtrov: slovenčina, jednotný zápis jednotiek, jedna farba namiesto kombinácií.
 // Zákazník inak vidí vo filtri „300W“ aj „300 W“ alebo české a poľské slová.
+const { normalizeValue } = require('./param-normalize');
 const { farba } = require('../../data/filter-params/odvodene.js');
 
 const bezDiakritiky = (s) => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -34,6 +35,12 @@ const SLOVNIK = {
   Fokus: { 'áno (šroubovací)': 'Áno' },
   'Príjem signálu': { 'DVB-T-T2': 'DVB-T/T2', 'DAB-DVB-T-T2': 'DAB, DVB-T/T2', 'FM-DAB-DVB-T-T2': 'FM, DAB, DVB-T/T2' },
 };
+// Feed prichádza už po slovensky (data/preklady/parametre.json), kľúče slovníka sú pôvodné texty dodávateľa: platia oba tvary.
+for (const [filter, d] of Object.entries(SLOVNIK)) {
+  const povodne = Object.entries(d);
+  for (const [, ciel] of povodne) if (ciel && !(ciel in d)) d[ciel] = ciel;
+  for (const [kluc, ciel] of povodne) { const sk = normalizeValue(filter, kluc); if (sk && !(sk in d)) d[sk] = ciel; }
+}
 const MATERIAL = [[/kuze|koza|kozen/, 'koža'], [/nerez/, 'nerezová oceľ'], [/ocel|crv|zelez/, 'oceľ'], [/hlinik|alumin/, 'hliník'], [/\bmed\b|ofc|mosadz|mosaz/, 'meď a mosadz'], [/bavln|polyester|nylon|textil|tkanin|oxford/, 'textil'], [/guma|kaucuk|silik/, 'guma a silikón'], [/\beva|\bpur\b|pena/, 'pena'], [/skl[oe]/, 'sklo'], [/drev/, 'drevo'], [/plast|\babs|polypropyl|polykarb|\bpvc|\bpp\b|\bpc\b|\bpa\b/, 'plast'], [/kov|zinek|zinok/, 'kov']];
 
 // Filtre, ktoré zákazníkovi nepomôžu alebo sa takmer neopakujú.

@@ -10,5 +10,6 @@ Martin 25. 12. 2026 schválil, že všetky popisy majú byť po slovensky. Hroma
 4. Z popisu vynechať ceny v Kč, ponuku nákupu na splátky, odkazy do e-shopu dodávateľa, zmienky o AtosElektro, osobnom odbere v Ostrave a tamojších termínoch či kódoch a obrázky s neúplnou adresou (`src="obr_shop/…"`). Záruka je vždy 24 mesiacov.
 5. Zapísať cez `product_update`, pôvodné hodnoty do `agents/changelog/`, a skontrolovať na webe, že v texte neostali písmená ě, ř, ů.
 6. Kódy, ktoré sú hotové, doplniť do `data/preklady/vybavene.txt`. Keď sú hotové všetky, stačí `node scripts/preklad-popisov.js nove --hotovo`.
+7. Parametre: `node scripts/preklad-parametrov.js vypis > /tmp/parametre.json` vypíše názvy a hodnoty parametrov, ktoré prišli po česky. Ku každej položke doplniť pole `preklad` (celý text po slovensky, čísla a jednotky bez zmeny) a spustiť `node scripts/preklad-parametrov.js pridaj /tmp/parametre.json`. Slovník `data/preklady/parametre.json` sa ukladá cez PR, nočný import ich potom prepíše sám. V administrácii sa parametre ručne nemenia, import by ich vrátil.
 
 Pri viac ako 30 výrobkoch naraz použiť hromadný postup z hlavičky `scripts/preklad-popisov.js` (rozdelit, nacitat, csv).

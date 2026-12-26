@@ -119,7 +119,7 @@ S naklápacím TV držiakom si užijete obraz vždy v špičkovej kvalite.</p>
     <VALUE><![CDATA[50]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Naklápací]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -377,7 +377,7 @@ Larios je vybavený LED technológiou s životnosťou až 20 000 hodín, čo zai
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -575,7 +575,7 @@ Tento moderný budík automaticky synchronizuje čas cez Bluetooth bez nutnosti 
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -2216,7 +2216,7 @@ Zapojiť a pracovať alebo streamovať bez výpadkov.
     <VALUE><![CDATA[IP65+]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -2301,7 +2301,7 @@ Užite si viac priestoru a dokonale upravený interiér - s konzolovým televíz
     <VALUE><![CDATA[76-177]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Konzolový]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -2482,7 +2482,7 @@ Toto svietidlo v elegantnom striebornom prevedení je vyrobené z odolného hlin
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -2819,7 +2819,7 @@ Konštrukcia svietidla je vyrobená z kvalitného hliníka v striebornej farbe, 
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -3331,10 +3331,23 @@ Ovládanie reťaze je veľmi pohodlné – môžete využiť diaľkový ovláda�
   <IMAGE description="Solight LED 2v1 vonkajšia vianočná reťaz, gule, diaľkový ovládač, 100LED, RGB + biela, 10m+ 5m, 8 funkcií, IP44 - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v08-rgb_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED 2v1 vonkajšia vianočná reťaz, gule, diaľkový ovládač, 100LED, RGB + biela, 10m+ 5m, 8 funkcií, IP44 - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v08-rgb_e.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -3681,7 +3694,7 @@ LED pásik je opatrený silikónovou izoláciou s krytím IP65, ktorá ho chrán
     <VALUE><![CDATA[6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -3752,7 +3765,7 @@ Krytie IP65 chráni reflektor proti striekajúcej vode, čo umožňuje jeho bezp
     <VALUE><![CDATA[5000]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -4303,7 +4316,7 @@ Robustný, dva metre dlhý prívodný kábel poskytuje flexibilitu pri umiestnen
     <VALUE><![CDATA[DALI]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -4873,7 +4886,7 @@ Táto LED trubica s dĺžkou 1500 mm je vyrobená z kombinácie hliníka a PC, �
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -5453,7 +5466,7 @@ LED pásik SMD3528 ponúka životnosť až 50 000 hodín a svetelný uhol 120°,
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -5818,7 +5831,7 @@ Zaistí stabilný príjem HD vysielania aj vo väčšej vzdialenosti od vysiela�
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -5830,7 +5843,7 @@ Zaistí stabilný príjem HD vysielania aj vo väčšej vzdialenosti od vysiela�
     <VALUE><![CDATA[iOS]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálne rozlišenie]]></NAME>
+    <NAME><![CDATA[Maximálne rozlíšenie]]></NAME>
     <VALUE><![CDATA[FullHD]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -5990,7 +6003,7 @@ Tento budík s projekciou času na stenu ponúka veľký LED displej s nastavite
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -6460,7 +6473,7 @@ Lampička je vybavená indukčným nabíjaním, ktoré umožňuje bezdrôtovo na
     <VALUE><![CDATA[Zmena chromatickosti]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -6554,7 +6567,7 @@ LED žiarovka bodová s päticou GU10 je ideálnou voľbou pre moderné a úspor
     <VALUE><![CDATA[Bodová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -6636,7 +6649,7 @@ Táto LED žiarovka je navrhnutá s dôrazom na dlhú životnosť a spoľahlivos
     <VALUE><![CDATA[Bodová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -6718,7 +6731,7 @@ Táto LED žiarovka je navrhnutá s dôrazom na dlhú životnosť a spoľahlivos
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -6799,7 +6812,7 @@ Táto LED žiarovka je vyrobená z kvalitného hliníka a PVC, čo zaisťuje jej
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -6953,7 +6966,7 @@ Osvetlenie v štvorcovom tvare s rozmermi 450 x 450 x 100 mm a sivým prevedení
     <VALUE><![CDATA[sivá]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -7037,7 +7050,7 @@ S maximálnou spotrebou iba 15 W a svetelným tokom až 1350 lm, ktorý zodpoved
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -7232,11 +7245,11 @@ Je kompatibilný s WiFi 2,4 GHz, Android 4.1 a vyššie, iOS 8.0 a vyššie, Tuy
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálne rozlišenie]]></NAME>
+    <NAME><![CDATA[Maximálne rozlíšenie]]></NAME>
     <VALUE><![CDATA[FullHD]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -7304,14 +7317,23 @@ Osvetlenie je napájané dvoma AA batériami, ktoré nie sú súčasťou balenia
   <IMAGE description="Solight drevený snehuliak, 4x LED, 2x AA - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v233_2.jpg?v2</IMAGE>
   <IMAGE description="Solight drevený snehuliak, 4x LED, 2x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v233_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
     <VALUE><![CDATA[IP44]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -7446,7 +7468,7 @@ Panel ponúka svetelný tok 450 lm pri spotrebe len 6 W, čo zaisťuje efektívn
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -7545,7 +7567,7 @@ S príkonom iba 20 W a svetelným tokom 1500 lm ponúka toto svietidlo vysokú �
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -7603,7 +7625,7 @@ S príkonom iba 20 W a svetelným tokom 1500 lm ponúka toto svietidlo vysokú �
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[230 V]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -7808,7 +7830,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PVC, čo zaručuje jej
     <VALUE><![CDATA[E14]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -7884,7 +7906,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PVC, čo zaručuje jej
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[230 V]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -7958,7 +7980,7 @@ Vďaka krytiu IP54 je svietidlo chránené proti striekajúcej vode, čo zaruču
     <VALUE><![CDATA[IP54]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -8045,7 +8067,7 @@ Táto sada vsádza na tradičné biele prevedenie a osvedčený dizajn, ktorý n
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -8069,7 +8091,7 @@ Táto sada vsádza na tradičné biele prevedenie a osvedčený dizajn, ktorý n
     <VALUE><![CDATA[120]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -8626,7 +8648,7 @@ Táto LED žiarovka G4 je navrhnutá na dlhodobú prevádzku so životnosťou a�
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -9001,7 +9023,7 @@ Osvetlenie ponúka tri režimy – vypnuté, zapnuté a automatickú prevádzku 
     <VALUE><![CDATA[USB C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dľžka]]></NAME>
+    <NAME><![CDATA[Dĺžka]]></NAME>
     <VALUE><![CDATA[31cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -9530,7 +9552,7 @@ Svietidlo je vyrobené z kvalitného hliníka v striebornej farbe, čo zaisťuje
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -9623,7 +9645,7 @@ Táto LED žiarovka sa pýši dlhou životnosťou až 35 000 hodín a zvládne a
     <VALUE><![CDATA[3000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -9709,7 +9731,7 @@ LED sviečka je vyrobená z kombinácie skla a hliníka, čo zaisťuje nielen at
     <VALUE><![CDATA[3000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -9785,7 +9807,7 @@ Ovládanie svietidla je maximálne komfortné vďaka bezdotykovému IR spínaču
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -9890,7 +9912,7 @@ Táto LED žiarovka G9 vyniká dlhou životnosťou až 35 000 hodín a zvládne 
     <VALUE><![CDATA[Ostatné]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -10198,7 +10220,7 @@ Kombinácia kvalitných materiálov ABS a PS zaručuje dlhú životnosť a odoln
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -10278,7 +10300,7 @@ Toto LED svietidlo je vyrobené z kvalitného PC materiálu a vďaka krytiu IP54
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -10607,7 +10629,7 @@ Konštrukcia z hliníka v bielej farbe zaisťuje moderný vzhľad a dlhú život
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -10683,7 +10705,7 @@ Konštrukcia z hliníka v bielej farbe zaisťuje moderný vzhľad a dlhú život
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -10852,7 +10874,7 @@ Táto LED žiarovka je navrhnutá s dôrazom na dlhú životnosť a spoľahlivos
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -10929,7 +10951,7 @@ Táto LED žiarovka je navrhnutá s dôrazom na dlhú životnosť a spoľahlivos
     <VALUE><![CDATA[Bodová]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -11028,7 +11050,7 @@ Kombinácia kvalitného materiálu Fe a PMMA zaisťuje odolnosť a dlhú životn
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -11299,7 +11321,7 @@ Svietidlo Estela je navrhnuté s dôrazom na praktickosť a dlhú životnosť. S
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -11633,7 +11655,7 @@ Tento moderný budík zobrazuje čas a teplotu na LED displeji s možnosťou pre
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -11958,7 +11980,7 @@ Senzor je vybavený krytím IP44 a je vhodný aj pre vonkajšie prostredie. Mont
     <VALUE><![CDATA[senzor -20 °C až +40 °C, gong -10 °C až +45 °C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Doplnkové/náhradné čidlo]]></NAME>
+    <NAME><![CDATA[Doplnkový/náhradný snímač]]></NAME>
     <VALUE><![CDATA[1D23T]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -12042,7 +12064,7 @@ Panel využíva backlit systém, kde sú LED diódy umiestnené na zadnej strane
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -12465,7 +12487,7 @@ LED trubicová žiarivka T8 je ideálnou voľbou na modernizáciu osvetlenia v k
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -12656,7 +12678,7 @@ Svetidlo poskytuje svetelný tok 910 lm pri spotrebe len 13 W, čo zabezpečuje 
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -12838,7 +12860,7 @@ Užite si viac priestoru a dokonale upravený interiér - s konzolovým televíz
     <VALUE><![CDATA[100x100]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Konzolový]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -13130,14 +13152,35 @@ LED reťaz ponúka 8 rôznych svetelných módov, medzi ktorými nájdete naprí
   <IMAGE description="Solight LED vianočná reťaz, 300 LED, 30m, prívod 5m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v04-m_2.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vianočná reťaz, 300 LED, 30m, prívod 5m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v04-m_3.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Sieťové]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
     <VALUE><![CDATA[Viacfarebná]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -13281,7 +13324,7 @@ Užite si viac priestoru a dokonale upravený interiér - s konzolovým televíz
     <VALUE><![CDATA[85]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Konzolový]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -13366,7 +13409,7 @@ LED pásik je vybavený 180 LED diódami (60 LED/m) a poskytuje svetelný tok 35
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -13437,7 +13480,7 @@ Tradičné biele prevedenie s klasickým vzhľadom sa hodí do každej domácnos
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -13445,7 +13488,7 @@ Tradičné biele prevedenie s klasickým vzhľadom sa hodí do každej domácnos
     <VALUE><![CDATA[90]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -13635,7 +13678,7 @@ Lampička ponúka maximálny príkon 4 W a svetelný tok až 280 lm, čo zaisťu
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -13791,7 +13834,7 @@ Svietidlo je vyrobené z kvalitných materiálov PP+PS, ktoré zabezpečujú jeh
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -14071,7 +14114,7 @@ Lampička ponúka užitočný svetelný tok až 700 lm v uhle 120°, čo zaruču
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -14150,7 +14193,7 @@ Svetidlo ponúka svetelný tok 910 lm pri spotrebe len 13 W, čo zaručuje efekt
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -14483,7 +14526,7 @@ Svietidlo ponúka spotrebu iba 18 W a poskytuje svetelný tok 1350 lm s neutrál
     <VALUE><![CDATA[IP65+]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -14988,7 +15031,7 @@ S príkonom 12 W a svetelným tokom 900 lm poskytuje panel dostatok svetla pre b
     <VALUE><![CDATA[3000-6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -15263,7 +15306,7 @@ Biele prevedenie s čistými líniami a zaoblenými hranami pôsobí elegantne a
     <VALUE><![CDATA[1L43T]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -15279,7 +15322,7 @@ Biele prevedenie s čistými líniami a zaoblenými hranami pôsobí elegantne a
     <VALUE><![CDATA[Do zásuvky]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -15405,7 +15448,7 @@ LED panel je vyrobený z kvalitného hliníka a PMMA, čo zaisťuje odolnosť a 
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -15555,7 +15598,7 @@ Biele prevedenie s čistými líniami zapadne do akéhokoľvek interiéru, či u
     <VALUE><![CDATA[85]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -15563,7 +15606,7 @@ Biele prevedenie s čistými líniami zapadne do akéhokoľvek interiéru, či u
     <VALUE><![CDATA[Do zásuvky]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -15710,7 +15753,7 @@ S výkonom 18 W a svetelným tokom 1530 lm poskytuje panel dostatok svetla pre b
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -15982,7 +16025,20 @@ LED reťaz je napájaná dvoma AA batériami, ktoré nie sú súčasťou balenia
   <IMAGE description="Solight LED reťaz vianočné gule bavlnené, 10LED, 1m, 2x AA, IP20 - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v201_4.jpg?v2</IMAGE>
   <IMAGE description="Solight LED reťaz vianočné gule bavlnené, 10LED, 1m, 2x AA, IP20 - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v201_5.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -15993,7 +16049,7 @@ LED reťaz je napájaná dvoma AA batériami, ktoré nie sú súčasťou balenia
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -16273,7 +16329,7 @@ Lampička ponúka tri úrovne stlmiteľného jasu, ktoré jednoducho nastavíte 
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -16562,10 +16618,19 @@ Svietnik je vybavený časovačom 6 h/18 h, ktorý umožňuje automatické zapnu
   <IMAGE description="Solight LED drevený svietnik, 5x LED, prírodné drevo, 2x AA - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v222_1.jpg?v2</IMAGE>
   <IMAGE description="Solight LED drevený svietnik, 5x LED, prírodné drevo, 2x AA - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v222_2.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[LED sviečky a svietniky]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[LED sviečky a svietniky]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -17236,7 +17301,7 @@ Zvoľte fixný TV držiak a užite si čistý a štýlový vzhľad vašej obýva
     <VALUE><![CDATA[26]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Fixný]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -17423,7 +17488,7 @@ Lampička je vybavená prehľadným displejom, ktorý zobrazuje čas, kalendár,
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -17503,10 +17568,27 @@ LED reťaz je vhodný na vonkajšie aj vnútorné použitie vďaka stupňu kryti
   <IMAGE description="Solight LED vonkajšia vianočná reťaz, 50LED, 5m, 8 funkcií, IP44, 3x AA, studená biela - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v53-w_1.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vonkajšia vianočná reťaz, 50LED, 5m, 8 funkcií, IP44, 3x AA, studená biela - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v53-w_a.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[studená biela]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -17670,7 +17752,7 @@ Táto LED trubica je vybavená 240x SMD2835 LED diódami, ktoré zabezpečujú �
     <VALUE><![CDATA[5000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -17930,7 +18012,7 @@ LED pásik SMD3528 je navrhnutý s dôrazom na dlhú životnosť až 50 000 hod�
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -18009,7 +18091,7 @@ Svietidlo s príkonom 24 W poskytuje svetelný tok 2280 lm v neutrálnej bielej 
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -18428,7 +18510,7 @@ Svietidlo s príkonom 24 W poskytuje svetelný tok 2280 lm v neutrálnej bielej 
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[230 V]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -18613,7 +18695,7 @@ Táto LED žiarovka je navrhnutá na dlhodobé používanie – životnosť LED 
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -18809,11 +18891,11 @@ Je kompatibilný s Wifi 2.4 GHz, Android 4.1 a vyššie, iOS 8.0 a vyšší, Tuy
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálne rozlišenie]]></NAME>
+    <NAME><![CDATA[Maximálne rozlíšenie]]></NAME>
     <VALUE><![CDATA[FullHD]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -18933,7 +19015,7 @@ Osvetlenie je vybavené flicker-free technológiou, ktorá zabezpečuje kvalitn�
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -19120,7 +19202,7 @@ Spotreba panelu je iba 6 W, pričom poskytuje svetelný tok 450 lm a široký uh
     <VALUE><![CDATA[3000-6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -19214,7 +19296,7 @@ Svetidlo ponúka vysoký svetelný tok 1500 lm pri spotrebe len 20 W, čo zaisť
     <VALUE><![CDATA[IP54]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -19299,7 +19381,7 @@ Táto LED žiarovka je navrhnutá na dlhodobé používanie – životnosť LED 
     <VALUE><![CDATA[E14]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -19477,7 +19559,7 @@ Táto LED žiarovka je navrhnutá na dlhodobé používanie – životnosť LED 
     <VALUE><![CDATA[Klasická]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -19876,7 +19958,7 @@ Estela ponúka maximálny svetelný tok až 4500 lm pri spotrebe 60 W (pre 4000 
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -20312,7 +20394,7 @@ LED mini panel ponúka svetelný tok 900 lm pri spotrebe len 12 W, čo zaisťuje
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -20644,7 +20726,7 @@ Biele prevedenie s čistými líniami a zaoblenými hranami pôsobí elegantne a
     <VALUE><![CDATA[Do zásuvky]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -20664,7 +20746,7 @@ Biele prevedenie s čistými líniami a zaoblenými hranami pôsobí elegantne a
     <VALUE><![CDATA[IP56]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -20737,7 +20819,7 @@ Táto LED žiarovka je vyrobená z kvalitného hliníka a PC, čo zaručuje jej 
     <VALUE><![CDATA[E14]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -21034,7 +21116,7 @@ Táto LED žiarovka vyniká dlhou životnosťou až 35 000 hodín a zvládne až
     <VALUE><![CDATA[3000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -21183,7 +21265,7 @@ Táto LED žiarovka sa pýši životnosťou až 20 000 hodín a zvládne až 100
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -21650,7 +21732,7 @@ Táto LED žiarovka je navrhnutá na dlhodobé používanie – životnosť LED 
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -21726,7 +21808,7 @@ Táto LED žiarovka v miniglobe prevedení je navrhnutá na dlhodobé používan
     <VALUE><![CDATA[Globe]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -21797,7 +21879,7 @@ Kombinácia kvalitného kovu Fe a odolného PMMA zaručuje pevnosť a dlhodobú 
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -22060,7 +22142,7 @@ Vďaka nízkej hmotnosti nezaberie v batožine takmer žiadne miesto. Ideálnym 
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -22182,7 +22264,7 @@ Osvetlenie Estela je vybavené úspornými LED so životnosťou až 20 000 hodí
     <VALUE><![CDATA[3000-6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -22442,7 +22524,7 @@ Toto LED osvetlenie ponúka príkon 36 W, svetelný tok 3420 lm a neutrálne bie
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -22696,7 +22778,7 @@ Senzor je vybavený krytím IP44 a je vhodný aj pre vonkajšie prostredie. Mont
     <VALUE><![CDATA[senzor -20 °C až +40 °C, gong -10 °C až +45 °C]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Doplnkové/náhradné čidlo]]></NAME>
+    <NAME><![CDATA[Doplnkový/náhradný snímač]]></NAME>
     <VALUE><![CDATA[1D23T]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -22780,7 +22862,7 @@ Panel využíva backlit systém, kde sú LED diódy umiestnené na zadnej strane
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -23166,7 +23248,7 @@ Zvonček ponúka 36 rôznych melódií, z ktorých si vyberie naozaj každý –
     <VALUE><![CDATA[1x 12V LR23]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -23174,7 +23256,7 @@ Zvonček ponúka 36 rôznych melódií, z ktorých si vyberie naozaj každý –
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -23400,7 +23482,7 @@ LED pásik je vybavený obojstrannou samolepiacou 3M páskou na zadnej strane pr
     <VALUE><![CDATA[IP65+]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -23464,7 +23546,16 @@ Napájanie zabezpečujú 3 x AA batérie, čo umožňuje jednoduché umiestnenie
   <IMAGE description="Solight LED vianočná reťaz, 3m, 20xLED, 3x AA, modré svetlo, zelený kábel - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v50-b_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vianočná reťaz, 3m, 20xLED, 3x AA, modré svetlo, zelený kábel - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v50-b_a.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -23475,7 +23566,7 @@ Napájanie zabezpečujú 3 x AA batérie, čo umožňuje jednoduché umiestnenie
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -23541,7 +23632,7 @@ Svietidlo ponúka vysokú svetelnú účinnosť s užitočným svetelným tokom 
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -24022,10 +24113,31 @@ LED reťaz je navrhnutý na vnútorné aj vonkajšie použitie, čo zaisťuje st
   <IMAGE description="Solight LED vonkajšia vánočná reťaz, 50 LED, 50m, prívod 3m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v110-m_2.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vonkajšia vánočná reťaz, 50 LED, 50m, prívod 3m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v110-m_a.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Sieťové]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -24402,7 +24514,7 @@ LED trubica je vybavená ako flexibilným (15 cm), tak pevným prepojovacím kon
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -24481,14 +24593,35 @@ LED reťaz ponúka 8 rôznych svetelných módov, medzi ktorými nájdete naprí
   <IMAGE description="Solight LED vianočná reťaz, 500 LED, 50m, prívod 5m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v05-m_2.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vianočná reťaz, 500 LED, 50m, prívod 5m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v05-m_5.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Sieťové]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
     <VALUE><![CDATA[IP44]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -24566,7 +24699,7 @@ Užite si viac priestoru a dokonale upravený interiér - s konzolovým televíz
     <VALUE><![CDATA[43-140]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Konzolový]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -24646,7 +24779,7 @@ Svietidlo je vyrobené z kvalitných materiálov PP+PS a vďaka krytiu IP54 je c
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -24983,7 +25116,7 @@ Svetidlo ponúka svetelný tok 1500 lm pri spotrebe len 20 W, čo zaisťuje vyso
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -25170,7 +25303,7 @@ Lampička ponúka užitočný svetelný tok až 700 lm v uhle 120°, čo zaruču
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -25331,7 +25464,7 @@ Svietidlo poskytuje svetelný tok 2200 lm pri spotrebe len 30 W, čo zaisťuje e
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -25531,7 +25664,7 @@ S naklápacím TV držiakom si užijete obraz vždy v špičkovej kvalite.</p>
     <VALUE><![CDATA[75]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Naklápací]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -25791,7 +25924,7 @@ Výber z 36 melódií, 4 typov signalizácie a 5 úrovní hlasitosti sa ľahko p
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -25819,7 +25952,7 @@ Výber z 36 melódií, 4 typov signalizácie a 5 úrovní hlasitosti sa ľahko p
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -25901,7 +26034,7 @@ S príkonom 18 W a svetelným tokom 1530 lm poskytuje panel dostatok svetla pre 
     <VALUE><![CDATA[3000-6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -26052,7 +26185,7 @@ Panel ponúka vysoký svetelný tok 1800 lm pri spotrebe iba 24 W, čo zaručuje
     <VALUE><![CDATA[3000-6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -26546,7 +26679,7 @@ Táto stolná lampička zaujme nielen svojimi funkciami, ale aj elegantným vzh�
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -27062,7 +27195,7 @@ LED pásik je možné jednoducho skrátiť podľa potreby a zvyšné časti ďal
     <VALUE><![CDATA[6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -27115,7 +27248,7 @@ LED pásik je možné jednoducho skrátiť podľa potreby a zvyšné časti ďal
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[230 V]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -27202,7 +27335,7 @@ LED pásik SMD2835 pracuje pri napätí 12 V, dosahuje maximálny príkon 10 W/m
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -27272,7 +27405,7 @@ Táto LED žiarovka je navrhnutá na dlhodobé používanie – životnosť LED 
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -27970,7 +28103,7 @@ Vďaka širokému uhlu svietenia 270° rovnomerne osvetlí celý priestor bez tm
     <VALUE><![CDATA[E27]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -28117,7 +28250,7 @@ Táto LED žiarovka s tradičným tvarom je ideálnou voľbou pre bežné osvetl
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -28214,7 +28347,7 @@ Estela ponúka maximálny svetelný tok až 4500 lm pri spotrebe 60 W (pre 4000 
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -28407,7 +28540,7 @@ Táto LED žiarovka je navrhnutá na dlhodobú prevádzku so životnosťou až 3
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -28578,7 +28711,7 @@ LED mini panel ponúka vysokú svetelnú účinnosť s príkonom iba 12 W a svet
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -28728,7 +28861,7 @@ LED žiarovka je vyrobená z kombinácie hliníka, termálneho polyméru a PMMA,
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -28848,7 +28981,7 @@ Svetlo ponúka široký uhol svietenia 110° a detekčný uhol senzora 90°, pri
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -28949,7 +29082,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PVC, čo zaručuje jej
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -29104,7 +29237,7 @@ Táto LED žiarovka sa pýši životnosťou až 35 000 hodín a zvládne až 30 
     <VALUE><![CDATA[Ostatné]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -29174,7 +29307,7 @@ Táto LED žiarovka v klasickom tvare je ideálnou voľbou pre každodenné osve
     <VALUE><![CDATA[E27]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -29349,7 +29482,7 @@ Biele prevedenie s jemnou štruktúrou na čelnej strane imituje vzhľad textíl
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -29377,7 +29510,7 @@ Biele prevedenie s jemnou štruktúrou na čelnej strane imituje vzhľad textíl
     <VALUE><![CDATA[1x CR2032]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -29469,7 +29602,7 @@ Svietidlo je vyrobené z kvalitného hliníka v striebornej farbe, ktorá sa ľa
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -29653,7 +29786,7 @@ Stojacia lampa ponúka maximálny svetelný tok 550 lm a príkon 18 W, čo zabez
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -30641,14 +30774,35 @@ Svetelný reťaz ponúka 8 rôznych svetelných módov, medzi ktorými nájdete 
   <IMAGE description="Solight LED vonkajšia vánočná reťaz, 200 LED, 20m, prívod 5m, 8 funkcií, časovač, IP44, studená biela - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v102-w_4.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vonkajšia vánočná reťaz, 200 LED, 20m, prívod 5m, 8 funkcií, časovač, IP44, studená biela - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v102-w_5.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[studená biela]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Sieťové]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
     <VALUE><![CDATA[IP44]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -30656,7 +30810,7 @@ Svetelný reťaz ponúka 8 rôznych svetelných módov, medzi ktorými nájdete 
     <VALUE><![CDATA[Studená biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -30804,7 +30958,7 @@ Svetidlo ponúka svetelný tok 910 lm pri spotrebe len 13 W, čo zaisťuje efekt
     <VALUE><![CDATA[sivá]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -30879,7 +31033,7 @@ Táto LED trubica je vyrobená z kvalitného materiálu PC v elegantnej bielej f
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -30990,7 +31144,7 @@ Svietidlo ponúka svetelný tok 910 lm pri spotrebe len 13 W, čo zaručuje efek
     <VALUE><![CDATA[IP65+]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -31502,7 +31656,7 @@ S príkonom 24 W a svetelným tokom 1800 lm poskytuje panel dostatok svetla pre 
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -31650,7 +31804,7 @@ Lampička je vybavená 3-stupňovým stmievaním, ktoré umožňuje jednoducho r
     <VALUE><![CDATA[strieborná]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -31880,7 +32034,7 @@ Prívod je navrhnutý pre maximálne prúdové zaťaženie 32 A pri napätí v s
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[230 V]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -31974,7 +32128,7 @@ S naklápacím TV držiakom si užijete obraz vždy v špičkovej kvalite.</p>
     <VALUE><![CDATA[43]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Naklápací]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -32154,7 +32308,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PVC, čo zaisťuje jej
     <VALUE><![CDATA[E14]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -32232,7 +32386,7 @@ LED pásik SMD3528 ponúka životnosť až 50 000 hodín a svetelný uhol 120°,
     <VALUE><![CDATA[IP65+]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -32385,7 +32539,7 @@ LED pásik SMD2835 ponúka životnosť až 30 000 hodín a index podania farieb 
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -32499,11 +32653,11 @@ Je kompatibilná s Wifi 2,4 GHz, Androidom 5.0 a vyšším, iOS 8.0 a vyšším,
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálne rozlišenie]]></NAME>
+    <NAME><![CDATA[Maximálne rozlíšenie]]></NAME>
     <VALUE><![CDATA[2K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -32593,7 +32747,7 @@ Táto LED žiarovka je navrhnutá na dlhodobé používanie so životnosťou až
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -32934,7 +33088,7 @@ Svietidlo je určené na montáž na stenu alebo strop a vďaka svojmu okrúhlem
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -33114,7 +33268,7 @@ LED žiarovka GX53 je ideálnou voľbou pre moderné domácnosti aj komerčné p
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -33298,7 +33452,7 @@ Táto LED žiarovka je navrhnutá na dlhodobé používanie – životnosť LED 
     <VALUE><![CDATA[Klasická]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -33513,7 +33667,7 @@ Táto LED žiarovka je navrhnutá pre maximálnu spoľahlivosť a komfort. Okam�
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -33606,7 +33760,7 @@ Kombinácia kvalitného hliníka a PMMA zaručuje odolnosť a elegantný vzhľad
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -33858,7 +34012,7 @@ Svietidlo ponúka možnosť voľby príkonu medzi 15, 18 a 20 W, pričom maximá
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -34164,7 +34318,7 @@ Toto okrúhle LED osvetlenie s priemerom 380 mm a výškou 65 mm ponúka maximá
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -34254,11 +34408,11 @@ Matné čierne prevedenie s jemnou štruktúrou na čelnej strane imituje vzhľa
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -34346,7 +34500,7 @@ Vďaka krytiu IP65 je reflektor chránený proti striekajúcej vode a prachu, č
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -34424,7 +34578,7 @@ LED COB pás ponúka životnosť až 30 000 hodín a vysoký index podania farie
     <VALUE><![CDATA[3000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -34807,7 +34961,7 @@ Lampička ponúka maximálny príkon 4 W a svetelný tok až 280 lm, čo zabezpe
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -35143,7 +35297,7 @@ LED panel využíva backlit systém, kde sú LED diódy umiestnené na zadnej st
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -35567,7 +35721,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PC, čo zaručuje vyso
     <VALUE><![CDATA[810]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -35642,10 +35796,31 @@ Svetelný reťaz je navrhnutý na vnútorné aj vonkajšie použitie, čo umož�
   <IMAGE description="Solight LED vonkajšia vánočná reťaz, 200 LED, 20m, prívod 5m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v102-m_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vonkajšia vánočná reťaz, 200 LED, 20m, prívod 5m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v102-m_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Sieťové]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -36647,7 +36822,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PVC, čo zaisťuje jej
     <VALUE><![CDATA[E27]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -36720,11 +36895,11 @@ Biele prevedenie s čistými líniami pôsobí nenápadne a elegantne zároveň.
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -36840,7 +37015,7 @@ Súčasťou balenia je praktický diaľkový ovládač, ktorým možno svetlo pl
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -36913,7 +37088,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PVC, čo zaručuje jej
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -37352,7 +37527,7 @@ LED pásik SMD2835 ponúka životnosť až 30 000 hodín a index podania farieb 
     <VALUE><![CDATA[6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -37536,7 +37711,7 @@ LED žiarovka Premium s klasickým tvarom je ideálnou voľbou pre všetkých, k
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -37636,7 +37811,7 @@ Užite si viac priestoru a dokonale upravený interiér - s konzolovým televíz
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Konzolový]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -37777,7 +37952,7 @@ Táto LED žiarovka je navrhnutá s dôrazom na dlhú životnosť a spoľahlivos
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -37852,7 +38027,7 @@ LED žiarovka je navrhnutá s dôrazom na dlhú životnosť a spoľahlivosť –
     <VALUE><![CDATA[GU10]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -37924,7 +38099,7 @@ Konštrukcia z kvalitného hliníka a PMMA zaručuje dlhú životnosť až 30 00
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -38121,7 +38296,7 @@ Biele prevedenie s čistými líniami zapadne do akéhokoľvek interiéru, či u
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -38129,7 +38304,7 @@ Biele prevedenie s čistými líniami zapadne do akéhokoľvek interiéru, či u
     <VALUE><![CDATA[1L70T]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -38575,7 +38750,7 @@ Robustná konštrukcia z tlakovo liateho hliníka a krytie IP65 chránia reflekt
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -38660,7 +38835,7 @@ Lampička je vybavená funkciou časovača, ktorá po aktivácii automaticky vyp
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -38741,7 +38916,7 @@ LED pás možno skrátiť podľa potreby, pričom zvyšné časti je možné ďa
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -39207,7 +39382,7 @@ LED panel je určený na inštaláciu do rastrových kazetových stropov, podhľ
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -39280,7 +39455,7 @@ Reflektor ponúka široký svetelný kužeľ 120°, čo znamená rovnomerné osv
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -39520,7 +39695,7 @@ Jeho prémiová viacvrstvová konštrukcia je vyrobená z vysoko kvalitných mat
     <VALUE><![CDATA[G13]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -40003,7 +40178,7 @@ Užite si viac priestoru a dokonale upravený interiér - s konzolovým televíz
     <VALUE><![CDATA[23-55]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Konzolový]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -40464,7 +40639,7 @@ Prívod je navrhnutý pre maximálne prúdové zaťaženie 32 A pri napätí v s
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[230 V]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -40552,7 +40727,7 @@ Zvoľte fixný TV držiak a užite si čistý a štýlový vzhľad vašej obýva
     <VALUE><![CDATA[26-55]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ držiaku]]></NAME>
+    <NAME><![CDATA[Typ držiaka]]></NAME>
     <VALUE><![CDATA[Fixný]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -40740,7 +40915,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PVC, čo zaisťuje jej
     <VALUE><![CDATA[3000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -41041,11 +41216,11 @@ Biele prevedenie s čistými líniami pôsobí nenápadne a elegantne zároveň.
     <VALUE><![CDATA[IP56]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -41122,7 +41297,7 @@ Táto LED žiarovka je navrhnutá na dlhodobé používanie – životnosť dosa
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -41397,7 +41572,7 @@ LED pásik je vysoko flexibilný a možno ho ľahko skrátiť podľa potreby, pr
     <VALUE><![CDATA[3000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -41492,7 +41667,7 @@ Toto LED svietidlo sa vyznačuje nízkou spotrebou energie – maximálne 36 W p
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -41755,7 +41930,7 @@ Táto LED žiarovka s päticou E27 je ideálnou voľbou pre každého, kto hľad
     <VALUE><![CDATA[3000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -41933,7 +42108,7 @@ LED mini panel je vyrobený z kvalitného hliníka a PMMA, čo zaisťuje jeho dl
     <VALUE><![CDATA[3000-6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -42006,7 +42181,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PVC, čo zaručuje jej
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -42114,7 +42289,7 @@ Matné čierne prevedenie s čistými líniami zapadne do akéhokoľvek interié
     <VALUE><![CDATA[bezbatériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -42122,7 +42297,7 @@ Matné čierne prevedenie s čistými líniami zapadne do akéhokoľvek interié
     <VALUE><![CDATA[IP56]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -42252,7 +42427,7 @@ Táto LED žiarovka vyniká dlhou životnosťou až 25 000 hodín a zvládne až
     <VALUE><![CDATA[E27]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -42317,7 +42492,7 @@ Ragusa ponúka možnosť voľby teploty chromatickosti pomocou zabudovaného pre
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -42525,7 +42700,7 @@ Biele prevedenie s jemnou štruktúrou na čelnej strane imituje vzhľad textíl
     <VALUE><![CDATA[IP44]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -42545,7 +42720,7 @@ Biele prevedenie s jemnou štruktúrou na čelnej strane imituje vzhľad textíl
     <VALUE><![CDATA[180]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -42633,7 +42808,7 @@ Vďaka krytiu IP65 je reflektor chránený proti striekajúcej vode a prachu, č
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -42793,7 +42968,7 @@ LED COB pásik je možné skrátiť podľa potreby a zvyšné časti ďalej vyu�
     <VALUE><![CDATA[6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -43087,7 +43262,7 @@ LED panel je navrhnutý na jednoduchú inštaláciu do rastrových kazetových s
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -43157,7 +43332,16 @@ LED reťaz ponúka jednoduché ovládanie s možnosťou zapnutia a vypnutia, tak
   <IMAGE description="Solight LED vianočná reťaz farebné gule, 20x LED, 2m, 2x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v273_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vianočná reťaz farebné gule, 20x LED, 2m, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v273_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -43168,7 +43352,7 @@ LED reťaz ponúka jednoduché ovládanie s možnosťou zapnutia a vypnutia, tak
     <VALUE><![CDATA[Viacfarebná]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -43776,7 +43960,7 @@ Biele prevedenie s čistými líniami pôsobí nenápadne a elegantne zároveň.
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -43804,7 +43988,7 @@ Biele prevedenie s čistými líniami pôsobí nenápadne a elegantne zároveň.
     <VALUE><![CDATA[110]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -43900,7 +44084,7 @@ Tento model vyniká nielen svojimi funkciami, ale aj elegantným dizajnom v čie
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -43985,7 +44169,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PVC, čo zaisťuje jej
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -44263,7 +44447,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PC, čo zaručuje jej 
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -44409,7 +44593,7 @@ LED pásik možno ľahko skrátiť podľa potreby, pričom zvyšné časti je mo
     <VALUE><![CDATA[6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -44497,7 +44681,7 @@ Súčasťou balenia je praktický diaľkový ovládač, ktorý umožňuje pohodl
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -44618,7 +44802,7 @@ Táto LED žiarovka je vyrobená z kvalitného hliníka a PC, čo zaručuje jej 
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -44809,7 +44993,7 @@ LED panel je vyrobený z kvalitného hliníka a PMMA, čo zabezpečuje jeho dlh�
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -44960,7 +45144,7 @@ Táto LED žiarovka je navrhnutá na dlhodobé používanie so životnosťou až
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45064,7 +45248,7 @@ Crotone ponúka príjemné teplé svetlo s teplotou chromatickosti 3000 K a svet
     <VALUE><![CDATA[3000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45276,7 +45460,7 @@ Matné čierne prevedenie s jemnou štruktúrou na čelnej strane imituje vzhľa
     <VALUE><![CDATA[Do zásuvky]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45288,7 +45472,7 @@ Matné čierne prevedenie s jemnou štruktúrou na čelnej strane imituje vzhľa
     <VALUE><![CDATA[1L74T]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45373,7 +45557,7 @@ LED reflektor je navrhnutý s dôrazom na úsporu energie a dlhodobú spoľahliv
     <VALUE><![CDATA[4000]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45458,7 +45642,7 @@ Táto LED žiarovka je vyrobená z kvalitných materiálov – hliníka a PC, č
     <VALUE><![CDATA[60-100 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45637,7 +45821,7 @@ Biele prevedenie s čistými líniami a zaoblenými hranami pôsobí elegantne a
     <VALUE><![CDATA[Do zásuvky]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -45657,7 +45841,7 @@ Biele prevedenie s čistými líniami a zaoblenými hranami pôsobí elegantne a
     <VALUE><![CDATA[100]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -46045,10 +46229,19 @@ Napájanie zabezpečujú dve bežné AA batérie, ktoré nie sú súčasťou bal
   <IMAGE description="Solight LED vianočná reťaz farebné gule, 40x LED, 4m, 2x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v274_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vianočná reťaz farebné gule, 40x LED, 4m, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v274_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -46152,7 +46345,7 @@ Krytie IP65 zaručuje prachotesnosť a vodotesnosť, takže svietidlo spoľahliv
     <VALUE><![CDATA[IP65+]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -46274,7 +46467,7 @@ Táto LED trubica s dĺžkou 600 mm je vyrobená z kvalitného skla a vybavená 
     <VALUE><![CDATA[G13]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -46859,11 +47052,11 @@ Zvonček ponúka výber z 36 melódií a možnosť nastavenia 4 úrovní hlasito
     <VALUE><![CDATA[200]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -47011,7 +47204,7 @@ Táto LED žiarovka vyniká dlhou životnosťou až 35 000 hodín a zvládne až
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -47268,7 +47461,7 @@ Táto LED žiarovka je vyrobená z kvalitného hliníka a PC, čo zaručuje jej 
     <VALUE><![CDATA[Ostatné]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -47346,7 +47539,7 @@ LED pásik SMD2835 sa vyznačuje dlhou životnosťou až 30 000 hodín a vysoký
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -47551,7 +47744,7 @@ Táto LED žiarovka je vyrobená z kombinácie hliníka a PC, čo zabezpečuje j
     <VALUE><![CDATA[Klasická]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -47732,7 +47925,7 @@ Tradičné biele prevedenie s klasickým vzhľadom sa hodí do každej domácnos
     <VALUE><![CDATA[1L43T]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -47744,7 +47937,7 @@ Tradičné biele prevedenie s klasickým vzhľadom sa hodí do každej domácnos
     <VALUE><![CDATA[1x CR2032]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -47908,7 +48101,7 @@ Kombinácia čiernej farby, kvalitných materiálov Fe + PS a kompaktných rozme
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -48012,7 +48205,7 @@ Crotone ponúka príjemné teplé svetlo s teplotou chromatickosti 3000 K a svet
     <VALUE><![CDATA[3000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -48094,7 +48287,7 @@ Obojsmerný výber zo 64 melódií uľahčuje nastavenie a šetrí čas. Pri pre
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -48102,7 +48295,7 @@ Obojsmerný výber zo 64 melódií uľahčuje nastavenie a šetrí čas. Pri pre
     <VALUE><![CDATA[IP56]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -48249,7 +48442,7 @@ Predná strana zvončeka je doplnená jemnou látkovou textúrou, ktorá mu dod�
     <VALUE><![CDATA[Do zásuvky]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -48281,7 +48474,7 @@ Predná strana zvončeka je doplnená jemnou látkovou textúrou, ktorá mu dod�
     <VALUE><![CDATA[180]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -48358,7 +48551,7 @@ Reflektor je vybavený pohybovým senzorom s detekčným uhlom 120° a dosahom a
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -48663,7 +48856,7 @@ Biele prevedenie s čistými líniami pôsobí decentne a zapadne do akéhokoľv
     <VALUE><![CDATA[1x CR2032]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -48671,7 +48864,7 @@ Biele prevedenie s čistými líniami pôsobí decentne a zapadne do akéhokoľv
     <VALUE><![CDATA[100]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -49197,7 +49390,7 @@ Táto LED trubica je vyrobená z kvalitného skla a ponúka životnosť až 20 0
     <VALUE><![CDATA[G13]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -49369,7 +49562,7 @@ LED pásik je možné jednoducho skrátiť podľa potreby a zvyšné časti ďal
     <VALUE><![CDATA[4.8]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -49907,7 +50100,7 @@ Krytie IP65 zabezpečuje, že svietidlo je prachotesné a vodotesné, takže je 
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -50295,7 +50488,7 @@ Táto LED žiarovka je vyrobená z kvalitného hliníka a PC, čo zaručuje vyso
     <VALUE><![CDATA[Ostatné]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -50359,7 +50552,7 @@ Táto LED žiarovka je vyrobená z kvalitného hliníka a PC, čo zabezpečuje j
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -50666,7 +50859,7 @@ Biele prevedenie s čistými líniami pôsobí nenápadne a elegantne zároveň.
     <VALUE><![CDATA[IP56]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -50694,7 +50887,7 @@ Biele prevedenie s čistými líniami pôsobí nenápadne a elegantne zároveň.
     <VALUE><![CDATA[110]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -50767,7 +50960,7 @@ Prijímač sa zapája do zásuvky, čidlo je napájané batériami a komunikuje 
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -50963,7 +51156,7 @@ Predná strana zvončeka je doplnená jemnou látkovou textúrou, ktorá mu dod�
     <VALUE><![CDATA[Výrazná svetelná signalizácia]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -50975,7 +51168,7 @@ Predná strana zvončeka je doplnená jemnou látkovou textúrou, ktorá mu dod�
     <VALUE><![CDATA[1x CR2032]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -51056,7 +51249,7 @@ Reflektor je vyrobený z kvalitného tlakovo liateho hliníka v elegantnej čier
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -51130,7 +51323,7 @@ Táto LED trubica je vybavená ako flexibilným (15 cm), tak pevným prepojovac�
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -51935,7 +52128,16 @@ Každá sviečka je vybavená vlastnou LED diódou a napájaná tromi batériami
   <IMAGE description="Solight sada LED sviečok, 3ks, 10/13/16cm, strieborná, 3x AAA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v286_2.jpg?v2</IMAGE>
   <IMAGE description="Solight sada LED sviečok, 3ks, 10/13/16cm, strieborná, 3x AAA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v286_3.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[LED sviečky a svietniky]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[LED sviečky a svietniky]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -51946,7 +52148,7 @@ Každá sviečka je vybavená vlastnou LED diódou a napájaná tromi batériami
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -52075,7 +52277,7 @@ Táto LED trubica je vyrobená z kvalitného skla a ponúka životnosť až 20 0
     <VALUE><![CDATA[G13]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -52272,7 +52474,7 @@ Osvetlenie je vybavené vstavaným prepínačom (DIP switch), ktorým je možné
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -52360,7 +52562,7 @@ LED pásik ponúka príkon 8W/m a svetelný tok až 600lm/m, čo zabezpečuje do
     <VALUE><![CDATA[600]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -52745,7 +52947,7 @@ Osvetlenie Grey ponúka maximálny svetelný tok až 3360 lm a vysoký index pod
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -52991,7 +53193,7 @@ Svetelný zdroj ponúka vysoký svetelný tok 2268 lm pri spotrebe iba 18 W, čo
     <VALUE><![CDATA[18]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -53067,7 +53269,7 @@ Táto LED žiarovka je vyrobená z kvalitného hliníka a PC, čo zaisťuje jej 
     <VALUE><![CDATA[60-100 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -53366,14 +53568,31 @@ Tento LED reťazec ponúka 240 LED diód v dvoch farebných variantoch – viacf
   <IMAGE description="Solight LED WIFI smart vonkajšia vianočná reťaz, 240 LED, 12m, prívod 3m, teplá biela + viacfarebný - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v12-wifi_3-print.jpg?v2</IMAGE>
   <IMAGE description="Solight LED WIFI smart vonkajšia vianočná reťaz, 240 LED, 12m, prívod 3m, teplá biela + viacfarebný - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v12-wifi_3.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Viac farieb / prepínateľná]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Smart osvetlenie]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[Viac farieb / prepínateľná]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Smart osvetlenie]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
     <VALUE><![CDATA[Viacfarebná]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -53531,7 +53750,7 @@ Prijímač aj čidlo sú napájané batériami a komunikujú bezdrôtovo. Gong m
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -53762,7 +53981,7 @@ Kompaktné telo v bielom prevedení a elegantný kruhový tvar pôsobia moderne 
     <VALUE><![CDATA[90]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -53774,7 +53993,7 @@ Kompaktné telo v bielom prevedení a elegantný kruhový tvar pôsobia moderne 
     <VALUE><![CDATA[IP44]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -53851,7 +54070,7 @@ Reflektor je vybavený integrovaným pohybovým senzorom s detekčným uhlom 120
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -54632,7 +54851,7 @@ Osvetlenie je vybavené zabudovaným prepínačom (DIP switch), ktorým je možn
     <VALUE><![CDATA[5700]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -54731,7 +54950,7 @@ LED pásik je možné jednoducho skrátiť podľa potreby a zvyšné časti ďal
     <VALUE><![CDATA[500]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -55304,7 +55523,7 @@ Kombinácia materiálov Fe, PMMA a živicového materiálu zabezpečuje nielen m
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -55413,7 +55632,7 @@ Krytie IP65 zaručuje prachotesnosť a vodeodolnosť, takže je svietidlo vhodn�
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -55674,7 +55893,7 @@ Jednou z hlavných predností tohto LED modulu je zabudovaný prepínač (DIP sw
     <VALUE><![CDATA[Ostatné]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -55752,7 +55971,7 @@ Jednou z hlavných predností tohto LED modulu je zabudovaný prepínač (DIP sw
     <VALUE><![CDATA[60-100 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -56108,7 +56327,24 @@ Tento LED reťazec ponúka 400 LED diód v dvoch farebných variantoch – viacf
   <IMAGE description="Solight LED WIFI smart vonkajšia vianočná reťaz, 400 LED, 20m, prívod 5m, teplá biela + viacfarebný - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v13-wifi_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED WIFI smart vonkajšia vianočná reťaz, 400 LED, 20m, prívod 5m, teplá biela + viacfarebný - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v13-wifi_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Viac farieb / prepínateľná]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Smart osvetlenie]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[Viac farieb / prepínateľná]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Smart osvetlenie]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -56119,7 +56355,7 @@ Tento LED reťazec ponúka 400 LED diód v dvoch farebných variantoch – viacf
     <VALUE><![CDATA[IP44]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -56195,7 +56431,7 @@ Terni ponúka príjemné teplé svetlo s teplotou chromatickosti 3000 K a svetel
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -56376,7 +56612,7 @@ Biele prevedenie s čistými líniami pôsobí nenápadne a zároveň elegantne.
     <VALUE><![CDATA[1L67T]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -56388,7 +56624,7 @@ Biele prevedenie s čistými líniami pôsobí nenápadne a zároveň elegantne.
     <VALUE><![CDATA[110]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -56543,7 +56779,7 @@ LED pásik je vybavený LED SMD5050 a SMD2835 s hustotou 90 LED/m, maximálnym p
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -56701,7 +56937,7 @@ Kompaktné telo v matnom čiernom prevedení a elegantný kruhový tvar pôsobia
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -56729,7 +56965,7 @@ Kompaktné telo v matnom čiernom prevedení a elegantný kruhový tvar pôsobia
     <VALUE><![CDATA[1x CR2032]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -57140,7 +57376,7 @@ Panel ponúka svetelný tok 1020 lm pri spotrebe iba 12 W, čo zaručuje efektí
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -57530,7 +57766,7 @@ Toto LED svietidlo ponúka vysoký svetelný tok 4800lm pri spotrebe 48W a uhle 
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -57620,7 +57856,7 @@ LED pásik je možné jednoducho skrátiť podľa potreby a zvyšné časti ďal
     <VALUE><![CDATA[5]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -57902,7 +58138,7 @@ Kombinácia materiálov Fe, PMMA a prírodnej juty dodáva svietidlu Brownie jed
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -57983,7 +58219,7 @@ Krytie IP65 zaručuje, že je svietidlo prachotesné a vodotesné, čo umožňuj
     <VALUE><![CDATA[IP65+]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -58172,7 +58408,7 @@ LED modul je vybavený zabudovaným prepínačom (DIP switch), ktorý umožňuje
     <VALUE><![CDATA[40]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -58245,7 +58481,7 @@ Moderné okrúhle LED svietidlo je ideálnou voľbou pre osvetlenie kúpeľní, 
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -58329,7 +58565,7 @@ Moderné okrúhle LED svietidlo je ideálnou voľbou pre osvetlenie kúpeľní, 
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -58481,7 +58717,7 @@ Napájanie cez USB-C – rýchle a univerzálne (kábel súčasťou balenia)<br>
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -58721,7 +58957,7 @@ Osvetlenie Terni je vybavené praktickým pohybovým PIR senzorom, ktorý automa
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -58804,7 +59040,7 @@ Osvetlenie Terni je vybavené praktickým pohybovým PIR senzorom, ktorý automa
     <VALUE><![CDATA[5000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -58949,7 +59185,16 @@ Dedinka je napájaná dvoma AA batériami, ktoré nie sú súčasťou balenia, �
   <IMAGE description="Solight LED vianočná dedinka, 34x17cm, drevo, 4 LED, 2x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v256_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vianočná dedinka, 34x17cm, drevo, 4 LED, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v256_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -58960,7 +59205,7 @@ Dedinka je napájaná dvoma AA batériami, ktoré nie sú súčasťou balenia, �
     <VALUE><![CDATA[Teplá biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -59221,7 +59466,7 @@ Stropný okrúhly LED mini panel je ideálnou voľbou pre moderné osvetlenie k�
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -59287,10 +59532,27 @@ LED zvonček je vybavený jednoduchým ovládaním s možnosťou zapnutia, vypnu
   <IMAGE description="Solight LED vonkajšia dekorácia zvončeky, 100x LED, časovač, 55cm, 3x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v289_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vonkajšia dekorácia zvončeky, 100x LED, časovač, 55cm, 3x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v289_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -59715,7 +59977,7 @@ LED pásik má príkon 7 W/m, šírku 8 mm a svetelný uhol 120°, čo zabezpeč
     <VALUE><![CDATA[500]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -60241,7 +60503,7 @@ Osvetlenie Brownie zaujme nielen svojimi funkciami, ale aj vzhľadom – dekor v
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -60441,7 +60703,7 @@ Toto moderné okrúhle LED svietidlo je ideálnou voľbou na osvetlenie vonkajš
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -60524,7 +60786,7 @@ Teplota chromatickosti 2700 K zabezpečuje príjemné teplé biele svetlo, ktor�
     <VALUE><![CDATA[3000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -60782,7 +61044,7 @@ Toto 3v1 LED osvetlenie možno jednoducho inštalovať priamo na zrkadlo, na ste
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -61458,7 +61720,7 @@ LED mini panel stropný okrúhly je ideálnou voľbou pre moderné osvetlenie k�
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -61536,14 +61798,31 @@ LED stromček ponúka jednoduché ovládanie s možnosťou zapnutia, vypnutia al
   <IMAGE description="Solight LED vonkajšia dekorácia stromček, 85x LED, časovač, 68cm, 3x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v290_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vonkajšia dekorácia stromček, 85x LED, časovač, 68cm, 3x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v290_6.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
     <VALUE><![CDATA[IP44]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -61816,7 +62095,7 @@ Reflektor je vybavený vodeodolným konektorom pre rýchle a bezpečné prepojen
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -62260,7 +62539,7 @@ Diaľkový ovládač, ktorý je súčasťou balenia, umožňuje plynulé stmieva
     <VALUE><![CDATA[hnedá]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -62465,7 +62744,7 @@ Teplota chromatickosti 2700 K vytvára príjemné teplé biele svetlo, ktoré sa
     <VALUE><![CDATA[60-100 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -62870,7 +63149,7 @@ Osvetlenie 3 v 1 možno jednoducho inštalovať priamo na zrkadlo, na stenu aleb
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -62998,10 +63277,27 @@ LED reťaz ponúka tri možnosti nastavenia: zapnuté, vypnuté a časovač. Ča
   <IMAGE description="Solight vianočný stromček 45cm, 15LED, 3x AA, IP44, časovač - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v238_2.jpg?v2</IMAGE>
   <IMAGE description="Solight vianočný stromček 45cm, 15LED, 3x AA, IP44, časovač - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v238_3.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -63179,7 +63475,7 @@ LED pásik má príkon 8 W/m a životnosť až 50 000 hodín, čo zaručuje dlho
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -63317,7 +63613,16 @@ LED mestečko je napájané dvoma AAA batériami, ktoré nie sú súčasťou bal
   <IMAGE description="Solight LED vianočné mestečko s kostolom, 30x19cm, 2x AAA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v250_5.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vianočné mestečko s kostolom, 30x19cm, 2x AAA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v250_7.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -63328,7 +63633,7 @@ LED mestečko je napájané dvoma AAA batériami, ktoré nie sú súčasťou bal
     <VALUE><![CDATA[Teplá biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -63865,7 +64170,7 @@ Reflektor umožňuje jednoduché nastavenie teploty svetla pomocou vstavaného p
     <VALUE><![CDATA[30]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -64597,7 +64902,24 @@ Veniec ponúka možnosť aktivácie časovača 6 h/18 h, takže sa po šiestich 
   <IMAGE description="Solight LED vianočný veniec 3D, 150 LED, 50cm, IP44, teplá biela, časovač - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v303_2a.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vianočný veniec 3D, 150 LED, 50cm, IP44, teplá biela, časovač - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v303_3a.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Girlandy a vence]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Girlandy a vence]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[teplá biela]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -64904,7 +65226,7 @@ Teplota chromatickosti 2700 K vytvára príjemné teplé biele svetlo, ktoré sa
     <VALUE><![CDATA[E27]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[A]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -65197,7 +65519,7 @@ Toto 3 v 1 LED osvetlenie ponúka flexibilné možnosti inštalácie – možno 
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -65384,7 +65706,7 @@ LED pásik vyniká nízkym príkonom 8 W/m a vysokou životnosťou až 50 000 ho
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -65560,11 +65882,11 @@ Prívod je navrhnutý pre maximálnu záťaž. Vďaka vodiču s prierezom 2,5 mm
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálne rozlišenie]]></NAME>
+    <NAME><![CDATA[Maximálne rozlíšenie]]></NAME>
     <VALUE><![CDATA[2K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -66003,7 +66325,7 @@ LED mini panel stropný okrúhly je ideálnou voľbou pre moderné osvetlenie k�
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -66085,7 +66407,16 @@ Reťazec je navrhnutý pre maximálne pohodlie – stačí vložiť 2 x AA baté
   <IMAGE description="Solight LED vianočná retiazka červená-biela, 20x LED, 1,5m, 2xAA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v292_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vianočná retiazka červená-biela, 20x LED, 1,5m, 2xAA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v292_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -66100,7 +66431,7 @@ Reťazec je navrhnutý pre maximálne pohodlie – stačí vložiť 2 x AA baté
     <VALUE><![CDATA[Teplá biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -66368,7 +66699,7 @@ Reflektor je vyrobený z kvalitného hliníka v elegantnej čiernej farbe a vďa
     <VALUE><![CDATA[3000-6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -66446,7 +66777,7 @@ LED pásik je navinutý na 5m cievke, má šírku 12mm a bielu farbu. S príkono
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -66735,7 +67066,7 @@ Iron Oak kombinuje prírodné drevo s kvalitnými materiálmi Fe a PMMA, čo zai
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -66888,7 +67219,20 @@ Sada ponúka jednoduché ovládanie s možnosťou zapnutia, vypnutia alebo využ
   <IMAGE description="Solight sada 3 LED vianočných darčekov, 48x LED, IP44, 230V, biele prevedenie - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v304_3.jpg?v2</IMAGE>
   <IMAGE description="Solight sada 3 LED vianočných darčekov, 48x LED, IP44, 230V, biele prevedenie - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v304_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Sieťové]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -67562,7 +67906,7 @@ Súčasťou balenia je napájací adaptér s vypínačom na kábli, ktorý umož
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -68097,7 +68441,20 @@ Oceneníte možnosť aktivácie časovača 6h/18h – po zapnutí svieti hviezda
   <IMAGE description="Solight LED drevená vianočná hviezda, závesná, časovač, 65cm, 20x LED, 2x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v293_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED drevená vianočná hviezda, závesná, časovač, 65cm, 20x LED, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v293_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -68112,7 +68469,7 @@ Oceneníte možnosť aktivácie časovača 6h/18h – po zapnutí svieti hviezda
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -68426,7 +68783,7 @@ Reflektor je vyrobený z kvalitného hliníka v elegantnej čiernej farbe a vďa
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -69256,7 +69613,7 @@ Osvetlenie Woody je vyrobené z kvalitného masívneho duba, ktorý vnáša do i
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -69342,7 +69699,7 @@ Polia kombinuje elegantný vzhľad s vysokou úžitkovou hodnotou – maximálny
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -70137,7 +70494,20 @@ Dekorácia je vyrobená v kombinácii bielej a červenej farby, čo jej dodáva 
   <IMAGE description="Solight LED snehuliak, 26cm, 6x LED, IP20, 3x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v257_4.jpg?v2</IMAGE>
   <IMAGE description="Solight LED snehuliak, 26cm, 6x LED, IP20, 3x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v257_8.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -70148,7 +70518,7 @@ Dekorácia je vyrobená v kombinácii bielej a červenej farby, čo jej dodáva 
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -70488,7 +70858,7 @@ Reflektor je vyrobený z kvalitného hliníka v elegantnej čiernej farbe a vďa
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -70579,7 +70949,7 @@ Toto LED svítidlo nabízí vysoký světelný tok 3 x 265 lm při nízkém př�
     <VALUE><![CDATA[795]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -70870,7 +71240,7 @@ Kombinácia prírodného dreva, kovu a odolného PMMA zaisťuje nielen atraktív
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -70962,7 +71332,7 @@ Polia ponúka špeciálny prepínač, ktorým možno jednoducho nastaviť teplot
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -71056,7 +71426,16 @@ Dekorácia ponúka tri režimy – zapnuté, vypnuté a časovač. Časovač umo
   <IMAGE description="Solight LED 3D drevená vianočná dekorácia v ráme, 12x LED, 25cm, 2x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v306_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED 3D drevená vianočná dekorácia v ráme, 12x LED, 25cm, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v306_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -71274,7 +71653,7 @@ S príkonom iba 20 W a svetelným tokom 1500 lm ponúka svietidlo vysokú účin
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -71796,7 +72175,20 @@ Vianočná hviezda je vybavená praktickým časovačom, ktorý umožňuje nasta
   <IMAGE description="Solight LED vianočná hviezda zlatá, závesná, časovač, 60cm, 20x LED, 2x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v295_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vianočná hviezda zlatá, závesná, časovač, 60cm, 20x LED, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v295_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Počet LED diod]]></NAME>
@@ -71811,7 +72203,7 @@ Vianočná hviezda je vybavená praktickým časovačom, ktorý umožňuje nasta
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -71893,7 +72285,7 @@ Táto LED žiarovka je vyrobená z kvalitného hliníka a PC, čo zabezpečuje j
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -72329,7 +72721,7 @@ Súčasťou balenia je diaľkový ovládač, ktorým možno svetlo plynulo stmie
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -72423,7 +72815,7 @@ Woody je vybavený špeciálnym prepínačom, ktorý umožňuje jednoduché nast
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -72663,7 +73055,7 @@ Svietidlo je vyrobené z kvalitných materiálov PP+PS a spĺňa krytie IP54, č
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -73111,7 +73503,7 @@ Osvetlenie umožňuje nastaviť teplotu svetla podľa potreby – na výber je t
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -73356,14 +73748,27 @@ Dekorácia je napájaná dvoma AA batériami, ktoré nie sú súčasťou balenia
   <IMAGE description="Solight LED drevený vianočný zvonček, 9x LED, biela, 30cm, časovač, 2x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v296_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED drevený vianočný zvonček, 9x LED, biela, 30cm, časovač, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v296_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -73458,7 +73863,7 @@ Táto LED žiarovka je navrhnutá s dôrazom na dlhú životnosť až 30 000 hod
     <VALUE><![CDATA[20-60 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -73527,7 +73932,7 @@ Svetelný zdroj je vyrobený z kombinácie hliníka a PC, čo zaručuje jeho odo
     <VALUE><![CDATA[60-100 W]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -73856,7 +74261,7 @@ Corato ponúka špeciálny prepínač, ktorým možno jednoducho voliť teplotu 
     <VALUE><![CDATA[IP54]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -74132,7 +74537,7 @@ Solid Oak ponúka maximálny svetelný tok až 4200 lm a užitočný svetelný t
     <VALUE><![CDATA[hnedá]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -74325,7 +74730,7 @@ Svietidlo je vyrobené z kvalitných materiálov PP+PS a vďaka krytiu IP54 je c
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -75118,14 +75523,27 @@ Veniec je vybavený praktickým časovačom, ktorý umožňuje nastaviť automat
   <IMAGE description="Solight LED drevený vianočný veniec, 10x LED, biela, 30cm, časovač, 2x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v297_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED drevený vianočný veniec, 10x LED, biela, 30cm, časovač, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v297_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Girlandy a vence]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Girlandy a vence]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
+    <VALUE><![CDATA[Áno]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
     <VALUE><![CDATA[Teplá biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -75202,7 +75620,7 @@ LED svetelný zdroj je vyrobený z kombinácie hliníka a PC, čo zaručuje jeho
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -75643,7 +76061,7 @@ Corato ponúka možnosť nastavenia príkonu v rozmedzí 16–24–32 W a svetel
     <VALUE><![CDATA[IP54]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -76162,7 +76580,7 @@ Krytie IP65 zaručuje ochranu proti prachu a vode, takže svietidlo bez problém
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -76260,7 +76678,7 @@ Svetidlo ponúka svetelný tok 910 lm pri spotrebe len 13 W, čo zaručuje efekt
     <VALUE><![CDATA[4000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -77036,7 +77454,7 @@ Svetelný zdroj je vyrobený z kombinácie hliníka a PC, čo zaručuje vysokú 
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -77197,7 +77615,7 @@ LED trubicová žiarivka T8 je ideálnou voľbou pre moderné a úsporné osvetl
     <VALUE><![CDATA[9]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -77352,7 +77770,7 @@ Corato ponúka maximálny svetelný tok až 4200 lm so širokým uhlom svietenia
     <VALUE><![CDATA[IP54]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -77782,7 +78200,7 @@ Krytie IP65 zaručuje ochranu proti prachu a vode, takže svietidlo bez problém
     <VALUE><![CDATA[18480]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -78607,7 +79025,7 @@ Panel je vyrobený z kombinácie hliníka a PMMA, čo zaručuje dlhú životnos�
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -78796,7 +79214,7 @@ LED trubicová žiarivka T8 je ideálnou voľbou pre moderné a úsporné osvetl
     <VALUE><![CDATA[18]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -79364,7 +79782,7 @@ Inštalácia konektora je veľmi jednoduchá a zvládne ju každý bez špeciál
     <VALUE><![CDATA[Solight]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Dľžka]]></NAME>
+    <NAME><![CDATA[Dĺžka]]></NAME>
     <VALUE><![CDATA[15cm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -79946,7 +80364,7 @@ Prívod je navrhnutý pre maximálne zaťaženie 3680 W, tzn. prúdové zaťaže
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -80031,7 +80449,7 @@ Biele prevedenie s jemnou štruktúrou na čelnej strane imituje vzhľad textíl
     <VALUE><![CDATA[IP44]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -80059,7 +80477,7 @@ Biele prevedenie s jemnou štruktúrou na čelnej strane imituje vzhľad textíl
     <VALUE><![CDATA[1L74T]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -80294,7 +80712,7 @@ Tento okrúhly LED mini panel je ideálnou voľbou pre moderné osvetlenie domá
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -80362,7 +80780,7 @@ LED trubicová žiarivka T8 je ideálnou voľbou pre moderné a úsporné osvetl
     <VALUE><![CDATA[Ostatné]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -80460,7 +80878,7 @@ Diaľkový ovládač umožňuje plynulé stmievanie, zmenu teploty svetla v rozs
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -81128,7 +81546,7 @@ LED technológia garantuje životnosť až 30 000 hodín, čo znamená minimáln
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -81686,7 +82104,7 @@ Tento moderný budík kombinuje projekciu času a teploty, FM rádio (87,5–108
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -81845,11 +82263,11 @@ Biele prevedenie s jemnou štruktúrou na čelnej strane imituje vzhľad textíl
     <VALUE><![CDATA[180]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet zvončekov v balenia]]></NAME>
+    <NAME><![CDATA[Počet zvončekov v balení]]></NAME>
     <VALUE><![CDATA[1]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet tlačidiel v balenia]]></NAME>
+    <NAME><![CDATA[Počet tlačidiel v balení]]></NAME>
     <VALUE><![CDATA[2]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -81969,7 +82387,7 @@ Kombinácia hliníka a PMMA zaisťuje odolnosť a dlhú životnosť panelu, ktor
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -82837,7 +83255,7 @@ Konštrukcia svietidla umožňuje priamu montáž na strop alebo stenu bez potre
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -83089,7 +83507,7 @@ Reflektor spĺňa krytie IP65, čo znamená vysokú ochranu proti striekajúcej 
     <VALUE><![CDATA[4000]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -83684,7 +84102,7 @@ Panel je vyrobený z kvalitného hliníka a PMMA, čo zaručuje dlhú životnos�
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -83805,11 +84223,11 @@ Panel je vyrobený z kvalitného hliníka a PMMA, čo zaručuje dlhú životnos�
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálne rozlišenie]]></NAME>
+    <NAME><![CDATA[Maximálne rozlíšenie]]></NAME>
     <VALUE><![CDATA[2K (QHD)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -84347,7 +84765,7 @@ Reflektor je navrhnutý pre náročné podmienky – krytie IP65 chráni proti s
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -85098,11 +85516,11 @@ Je kompatibilná s Wifi 2,4 GHz, Androidom 5.0 a vyšším, iOS 8.0 a vyšším,
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálne rozlišenie]]></NAME>
+    <NAME><![CDATA[Maximálne rozlíšenie]]></NAME>
     <VALUE><![CDATA[2K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -85825,7 +86243,16 @@ LED reťaz ponúka jednoduché ovládanie s možnosťou zapnutia, vypnutia alebo
   <IMAGE description="Solight LED reťaz s hviezdou na vianočný strom, výška 2,1m, 212 LED, IP44 - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v308_2a.jpg?v2</IMAGE>
   <IMAGE description="Solight LED reťaz s hviezdou na vianočný strom, výška 2,1m, 212 LED, IP44 - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v308_3.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -86201,7 +86628,7 @@ Reflektor spĺňa krytie IP65, čo znamená úplnú ochranu proti prachu a strie
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -86618,7 +87045,7 @@ Svietidlo s príkonom 24 W poskytuje svetelný tok 2280 lm v neutrálnej bielej 
     <VALUE><![CDATA[3000-6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -87215,7 +87642,7 @@ Testované podľa štandardov Apple – 100 % kompatibilita a bezpečnosť<br><b
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[iPhone 12 a novější (s MagSafe)]]></VALUE>
+    <VALUE><![CDATA[iPhone 12 a novší (s MagSafe)]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
@@ -87567,7 +87994,7 @@ Svietidlo Gari je navrhnuté tak, aby odolalo aj náročnejším podmienkam – 
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -88655,7 +89082,7 @@ Konektor je vyhotovený v elegantnej bielej farbe, ktorá dokonale ladí s väč
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[230 V]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -88806,7 +89233,7 @@ Svietidlo ponúka nízku spotrebu 12 W pri vysokom svetelnom toku 1020 lm a šir
     <VALUE><![CDATA[12]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -89062,7 +89489,7 @@ Gari ponúka možnosť voľby teploty svetla pomocou špeciálneho prepínača �
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -89570,7 +89997,7 @@ Svietidlo ponúka vysoký svetelný tok 1530 lm pri spotrebe len 18 W, čo zais�
     <VALUE><![CDATA[1530]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -89734,7 +90161,7 @@ S krytím IP65 je LED osvetlenie Gari chránené proti vlhkosti a prachu, čo z 
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -90453,14 +90880,31 @@ LED reťaz je vybavený integrovaným 8-hodinovým časovačom, ktorý po uplynu
   <IMAGE description="Solight LED vonkajšia vianočná reťaz, 100LED, 10m, 3m prívod, 8 funkcií, IP44, 3x AA, studená biela - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v57-w_3.jpg?v2</IMAGE>
   <IMAGE description="Solight LED vonkajšia vianočná reťaz, 100LED, 10m, 3m prívod, 8 funkcií, IP44, 3x AA, studená biela - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v57-w_4.jpg?v2</IMAGE>
 </IMAGES>
-<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<INFORMATION_PARAMETERS>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
+    <VALUE><![CDATA[studená biela]]></VALUE>
+  </INFORMATION_PARAMETER>
+  <INFORMATION_PARAMETER>
+    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
+    <VALUE><![CDATA[Batérie]]></VALUE>
+  </INFORMATION_PARAMETER>
+</INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
     <VALUE><![CDATA[Studená biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Batériové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -90718,7 +91162,7 @@ Toto LED svietidlo ponúka vysoký svetelný tok 2380 lm pri spotrebe len 28 W, 
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -90914,7 +91358,7 @@ Toto LED svietidlo ponúka vysoký svetelný tok 2380 lm pri spotrebe len 28 W, 
     <VALUE><![CDATA[5 V DC / 300 mA adaptér alebo 3 × AAA batérie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Napájanie čidla]]></NAME>
+    <NAME><![CDATA[Napájanie snímača]]></NAME>
     <VALUE><![CDATA[2 × AAA batérie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -90922,7 +91366,7 @@ Toto LED svietidlo ponúka vysoký svetelný tok 2380 lm pri spotrebe len 28 W, 
     <VALUE><![CDATA[17 × 192 × 127 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozmery čidla]]></NAME>
+    <NAME><![CDATA[Rozmery snímača]]></NAME>
     <VALUE><![CDATA[15 × 62 × 100 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -91175,7 +91619,7 @@ Gari ponúka špeciálny prepínač, ktorým možno jednoducho nastaviť teplotu
     <VALUE><![CDATA[IP65+]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -91603,7 +92047,7 @@ Acate ponúka vysokú odolnosť proti vlhkosti s krytím IP54, čo z neho robí 
     <VALUE><![CDATA[18]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -91723,7 +92167,7 @@ Toto 3v1 LED osvetlenie možno jednoducho inštalovať priamo na zrkadlo, na ste
     <VALUE><![CDATA[12]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -91994,7 +92438,7 @@ Svetlo je vybavené integrovaným Li-Ion akumulátorom s kapacitou 600 mAh, ktor
     <VALUE><![CDATA[5 V DC / 300 mA adaptér alebo 3 × AAA batérie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Napájanie čidla]]></NAME>
+    <NAME><![CDATA[Napájanie snímača]]></NAME>
     <VALUE><![CDATA[2 × AAA batérie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -92002,7 +92446,7 @@ Svetlo je vybavené integrovaným Li-Ion akumulátorom s kapacitou 600 mAh, ktor
     <VALUE><![CDATA[17 × 192 × 127 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozmery čidla]]></NAME>
+    <NAME><![CDATA[Rozmery snímača]]></NAME>
     <VALUE><![CDATA[15 × 62 × 100 mm]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -92202,7 +92646,7 @@ Krytie IP65 zaručuje ochranu proti prachu a vode, takže svietidlo bez problém
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[D]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -92884,7 +93328,7 @@ Penley vyniká nielen svojím dizajnom, ale aj praktickosťou. S maximálnym sve
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -93077,7 +93521,7 @@ Acate ponúka vysoký svetelný tok 2160 lm pri spotrebe iba 24 W, čo zaisťuje
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -93183,7 +93627,7 @@ Reflektor je vybavený integrovanou zásuvkou (250 V, 16 A) a USB výstupom (5 V
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -93816,7 +94260,7 @@ Floco umožňuje nastaviť svetlo aj v farebných odtieňoch RGB, čo oceníte p
     <VALUE><![CDATA[biela]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -93995,7 +94439,7 @@ Tento moderný budík kombinuje bezdrôtovú nabíjačku (Qi, max. 15W), hodiny,
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -94231,7 +94675,7 @@ Reflektor je vybavený zásuvkou 250 V, 16 A a USB výstupom 5 V, 1 A, čo umož
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[F]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
@@ -94477,7 +94921,7 @@ Svietidlo je vyrobené z kvalitného PC materiálu, ktorý je odolný voči pras
     <VALUE><![CDATA[36]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[E]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -94935,7 +95379,7 @@ Larios zaujme nielen svojimi funkciami, ale aj vzhľadom – čierny dizajn s vn
     <VALUE><![CDATA[3000-6000 K]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Energetická trida]]></NAME>
+    <NAME><![CDATA[Energetická trieda]]></NAME>
     <VALUE><![CDATA[G]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
@@ -95207,7 +95651,7 @@ Tento moderný budík kombinuje bezdrôtovú nabíjačku (Qi, max. 15W), hodiny,
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájanie]]></NAME>
+    <NAME><![CDATA[Typ napájania]]></NAME>
     <VALUE><![CDATA[Sieťové]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
