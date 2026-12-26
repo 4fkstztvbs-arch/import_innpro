@@ -1,10 +1,10 @@
 {
-  "products": 31879,
-  "matched": 676,
-  "categoryChanges": 250,
+  "products": 31876,
+  "matched": 677,
+  "categoryChanges": 247,
   "nameChanges": 8,
   "descriptionChanges": 0,
-  "automaticCategoryChanges": 635,
+  "automaticCategoryChanges": 632,
   "automaticCategoryUnclassified": [
     {
       "supplier": "innpro",
@@ -161,6 +161,12 @@
   "skipped": [
     {
       "supplier": "atos",
+      "code": "ABL-17-19-029",
+      "ean": "5907695557626",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "atos",
       "code": "ATO-CRDRU3110BK",
       "ean": "5412810415625",
       "reason": "Changed name or category; needs review"
@@ -169,12 +175,6 @@
       "supplier": "atos",
       "code": "EMO3069052050",
       "ean": "8592920156506",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "atos",
-      "code": "ABL-17-19-029",
-      "ean": "5907695557626",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -593,50 +593,8 @@
     },
     {
       "supplier": "kb",
-      "code": "648000248119",
-      "ean": "4006501817204",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100001959280",
-      "ean": "4006501816214",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100000033297",
-      "ean": "4006501814098",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "648000218119",
-      "ean": "4006501831002",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "648000098119",
-      "ean": "4006501814357",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100000033320",
-      "ean": "4006501815101",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100000033292",
-      "ean": "4006501814081",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136228",
-      "ean": "4006501814708",
+      "code": "648000118119",
+      "ean": "4006501814104",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -647,20 +605,8 @@
     },
     {
       "supplier": "kb",
-      "code": "648000118119",
-      "ean": "4006501814104",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100000033310",
-      "ean": "4006501816504",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100000800044",
-      "ean": "4006501833051",
+      "code": "100002136244",
+      "ean": "4006501831071",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -671,80 +617,44 @@
     },
     {
       "supplier": "kb",
-      "code": "100001959281",
-      "ean": "4006501816900",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "460500027111",
-      "ean": "8594043288355",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136241",
-      "ean": "4006501825001",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "648000038119",
-      "ean": "4006501815149",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002102279",
-      "ean": "4006501815897",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136235",
-      "ean": "4006501816351",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136236",
-      "ean": "4006501816917",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100001319334",
-      "ean": "4006501852823",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "648000208119",
-      "ean": "4006501815163",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "648000128119",
-      "ean": "4006501814135",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
       "code": "100000461883",
       "ean": "4006501853608",
       "reason": "Changed name or category; needs review"
     },
     {
       "supplier": "kb",
-      "code": "100002136244",
-      "ean": "4006501831071",
+      "code": "100000980758",
+      "ean": "4023103140592",
       "reason": "Changed name or category; needs review"
     },
     {
       "supplier": "kb",
-      "code": "100000800045",
-      "ean": "4006501833068",
+      "code": "100002136233",
+      "ean": "4006501815408",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100001321202",
+      "ean": "4006501856661",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136243",
+      "ean": "4006501830562",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136232",
+      "ean": "4006501815392",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136234",
+      "ean": "4006501816207",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -761,44 +671,8 @@
     },
     {
       "supplier": "kb",
-      "code": "100002136234",
-      "ean": "4006501816207",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136214",
-      "ean": "4006501815347",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136233",
-      "ean": "4006501815408",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100000980758",
-      "ean": "4023103140592",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100001321202",
-      "ean": "4006501856661",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136232",
-      "ean": "4006501815392",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136243",
-      "ean": "4006501830562",
+      "code": "100002136239",
+      "ean": "4006501820075",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -809,20 +683,146 @@
     },
     {
       "supplier": "kb",
-      "code": "100002136242",
-      "ean": "4006501830401",
+      "code": "100002136236",
+      "ean": "4006501816917",
       "reason": "Changed name or category; needs review"
     },
     {
       "supplier": "kb",
-      "code": "100002136239",
-      "ean": "4006501820075",
+      "code": "648000128119",
+      "ean": "4006501814135",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100001319334",
+      "ean": "4006501852823",
       "reason": "Changed name or category; needs review"
     },
     {
       "supplier": "kb",
       "code": "648000238119",
       "ean": "4006501811516",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100000033320",
+      "ean": "4006501815101",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100000033292",
+      "ean": "4006501814081",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "648000098119",
+      "ean": "4006501814357",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "648000208119",
+      "ean": "4006501815163",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "648000248119",
+      "ean": "4006501817204",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100000033297",
+      "ean": "4006501814098",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100001959281",
+      "ean": "4006501816900",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100001959280",
+      "ean": "4006501816214",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "648000038119",
+      "ean": "4006501815149",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136228",
+      "ean": "4006501814708",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "648000218119",
+      "ean": "4006501831002",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136241",
+      "ean": "4006501825001",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136235",
+      "ean": "4006501816351",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "460500027111",
+      "ean": "8594043288355",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002102279",
+      "ean": "4006501815897",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100000033310",
+      "ean": "4006501816504",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100000800044",
+      "ean": "4006501833051",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100000800045",
+      "ean": "4006501833068",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136214",
+      "ean": "4006501815347",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136242",
+      "ean": "4006501830401",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -1517,32 +1517,8 @@
     },
     {
       "supplier": "penta",
-      "code": "65526105",
-      "ean": "8885020627510",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "5289140",
-      "ean": "",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "5578786",
-      "ean": "8594182427172",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "65526100",
-      "ean": "4895252500424",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "5578793",
-      "ean": "8594182427325",
+      "code": "6552564",
+      "ean": "8594182425338",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -1559,14 +1535,38 @@
     },
     {
       "supplier": "penta",
-      "code": "6552564",
-      "ean": "8594182425338",
+      "code": "65526100",
+      "ean": "4895252500424",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "5578793",
+      "ean": "8594182427325",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "65526105",
+      "ean": "8885020627510",
       "reason": "Changed name or category; needs review"
     },
     {
       "supplier": "penta",
       "code": "65526109",
       "ean": "8885020627596",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "5578786",
+      "ean": "8594182427172",
+      "reason": "Changed name or category; needs review"
+    },
+    {
+      "supplier": "penta",
+      "code": "54988057",
+      "ean": "8718503027630",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -1585,12 +1585,6 @@
       "supplier": "penta",
       "code": "65526111",
       "ean": "1210002613415",
-      "reason": "Changed name or category; needs review"
-    },
-    {
-      "supplier": "penta",
-      "code": "54988057",
-      "ean": "8718503027630",
       "reason": "Changed name or category; needs review"
     },
     {
@@ -3575,6 +3569,11 @@
     },
     {
       "supplier": "innpro",
+      "code": "061857",
+      "ean": "6976788020391"
+    },
+    {
+      "supplier": "innpro",
       "code": "061537",
       "ean": "6976233672816"
     },
@@ -3767,11 +3766,6 @@
       "supplier": "innpro",
       "code": "079801",
       "ean": "6971636408833"
-    },
-    {
-      "supplier": "innpro",
-      "code": "079802",
-      "ean": "6971636407645"
     },
     {
       "supplier": "innpro",

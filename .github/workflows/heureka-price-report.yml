@@ -54,12 +54,9 @@ jobs:
       - name: Process Heureka report if a newer one was uploaded
         run: node scripts/process-heureka-report.js
 
-      # Ceny sa zapíšu rovno do hotových feedov, aby ich vyzdvihol najbližší denný
-      # import. Idempotentné a bez nákupnej ceny vo feede sa nič nemení.
+      # Od 25. 12. 2026 bez HEUREKA_PRICE_OVERRIDE (Martin): krok ceny neprepisuje, nechané len ako vypínač.
       - name: Zapísať nové ceny do output/*.xml
         run: node scripts/apply-price-targets.js
-        env:
-          HEUREKA_PRICE_OVERRIDE: '1'
 
       # Po skončení Black Friday: apply-price-targets zmení PRICE_VAT, ale nie ACTION_PRICE. Reset BF
       # (idempotentný) znova vyrovná ACTION_PRICE a STANDARD_PRICE na PRICE_VAT, aby nezostala falošná akcia.

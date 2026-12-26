@@ -4,5 +4,5 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 
 | Kód | EAN | Názov | Dôvod | Referenčná cena | Nová cena | Pomer | Vzorka |
 |---|---|---|---|---:|---:|---:|---:|
-| 490400095022 | 7321422641002 | ELECTROLUX E4DHCB01 | cena mimo 8x rozsah mediánu kategórie | 351.50 € | 16.50 € | 1/21.3x | 25 |
 | 700041018980 | 4047443295231 | Xavax 111725 čistič myčky, svěží vůně | cena mimo 8x rozsah mediánu kategórie | 351.50 € | 2.90 € | 1/121.2x | 25 |
+| 490400095022 | 7321422641002 | ELECTROLUX E4DHCB01 | cena mimo 8x rozsah mediánu kategórie | 351.50 € | 16.50 € | 1/21.3x | 25 |

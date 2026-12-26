@@ -1,0 +1,75 @@
+{
+ "id": "Z-20261226-obsah-davka1",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01 (žiadna čeština/angličtina); obnova po prepise importom INNPRO",
+ "zhrnutie": "Obnova slovenských popisov Creality Hyper PLA prepísaných importom INNPRO (anglický text)",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "064730",
+   "guid": "6ffcba88-92c5-11f1-81e9-bc2411833e01",
+   "model": "Creality Hyper PLA",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064730.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064731",
+   "guid": "7006f39a-92c5-11f1-8584-bc2411833e01",
+   "model": "Creality Hyper PLA",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064731.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064732",
+   "guid": "70115bf0-92c5-11f1-805a-bc2411833e01",
+   "model": "Creality Hyper PLA",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064732.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064734",
+   "guid": "7026060e-92c5-11f1-a559-bc2411833e01",
+   "model": "Creality Hyper PLA",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064734.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064735",
+   "guid": "70307bac-92c5-11f1-b795-bc2411833e01",
+   "model": "Creality Hyper PLA",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064735.po-popis.html"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields; text bez termínov doručenia a záruky",
+ "trvanlivost": "synchronizácia dlhého popisu v importe INNPRO vypnutá 25. 12.; overiť po nočnom importe",
+ "navrat": "pôvodné hodnoty v histórii Shoptetu"
+}

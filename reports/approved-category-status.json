@@ -1,7 +1,7 @@
 {
   "minimum": 8,
-  "totalProducts": 31879,
-  "matchedRules": 1813,
+  "totalProducts": 31876,
+  "matchedRules": 1814,
   "changedProducts": 1031,
   "rejected": [
     {
@@ -927,6 +927,11 @@
     },
     {
       "supplier": "innpro",
+      "code": "064730",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "innpro",
       "code": "064731",
       "reason": "Reviewed product name changed"
     },
@@ -1817,31 +1822,10 @@
     },
     {
       "supplier": "kb",
-      "code": "210670115223",
+      "code": "100002136677",
       "reason": "Reviewed EAN changed",
-      "approvedEan": "790069388262",
-      "feedEan": "0790069388262"
-    },
-    {
-      "supplier": "kb",
-      "code": "999012815223",
-      "reason": "Reviewed EAN changed",
-      "approvedEan": "790069368189",
-      "feedEan": "0790069368189"
-    },
-    {
-      "supplier": "kb",
-      "code": "100001169950",
-      "reason": "Reviewed EAN changed",
-      "approvedEan": "790069458576",
-      "feedEan": "0790069458576"
-    },
-    {
-      "supplier": "kb",
-      "code": "100001714210",
-      "reason": "Reviewed EAN changed",
-      "approvedEan": "790069365690",
-      "feedEan": "0790069365690"
+      "approvedEan": "622356298308",
+      "feedEan": "0622356298308"
     },
     {
       "supplier": "kb",
@@ -1852,13 +1836,6 @@
     },
     {
       "supplier": "kb",
-      "code": "100002136677",
-      "reason": "Reviewed EAN changed",
-      "approvedEan": "622356298308",
-      "feedEan": "0622356298308"
-    },
-    {
-      "supplier": "kb",
       "code": "100001714209",
       "reason": "Reviewed EAN changed",
       "approvedEan": "790069388286",
@@ -1866,45 +1843,10 @@
     },
     {
       "supplier": "kb",
-      "code": "100002118859",
+      "code": "100001714210",
       "reason": "Reviewed EAN changed",
-      "approvedEan": "195949544026",
-      "feedEan": "0195949544026"
-    },
-    {
-      "supplier": "kb",
-      "code": "100001169951",
-      "reason": "Reviewed EAN changed",
-      "approvedEan": "790069458583",
-      "feedEan": "0790069458583"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136525",
-      "reason": "Reviewed EAN changed",
-      "approvedEan": "622356318235",
-      "feedEan": "0622356318235"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002135097",
-      "reason": "Reviewed EAN changed",
-      "approvedEan": "790069476020",
-      "feedEan": "0790069476020"
-    },
-    {
-      "supplier": "kb",
-      "code": "100001929938",
-      "reason": "Reviewed EAN changed",
-      "approvedEan": "790069470240",
-      "feedEan": "0790069470240"
-    },
-    {
-      "supplier": "kb",
-      "code": "100001949816",
-      "reason": "Reviewed EAN changed",
-      "approvedEan": "790069469459",
-      "feedEan": "0790069469459"
+      "approvedEan": "790069365690",
+      "feedEan": "0790069365690"
     },
     {
       "supplier": "kb",
@@ -1912,6 +1854,30 @@
       "reason": "Reviewed EAN changed",
       "approvedEan": "790069469305",
       "feedEan": "0790069469305"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136859",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002203429",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136528",
+      "reason": "Reviewed EAN changed",
+      "approvedEan": "622356279758",
+      "feedEan": "0622356279758"
+    },
+    {
+      "supplier": "kb",
+      "code": "210670105223",
+      "reason": "Reviewed EAN changed",
+      "approvedEan": "790069365676",
+      "feedEan": "0790069365676"
     },
     {
       "supplier": "kb",
@@ -1934,6 +1900,62 @@
     },
     {
       "supplier": "kb",
+      "code": "100001929938",
+      "reason": "Reviewed EAN changed",
+      "approvedEan": "790069470240",
+      "feedEan": "0790069470240"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002135097",
+      "reason": "Reviewed EAN changed",
+      "approvedEan": "790069476020",
+      "feedEan": "0790069476020"
+    },
+    {
+      "supplier": "kb",
+      "code": "100001949816",
+      "reason": "Reviewed EAN changed",
+      "approvedEan": "790069469459",
+      "feedEan": "0790069469459"
+    },
+    {
+      "supplier": "kb",
+      "code": "210670115223",
+      "reason": "Reviewed EAN changed",
+      "approvedEan": "790069388262",
+      "feedEan": "0790069388262"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002136525",
+      "reason": "Reviewed EAN changed",
+      "approvedEan": "622356318235",
+      "feedEan": "0622356318235"
+    },
+    {
+      "supplier": "kb",
+      "code": "100001169950",
+      "reason": "Reviewed EAN changed",
+      "approvedEan": "790069458576",
+      "feedEan": "0790069458576"
+    },
+    {
+      "supplier": "kb",
+      "code": "100001169951",
+      "reason": "Reviewed EAN changed",
+      "approvedEan": "790069458583",
+      "feedEan": "0790069458583"
+    },
+    {
+      "supplier": "kb",
+      "code": "100002118859",
+      "reason": "Reviewed EAN changed",
+      "approvedEan": "195949544026",
+      "feedEan": "0195949544026"
+    },
+    {
+      "supplier": "kb",
       "code": "100002078658",
       "reason": "Reviewed EAN changed",
       "approvedEan": "790069472824",
@@ -1941,27 +1963,10 @@
     },
     {
       "supplier": "kb",
-      "code": "210670105223",
+      "code": "999012815223",
       "reason": "Reviewed EAN changed",
-      "approvedEan": "790069365676",
-      "feedEan": "0790069365676"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002203429",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136528",
-      "reason": "Reviewed EAN changed",
-      "approvedEan": "622356279758",
-      "feedEan": "0622356279758"
-    },
-    {
-      "supplier": "kb",
-      "code": "100002136859",
-      "reason": "Reviewed product name changed"
+      "approvedEan": "790069368189",
+      "feedEan": "0790069368189"
     },
     {
       "supplier": "kb",
@@ -3183,6 +3188,11 @@
     },
     {
       "supplier": "penta",
+      "code": "553766",
+      "reason": "Reviewed product name changed"
+    },
+    {
+      "supplier": "penta",
       "code": "5537664",
       "reason": "Reviewed product name changed"
     },
@@ -3194,11 +3204,6 @@
     {
       "supplier": "penta",
       "code": "553768",
-      "reason": "Reviewed product name changed"
-    },
-    {
-      "supplier": "penta",
-      "code": "553766",
       "reason": "Reviewed product name changed"
     },
     {
@@ -3391,13 +3396,13 @@
     },
     {
       "path": "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač > PLA filamenty",
-      "visibleUnique": 343,
+      "visibleUnique": 344,
       "active": true,
       "parent": "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač"
     },
     {
       "path": "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač > TPU filamenty",
-      "visibleUnique": 42,
+      "visibleUnique": 43,
       "active": true,
       "parent": "3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač"
     },
@@ -3577,13 +3582,13 @@
     },
     {
       "path": "Energia a napájanie > Fotovoltaika > Solárne káble a konektory > Fotovoltaické konektory",
-      "visibleUnique": 16,
+      "visibleUnique": 17,
       "active": true,
       "parent": "Energia a napájanie > Fotovoltaika > Solárne káble a konektory"
     },
     {
       "path": "Energia a napájanie > Fotovoltaika > Solárne káble a konektory > Fotovoltaické káble",
-      "visibleUnique": 56,
+      "visibleUnique": 55,
       "active": true,
       "parent": "Energia a napájanie > Fotovoltaika > Solárne káble a konektory"
     },
@@ -3655,7 +3660,7 @@
     },
     {
       "path": "TV, audio, video a foto technika > Audio technika > Príslušenstvo k audio technike",
-      "visibleUnique": 10,
+      "visibleUnique": 12,
       "active": true,
       "parent": "TV, audio, video a foto technika > Audio technika"
     },

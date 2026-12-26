@@ -1,0 +1,63 @@
+{
+ "id": "Z-20261226-obsah-davka2",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01; obnova po prepise importom INNPRO",
+ "zhrnutie": "Obnova slovenských popisov Creality Hyper PLA (červený, modrý, sivý, biely) prepísaných importom",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "064736",
+   "guid": "703c5062-92c5-11f1-bace-bc2411833e01",
+   "model": "Creality Hyper PLA",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064736.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064737",
+   "guid": "70468a32-92c5-11f1-a050-bc2411833e01",
+   "model": "Creality Hyper PLA",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064737.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064738",
+   "guid": "7050ad5a-92c5-11f1-8cf1-bc2411833e01",
+   "model": "Creality Hyper PLA",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064738.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064739",
+   "guid": "705b0110-92c5-11f1-8c80-bc2411833e01",
+   "model": "Creality Hyper PLA",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064739.po-popis.html"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "synchronizácia popisu v importe INNPRO vypnutá 25. 12.",
+ "navrat": "história Shoptetu"
+}
