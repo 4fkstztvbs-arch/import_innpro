@@ -177,6 +177,13 @@ function tidyAttributes(html, name) {
     .replace(/(\s(?:alt|title)=)("[^"]*"|'[^']*')/gi, (a, k, v) => (/[^\x00-\x7f]|&[a-z]+;/i.test(v) && !P.isSlovak(P.unescapeHtml(v.slice(1, -1))) ? `${k}"${safe}"` : a))
     .replace(/<a\b[^>]*href="mailto:[^"]*atoselektro[^"]*"[^>]*>([\s\S]*?)<\/a>/gi, '$1');
 }
+// Odkazy do e-shopov dodávateľa (kalkulačka, magazín, kategórie) a ponuka nákupu na splátky, ktorý nemáme, do popisu nepatria.
+function dropSupplierOffers(html) {
+  return html
+    .replace(/<h[23][^>]*>(?:(?!<\/h[23]>)[\s\S])*splátk(?:(?!<\/h[23]>)[\s\S])*<\/h[23]>[\s\S]*?(?=<hr\b|<h[23]\b|$)/gi, '')
+    .replace(/[^<>.]*<a\b[^>]*href="[^"]*atoselektro\.cz[^"]*"[^>]*>(?:\s|<span[^>]*>)*(?:našom magazíne|článku)[\s\S]*?<\/a>\.?/gi, '')
+    .replace(/<a\b[^>]*href="[^"]*(?:atoselektro|hityshop)\.cz(?![^"]*\.pdf)[^"]*"[^>]*>([\s\S]*?)<\/a>/gi, (a, t) => (/kalkulacka|splatky|kliknite|&gt;&gt;/i.test(a) ? '' : t));
+}
 // Popis z webu bez obalu šablóny a bez hodnotenia; ak ho šablóna mení (odložené obrázky), vráti null.
 function liveBody(html) {
   const m = html.match(/^[\s\S]*?<div class="basic-description">([\s\S]*?)<\/div>\s*(?:<div class="(?:rating|extended)[\s\S]*)?$/);
@@ -195,11 +202,11 @@ function buildCsv(codes, feeds, lookup, live) {
     // Ak sa text na webe líši od feedu (napríklad upravené odkazy), prekladá sa text z webu.
     const text = plain(page.d) === plain(src) ? src : liveBody(page.d);
     if (!text) { skipped[code] = 'iný popis na webe'; continue; }
-    const { html, missing } = P.translateHtml(text, lookup);
+    const { html, missing } = P.translateHtml(dropSupplierOffers(text), lookup);
     if (missing.length) {
       if (text !== src) missing.forEach((t) => extra.add(t)); skipped[code] = `chýba ${missing.length} blokov`; continue; }
     if (/\bKč/.test(html)) { skipped[code] = 'cena v Kč'; continue; }
-    rows.push([code, '', page.h1, tidyAttributes(html, page.h1)].map(q).join(';'));
+    rows.push([code, '', page.h1, dropSupplierOffers(tidyAttributes(html, page.h1))].map(q).join(';'));
   }
   return { rows, skipped, extra: [...extra] };
 }
@@ -266,5 +273,5 @@ async function main() {
   fs.writeFileSync(path.join(outDir, 'zamietnute.json'), `${JSON.stringify(rejected.slice(0, 3000), null, 1)}\n`);
 }
 
-module.exports = { tidyAttributes, buildCsv, chunk, accept, missingBlocks, readFeeds, request, estimate };
+module.exports = { tidyAttributes, dropSupplierOffers, buildCsv, chunk, accept, missingBlocks, readFeeds, request, estimate };
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });
