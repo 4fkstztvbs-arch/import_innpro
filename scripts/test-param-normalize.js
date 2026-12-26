@@ -48,3 +48,9 @@ test('zástupné texty dodávateľov sa do feedu nedostanú', () => {
   const out = normalizeItem('<SHOPITEM><SHORT_DESCRIPTION>brak_long_desc</SHORT_DESCRIPTION><DESCRIPTION><div class="long_desc">\nbrak_long_desc\n</div><p>Text</p></DESCRIPTION></SHOPITEM>', { before: 0, after: 0 });
   assert.strictEqual(out, '<SHOPITEM><SHORT_DESCRIPTION></SHORT_DESCRIPTION><DESCRIPTION><p>Text</p></DESCRIPTION></SHOPITEM>');
 });
+
+test('celé české názvy a hodnoty sa nahradia prekladom, NO/NC ostáva', () => {
+  assert.strictEqual(normalizeName('Bezdrátová síť'), 'Bezdrôtová sieť');
+  assert.strictEqual(normalizeValue('Umiestnenie', 'Střední Afrika'), 'Stredná Afrika');
+  assert.strictEqual(normalizeValue('Kontakt', '1× NO/NC'), '1× NO/NC');
+});

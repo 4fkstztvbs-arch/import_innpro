@@ -1,0 +1,26 @@
+{
+ "id": "Z-20261226-parametre-sk",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "České názvy a hodnoty v tabuľkách parametrov preložené do slovenčiny, opravené pády po strojovej náhrade slov.",
+ "polozky": [
+  {
+   "typ": "produkty",
+   "kod": "feedy Atos, K+B, Innpro, Penta, Solight",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "parametre": {
+     "pred": "Stupeň krytí, Doba svícení, Dosah ovládanie",
+     "po": "Stupeň krytia, Doba svietenia, Dosah ovládania"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-27",
+  "poznamka": "Prejaví sa po nočnom importe."
+ }
+}
