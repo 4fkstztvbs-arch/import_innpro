@@ -3332,19 +3332,10 @@ Ovládanie reťaze je veľmi pohodlné – môžete využiť diaľkový ovláda�
   <IMAGE description="Solight LED 2v1 vonkajšia vianočná reťaz, gule, diaľkový ovládač, 100LED, RGB + biela, 10m+ 5m, 8 funkcií, IP44 - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v08-rgb_e.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ napájania]]></NAME>
@@ -7318,15 +7309,9 @@ Osvetlenie je napájané dvoma AA batériami, ktoré nie sú súčasťou balenia
   <IMAGE description="Solight drevený snehuliak, 4x LED, 2x AA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v233_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -13153,27 +13138,12 @@ LED reťaz ponúka 8 rôznych svetelných módov, medzi ktorými nájdete naprí
   <IMAGE description="Solight LED vianočná reťaz, 300 LED, 30m, prívod 5m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v04-m_3.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -16026,19 +15996,10 @@ LED reťaz je napájaná dvoma AA batériami, ktoré nie sú súčasťou balenia
   <IMAGE description="Solight LED reťaz vianočné gule bavlnené, 10LED, 1m, 2x AA, IP20 - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v201_5.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -16619,15 +16580,9 @@ Svietnik je vybavený časovačom 6 h/18 h, ktorý umožňuje automatické zapnu
   <IMAGE description="Solight LED drevený svietnik, 5x LED, prírodné drevo, 2x AA - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v222_2.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[LED sviečky a svietniky]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[LED sviečky a svietniky]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ napájania]]></NAME>
@@ -17569,23 +17524,11 @@ LED reťaz je vhodný na vonkajšie aj vnútorné použitie vďaka stupňu kryti
   <IMAGE description="Solight LED vonkajšia vianočná reťaz, 50LED, 5m, 8 funkcií, IP44, 3x AA, studená biela - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v53-w_a.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ napájania]]></NAME>
@@ -23547,15 +23490,9 @@ Napájanie zabezpečujú 3 x AA batérie, čo umožňuje jednoduché umiestnenie
   <IMAGE description="Solight LED vianočná reťaz, 3m, 20xLED, 3x AA, modré svetlo, zelený kábel - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v50-b_a.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -24114,27 +24051,12 @@ LED reťaz je navrhnutý na vnútorné aj vonkajšie použitie, čo zaisťuje st
   <IMAGE description="Solight LED vonkajšia vánočná reťaz, 50 LED, 50m, prívod 3m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v110-m_a.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ napájania]]></NAME>
@@ -24594,27 +24516,12 @@ LED reťaz ponúka 8 rôznych svetelných módov, medzi ktorými nájdete naprí
   <IMAGE description="Solight LED vianočná reťaz, 500 LED, 50m, prívod 5m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v05-m_5.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -30775,27 +30682,12 @@ Svetelný reťaz ponúka 8 rôznych svetelných módov, medzi ktorými nájdete 
   <IMAGE description="Solight LED vonkajšia vánočná reťaz, 200 LED, 20m, prívod 5m, 8 funkcií, časovač, IP44, studená biela - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v102-w_5.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -35797,27 +35689,12 @@ Svetelný reťaz je navrhnutý na vnútorné aj vonkajšie použitie, čo umož�
   <IMAGE description="Solight LED vonkajšia vánočná reťaz, 200 LED, 20m, prívod 5m, 8 funkcií, časovač, IP44, viacfarebný - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v102-m_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ napájania]]></NAME>
@@ -43333,15 +43210,9 @@ LED reťaz ponúka jednoduché ovládanie s možnosťou zapnutia a vypnutia, tak
   <IMAGE description="Solight LED vianočná reťaz farebné gule, 20x LED, 2m, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v273_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -46230,15 +46101,9 @@ Napájanie zabezpečujú dve bežné AA batérie, ktoré nie sú súčasťou bal
   <IMAGE description="Solight LED vianočná reťaz farebné gule, 40x LED, 4m, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v274_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ napájania]]></NAME>
@@ -52129,15 +51994,9 @@ Každá sviečka je vybavená vlastnou LED diódou a napájaná tromi batériami
   <IMAGE description="Solight sada LED sviečok, 3ks, 10/13/16cm, strieborná, 3x AAA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v286_3.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[LED sviečky a svietniky]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[LED sviečky a svietniky]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -53569,23 +53428,11 @@ Tento LED reťazec ponúka 240 LED diód v dvoch farebných variantoch – viacf
   <IMAGE description="Solight LED WIFI smart vonkajšia vianočná reťaz, 240 LED, 12m, prívod 3m, teplá biela + viacfarebný - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v12-wifi_3.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Viac farieb / prepínateľná]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Smart osvetlenie]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Viac farieb / prepínateľná]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Smart osvetlenie]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -56328,23 +56175,11 @@ Tento LED reťazec ponúka 400 LED diód v dvoch farebných variantoch – viacf
   <IMAGE description="Solight LED WIFI smart vonkajšia vianočná reťaz, 400 LED, 20m, prívod 5m, teplá biela + viacfarebný - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v13-wifi_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Viac farieb / prepínateľná]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Smart osvetlenie]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Viac farieb / prepínateľná]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Smart osvetlenie]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -59186,15 +59021,9 @@ Dedinka je napájaná dvoma AA batériami, ktoré nie sú súčasťou balenia, �
   <IMAGE description="Solight LED vianočná dedinka, 34x17cm, drevo, 4 LED, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v256_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -59533,23 +59362,11 @@ LED zvonček je vybavený jednoduchým ovládaním s možnosťou zapnutia, vypnu
   <IMAGE description="Solight LED vonkajšia dekorácia zvončeky, 100x LED, časovač, 55cm, 3x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v289_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ napájania]]></NAME>
@@ -61799,23 +61616,11 @@ LED stromček ponúka jednoduché ovládanie s možnosťou zapnutia, vypnutia al
   <IMAGE description="Solight LED vonkajšia dekorácia stromček, 85x LED, časovač, 68cm, 3x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v290_6.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -63278,23 +63083,11 @@ LED reťaz ponúka tri možnosti nastavenia: zapnuté, vypnuté a časovač. Ča
   <IMAGE description="Solight vianočný stromček 45cm, 15LED, 3x AA, IP44, časovač - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v238_3.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Typ napájania]]></NAME>
@@ -63614,15 +63407,9 @@ LED mestečko je napájané dvoma AAA batériami, ktoré nie sú súčasťou bal
   <IMAGE description="Solight LED vianočné mestečko s kostolom, 30x19cm, 2x AAA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v250_7.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -64903,23 +64690,11 @@ Veniec ponúka možnosť aktivácie časovača 6 h/18 h, takže sa po šiestich 
   <IMAGE description="Solight LED vianočný veniec 3D, 150 LED, 50cm, IP44, teplá biela, časovač - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v303_3a.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Girlandy a vence]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Girlandy a vence]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -66408,15 +66183,9 @@ Reťazec je navrhnutý pre maximálne pohodlie – stačí vložiť 2 x AA baté
   <IMAGE description="Solight LED vianočná retiazka červená-biela, 20x LED, 1,5m, 2xAA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v292_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -67220,19 +66989,10 @@ Sada ponúka jednoduché ovládanie s možnosťou zapnutia, vypnutia alebo využ
   <IMAGE description="Solight sada 3 LED vianočných darčekov, 48x LED, IP44, 230V, biele prevedenie - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v304_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -68442,19 +68202,10 @@ Oceneníte možnosť aktivácie časovača 6h/18h – po zapnutí svieti hviezda
   <IMAGE description="Solight LED drevená vianočná hviezda, závesná, časovač, 65cm, 20x LED, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v293_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -70495,19 +70246,10 @@ Dekorácia je vyrobená v kombinácii bielej a červenej farby, čo jej dodáva 
   <IMAGE description="Solight LED snehuliak, 26cm, 6x LED, IP20, 3x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v257_8.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -71427,15 +71169,9 @@ Dekorácia ponúka tri režimy – zapnuté, vypnuté a časovač. Časovač umo
   <IMAGE description="Solight LED 3D drevená vianočná dekorácia v ráme, 12x LED, 25cm, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v306_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -72176,19 +71912,10 @@ Vianočná hviezda je vybavená praktickým časovačom, ktorý umožňuje nasta
   <IMAGE description="Solight LED vianočná hviezda zlatá, závesná, časovač, 60cm, 20x LED, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v295_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Počet LED diod]]></NAME>
@@ -73749,19 +73476,10 @@ Dekorácia je napájaná dvoma AA batériami, ktoré nie sú súčasťou balenia
   <IMAGE description="Solight LED drevený vianočný zvonček, 9x LED, biela, 30cm, časovač, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v296_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
@@ -75524,19 +75242,10 @@ Veniec je vybavený praktickým časovačom, ktorý umožňuje nastaviť automat
   <IMAGE description="Solight LED drevený vianočný veniec, 10x LED, biela, 30cm, časovač, 2x AA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v297_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Girlandy a vence]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Girlandy a vence]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>
@@ -86244,15 +85953,9 @@ LED reťaz ponúka jednoduché ovládanie s možnosťou zapnutia, vypnutia alebo
   <IMAGE description="Solight LED reťaz s hviezdou na vianočný strom, výška 2,1m, 212 LED, IP44 - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v308_3.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -90881,23 +90584,11 @@ LED reťaz je vybavený integrovaným 8-hodinovým časovačom, ktorý po uplynu
   <IMAGE description="Solight LED vonkajšia vianočná reťaz, 100LED, 10m, 3m prívod, 8 funkcií, IP44, 3x AA, studená biela - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v57-w_4.jpg?v2</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farva svetla]]></NAME>

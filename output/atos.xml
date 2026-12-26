@@ -129108,27 +129108,12 @@ barva drátu: měděná<br />barva světla: teplá bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční nano řetěz měděný, 4 m, venkovní i vnitřní, teplá bílá, časovač - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021087.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -129278,27 +129263,12 @@ barva drátu: zelená<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční nano řetěz zelený, 4 m, venkovní i vnitřní, teplá bílá, časovač - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021156.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -130039,27 +130009,12 @@ barva drátu: stříbrná<br />barva světla: studená bílá<br />časovač: an
   <IMAGE description="LED vánoční nano řetěz, 1,9 m, 2x AA, vnitřní, studená bílá, časovač - obrázok 12">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021285.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -130209,27 +130164,12 @@ barva drátu: stříbrná<br />barva světla: studená bílá<br />časovač: an
   <IMAGE description="LED vánoční nano řetěz – ježek, 2,4 m, 3x AA, vnitřní, studená bílá, časovač - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021297.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -130378,27 +130318,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční nano řetěz zelený, 4 m, venkovní i vnitřní, multicolor, časovač - obrázok 12">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021274.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -130546,27 +130471,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční nano řetěz zelený, 7,5 m, venkovní i vnitřní, multicolor, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021317.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -130717,27 +130627,12 @@ barva drátu: transparentní<br />barva světla: teplá bílá<br />časovač: a
   <IMAGE description="LED vánoční rampouchy, 5 m, venkovní i vnitřní, teplá bílá, ovladač, programy, časovač - obrázok 14">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021422.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svetelné cencúle]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svetelné cencúle]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -130894,23 +130789,11 @@ barva drátu: zelená<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční rampouchy, 3,6 m, venkovní i vnitřní, teplá bílá, programy - obrázok 14">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021448.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svetelné cencúle]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svetelné cencúle]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -131098,27 +130981,12 @@ barva drátu: černá<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční řetěz – ježek, 8 m, venkovní i vnitřní, teplá bílá, časovač - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021460.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -131271,27 +131139,12 @@ barva drátu: černá<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz – ježek, 6 m, venkovní i vnitřní, studená bílá, časovač - obrázok 10">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425022104.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -142538,11 +142391,8 @@ Stylová lucerna v bílé barvě, zdobená&nbsp;&nbsp;&nbsp;<strong>Vánoční m
   <IMAGE description="LED vánoční lucerna bílá Ruhhy 26753 - obrázok 18">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies441254382.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[LED sviečky a svietniky]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[LED sviečky a svietniky]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -142646,11 +142496,8 @@ Stylová měděná lucerna zdobená&nbsp;&nbsp; <strong>Vánoční motivy</stron
   <IMAGE description="LED vánoční lucerna měděná Ruhhy 26754 - obrázok 18">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies441254399.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[LED sviečky a svietniky]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[LED sviečky a svietniky]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -228816,23 +228663,11 @@ barva drátu: neuvádí se<br />barva světla: teplá bílá<br />časovač: ne<
   <IMAGE description="LED vánoční sněhulák svítící, 25 cm, 3x AA, vnitřní, teplá bílá - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230570546.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Príkon]]></NAME>
@@ -250383,27 +250218,12 @@ barva drátu: zelená<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční nano řetěz zelený, 7,5 m, venkovní i vnitřní, teplá bílá, časovač - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021168.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -250583,27 +250403,12 @@ barva drátu: měděná<br />barva světla: teplá bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční nano řetěz měděný, 0,9 m, 2x AA, vnitřní, teplá bílá, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021121.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -250753,27 +250558,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční nano řetěz zelený, 7,5 m, venkovní i vnitřní, studená bílá, časovač - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021252.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -251494,27 +251284,12 @@ barva drátu: stříbrná<br />barva světla: studená bílá<br />časovač: an
   <IMAGE description="LED vánoční nano řetěz stříbrný, 0,9 m, 2x AA, vnitřní, studená bílá, časovač - obrázok 12">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021263.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -251662,27 +251437,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční nano řetěz zelený, 15 m, venkovní i vnitřní, multicolor, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021307.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -299751,23 +299511,11 @@ barva drátu: černá<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz – ježek, 7,2 m, venkovní i vnitřní, studená bílá, programy - obrázok 10">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230569797.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -299919,27 +299667,12 @@ barva drátu: černá<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz, 5,6 m, 3x AA, venkovní i vnitřní, studená bílá, časovač - obrázok 9">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230569342.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -336164,27 +335897,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 8 m, venkovní i vnitřní, studená bílá,programy,časovač">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ien601611.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -336378,27 +336096,12 @@ barva drátu: zelená<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční řetěz, 8 m, venkovní i vnitřní, teplá bílá, programy, časovač - obrázok 12">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies421409703.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -493194,23 +492897,11 @@ barva drátu: neuvádí se<br />barva světla: teplá bílá<br />časovač: ne<
   <IMAGE description="LED vánoční závěs – hvězdy, 185x105 cm, vnitřní, teplá bílá - obrázok 7">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230569622.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svetelné závesy]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svetelné závesy]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Príkon]]></NAME>
@@ -493493,27 +493184,12 @@ barva drátu: černá<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz, 8,4 m, 3x AA, venkovní i vnitřní, studená bílá, Kaltweiß, časovač - obrázok 9">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230567588.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -704059,23 +703735,11 @@ barva drátu: neuvádí se<br />barva světla: teplá bílá<br />časovač: ne<
   <IMAGE description="LED vánoční sněhulák sedící, 31 cm, 3x AA, vnitřní, teplá bílá - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230570117.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Príkon]]></NAME>
@@ -783379,23 +783043,11 @@ barva drátu: transparentní<br />barva světla: teplá bílá<br />časovač: a
   <IMAGE description="LED vánoční nano řetěz – záclona, 1,7x1,5 m, venkovní i vnitřní, teplá bílá, programy - obrázok 12">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230565493.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svetelné závesy]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svetelné závesy]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -800889,23 +800541,11 @@ barva drátu: černá<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční řetěz – ježek, 7,2 m, venkovní i vnitřní, teplá bílá, programy - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230565963.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -801080,27 +800720,12 @@ záruční doba: 2 roky<br />
   <IMAGE description="LED vánoční řetěz, 2,8 m, 3x AA, venkovní i vnitřní, studená bílá, časovač - obrázok 9">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230569574.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -809581,23 +809206,11 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ne<br 
   <IMAGE description="LED vánoční řetěz – šišky, 9,8 m, venkovní i vnitřní, studená bílá, programy - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230568908.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -822886,27 +822499,12 @@ barva drátu: zelená<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 20 m, venkovní i vnitřní, teplá bílá, programy,časovač">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ien601610.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -830198,27 +829796,12 @@ barva drátu: neuvádí se<br />barva světla: teplá bílá<br />časovač: ano
   <IMAGE description="LED vánoční girlanda – zlaté koule s hvězdami, 1,9 m, 2x AA, vnitřní, teplá bílá, časovač - obrázok 9">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies230570502.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Girlandy a vence]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Girlandy a vence]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -839888,27 +839471,12 @@ barva drátu: zelená<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční řetěz, 12 m, venkovní i vnitřní, teplá bílá, programy, časovač - obrázok 12">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies421409714.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -906708,27 +906276,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz, 8 m, venkovní i vnitřní, studená bílá, programy, časovač - obrázok 2">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies421924950.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -907167,27 +906720,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 20 m, venkovní i vnitřní, multicolor, programy,časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies423196665.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -908129,27 +907667,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz, 18 m, venkovní i vnitřní, studená bílá, programy, časovač - obrázok 14">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies421924976.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -930452,11 +929975,8 @@ Stylová stříbrná lucerna zdobená&nbsp;&nbsp;&nbsp;<strong>Vánoční motivy
   <IMAGE description="LED vánoční lucerna stříbrná Ruhhy 26755 - obrázok 17">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies441254390.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[LED sviečky a svietniky]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[LED sviečky a svietniky]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -930561,11 +930081,8 @@ Tato stylová červená lucerna zdobená&nbsp;<strong>vánočními motivy</stron
   <IMAGE description="LED vánoční lucerna červená Ruhhy 26752 - obrázok 19">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies441254409.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[LED sviečky a svietniky]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[LED sviečky a svietniky]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Značka]]></NAME>
@@ -970374,27 +969891,12 @@ barva drátu: měděná<br />barva světla: teplá bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční nano řetěz, 1,9 m, 2x AA, vnitřní, teplá bílá, časovač - obrázok 12">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021144.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -999821,27 +999323,12 @@ barva drátu: transparentní<br />barva světla: teplá bílá<br />časovač: a
   <IMAGE description="LED vánoční girlanda - jmelí, 1,5 m, 3x AA, vnitřní, teplá bílá, časovač - obrázok 9">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies420125190.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Girlandy a vence]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Girlandy a vence]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Vstupné napätie]]></NAME>
@@ -1001697,27 +1001184,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční řetěz, 4 m, venkovní i vnitřní, multicolor, programy, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies423196605.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1001916,27 +1001388,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční řetěz, 8 m, venkovní i vnitřní, multicolor, programy, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies423196615.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1002135,27 +1001592,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční řetěz, 24 m, venkovní i vnitřní, multicolor, programy, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies423196625.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1002657,27 +1002099,12 @@ barva drátu: –<br />barva světla: teplá bílá<br />časovač: ano<br />dá
   <IMAGE description="LED vánoční skleněná koule – zlatá, 15 cm, 3x AA, vnitřní, teplá bílá, časovač - obrázok 8">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies423453747.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svietiace dekorácie]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba drôtu]]></NAME>
@@ -1041346,27 +1040773,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční nano řetěz zelený, 4 m, venkovní i vnitřní, studená bílá, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021240.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -1041516,27 +1040928,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční nano řetěz zelený, 15 m, venkovní i vnitřní, studená bílá, časovač - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021230.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -1041687,27 +1041084,12 @@ barva drátu: stříbrná<br />barva světla: multicolor<br />časovač: ano<br 
   <IMAGE description="LED vánoční nano řetěz, 1,9 m, 2x AA, vnitřní, multicolor, časovač - obrázok 14">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021330.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -1043725,27 +1043107,12 @@ barva drátu: černá<br />barva světla: studená/teplá bílá<br />časovač:
   <IMAGE description="LED vánoční řetěz, 8 m, venkovní i vnitřní, teplá/studená bílá, časovač - obrázok 10">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425022038.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Viac farieb / prepínateľná]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Viac farieb / prepínateľná]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -1043910,27 +1043277,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 8 m, venkovní i vnitřní, multicolor, časovač - obrázok 9">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425022336.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -1069061,27 +1068413,12 @@ barva drátu: stříbrná<br />barva světla: teplá bílá<br />časovač: ano<
   <IMAGE description="LED vánoční nano řetěz – ježek, 2,4 m, 3x AA, vnitřní, teplá bílá, časovač - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021180.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -1069231,27 +1068568,12 @@ barva drátu: stříbrná<br />barva světla: studená bílá<br />časovač: an
   <IMAGE description="LED vánoční nano řetěz stříbrný, 10 m, venkovní i vnitřní, studená bílá, časovač - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021208.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -1069399,27 +1068721,12 @@ barva drátu: stříbrná<br />barva světla: studená bílá<br />časovač: an
   <IMAGE description="LED vánoční nano řetěz stříbrný, 4 m, venkovní i vnitřní, studená bílá, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021218.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Mikro LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Mikro LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -1069567,27 +1068874,12 @@ barva drátu: černá<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční řetěz, 2,8 m, 3x AA, venkovní i vnitřní, teplá bílá, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021409.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Batérie]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Dĺžka prívodu]]></NAME>
@@ -1069754,27 +1069046,12 @@ barva drátu: černá<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční řetěz – ježek, 6 m, venkovní i vnitřní, teplá bílá, časovač - obrázok 12">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425022095.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -1069931,23 +1069208,11 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ne<br 
   <IMAGE description="LED vánoční rampouchy, 10 m, venkovní i vnitřní, studená bílá, programy - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021569.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svetelné cencúle]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svetelné cencúle]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Rozmery]]></NAME>
@@ -1070106,27 +1069371,12 @@ barva drátu: transparentní<br />barva světla: studená bílá<br />časovač:
   <IMAGE description="LED vánoční rampouchy, 5 m, venkovní i vnitřní, studená bílá, ovladač, programy, časovač - obrázok 16">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021557.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svetelné cencúle]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svetelné cencúle]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -1070282,23 +1069532,11 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ne<br 
   <IMAGE description="LED vánoční rampouchy, 3,6 m, venkovní i vnitřní, studená bílá, programy - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021590.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Svetelné cencúle]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svetelné cencúle]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -1070454,27 +1069692,12 @@ barva drátu: černá<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz – ježek, 8 m, venkovní i vnitřní, studená bílá, časovač - obrázok 13">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies425021623.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Životnosť]]></NAME>
@@ -1089101,27 +1088324,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 20 m, venkovní i vnitřní,studená bílá,programy,časovač">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ien601612.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1089304,27 +1088512,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 30 m, venkovní i vnitřní,studená bílá,programy,časovač">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ien601613.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1089507,27 +1088700,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 48 m, venkovní i vnitřní,studená bílá,programy,časovač">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ien601614.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1089710,27 +1088888,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 8 m, venkovní i vnitřní, multicolor, programy, časovač">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ien601615.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1090246,27 +1089409,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční řetěz, 18 m, venkovní i vnitřní, multicolor, programy, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies421409745.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1090465,27 +1089613,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční řetěz, 50 m, venkovní i vnitřní, multicolor, programy, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies421409755.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1129592,27 +1128725,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz, 4 m, venkovní i vnitřní, studená bílá, programy, časovač - obrázok 2">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies421924949.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1132878,27 +1131996,12 @@ barva drátu: zelená<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 8 m, venkovní i vnitřní, teplá bílá, programy, časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies423196635.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1133091,27 +1132194,12 @@ barva drátu: zelená<br />barva světla: teplá bílá<br />časovač: ano<br /
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 48 m, venkovní i vnitřní, teplá bílá, programy,časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies423196655.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[teplá biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Teplá biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1133307,27 +1132395,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz, 12 m, venkovní i vnitřní, studená bílá, programy, časovač - obrázok 14">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies421924963.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1191007,27 +1190080,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz, 24 m, venkovní i vnitřní, studená bílá, programy, časovač - obrázok 12">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies421924987.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1191229,27 +1190287,12 @@ barva drátu: zelená<br />barva světla: studená bílá<br />časovač: ano<br
   <IMAGE description="LED vánoční řetěz, 50 m, venkovní i vnitřní, studená bílá, programy, časovač - obrázok 14">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies421925000.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[studená biela]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Studená biela]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1191928,27 +1190971,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 30 m, venkovní i vnitřní, multicolor, programy,časovač - obrázok 12">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies423196676.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
@@ -1192141,27 +1191169,12 @@ barva drátu: zelená<br />barva světla: multicolor<br />časovač: ano<br />d�
   <IMAGE description="LED vánoční cherry řetěz – kuličky, 48 m, venkovní i vnitřní, multicolor, programy,časovač - obrázok 11">https://atos-image-proxy.dt7vy7byn2.workers.dev/x_ies423196686.jpg</IMAGE>
 </IMAGES>
 <INFORMATION_PARAMETERS>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Druh vianočného osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vianočné LED reťaze]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Použitie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Farba vianočného svetla]]></NAME>
-    <VALUE><![CDATA[Farebné / RGB]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Časovač osvetlenia]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </INFORMATION_PARAMETER>
-  <INFORMATION_PARAMETER>
-    <NAME><![CDATA[Napájanie osvetlenia]]></NAME>
-    <VALUE><![CDATA[Sieťové]]></VALUE>
-  </INFORMATION_PARAMETER>
-</INFORMATION_PARAMETERS>
+  
+  
+  
+  
+  
+<INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Vianočné LED reťaze]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Použitie osvetlenia]]></NAME><VALUE><![CDATA[Vonkajšie aj vnútorné]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Farba vianočného svetla]]></NAME><VALUE><![CDATA[Farebné / RGB]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Časovač osvetlenia]]></NAME><VALUE><![CDATA[Áno]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Sieťové]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie funkcie]]></NAME>
