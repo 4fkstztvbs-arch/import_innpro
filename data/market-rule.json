@@ -1,6 +1,6 @@
 {
   "_comment": "Pravidlo cien podľa trhu (Martin 2026-12-25). enabled=false = nič sa nepíše. Podlaha = nákupná cena s DPH + floorMarkupPct (tvrdé minimum 5 %). Prvý týždeň (Martin schválil 25. 12.): len znižovanie, zvyšovanie len pre produkty zo zoznamu data/market-raise-allowlist.csv (aspoň 3 kliky za 28 dní), podlaha 8 %.",
-  "enabled": false,
+  "enabled": true,
   "floorMarkupPct": 8,
   "maxDailyPct": 5,
   "minDaysBetweenChanges": 3,

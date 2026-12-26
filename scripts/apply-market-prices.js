@@ -1,7 +1,7 @@
 'use strict';
 // Ostrý zápis pravidla cien podľa trhu do output/<dodávateľ>.xml (volá finalize-feed).
 // Bez data/market-rule.json "enabled": true nerobí nič. Stav (naposledy použitá cena a deň zmeny)
-// je v data/market-price-state.json a commituje ho workflow ako súčasť výstupu.
+// je v data/market-state/<dodávateľ>.json a commituje ho workflow ako súčasť výstupu.
 // Usage: node scripts/apply-market-prices.js --xml=output/kb.xml [--nasucho]
 const fs = require('fs');
 const path = require('path');
@@ -12,7 +12,8 @@ const XML = arg('xml'); const NASUCHO = process.argv.includes('--nasucho');
 if (!XML) { console.error('Chýba --xml'); process.exit(1); }
 if (!L.RULE.enabled) { console.log('Pravidlo cien podľa trhu je vypnuté (data/market-rule.json).'); process.exit(0); }
 const BENCH = path.join(L.ROOT, 'data', 'market-benchmark.csv');
-const STATE = path.join(L.ROOT, 'data', 'market-price-state.json');
+// Stav je zvlášť pre každý feed, aby súbežné syncy dodávateľov nemali konflikty pri commite.
+const STATE = path.join(L.ROOT, 'data', 'market-state', `${path.basename(XML, '.xml')}.json`);
 const bench = L.loadBench(BENCH);
 const allow = L.loadList(path.join(L.ROOT, 'data', 'market-raise-allowlist.csv'));
 const locks = L.loadLocks();
@@ -45,4 +46,4 @@ const out = xml.replace(/<SHOPITEM>([\s\S]*?)<\/SHOPITEM>/g, (whole, body) => {
 });
 function replace(whole, price) { return whole.replace(/<PRICE_VAT>.*?<\/PRICE_VAT>/, `<PRICE_VAT>${price.toFixed(2)}</PRICE_VAT>`); }
 console.log(`${XML}: znížené ${cnt.zniz}, zvýšené ${cnt.zvys}, držané podľa stavu ${cnt.drzi}${NASUCHO ? ' (nasucho, nezapísané)' : ''}`);
-if (!NASUCHO) { fs.writeFileSync(XML, out); fs.writeFileSync(STATE, JSON.stringify(state)); }
+if (!NASUCHO) { fs.writeFileSync(XML, out); fs.mkdirSync(path.dirname(STATE), { recursive: true }); fs.writeFileSync(STATE, JSON.stringify(state)); }

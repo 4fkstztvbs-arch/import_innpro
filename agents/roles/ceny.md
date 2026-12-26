@@ -22,7 +22,7 @@ Martin schválil, aby sa ceny menili automaticky podľa pravidla bez schvaľovan
 - Produkt bez platnej nákupnej ceny sa vynechá.
 - Referencia trhu = štandardná cena Googlu z Merchant Center. Naša cena nad referenciou o viac ako 1 % sa znižuje smerom k nej, nikdy pod podlahu. Naša cena pod referenciou o viac ako 5 % sa zvyšuje smerom k nej (najvyššia marža, pri ktorej sme stále lacnejší než štandard). V pásme medzi tým sa nemení nič.
 - Prvý týždeň (Martin 25. 12.): len znižovanie; zvyšovanie len pre produkty zo zoznamu `data/market-raise-allowlist.csv` (aspoň 3 kliky za 28 dní), podlaha 8 % (tvrdé minimum 5 %). Nastavenie a vypínač sú v `data/market-rule.json` (`enabled`).
-- Zápis robí `scripts/apply-market-prices.js` vo `finalize-feed` pri každom sync dodávateľa; stav (naposledy použitá cena) je v `data/market-price-state.json`. Referencia je `data/market-benchmark.csv` (offer ID a štandardná cena Googlu, len verejné údaje).
+- Zápis robí `scripts/apply-market-prices.js` vo `finalize-feed` pri každom sync dodávateľa; stav (naposledy použitá cena) je v `data/market-state/<dodávateľ>.json`. Referencia je `data/market-benchmark.csv` (offer ID a štandardná cena Googlu, len verejné údaje).
 - Denný limit zmeny: najviac 5 % ceny za deň na produkt, ďalšia zmena toho istého produktu najskôr po 3 dňoch. Limity sú v `config.json` (`limity.ceny*`) a vie ich zmeniť Martin.
 - Zamknuté ceny (`data/price-locks.json`), akcie a výpredaje z InnPro sa nemenia.
 - Pôvodné ceny sa pred každou zmenou uložia do `/mnt/project-files/eshop-agents/changes/ceny/RRRR-MM-DD-povodne.csv`, aby sa dal stav vrátiť.
