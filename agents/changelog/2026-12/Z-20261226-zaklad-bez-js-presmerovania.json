@@ -1,0 +1,140 @@
+{
+ "id": "Z-20261226-zaklad-bez-js-presmerovania",
+ "datum": "2026-12-26",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "Podľa auditu dizajnu: pätička a text úvodu sú aj v základnej verzii stránky bez JavaScriptu, deväť starých adries vedie na presnú kategóriu namiesto Auto-moto.",
+ "polozky": [
+  {
+   "typ": "nastavenie",
+   "kod": "menu-informacie",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "odkazy v pätičke": {
+     "pred": "6 odkazov",
+     "po": "doplnené Vrátenie a reklamácie, Odstúpenie od zmluvy, Reklamačné podmienky, Zákonná záruka, O nás, Predávané značky"
+    }
+   }
+  },
+  {
+   "typ": "nastavenie",
+   "kod": "titulna-strana",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "uvítací text": {
+     "pred": "Domáca elektronika, ktorej môžete dôverovať",
+     "po": "Technika, s ktorou vám vieme aj poradiť."
+    },
+    "popis": {
+     "pred": "starý uvítací text (záloha zaloha-2026-12-26-uvod-paticka)",
+     "po": "text zhodný s novým úvodom, údaje o predajni a odkazy"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "bezdrotove-adaptery-carplay",
+   "url": "https://www.premiumstore.sk/bezdrotove-adaptery-carplay/",
+   "polia": {
+    "cieľ": {
+     "pred": "/auto-moto/",
+     "po": "/adaptery-carplay-a-android-auto/"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "videorekordery",
+   "url": "https://www.premiumstore.sk/videorekordery/",
+   "polia": {
+    "cieľ": {
+     "pred": "/auto-moto/",
+     "po": "/elektronika-do-auta-kamery-do-auta/"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "videorekordery-2",
+   "url": "https://www.premiumstore.sk/videorekordery-2/",
+   "polia": {
+    "cieľ": {
+     "pred": "/auto-moto/",
+     "po": "/elektronika-do-auta-kamery-do-auta/"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "drziaky-telefonov",
+   "url": "https://www.premiumstore.sk/drziaky-telefonov/",
+   "polia": {
+    "cieľ": {
+     "pred": "/auto-moto/",
+     "po": "/drziaky-telefonu-do-auta/"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "nabijacky-do-auta-2",
+   "url": "https://www.premiumstore.sk/nabijacky-do-auta-2/",
+   "polia": {
+    "cieľ": {
+     "pred": "/auto-moto/",
+     "po": "/nabijacky-a-zasuvky-do-auta/"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "nosice-bicyklov",
+   "url": "https://www.premiumstore.sk/nosice-bicyklov/",
+   "polia": {
+    "cieľ": {
+     "pred": "/auto-moto/",
+     "po": "/nosice-kol/"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "stresni-nosice",
+   "url": "https://www.premiumstore.sk/stresni-nosice/",
+   "polia": {
+    "cieľ": {
+     "pred": "/auto-moto/",
+     "po": "/nosice-kol/"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "pricne-nosniky",
+   "url": "https://www.premiumstore.sk/pricne-nosniky/",
+   "polia": {
+    "cieľ": {
+     "pred": "/auto-moto/",
+     "po": "/nosice-kol/"
+    }
+   }
+  },
+  {
+   "typ": "presmerovanie",
+   "kod": "startovacie-kable",
+   "url": "https://www.premiumstore.sk/startovacie-kable/",
+   "polia": {
+    "cieľ": {
+     "pred": "/auto-moto/",
+     "po": "/autobaterie-nabijacky-a-startovacie-boxy/"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-26",
+  "poznamka": "Pätička, text a všetkých deväť presmerovaní overené v HTML živého webu."
+ }
+}
