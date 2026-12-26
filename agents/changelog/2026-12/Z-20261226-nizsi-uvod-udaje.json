@@ -1,0 +1,34 @@
+{
+ "id": "Z-20261226-nizsi-uvod-udaje",
+ "datum": "2026-12-26",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Martin schválil verziu 3 náhľadu: nižší úvod homepage a kategórií, hlavné údaje a otázka pod blokom nákupu, menej prázdneho miesta nad popisom a na mobile viditeľne posuvné menu príbuzných kategórií.",
+ "polozky": [
+  {
+   "typ": "sablona",
+   "kod": "assets/ux/dizajn-2027/dizajn.js, dizajn.css",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "úvod homepage a kategórie": {
+     "pred": "vysoký úvod, kategórie a výrobky až pod prvou obrazovkou",
+     "po": "nižší úvod, kategórie a výrobky vyššie"
+    },
+    "stránka výrobku": {
+     "pred": "údaje a kompatibilita nad blokom nákupu",
+     "po": "najviac tri údaje, odkaz na kompatibilitu a otázka k výrobku pod blokom nákupu; fotka sa výškou prispôsobí"
+    },
+    "kategórie na mobile": {
+     "pred": "posuvný pás bez označenia",
+     "po": "nadpis s počtom, šípka a stratený okraj, aktuálna kategória sa neopakuje"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-26",
+  "poznamka": "Skúška s novými súbormi nad živým webom na mobile, tablete a počítači bez chýb. Po nasadení overiť na webe."
+ }
+}

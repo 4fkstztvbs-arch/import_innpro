@@ -406,7 +406,7 @@
     if (rozc) { ob.parentNode.insertBefore(uzol('<div class="d7-w d7-rozc"></div>'), ob); $('.d7-rozc').appendChild(rozc); }
     else {
       /* príbuzné kategórie: podkategórie, inak susedné kategórie; na počítači z bočného stromu, na mobile z menu */
-      var z = [], tu = location.pathname.replace(/strana-\d+\/$/, ''), li = $('#categories li.active');
+      var z = [], podk = false, tu = location.pathname.replace(/strana-\d+\/$/, ''), li = $('#categories li.active');
       var pod = li && $(':scope > ul', li), zoz = pod && pod.children.length ? pod : li && li.parentNode;
       if (zoz) {
         if (zoz === pod) z.push([txt(h1), tu]);
@@ -414,14 +414,19 @@
       } else {
         (function hladaj(uz) {
           return uz.some(function (u) {
-            if (cesta(u.h) === tu) { z = (u.d.length ? [u].concat(u.d) : uz).map(function (x) { return [x.t, cesta(x.h)]; }); return true; }
+            if (cesta(u.h) === tu) { podk = !!u.d.length; z = (u.d.length ? [u].concat(u.d) : uz).map(function (x) { return [x.t, cesta(x.h)]; }); return true; }
             return hladaj(u.d);
           });
         })(stromKat());
       }
       z = z.map(function (x) { return [x[0], x[1], x[1] === tu]; });
       z.sort(function (a, b) { return b[2] - a[2]; });
-      if (z.length > 1) ob.parentNode.insertBefore(uzol('<nav class="d7-w d7-cip" aria-label="Príbuzné kategórie">' + z.slice(0, 12).map(function (x) { return '<a href="' + esc(x[1]) + '"' + (x[2] ? ' aria-current="page"' : '') + '>' + esc(x[0]) + '</a>'; }).join('') + '</nav>'), ob);
+      if (z.length > 1) {
+        var nz = zoz ? zoz === pod : podk, poc = z.filter(function (x) { return !x[2]; }).length;
+        var pas = uzol('<div class="d7-pas"><p class="d7-pas-n">' + (nz ? 'Podkategórie' : 'Príbuzné kategórie') + (z.length > 12 ? '' : ' (' + poc + ')') + '</p><nav class="d7-w d7-cip" aria-label="' + (nz ? 'Podkategórie' : 'Príbuzné kategórie') + '">' + z.slice(0, 12).map(function (x) { return '<a href="' + esc(x[1]) + '"' + (x[2] ? ' aria-current="page"' : '') + '>' + esc(x[0]) + '</a>'; }).join('') + '</nav><button type="button" class="d7-pas-d" aria-label="Posunúť na ďalšie kategórie" hidden><span>' + ik('vpravo', 18) + '</span></button></div>');
+        ob.parentNode.insertBefore(pas, ob);
+        posuvnik($('.d7-cip', pas), $('.d7-pas-d', pas));
+      }
     }
     var texty = [druhy, rozc || bezSkoku(txt(perex)) === uvod ? null : perex].filter(function (x) { return x && txt(x).length > 60; });
     if (texty.length) {
@@ -534,6 +539,15 @@
     }).observe(hl, { attributes: true, attributeFilter: ['href'] });
     if (nim) nim.setAttribute('aria-hidden', 'true');
   }
+  /* šípka pri vodorovnom páse: je vidno, len kým je kam posúvať */
+  function posuvnik(pas, sipka) {
+    function stav() { sipka.hidden = pas.scrollLeft + pas.clientWidth >= pas.scrollWidth - 8; }
+    pas.addEventListener('scroll', stav, { passive: true });
+    window.addEventListener('resize', stav);
+    sipka.addEventListener('click', function () { pas.scrollBy({ left: pas.clientWidth * 0.7, behavior: 'smooth' }); });
+    stav();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(stav);
+  }
   function produkt() {
     var inner = $('.p-detail-inner'), data = $('.p-data-wrapper'), form = $('#product-detail-form'), hlava = $('.p-detail-inner-header', data || document);
     if (!inner || !data || !form || !hlava || $('.d7-gal')) return;
@@ -557,14 +571,7 @@
       if (b && /^\d+$/.test(txt(b))) b.textContent = txt(b) + ' mesiacov';
     });
 
-    /* hlavné parametre */
-    var par = parametre(), nie = /^(kompatib|kategória|záruka|hmotnosť|ean|značka|výrobca|model|farba|kód|typ produktu|materiál|stav|certifik|balenie|v balení|rozmery)/i;
-    var hlavne = /dosah|rozsah|výkon|príkon|kapacit|napätie|napájan|rozlíšen|batéri|výdrž|prevádzk|nosnos|objem|uhlopriečk|rýchlos|hlučnos|pripojen|konektiv|svietiv|svetelný|procesor|pamäť|úložisk|kompatib|veľkos|priemer|počet|frekvenc|krytie|zóny|citlivos/i;
-    var mozne = par.filter(function (p) { return !nie.test(p[0]) && p[1].length <= 24 && p[0].length <= 26 && !/^(áno|nie)$/i.test(p[1]); });
-    var kl = mozne.filter(function (p) { return hlavne.test(p[0]); }).concat(mozne.filter(function (p) { return !hlavne.test(p[0]); })).slice(0, 4);
-    if (kl.length >= 3) data.insertBefore(uzol('<dl class="d7-klucove d7-kl-' + kl.length + '">' + kl.map(function (p) { return '<div><dt>' + esc(p[0]) + '</dt><dd>' + esc(pevne(p[1])) + '</dd></div>'; }).join('') + '</dl>'), form);
-
-    kompatibilita(par, data, form);
+    var par = parametre(), viac = kompatibilita(par);
 
     /* blok nákupu */
     form.classList.add('d7-kup');
@@ -579,40 +586,56 @@
     $$('button', ul).forEach(function (b) { b.addEventListener('click', function () { var c = lod || nat; if (c) c.click(); else location.href = '/doprava-a-platba/'; }); });
     form.appendChild(ul);
 
+    udaje(par, data, form, viac);
     popis(par);
     podobne();
   }
-  /* s čím výrobok funguje: hodnota z parametrov alebo doslovná veta z popisu, vždy s cestou na celé znenie */
-  function kompatibilita(par, data, form) {
-    var di = $('#description .basic-description') || $('#description'), riadky = [];
+  /* najviac tri údaje, podľa ktorých sa zákazník rozhoduje: z parametrov a z tabuliek v popise */
+  function udaje(par, data, form, viac) {
+    var vs = [], bolo = {}, v = [];
     function pridaj(k, h) {
-      if (!/^kompatib/i.test(k) || !h || /^(áno|nie|-)$/i.test(h) || k.length > 60) return;
-      if (!riadky.some(function (x) { return x[0].toLowerCase() === k.toLowerCase() || x[1] === h; })) riadky.push([k, h]);
+      k = k.replace(/\s*[?:]+\s*$/, '');
+      if (!k || !h || bolo[k.toLowerCase()]) return;
+      bolo[k.toLowerCase()] = 1; vs.push([k.charAt(0).toUpperCase() + k.slice(1), h]);
     }
     par.forEach(function (p) { pridaj(p[0], p[1]); });
-    if (di) $$('table tr', di).forEach(function (x) { if (x.children.length === 2) pridaj(txt(x.children[0]).replace(/\s*:$/, ''), txt(x.children[1])); });
-    var ciel = di && $$('h2, h3, h4', di).filter(function (h) { return /kompatib/i.test(txt(h)); })[0];
-    if (!riadky.length && di) {
-      $$('p, li', di).some(function (p) {
+    $$('#description table tr').forEach(function (x) { if (x.children.length === 2) pridaj(txt(x.children[0]), txt(x.children[1])); });
+    var nie = /^(kategória|záruka|hmotnosť|ean|značka|výrobca|model|farba|kód|typ produktu|materiál|stav|certifik|balenie|v balení|rozmery)/i;
+    var poradie = [/^kompatib/i, /pripojen|konektiv/i, /výkon|kapacit|dosah|nosnos|uhlopriečk|rozlíšen|objem|zaťažen/i, /napájan|napätie|batéri|výdrž/i, /rozsah|príkon|rýchlos|hlučnos|svetelný|procesor|pamäť|úložisk|veľkos|priemer|frekvenc|krytie|citlivos|operačný/i];
+    var mozne = vs.filter(function (p) { return !nie.test(p[0]) && p[0].length <= 24 && p[1].length <= 46 && !/^(áno|nie|-)$/i.test(p[1]); });
+    function vezmi(p) { if (p && v.length < 3 && !v.some(function (x) { return x[1] === p[1]; })) v.push(p); }
+    poradie.forEach(function (r) { vezmi(mozne.filter(function (p) { return r.test(p[0]) && v.indexOf(p) < 0; })[0]); });
+    mozne.forEach(function (p) { if (poradie.some(function (r) { return r.test(p[0]); })) vezmi(p); });
+    /* keď sú známe len menej bežné údaje, doplnia sa tie */
+    if (v.length < 2 && mozne.length > 2) mozne.forEach(vezmi);
+    if (v.length > 1 || (v.length && /^kompatib/i.test(v[0][0]))) data.insertBefore(uzol('<dl class="d7-udaje">' + v.map(function (p) { return '<div><dt>' + esc(p[0]) + '</dt><dd>' + esc(pevne(p[1])) + '</dd></div>'; }).join('') + '</dl>'), form);
+    var o = uzol('<p class="d7-otazka"><a href="mailto:obchod@premiumstore.sk?subject=' + encodeURIComponent('Otázka k výrobku: ' + txt($('h1'))) + '">Opýtať sa na tento výrobok</a></p>');
+    if (viac) o.insertBefore(viac, o.firstChild);
+    data.insertBefore(o, form);
+  }
+  /* s čím výrobok funguje: tlačidlo, ktoré vedie na celé znenie v popise alebo v parametroch */
+  function kompatibilita(par) {
+    var di = $('#description .basic-description') || $('#description');
+    function je(k, h) { return /^kompatib/i.test(k) && h && !/^(áno|nie|-)$/i.test(h) && k.length <= 60; }
+    var vPar = par.some(function (p) { return je(p[0], p[1]); });
+    var ciel = di && ($$('h2, h3, h4', di).filter(function (h) { return /kompatib/i.test(txt(h)); })[0] ||
+      (!vPar && $$('table tr', di).filter(function (x) { return x.children.length === 2 && je(txt(x.children[0]), txt(x.children[1])); })[0]));
+    if (!vPar && !ciel && di) {
+      ciel = $$('p, li', di).filter(function (p) {
         return txt(p).replace(/([.!?])\s+(?=[A-ZÀ-Ž])/g, '$1\n').split('\n').some(function (x) {
           x = x.trim();
-          if (x.length < 25 || x.length > 190 || /^kompatibilitu (overte|určuj)/i.test(x) || !/kompatibiln\S*\s+(s|so|pre|aj|iba|len)\s|kompatibilitu|kompatibilita s/i.test(x)) return false;
-          riadky.push(['Kompatibilita', x]); ciel = ciel || p; return true;
+          return x.length >= 25 && x.length <= 190 && !/^kompatibilitu (overte|určuj)/i.test(x) && /kompatibiln\S*\s+(s|so|pre|aj|iba|len)\s|kompatibilitu|kompatibilita s/i.test(x);
         });
-      });
+      })[0];
     }
-    if (!riadky.length && !ciel) return;
-    function skrat(s) { return s.length > 170 ? s.slice(0, 160).replace(/[\s,;]+\S*$/, '') + '…' : s; }
-    var dlhe = riadky.length > 2 || riadky.some(function (x) { return x[1].length > 170; });
-    var b = uzol('<div class="d7-komp">' + (riadky.length ? riadky.slice(0, 2).map(function (x) { return '<p><strong>' + esc(x[0]) + '</strong>' + esc(pevne(skrat(x[1]))) + '</p>'; }).join('') : '<p><strong>Kompatibilita</strong></p>') +
-      (ciel || dlhe ? '<button type="button">' + (riadky.length ? 'Viac o kompatibilite' : 'Pozrieť, s čím výrobok funguje') + '</button>' : '') + '</div>');
-    var t = $('button', b);
-    if (t) t.addEventListener('click', function () {
-      var c = ciel || $('#d7-parametre') || di, v = $('#d7-parametre .d7-viac');
+    if (!vPar && !ciel) return null;
+    var t = uzol('<button type="button">Viac o kompatibilite</button>');
+    t.addEventListener('click', function () {
+      var v = $('#d7-parametre .d7-viac'), c = ciel || $('#d7-parametre') || di;
       if (!ciel && v) v.click();
       c.scrollIntoView({ behavior: 'smooth', block: ciel ? 'center' : 'start' });
     });
-    data.insertBefore(b, form);
+    return t;
   }
   function popis(par) {
     var obal = $('.p-detail-tabs-wrapper'), pop = $('#description');
