@@ -8,7 +8,7 @@
  "polozky": [
   {
    "typ": "produkty",
-   "kod": "500 výrobkov, data/filter-params/import/filtre-2026-12-26-cestina.csv",
+   "kod": "108 výrobkov importom data/filter-params/import/filtre-2026-12-26-cestina.csv, 141 výrobkov druhým importom, 34 hodnôt premenovaných v administrácii",
    "url": "https://www.premiumstore.sk/",
    "polia": {
     "hodnoty filtrov": {
@@ -25,6 +25,6 @@
  "overenie": {
   "stav": "ok",
   "kedy": "2026-12-26",
-  "poznamka": "Overené v administrácii filtrov."
+  "poznamka": "Prejdených všetkých 243 filtrov v administrácii: žiadna používaná česká hodnota. Nepoužívané české hodnoty ostali (0 výrobkov, zákazník ich nevidí), nič nebolo zmazané."
  }
 }
