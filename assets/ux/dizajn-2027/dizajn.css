@@ -21,10 +21,10 @@ html.d27 .d7-odkaz:hover{text-decoration:underline;color:var(--brand-h)}
 /* kým sa stránka preskladá, miesto pre hlavičku je vyhradené a pôvodný obsah sa neukazuje */
 html.d27 #header,html.d27 .top-navigation-bar{display:none!important}
 html.d27:not(.d27-hl) .overall-wrapper{padding-top:170px}
-html.d27:not(.d27-ok) :is(.type-index,.type-category,.type-detail) #content-wrapper{visibility:hidden}
+html.d27:not(.d27-ok) :is(.type-index,.type-category,.type-detail,.type-search,.type-manufacturer-detail,.type-manufacturers-listing) #content-wrapper{visibility:hidden}
 html.d27:not(.d27-stara-home) .type-index #content-wrapper{display:none!important}
-html.d27:not(.d27-ok) .type-index :is(#footer,#signature),html.d27:not(.d27-ok) .type-index :is(#footer,#signature) *{visibility:hidden!important}
-html.d27:not(.d27-ok) .type-index #footer{margin-top:200vh}
+html.d27:not(.d27-ok) :is(.type-index,.type-category,.type-search,.type-manufacturer-detail,.type-manufacturers-listing) :is(#footer,#signature),html.d27:not(.d27-ok) :is(.type-index,.type-category,.type-search,.type-manufacturer-detail,.type-manufacturers-listing) :is(#footer,#signature) *{visibility:hidden!important}
+html.d27:not(.d27-ok) :is(.type-index,.type-category,.type-search,.type-manufacturer-detail,.type-manufacturers-listing) #footer{margin-top:200vh}
 html.d27 .overall-wrapper{padding-top:0;margin-top:0}
 html.d27 body{padding-top:0!important}
 
@@ -935,3 +935,8 @@ html.d27 .d7-pas-d[hidden]{display:none}
 @media(min-width:768px){html.d27 .d7-pas-d{display:none}}
 @media(min-width:768px) and (max-width:1199px){html.d27 .d7-uvod h1{font-size:42px;line-height:46px}}
 @media(min-width:768px) and (max-width:991px){html.d27 .d7-gal-v{min-height:400px;max-height:480px}}
+/* stránka značky: dlhý text pod výrobkami */
+html.d27 .d7-zn-text{margin-top:40px;padding-top:32px;border-top:1px solid var(--line);scroll-margin-top:90px}
+html.d27 .d7-zn-viac{font-weight:600;color:var(--brand)!important;white-space:nowrap}
+html.d27 .type-manufacturer-detail .manufacturerDetail:not(.d7-zn-text){margin-bottom:0}
+html.d27 .type-manufacturer-detail .manufacturerDetail:not(.d7-zn-text)>p{max-width:860px;margin-bottom:16px}

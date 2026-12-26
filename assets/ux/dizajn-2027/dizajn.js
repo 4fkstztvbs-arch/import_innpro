@@ -466,6 +466,30 @@
     }
     prazdnaKat();
   }
+  /* stránka značky: pri nadpise ostane krátky úvod, dlhý text ide pod výrobky (Martin schválil 26. 12. 2026) */
+  function znackaStranka() {
+    var m = $('#content > .manufacturerDetail') || $('.manufacturerDetail'), h = m && $('h1', m), vypis = $('#products');
+    if (!h || !vypis || $('.d7-zn-text')) return;
+    var prve = h.nextElementSibling, priamo = prve && prve.tagName === 'P' && txt(prve).length > 40 ? prve : null;
+    var zvysok = [].slice.call(m.childNodes).filter(function (n) { return n !== h && n !== priamo; });
+    var dlzka = zvysok.reduce(function (d, n) { return d + (n.nodeName === 'STYLE' ? 0 : txt(n).length); }, 0);
+    if (dlzka < 250) return;
+    var t = uzol('<section class="manufacturerDetail d7-zn-text" id="o-znacke"></section>');
+    zvysok.forEach(function (n) { t.appendChild(n); });
+    /* „Zobraziť výpis produktov ↓“ už nemá význam, výrobky sú nad textom */
+    $$('a[href="#productsListHeading"]', t).forEach(function (o) {
+      var pred = o.previousSibling;
+      if (pred && pred.nodeType === 3 && /^[\s·|]*$/.test(pred.nodeValue)) pred.parentNode.removeChild(pred);
+      o.parentNode.removeChild(o);
+    });
+    if (!priamo) {
+      var u = $$('p', t).filter(function (x) { var d = txt(x).length; return d > 60 && d < 320; })[0];
+      if (u) m.appendChild(uzol('<p>' + esc(txt(u)) + '</p>'));
+    }
+    var uv = $('p', m), viac = uzol('<a class="d7-zn-viac" href="#o-znacke">Viac o značke</a>');
+    if (uv) { uv.appendChild(document.createTextNode(' ')); uv.appendChild(viac); } else m.appendChild(viac);
+    $('#content').appendChild(t);
+  }
   /* kategória bez výrobkov: jasná správa a cesta ďalej namiesto prázdneho miesta */
   function prazdnaKat() {
     var e = $('.empty-content-category');
@@ -799,6 +823,6 @@
     var poDom = function () { setTimeout(function () { skus(produkt); hotovo(); }, 0); };
     if (document.readyState === 'complete' || (document.readyState === 'interactive' && window.performance && performance.timing && performance.timing.domContentLoadedEventStart)) poDom(); else document.addEventListener('DOMContentLoaded', poDom);
   } else {
-    skus(vypis); if (body.classList.contains('type-search')) skus(hladanie); skus(prazdnyKosik); skus(nenajdene); skus(objednavka); hotovo(); sledujVypis();
+    skus(vypis); if (body.classList.contains('type-manufacturer-detail')) skus(znackaStranka); if (body.classList.contains('type-search')) skus(hladanie); skus(prazdnyKosik); skus(nenajdene); skus(objednavka); hotovo(); sledujVypis();
   }
 })();

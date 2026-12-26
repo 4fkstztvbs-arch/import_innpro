@@ -3107,7 +3107,7 @@ try {
       '.ps-note{margin:0 0 12px;font-size:14px;color:#4b5560}' +
       '.ps-rank-more{display:block;margin:18px auto}' +
       '.ps-rank-on .loadMore{display:none!important}' +
-      '.ps-sf{margin:0 0 18px}.ps-sf__r{display:flex;flex-wrap:wrap;gap:10px}' +
+      '.ps-sf-m{height:88px;margin:0 0 18px}@media(max-width:767px){.ps-sf-m{height:140px}}.ps-sf{margin:0 0 18px}.ps-sf__r{display:flex;flex-wrap:wrap;gap:10px}' +
       '.ps-sf__s{position:relative;display:block;margin:0}.ps-sf__s>span{position:absolute;left:19px;top:6px;font-size:12px;line-height:16px;color:#536477;pointer-events:none}' +
       '.ps-sf__s select{height:52px;min-width:190px;max-width:260px;margin:0;padding:20px 34px 4px 18px;border:1px solid #b9c6d4;border-radius:26px;background:#fff url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'14\' height=\'14\' fill=\'none\' stroke=\'%2317283c\' stroke-width=\'2\'%3E%3Cpath d=\'M2 5l5 5 5-5\'/%3E%3C/svg%3E") no-repeat right 14px center;-webkit-appearance:none;appearance:none;color:#17283c;font:700 15px/20px inherit;font-family:inherit;text-overflow:ellipsis;cursor:pointer}' +
       '.ps-sf__c{display:flex;align-items:center;gap:10px;height:52px;margin:0;padding:0 18px;border:1px solid #b9c6d4;border-radius:26px;background:#fff;color:#17283c;font-size:15px;font-weight:700;cursor:pointer}.ps-sf .ps-sf__c input{position:static!important;-webkit-appearance:auto!important;appearance:auto!important;flex:none;display:block!important;visibility:visible!important;width:20px!important;height:20px!important;margin:0!important;opacity:1!important;accent-color:#285a98}.ps-sf .ps-sf__c span{padding:0!important}.ps-sf .ps-sf__c span:before,.ps-sf .ps-sf__c span:after{display:none!important}' +
@@ -3139,8 +3139,15 @@ try {
     var found = document.getElementById('products-found') || document.getElementById('content');
     if (!q || !found) return;
     css();
+    /* skratka hneď a miesto pre filter vopred, aby výsledky po načítaní neposkočili */
+    var teraz = document.getElementById('products'), sk = null, miesto = null;
+    if (teraz && teraz.parentNode && teraz.querySelectorAll('.product').length > 5) {
+      sk = shortcut(q); if (sk) teraz.parentNode.insertBefore(sk, teraz);
+      miesto = document.createElement('div'); miesto.className = 'ps-sf-m'; teraz.parentNode.insertBefore(miesto, teraz);
+    }
+    function uvolni() { if (miesto && miesto.parentNode) miesto.parentNode.removeChild(miesto); miesto = null; }
     search(q, PAGES).then(function (res) {
-      if (!res.items.length) return;
+      if (!res.items.length) { uvolni(); return; }
       var box = document.getElementById('products');
       if (!box) { box = document.createElement('div'); box.id = 'products'; box.className = 'products products-block'; found.innerHTML = ''; found.appendChild(box); }
       var token = document.querySelector('input[name="__csrf__"]'), shown = 0, view = res.items;
@@ -3161,9 +3168,9 @@ try {
       box.parentNode.insertBefore(more, box.nextSibling);
       document.documentElement.classList.add('ps-rank-on');
       var n = note(res); if (n) box.parentNode.insertBefore(n, box);
-      var s = shortcut(q); if (s) box.parentNode.insertBefore(s, n || box);
-      brands().then(function (list) { filterBar(res.items, list, box, show); });
-    });
+      var s = sk ? null : shortcut(q); if (s) box.parentNode.insertBefore(s, n || box);
+      brands().then(function (list) { uvolni(); filterBar(res.items, list, box, show); }).catch(uvolni);
+    }, uvolni);
   }
 
   // Značky sú v samostatnom súbore, lebo karta produktu značku neobsahuje.
