@@ -865,3 +865,12 @@ html.d27 .d7-prazdno.d7-prazdno-k h2{margin:0!important}
   html.d27 #pmb-sheet .pmb-tile.hot .pmb-ic{color:var(--deal)}
   html.d27 #pmb-sheet .pmb-tile.hot .pmb-t{font-size:15px;font-weight:700;letter-spacing:0}
 }
+/* Doprava zadarmo na karte, overovanie ceny na homepage, kompatibilita pri cene */
+html.d27 .d7-k-dop{margin-top:2px;font-size:13px;line-height:18px;font-weight:700;color:var(--brand)}
+html.d27 .d7-caka-cena{visibility:hidden}
+html.d27 .d7-komp{order:2;margin:0 0 22px;padding:14px 0 0;border-top:2px solid var(--ink);font-size:15px;line-height:22px;color:var(--ink)}
+html.d27 .d7-komp p{margin:0 0 6px!important;overflow-wrap:anywhere}
+html.d27 .d7-komp strong{display:block;font-size:13px;line-height:18px;font-weight:400;color:var(--soft)}
+html.d27 .d7-komp button{min-height:44px;padding:0;border:0;background:none;color:var(--brand);font:700 14px/20px 'Plus Jakarta Sans',Arial,sans-serif;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+html.d27 .d7-info :is(h2,h3,h4,p,li){scroll-margin-top:120px}
+@media(max-width:767px){html.d27 .d7-komp{order:3;margin:0 0 20px}}
