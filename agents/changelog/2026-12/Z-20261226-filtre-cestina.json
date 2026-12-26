@@ -1,0 +1,30 @@
+{
+ "id": "Z-20261226-filtre-cestina",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "České názvy piatich filtrov a české hodnoty filtrov preložené. Názvy sú zmenené len v poli Názov na zobrazenie, pôvodný názov filtra ostal kvôli importom.",
+ "polozky": [
+  {
+   "typ": "produkty",
+   "kod": "500 výrobkov, data/filter-params/import/filtre-2026-12-26-cestina.csv",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "hodnoty filtrov": {
+     "pred": "speciální PUR pěna, neutrální biela, Na nosnou lištu",
+     "po": "špeciálna PUR pena, neutrálna biela, Na DIN lištu"
+    },
+    "názvy filtrov": {
+     "pred": "Patice, Počet zásuvek, Zdroj napájanie, Čidlo vlhkosti (hygrostat), Možnosť postavenie - zavesenie",
+     "po": "Pätica, Počet zásuviek, Zdroj napájania, Snímač vlhkosti (hygrostat), Na postavenie alebo zavesenie"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-26",
+  "poznamka": "Overené v administrácii filtrov."
+ }
+}
