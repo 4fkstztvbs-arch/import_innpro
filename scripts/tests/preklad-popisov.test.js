@@ -81,3 +81,8 @@ test('ponuka splátok a odkazy do e-shopu dodávateľa sa vynechajú, návod PDF
   assert.match(out, /typ X/);
   assert.match(out, /navod\.pdf/);
 });
+test('nové české popisy: vybavené a slovenské sa nevypíšu', () => {
+  const { newCzech } = require('../preklad-popisov');
+  const feeds = new Map([['A', '<p>Dálkový ovládač je lehký, vhodný pro děti</p>'], ['B', '<p>Vhodné pre deti</p>'], ['C', '<p>Pro děti</p>']]);
+  assert.deepEqual(newCzech(feeds, new Set(['C'])), ['A']);
+});
