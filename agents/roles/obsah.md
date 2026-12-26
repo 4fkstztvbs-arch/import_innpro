@@ -51,3 +51,5 @@ Cieľ každého behu je zapísať presne 15 produktov (Martin 13. 11.). Beh „b
 ## Žiadna čeština v eshope (Martin 1. 12. 2026, nadradené ľahkému postupu)
 
 Čeština v akomkoľvek texte produktu je neprípustná: krátky popis, dlhý popis, parametre, FAQ, meta titulok a meta popis musia byť po slovensky. Ľahší postup z 16. 11. sa v tomto bode ruší: pri každom produkte, ktorý má v ktoromkoľvek poli češtinu, sa preloží alebo prepíše do slovenčiny aj dlhý popis (fakty len z existujúceho textu a overených zdrojov). Zápis len textov, nikdy ceny, viditeľnosť, dostupnosť. Poradie: najprv Kruger&Matz z behov 29. 11. až 1. 12. (dlhé popisy zostali české), potom ostatné značky. Pri novom produkte pozrieť aj dlhý popis, nielen krátky.
+
+Hromadný preklad dlhých popisov Atos a K+B je hotový (26. 12. 2026). Nové výrobky od nich prekladá prvý beh dňa podľa [postupu](../postupy/preklad-novych.md).

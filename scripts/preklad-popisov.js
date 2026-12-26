@@ -4,6 +4,7 @@
 //   node scripts/preklad-popisov.js rozdelit --dir=X [--produkty=50]  – chýbajúce bloky do súborov cs-001.tsv pre prekladateľov
 //   node scripts/preklad-popisov.js nacitat --dir=X                  – skontroluje sk-001.tsv a uloží do pamäte
 //   node scripts/preklad-popisov.js csv --zive=zive.json --dir=X     – CSV na import do Shoptetu
+//   node scripts/preklad-popisov.js nove [--hotovo]                  – nové výrobky s českým popisom; --hotovo ich označí za vybavené
 // Kódy produktov sú v data/preklady/kody.json (najprv najnavštevovanejšie, potom skladom, potom ostatné), texty sa berú z output/atos.xml a output/kb.xml.
 const fs = require('fs');
 const path = require('path');
@@ -224,10 +225,23 @@ function writeCsv(codes, feeds, lookup, opt) {
   console.log(`V CSV: ${rows.length}, vynechané: ${JSON.stringify(why)}`);
 }
 
+// Výrobky z feedu s českým popisom, ktoré ešte nikto nevybavil (zoznam vybavených je v data/preklady/vybavene.txt).
+function newCzech(feeds, done) {
+  return [...feeds].filter(([code, html]) => !done.has(code) && /[ěřů]/i.test(P.unescapeHtml(html.replace(/<[^>]+>/g, ' ')))).map(([code]) => code);
+}
+
 async function main() {
   const [cmd = 'stav', ...rest] = process.argv.slice(2);
   const opt = Object.fromEntries(rest.map((a) => a.replace(/^--/, '').split('=')));
   const feeds = readFeeds();
+  if (cmd === 'nove') {
+    const file = path.join(P.DIR, 'vybavene.txt');
+    const done = new Set(fs.readFileSync(file, 'utf8').split('\n').filter(Boolean));
+    const codes = newCzech(feeds, done);
+    console.log(codes.join('\n') || 'Žiadne nové české popisy.');
+    if ('hotovo' in opt) fs.writeFileSync(file, `${[...done, ...codes].sort().join('\n')}\n`);
+    return;
+  }
   let codes = JSON.parse(fs.readFileSync(path.join(P.DIR, 'kody.json'), 'utf8')).filter((c) => feeds.has(c));
   if (opt.kody) codes = JSON.parse(fs.readFileSync(opt.kody, 'utf8')).filter((c) => feeds.has(c));
   if (opt.produkty) codes = codes.slice(0, +opt.produkty);
@@ -273,5 +287,5 @@ async function main() {
   fs.writeFileSync(path.join(outDir, 'zamietnute.json'), `${JSON.stringify(rejected.slice(0, 3000), null, 1)}\n`);
 }
 
-module.exports = { tidyAttributes, dropSupplierOffers, buildCsv, chunk, accept, missingBlocks, readFeeds, request, estimate };
+module.exports = { newCzech, tidyAttributes, dropSupplierOffers, buildCsv, chunk, accept, missingBlocks, readFeeds, request, estimate };
 if (require.main === module) main().catch((e) => { console.error(e.message); process.exit(1); });
