@@ -1,0 +1,63 @@
+{
+ "id": "Z-20261226-obsah-davka5",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01; obnova po prepise importom INNPRO",
+ "zhrnutie": "Obnova posledných 4 popisov s plným textom v zázname (Merach, Minix, Godox, MOVA)",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "086620",
+   "guid": "521259d4-b3c6-11f1-a4a7-bc2411833e01",
+   "model": "Merach MR-S26B4-EU",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený súbor Z-20261112-obsah-davka4.086620.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "086798",
+   "guid": "20a1f3c6-92c6-11f1-8c03-bc2411833e01",
+   "model": "Minix SF16T",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený súbor Z-20261112-obsah-davka3.086798.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "091035",
+   "guid": "8f1d3188-9845-11f1-819e-bc24110eff41",
+   "model": "Godox LC500R Mini",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený súbor Z-20261112-obsah-davka2.091035.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "060927",
+   "guid": "55b01f6e-c76b-11f1-b178-bc24110eff41",
+   "model": "MOVA M1 hlavná kefa",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text z Z-20261118-obsah-davka5.json bez odkazu na b2b.innpro.sk"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "synchronizácia popisu v importe INNPRO vypnutá 25. 12.",
+ "navrat": "história Shoptetu"
+}
