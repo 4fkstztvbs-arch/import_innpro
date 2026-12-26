@@ -1,0 +1,75 @@
+{
+ "id": "Z-20261226-obsah-davka3",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01; obnova po prepise importom INNPRO",
+ "zhrnutie": "Obnova slovenských popisov Creality Hyper ABS a CR-Silk PLA prepísaných importom",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "064740",
+   "guid": "706505a2-92c5-11f1-bb0d-bc2411833e01",
+   "model": "Creality Hyper ABS čierny",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064740.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064742",
+   "guid": "7078f7ce-92c5-11f1-89d9-bc2411833e01",
+   "model": "Creality Hyper ABS sivý",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064742.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064745",
+   "guid": "7096826c-92c5-11f1-a4fb-bc2411833e01",
+   "model": "Creality CR-Silk biely",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064745.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064746",
+   "guid": "70a1f4ee-92c5-11f1-8f12-bc2411833e01",
+   "model": "Creality CR-Silk fialový",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064746.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064747",
+   "guid": "70abe5da-92c5-11f1-a97d-bc2411833e01",
+   "model": "Creality CR-Silk modrý",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261116-obsah-davka1.064747.po-popis.html"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "synchronizácia popisu v importe INNPRO vypnutá 25. 12.",
+ "navrat": "história Shoptetu"
+}
