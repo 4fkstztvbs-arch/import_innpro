@@ -1,0 +1,34 @@
+{
+ "id": "Z-20261226-dizajn-pripomienky",
+ "datum": "2026-12-26",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Pripomienky Martina k novému dizajnu: cena na homepage sa pred zobrazením overí na stránke výrobku, na kartách je späť Doprava zadarmo, kompatibilita je pri nákupnom bloku. Obnova cien číta eshop pomalšie, aby ju server neblokoval.",
+ "polozky": [
+  {
+   "typ": "sablona",
+   "kod": "assets/ux/dizajn-2027/dizajn.js, dizajn.css, scripts/dizajn-2027-produkty.js",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "homepage": {
+     "pred": "uložená cena z produkty.json, 8 z 38 neaktuálnych",
+     "po": "cena overená pri zobrazení"
+    },
+    "karta výrobku": {
+     "pred": "bez informácie o doprave zadarmo",
+     "po": "Doprava zadarmo podľa príznaku v Shoptete"
+    },
+    "stránka výrobku": {
+     "pred": "kompatibilita len v popise a v parametroch",
+     "po": "kompatibilita pri cene s odkazom na celé znenie"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-26",
+  "poznamka": "Skúška s novými súbormi nad živým webom na mobile a počítači bez chýb. Po nasadení overiť na webe."
+ }
+}

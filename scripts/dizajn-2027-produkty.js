@@ -46,7 +46,8 @@ async function nacitaj(url) {
   const kluce = Object.keys(zoznam.produkty);
   let chyby = 0;
   while (kluce.length) {
-    await Promise.all(kluce.splice(0, 5).map(async (k) => {
+    /* po dvoch s prestávkou: pri rýchlejšom čítaní eshop server dočasne zablokuje */
+    await Promise.all(kluce.splice(0, 2).map(async (k) => {
       const p = zoznam.produkty[k];
       try {
         const u = await nacitaj(p.url);
@@ -54,6 +55,8 @@ async function nacitaj(url) {
         else console.warn('Bez údajov, vynechané:', k);
       } catch (e) { chyby++; console.warn(e.message); }
     }));
+    if (chyby > 3) break;
+    await new Promise((ok) => setTimeout(ok, 1000));
   }
   if (chyby > 3) { console.error('Príliš veľa chýb, súbor sa nemení.'); process.exit(1); }
   const zoradene = {};
