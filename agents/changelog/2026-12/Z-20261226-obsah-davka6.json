@@ -1,0 +1,71 @@
+{
+ "id": "Z-20261226-obsah-davka6",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01; nové napísanie po prepise importom INNPRO",
+ "zhrnutie": "Nanovo napísané popisy (AI štýl, bez odkazov na b2b.innpro.sk a meta so „skladom“): Smartmi 3, Dreame AWH6, AWH10",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "053415",
+   "guid": "92f419d4-a27c-11f1-955d-bc2411e8af0e",
+   "model": "Smartmi 3",
+   "polia": {
+    "description": {
+     "pred": "popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    },
+    "metaTitle": {
+     "pred": "popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "060954",
+   "guid": "ff86700c-ca8f-11f1-80b8-bc2411833e01",
+   "model": "Dreame AWH6",
+   "polia": {
+    "description": {
+     "pred": "popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    },
+    "metaTitle": {
+     "pred": "popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    },
+    "metaDescription": {
+     "pred": "popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "061017",
+   "guid": "a97a8e96-d598-11f1-8f8d-bc2411833e01",
+   "model": "Dreame AWH10",
+   "polia": {
+    "description": {
+     "pred": "popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    },
+    "metaTitle": {
+     "pred": "popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    },
+    "metaDescription": {
+     "pred": "popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "synchronizácia popisu v importe INNPRO vypnutá 25. 12.",
+ "navrat": "história Shoptetu"
+}
