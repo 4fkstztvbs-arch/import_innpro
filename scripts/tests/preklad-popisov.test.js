@@ -73,3 +73,11 @@ test('kontrola prijme 12 V za 12V a tretie strany slovom', () => {
   assert.deepEqual(P.check('Aplikace 3 stran', 'Aplikácie tretích strán'), []);
   assert.ok(P.check('Napájení 12V', 'Napájanie 24 V').length);
 });
+test('ponuka splátok a odkazy do e-shopu dodávateľa sa vynechajú, návod PDF ostane', () => {
+  const { dropSupplierOffers } = require('../preklad-popisov');
+  const h = '<p>Panel <a href="https://www.atoselektro.cz/panel/">typ X</a>.</p><h2>Nákup na splátky</h2><p>Splátková kalkulačka</p><hr /><p><a href="https://www.atoselektro.cz/navod.pdf">Návod</a></p>';
+  const out = dropSupplierOffers(h);
+  assert.doesNotMatch(out, /splátk|atoselektro\.cz\/panel/i);
+  assert.match(out, /typ X/);
+  assert.match(out, /navod\.pdf/);
+});

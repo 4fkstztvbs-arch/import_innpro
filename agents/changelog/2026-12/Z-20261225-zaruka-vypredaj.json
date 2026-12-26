@@ -10,8 +10,17 @@
    "typ": "produkt",
    "kod": "072034",
    "url": "https://www.premiumstore.sk/ejeas-e1pro-bluetooth-helmet-mounted-headphone/",
-   "polia": { "zaruka": { "pred": "12", "po": "24" } }
+   "polia": {
+    "zaruka": {
+     "pred": "12",
+     "po": "24"
+    }
+   }
   }
  ],
- "overenie": { "stav": "caka", "kedy": "", "poznamka": "" }
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-26",
+  "poznamka": "Na výrobku 072034 je na webe 24 mesiacov."
+ }
 }

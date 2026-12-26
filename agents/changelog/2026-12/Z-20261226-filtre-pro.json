@@ -1,0 +1,26 @@
+{
+ "id": "Z-20261226-filtre-pro",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "Hodnoty filtra Kompatibilita: „Mini 5 Pre“, „Mavic 4 Pre“ a podobné opravené na „Pro“.",
+ "polozky": [
+  {
+   "typ": "produkty",
+   "kod": "54 výrobkov",
+   "url": "https://www.premiumstore.sk/prislusenstvo-pre-drony-filtre-pre-drony/",
+   "polia": {
+    "Kompatibilita": {
+     "pred": "DJI Mini 5 Pre",
+     "po": "DJI Mini 5 Pro"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-26",
+  "poznamka": "Filter v kategórii aj parametre výrobkov majú „Pro“."
+ }
+}

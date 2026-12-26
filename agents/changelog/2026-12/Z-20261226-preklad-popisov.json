@@ -1,0 +1,26 @@
+{
+ "id": "Z-20261226-preklad-popisov",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "",
+ "system": "shoptet",
+ "zhrnutie": "Hromadný preklad českých dlhých popisov do slovenčiny (požiadavka Martina 25. 12.). Z popisov odstránené ceny v Kč, ponuka splátkového predaja a odkazy do e-shopu dodávateľa. Názvy, ceny, viditeľnosť a dostupnosť bez zmeny. Pôvodné popisy sú zálohované v súkromnom priečinku.",
+ "polozky": [
+  {
+   "typ": "produkty",
+   "kod": "9740 výrobkov (najmä AT_ a KB_)",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "popis": {
+     "pred": "česky alebo s českými vetami",
+     "po": "slovensky"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "ok",
+  "kedy": "2026-12-26",
+  "poznamka": "Prvých 8 604 výrobkov overených vzorkami, zvyšných 1 136 porovnaných všetky."
+ }
+}
