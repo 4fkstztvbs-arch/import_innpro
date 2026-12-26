@@ -4,6 +4,30 @@
    - description: prvý odsek viditeľného popisu produktu (musí zodpovedať viditeľnému obsahu),
    - hasMerchantReturnPolicy: vrátenie tovaru do 14 dní, poštou, náklady na vrátenie hradí zákazník.
    Nepridáva hodnotenia (aggregateRating/review): obchod ich na produkte nemá. Cena, dostupnosť a pod. sa nemenia. Idempotentné. */
+/* Údaje o obchode (Organization): Shoptet dáva do JSON-LD len názov, e-mail a telefón. Do toho istého bloku sa na každej stránke
+   doplní adresa predajne, logo a podmienky vrátenia; druhý blok nevzniká. */
+(function () {
+  var bloky = document.querySelectorAll('script[type="application/ld+json"]');
+  for (var i = 0; i < bloky.length; i++) {
+    var o;
+    try { o = JSON.parse(bloky[i].textContent); } catch (e) { continue; }
+    if (!o || o['@type'] !== 'Organization' || o.address) continue;
+    if (o.employee === 'Info') o.employee = undefined;
+    if (o.sameAs && !o.sameAs.length) o.sameAs = undefined;
+    o['@id'] = 'https://www.premiumstore.sk/#store'; /* rovnaký obchod ako OnlineStore na homepage (premiumstore-trust) */
+    o.telephone = '+421484151999';
+    o.logo = 'https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/dizajn-2027/img/logo.webp';
+    o.address = { '@type': 'PostalAddress', streetAddress: 'Národná 2', postalCode: '974 01', addressLocality: 'Banská Bystrica', addressCountry: 'SK' };
+    o.hasMerchantReturnPolicy = {
+      '@type': 'MerchantReturnPolicy', applicableCountry: 'SK', returnPolicyCountry: 'SK',
+      returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow', merchantReturnDays: 14,
+      returnMethod: 'https://schema.org/ReturnByMail', returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility',
+      merchantReturnLink: 'https://www.premiumstore.sk/vratenie-a-reklamacie/'
+    };
+    bloky[i].textContent = JSON.stringify(o);
+  }
+})();
+
 (function () {
   if (!document.body || !document.body.classList.contains('type-detail')) return;
   var root = document.querySelector('[itemscope][itemtype="https://schema.org/Product"]');
@@ -40,5 +64,12 @@
     rp.appendChild(el('link', { itemprop: 'returnMethod', href: 'https://schema.org/ReturnByMail' }));
     rp.appendChild(el('link', { itemprop: 'returnFees', href: 'https://schema.org/ReturnShippingFees' }));
     offer.appendChild(rp);
+  }
+
+  // 3) doba doručenia: Shoptet uvádza presne 3 dni, na stránke je orientačne 3 až 5 pracovných dní
+  var doby = root.querySelectorAll('[itemprop="transitTime"]');
+  for (var j = 0; j < doby.length; j++) {
+    var od = doby[j].querySelector('[itemprop="minValue"]'), po = doby[j].querySelector('[itemprop="maxValue"]');
+    if (od && po && od.getAttribute('content') === '3' && po.getAttribute('content') === '3') po.setAttribute('content', '5');
   }
 })();

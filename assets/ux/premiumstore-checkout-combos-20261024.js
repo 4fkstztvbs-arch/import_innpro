@@ -23,7 +23,7 @@
   }
   function needsPoint(inp) {
     var w = inp.closest('.radio-wrapper');
-    return !!w && $$('.sublabel a', w).some(function (a) { return /Zvoľte odberné miesto/i.test(a.textContent); });
+    return !!w && $$('.sublabel a', w).some(function (a) { return /Zvoľte odberné miesto|Zadajte adresu/i.test(a.textContent); });
   }
   function priceOf(inp) {
     var w = inp.closest('.radio-wrapper');

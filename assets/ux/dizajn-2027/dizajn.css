@@ -118,6 +118,7 @@ html.d27 .d7-m-nadpis{display:block;margin:8px 0 18px;font-size:24px;line-height
 html.d27 .d7-m-pod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 24px}
 html.d27 .d7-m-pod a{display:flex;align-items:center;min-height:32px;font-size:15px;line-height:20px;font-weight:700}
 html.d27 .d7-m-pod a.d7-m-3{display:block;min-height:0;font-size:14px;line-height:28px;font-weight:400;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html.d27 .d7-m-pod a.d7-m-dalsie{color:var(--brand);font-weight:600}
 html.d27 .d7-menu a:hover{text-decoration:underline}
 html.d27 .d7-m-vsetko{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;font-weight:700;color:var(--brand)!important}
 html.d27 .d7-m-rada{align-self:start;background:var(--ice);border-radius:var(--r2);padding:20px}
@@ -860,6 +861,8 @@ html.d27 .d7-prazdno.d7-prazdno-k h2{margin:0!important}
 /* Doprava zadarmo na karte, overovanie ceny na homepage, kompatibilita pri cene */
 html.d27 .d7-k-dop{margin-top:2px;font-size:13px;line-height:18px;font-weight:700;color:var(--brand)}
 html.d27 .d7-caka-cena{visibility:hidden}
+html.d27 .d7-bez-ceny :is(s,span){display:none}
+html.d27 .d7-bez-ceny strong,html.d27 strong.d7-bez-ceny{color:var(--soft)!important;font-size:14px!important;font-weight:600!important;white-space:nowrap}
 html.d27 .d7-info :is(h2,h3,h4,p,li){scroll-margin-top:120px}
 /* Nižší úvod homepage a kategórií, údaje pod blokom nákupu, posuvné kategórie na mobile (Martin 26. 12. 2026) */
 /* úvod homepage */

@@ -141,8 +141,8 @@
       aktivna = i;
       var k = polozky[i], r = RADY[k.h] || ['Neviete si vybrať?', 'Povedzte nám, na čo to potrebujete. Pomôžeme vám porovnať parametre aj cenu.', k.foto];
       $$('.d7-m-kat a', box).forEach(function (a, j) { a.classList.toggle('je', j === i); });
-      $('.d7-m-obsah', box).innerHTML = '<a class="d7-m-nadpis" href="' + esc(k.h) + '">' + esc(k.t) + '</a><div class="d7-m-pod">' + k.d.slice(0, 15).map(function (s) {
-        return '<div><a href="' + esc(s.h) + '">' + esc(s.t) + '</a>' + s.d.slice(0, 3).map(function (x) { return '<a class="d7-m-3" href="' + esc(x.h) + '">' + esc(x.t) + '</a>'; }).join('') + '</div>';
+      $('.d7-m-obsah', box).innerHTML = '<a class="d7-m-nadpis" href="' + esc(k.h) + '">' + esc(k.t) + '</a><div class="d7-m-pod">' + k.d.map(function (s) {
+        return '<div><a href="' + esc(s.h) + '">' + esc(s.t) + '</a>' + s.d.slice(0, 3).map(function (x) { return '<a class="d7-m-3" href="' + esc(x.h) + '">' + esc(x.t) + '</a>'; }).join('') + (s.d.length > 3 ? '<a class="d7-m-3 d7-m-dalsie" href="' + esc(s.h) + '">Všetky (' + s.d.length + ')</a>' : '') + '</div>';
       }).join('') + '</div><a class="d7-m-vsetko" href="' + esc(k.h) + '">Zobraziť celú kategóriu</a>';
       $('.d7-m-rada', box).innerHTML = '<strong>' + esc(r[0]) + '</strong>' + (r[2] ? obr(foto(r[2]), '', '', true) : '') + '<p>' + esc(r[1]) + '</p><a href="' + TELH + '">' + ik('telefon', 18) + TEL + '</a>';
     }
@@ -235,7 +235,8 @@
 
   /* ---------- živé ceny na homepage ---------- */
   /* Ceny v produkty.json sa obnovujú len niekoľkokrát denne. Cena sa preto overí na stránke výrobku skôr, než ju zákazník uvidí:
-     dovtedy je skrytá, najviac 3 sekundy, potom sa ukáže uložená cena. */
+     dovtedy je skrytá, najviac 3 sekundy. Neoverená (uložená) cena sa nikdy neukáže: namiesto nej je „Cena v detaile“ a karta
+     má odkaz „Zobraziť“. „Do košíka“ ostáva len pri výrobku, ktorý je podľa svojej stránky skladom. */
   var ziveUdaje = {}, ziveRad = [], ziveBezi = 0;
   function cisloCeny(t) { return parseFloat(String(t).replace(/[^\d,.]/g, '').replace(',', '.')); }
   function zivyUdaj(url) {
@@ -257,13 +258,31 @@
       return u;
     }).catch(function () { return null; }).then(function (u) { ziveBezi--; x[2](u); dalsiaCena(); });
   }
+  /* tlačidlo karty: „Do košíka“ (kupit = true) alebo odkaz „Zobraziť“ */
+  function tlacidloKarty(e, kupit) {
+    var k = e.closest('.d7-k'), b = k && $('button.d7-k-kup', k), o = k && $('a.d7-k-detail', k);
+    if (!b) return;
+    if (!o) {
+      o = uzol('<a class="d7-k-kup d7-k-detail" href="' + esc(e.getAttribute('data-zive')) + '" aria-label="' + esc((b.getAttribute('aria-label') || '').replace('Do košíka', 'Zobraziť')) + '">Zobraziť</a>');
+      b.parentNode.insertBefore(o, b.nextSibling);
+    }
+    b.hidden = !kupit; o.hidden = kupit;
+  }
+  function neoverenaCena(e) {
+    e.classList.remove('d7-caka-cena'); e.classList.add('d7-bez-ceny');
+    (e.tagName === 'STRONG' ? e : $('strong', e)).textContent = 'Cena v detaile';
+    var k = e.closest('.d7-k'), sk = k && $('.d7-k-sklad', k);
+    if (sk) sk.textContent = '';
+    tlacidloKarty(e, false);
+  }
   function ziveCeny(kde) {
-    if (!window.fetch || !window.Promise) return;
+    if (!window.fetch || !window.Promise) { $$('[data-zive]', kde).forEach(neoverenaCena); return; }
     function over(e) {
-      var cas = setTimeout(function () { e.classList.remove('d7-caka-cena'); }, 3000);
+      var cas = setTimeout(function () { neoverenaCena(e); }, 3000);
       zivyUdaj(e.getAttribute('data-zive')).then(function (u) {
-        clearTimeout(cas); e.classList.remove('d7-caka-cena');
-        if (!u) return;
+        clearTimeout(cas);
+        if (!u) { neoverenaCena(e); return; }
+        e.classList.remove('d7-caka-cena', 'd7-bez-ceny');
         var akc = e.closest('.d7-akcny');
         if (akc && !u.povodna) { akc.classList.add('d7-skryte'); return; }
         var s = e.tagName === 'STRONG' ? e : $('strong', e);
@@ -271,6 +290,7 @@
         if (akc) { $('s', e).textContent = eur(u.povodna); $('span', e).textContent = 'ušetríte ' + eur(Math.round((u.povodna - u.cena) * 100) / 100); }
         var k = e.closest('.d7-k'), sk = k && $('.d7-k-sklad', k);
         if (sk && u.dost && u.dost.t) { sk.textContent = u.dost.t; sk.classList.toggle('je', u.dost.je); }
+        tlacidloKarty(e, !!(u.dost && u.dost.je));
       });
     }
     var io = window.IntersectionObserver && new IntersectionObserver(function (z) {
@@ -385,6 +405,15 @@
     var v = t.match(/^.{40,200}?[.!?](?=\s)/);
     return v ? v[0] : '';
   }
+  /* príbuzné kategórie tam, kde susedné kategórie s tovarom nesúvisia */
+  var PRIBUZNE = { '/zavazacie-lodky/': ['/outdoor/', '/podvodne-skutre/', '/sup-dosky/'] };
+  /* fotka v záhlaví: prvý výrobok, ktorý nie je príslušenstvo (na stránke loďky má byť loďka, nie batéria) */
+  var DOPLNOK = /^(batéri|náhradn|nabíjač|kábel|obal|púzdr|puzdr|držiak|sonar|echosond|príslušenstv|adaptér|filter|filtr)/i;
+  function fotkaKat(nazov) {
+    var v = $$('#products .product').map(function (p) { return { n: txt($('a.name', p)), im: $('a.image img', p) }; }).filter(function (x) { return x.im; });
+    var x = !DOPLNOK.test(nazov) && v.filter(function (y) { return !DOPLNOK.test(y.n); })[0] || v[0];
+    return x ? x.im.getAttribute('data-src') || x.im.getAttribute('src') : '';
+  }
   function hlavaKat() {
     var ob = $('#content-wrapper'), h1 = $('#content h1.category-title');
     if (!h1) return;
@@ -392,7 +421,7 @@
     var perex = $('.category-perex:not(.empty-content)'), druhy = $('.category__secondDescription');
     var rozc = perex && $('.pa-grid', perex) ? perex : null;
     var uvod = veta(perex) || veta(druhy);
-    var im = $('#products .product a.image img'), src = im && (im.getAttribute('data-src') || im.getAttribute('src'));
+    var src = fotkaKat(txt(h1));
     var omr = $('#content-wrapper .breadcrumbs');
     var hlavna = KAT.filter(function (x) { return x[2] === location.pathname; })[0];
     if (hlavna) src = foto(hlavna[0]);
@@ -421,9 +450,10 @@
       }
       z = z.map(function (x) { return [x[0], x[1], x[1] === tu]; });
       z.sort(function (a, b) { return b[2] - a[2]; });
+      if (PRIBUZNE[tu]) z = z.filter(function (x) { return x[2] || PRIBUZNE[tu].indexOf(x[1]) > -1; });
       if (z.length > 1) {
-        var nz = zoz ? zoz === pod : podk, poc = z.filter(function (x) { return !x[2]; }).length;
-        var pas = uzol('<div class="d7-pas"><p class="d7-pas-n">' + (nz ? 'Podkategórie' : 'Príbuzné kategórie') + (z.length > 12 ? '' : ' (' + poc + ')') + '</p><nav class="d7-w d7-cip" aria-label="' + (nz ? 'Podkategórie' : 'Príbuzné kategórie') + '">' + z.slice(0, 12).map(function (x) { return '<a href="' + esc(x[1]) + '"' + (x[2] ? ' aria-current="page"' : '') + '>' + esc(x[0]) + '</a>'; }).join('') + '</nav><button type="button" class="d7-pas-d" aria-label="Posunúť na ďalšie kategórie" hidden><span>' + ik('vpravo', 18) + '</span></button></div>');
+        var nz = zoz ? zoz === pod : podk, kolko = nz ? z.length : 12, poc = z.filter(function (x) { return !x[2]; }).length;
+        var pas = uzol('<div class="d7-pas"><p class="d7-pas-n">' + (nz ? 'Podkategórie' : PRIBUZNE[tu] ? 'Príbuzné kategórie' : 'Ďalšie kategórie') + (z.length > kolko ? '' : ' (' + poc + ')') + '</p><nav class="d7-w d7-cip" aria-label="' + (nz ? 'Podkategórie' : PRIBUZNE[tu] ? 'Príbuzné kategórie' : 'Ďalšie kategórie') + '">' + z.slice(0, kolko).map(function (x) { return '<a href="' + esc(x[1]) + '"' + (x[2] ? ' aria-current="page"' : '') + '>' + esc(x[0]) + '</a>'; }).join('') + '</nav><button type="button" class="d7-pas-d" aria-label="Posunúť na ďalšie kategórie" hidden><span>' + ik('vpravo', 18) + '</span></button></div>');
         ob.parentNode.insertBefore(pas, ob);
         posuvnik($('.d7-cip', pas), $('.d7-pas-d', pas));
       }

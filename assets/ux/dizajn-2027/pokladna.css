@@ -283,3 +283,22 @@ html.d27p:not(#a#b#c) body.ps-rd .ps-bar-btn{font-size:15px!important}
 @media (max-width:767px){
 html.d27p:not(#a#b#c) body.ps-rd.in-krok-2 #order-form .co-box fieldset,html.d27p:not(#a#b#c) body.ps-rd.in-krok-2 #order-form fieldset.co-box,html.d27p:not(#a#b#c) body.ps-rd.in-krok-2 #order-form #company-info:is(.visible,:not(.js-hidden)){grid-template-columns:minmax(0,1fr)!important}
 }
+
+/* SPS doručenie na adresu: okno dopravcu má pevné šírky pre 690 px, v okne Shoptetu (520 px) sa orezávalo */
+html.d27p #colorbox:has(#addr-container[style*="flex"]),html.d27p #colorbox:has(#addr-container[style*="flex"]) :is(#cboxWrapper,#cboxContent){height:auto!important;overflow:visible!important}
+html.d27p #colorbox:has(#addr-container[style*="flex"]) #cboxLoadedContent{width:100%!important;height:auto!important;max-height:calc(100vh - 32px);overflow:hidden auto!important;border-radius:18px;background:#fff}
+html.d27p #colorbox:has(#addr-container[style*="flex"]) #root-balikovo{height:auto;min-height:0;overflow:visible}
+html.d27p #addr-container #addr-logo-panel{display:none}
+html.d27p #addr-container .container-right{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px 12px;width:100%;height:auto;padding:24px 28px 28px;box-sizing:border-box;color:var(--ink)}
+html.d27p #addr-container :is(.input-wrapper,.button-wrapper){grid-column:1/-1;width:100%!important;height:auto!important;min-width:0;margin:0!important}
+html.d27p #addr-container .input-wrapper:has(#sps_name,#sps_surname,#sps_city,#sps_zip){grid-column:auto}
+html.d27p #addr-container .input-wrapper:has(#dynamic-addr-select[style*="none"]){display:none}
+html.d27p #addr-container h1{margin:0 44px 0 0!important;font-size:24px!important;line-height:30px!important;font-weight:800!important;letter-spacing:-.6px;text-align:left!important}
+html.d27p #addr-container .input-label{margin:0 0 4px!important;font-size:14px;line-height:20px;font-weight:600}
+html.d27p #addr-container :is(input.input,select){width:100%!important;height:48px!important;margin:0!important;padding:0 14px!important;box-sizing:border-box;border:1px solid var(--pole)!important;border-radius:12px!important;background:#fff!important;color:var(--ink)!important;font-size:16px!important}
+html.d27p #addr-container .button-wrapper .button{width:100%!important;height:52px!important;margin:4px 0 0!important;border:0!important;border-radius:999px!important;background:var(--brand)!important;color:#fff!important;font-size:16px!important;font-weight:700!important}
+html.d27p:has(#addr-container[style*="flex"]) .ps-bar{display:none!important}
+html.d27p:not(#a#b#c) body.ps-rd #order-form .shipping-billing-table .radio-wrapper.ps-pickup-needed{flex-wrap:wrap!important}
+html.d27p:not(#a#b#c) body.ps-rd #order-form .shipping-billing-table .radio-wrapper.ps-pickup-needed>label{flex:1 1 100%!important}
+html.d27p:not(#a#b#c) body.ps-rd #order-form .ps-pickup-hint{flex:1 1 100%!important}
+@media (max-width:767px){html.d27p #addr-container .container-right{padding:20px 18px 22px;gap:12px 10px}}
