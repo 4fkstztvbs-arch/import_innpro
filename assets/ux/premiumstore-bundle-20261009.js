@@ -3107,7 +3107,7 @@ try {
       '.ps-note{margin:0 0 12px;font-size:14px;color:#4b5560}' +
       '.ps-rank-more{display:block;margin:18px auto}' +
       '.ps-rank-on .loadMore{display:none!important}' +
-      '.ps-sf{margin:0 0 18px}.ps-sf__r{display:flex;flex-wrap:wrap;gap:10px}' +
+      '.ps-sf-m{height:88px;margin:0 0 18px}@media(max-width:767px){.ps-sf-m{height:140px}}.ps-sf{margin:0 0 18px}.ps-sf__r{display:flex;flex-wrap:wrap;gap:10px}' +
       '.ps-sf__s{position:relative;display:block;margin:0}.ps-sf__s>span{position:absolute;left:19px;top:6px;font-size:12px;line-height:16px;color:#536477;pointer-events:none}' +
       '.ps-sf__s select{height:52px;min-width:190px;max-width:260px;margin:0;padding:20px 34px 4px 18px;border:1px solid #b9c6d4;border-radius:26px;background:#fff url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'14\' height=\'14\' fill=\'none\' stroke=\'%2317283c\' stroke-width=\'2\'%3E%3Cpath d=\'M2 5l5 5 5-5\'/%3E%3C/svg%3E") no-repeat right 14px center;-webkit-appearance:none;appearance:none;color:#17283c;font:700 15px/20px inherit;font-family:inherit;text-overflow:ellipsis;cursor:pointer}' +
       '.ps-sf__c{display:flex;align-items:center;gap:10px;height:52px;margin:0;padding:0 18px;border:1px solid #b9c6d4;border-radius:26px;background:#fff;color:#17283c;font-size:15px;font-weight:700;cursor:pointer}.ps-sf .ps-sf__c input{position:static!important;-webkit-appearance:auto!important;appearance:auto!important;flex:none;display:block!important;visibility:visible!important;width:20px!important;height:20px!important;margin:0!important;opacity:1!important;accent-color:#285a98}.ps-sf .ps-sf__c span{padding:0!important}.ps-sf .ps-sf__c span:before,.ps-sf .ps-sf__c span:after{display:none!important}' +
@@ -3139,8 +3139,15 @@ try {
     var found = document.getElementById('products-found') || document.getElementById('content');
     if (!q || !found) return;
     css();
+    /* skratka hneď a miesto pre filter vopred, aby výsledky po načítaní neposkočili */
+    var teraz = document.getElementById('products'), sk = null, miesto = null;
+    if (teraz && teraz.parentNode && teraz.querySelectorAll('.product').length > 5) {
+      sk = shortcut(q); if (sk) teraz.parentNode.insertBefore(sk, teraz);
+      miesto = document.createElement('div'); miesto.className = 'ps-sf-m'; teraz.parentNode.insertBefore(miesto, teraz);
+    }
+    function uvolni() { if (miesto && miesto.parentNode) miesto.parentNode.removeChild(miesto); miesto = null; }
     search(q, PAGES).then(function (res) {
-      if (!res.items.length) return;
+      if (!res.items.length) { uvolni(); return; }
       var box = document.getElementById('products');
       if (!box) { box = document.createElement('div'); box.id = 'products'; box.className = 'products products-block'; found.innerHTML = ''; found.appendChild(box); }
       var token = document.querySelector('input[name="__csrf__"]'), shown = 0, view = res.items;
@@ -3161,9 +3168,9 @@ try {
       box.parentNode.insertBefore(more, box.nextSibling);
       document.documentElement.classList.add('ps-rank-on');
       var n = note(res); if (n) box.parentNode.insertBefore(n, box);
-      var s = shortcut(q); if (s) box.parentNode.insertBefore(s, n || box);
-      brands().then(function (list) { filterBar(res.items, list, box, show); });
-    });
+      var s = sk ? null : shortcut(q); if (s) box.parentNode.insertBefore(s, n || box);
+      brands().then(function (list) { uvolni(); filterBar(res.items, list, box, show); }).catch(uvolni);
+    }, uvolni);
   }
 
   // Značky sú v samostatnom súbore, lebo karta produktu značku neobsahuje.
@@ -3370,6 +3377,7 @@ try {
   'use strict';
   if (!document.body || !document.body.classList.contains('in-krok-1')) return;
 
+  var NEVYBRANE = /Zvoľte odberné miesto|Zadajte adresu/i;
   var CHOOSE_SEL = '.sublabel'; // Packeta (new-widget-choose), Balíkobox/Pošta (pickup-point-choose), SPS (externý widget)
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -3382,9 +3390,14 @@ try {
     if (!wrapper) return null;
     var links = wrapper.querySelectorAll(CHOOSE_SEL + ' a');
     for (var i = 0; i < links.length; i++) {
-      if (/Zvoľte odberné miesto/i.test(links[i].textContent)) return links[i];
+      if (NEVYBRANE.test(links[i].textContent)) return links[i];
     }
     return null;
+  }
+
+  function naAdresu(wrapper) {
+    var n = wrapper && wrapper.querySelector('.shipping-billing-name');
+    return !!n && /na adresu/i.test(n.textContent);
   }
 
   function needsPoint() {
@@ -3397,7 +3410,7 @@ try {
       h = document.createElement('div');
       h.className = 'ps-pickup-hint';
       h.setAttribute('role', 'alert');
-      h.textContent = 'Vyberte výdajné miesto, kam vám zásielku doručíme.';
+      h.textContent = naAdresu(wrapper) ? 'Zadajte adresu, na ktorú vám zásielku doručíme.' : 'Vyberte výdajné miesto, kam vám zásielku doručíme.';
       wrapper.appendChild(h);
     }
   }
@@ -3441,6 +3454,14 @@ try {
     setTimeout(function () { if (needsPoint()) prompt(true); }, 150);
   });
 
+  // Okno SPS sa otvára len na stlačenie myši. Klávesnica a naše link.click() posielajú iba „click“, preto ho otvoríme za ne.
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest && e.target.closest('#order-shipping-methods a.specify-shipping-method');
+    if (!a || e.detail !== 0) return;
+    e.preventDefault();
+    (a.querySelector('.specified-shipping-method') || a).dispatchEvent(new MouseEvent('mousedown', { bubbles: true, cancelable: true }));
+  });
+
   // 3) Návrat so serverovou chybou: nasmerovať na riadok dopravy.
   function onLoad() {
     var err = document.querySelector('.msg-error');
@@ -3452,10 +3473,13 @@ try {
   // Odkaz „Zvoľte odberné miesto“ ako tlačidlo; po výbere miesta zrušiť zvýraznenie (text odkazu sa zmení).
   function sync() {
     document.querySelectorAll('#order-shipping-methods .sublabel a').forEach(function (a) {
-      a.classList.toggle('ps-pickup-btn', /Zvoľte odberné miesto/i.test(a.textContent));
+      /* SPS na adresu otvára formulár s adresou, Shoptet mu však dáva rovnaký text ako výdajným miestam */
+      var t = a.querySelector('.specified-shipping-method');
+      if (t && /Zvoľte odberné miesto/i.test(t.textContent) && naAdresu(a.closest('.radio-wrapper'))) t.textContent = 'Zadajte adresu';
+      a.classList.toggle('ps-pickup-btn', NEVYBRANE.test(a.textContent));
     });
     document.querySelectorAll('.ps-pickup-needed').forEach(function (w) {
-      if (!chooseLink(w)) clearHint(w);
+      if (w !== activeWrapper() || !chooseLink(w)) clearHint(w);
     });
   }
   sync();
@@ -3491,7 +3515,7 @@ try {
   }
   function needsPoint(inp) {
     var w = inp.closest('.radio-wrapper');
-    return !!w && $$('.sublabel a', w).some(function (a) { return /Zvoľte odberné miesto/i.test(a.textContent); });
+    return !!w && $$('.sublabel a', w).some(function (a) { return /Zvoľte odberné miesto|Zadajte adresu/i.test(a.textContent); });
   }
   function priceOf(inp) {
     var w = inp.closest('.radio-wrapper');
@@ -4527,6 +4551,30 @@ try {
    - description: prvý odsek viditeľného popisu produktu (musí zodpovedať viditeľnému obsahu),
    - hasMerchantReturnPolicy: vrátenie tovaru do 14 dní, poštou, náklady na vrátenie hradí zákazník.
    Nepridáva hodnotenia (aggregateRating/review): obchod ich na produkte nemá. Cena, dostupnosť a pod. sa nemenia. Idempotentné. */
+/* Údaje o obchode (Organization): Shoptet dáva do JSON-LD len názov, e-mail a telefón. Do toho istého bloku sa na každej stránke
+   doplní adresa predajne, logo a podmienky vrátenia; druhý blok nevzniká. */
+(function () {
+  var bloky = document.querySelectorAll('script[type="application/ld+json"]');
+  for (var i = 0; i < bloky.length; i++) {
+    var o;
+    try { o = JSON.parse(bloky[i].textContent); } catch (e) { continue; }
+    if (!o || o['@type'] !== 'Organization' || o.address) continue;
+    if (o.employee === 'Info') o.employee = undefined;
+    if (o.sameAs && !o.sameAs.length) o.sameAs = undefined;
+    o['@id'] = 'https://www.premiumstore.sk/#store'; /* rovnaký obchod ako OnlineStore na homepage (premiumstore-trust) */
+    o.telephone = '+421484151999';
+    o.logo = 'https://4fkstztvbs-arch.github.io/import_innpro/assets/ux/dizajn-2027/img/logo.webp';
+    o.address = { '@type': 'PostalAddress', streetAddress: 'Národná 2', postalCode: '974 01', addressLocality: 'Banská Bystrica', addressCountry: 'SK' };
+    o.hasMerchantReturnPolicy = {
+      '@type': 'MerchantReturnPolicy', applicableCountry: 'SK', returnPolicyCountry: 'SK',
+      returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow', merchantReturnDays: 14,
+      returnMethod: 'https://schema.org/ReturnByMail', returnFees: 'https://schema.org/ReturnFeesCustomerResponsibility',
+      merchantReturnLink: 'https://www.premiumstore.sk/vratenie-a-reklamacie/'
+    };
+    bloky[i].textContent = JSON.stringify(o);
+  }
+})();
+
 (function () {
   if (!document.body || !document.body.classList.contains('type-detail')) return;
   var root = document.querySelector('[itemscope][itemtype="https://schema.org/Product"]');
@@ -4563,6 +4611,13 @@ try {
     rp.appendChild(el('link', { itemprop: 'returnMethod', href: 'https://schema.org/ReturnByMail' }));
     rp.appendChild(el('link', { itemprop: 'returnFees', href: 'https://schema.org/ReturnShippingFees' }));
     offer.appendChild(rp);
+  }
+
+  // 3) doba doručenia: Shoptet uvádza presne 3 dni, na stránke je orientačne 3 až 5 pracovných dní
+  var doby = root.querySelectorAll('[itemprop="transitTime"]');
+  for (var j = 0; j < doby.length; j++) {
+    var od = doby[j].querySelector('[itemprop="minValue"]'), po = doby[j].querySelector('[itemprop="maxValue"]');
+    if (od && po && od.getAttribute('content') === '3' && po.getAttribute('content') === '3') po.setAttribute('content', '5');
   }
 })();
 

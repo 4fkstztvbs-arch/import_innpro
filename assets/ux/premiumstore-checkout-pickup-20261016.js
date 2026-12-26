@@ -7,6 +7,7 @@
   'use strict';
   if (!document.body || !document.body.classList.contains('in-krok-1')) return;
 
+  var NEVYBRANE = /Zvoľte odberné miesto|Zadajte adresu/i;
   var CHOOSE_SEL = '.sublabel'; // Packeta (new-widget-choose), Balíkobox/Pošta (pickup-point-choose), SPS (externý widget)
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -19,9 +20,14 @@
     if (!wrapper) return null;
     var links = wrapper.querySelectorAll(CHOOSE_SEL + ' a');
     for (var i = 0; i < links.length; i++) {
-      if (/Zvoľte odberné miesto/i.test(links[i].textContent)) return links[i];
+      if (NEVYBRANE.test(links[i].textContent)) return links[i];
     }
     return null;
+  }
+
+  function naAdresu(wrapper) {
+    var n = wrapper && wrapper.querySelector('.shipping-billing-name');
+    return !!n && /na adresu/i.test(n.textContent);
   }
 
   function needsPoint() {
@@ -34,7 +40,7 @@
       h = document.createElement('div');
       h.className = 'ps-pickup-hint';
       h.setAttribute('role', 'alert');
-      h.textContent = 'Vyberte výdajné miesto, kam vám zásielku doručíme.';
+      h.textContent = naAdresu(wrapper) ? 'Zadajte adresu, na ktorú vám zásielku doručíme.' : 'Vyberte výdajné miesto, kam vám zásielku doručíme.';
       wrapper.appendChild(h);
     }
   }
@@ -78,6 +84,14 @@
     setTimeout(function () { if (needsPoint()) prompt(true); }, 150);
   });
 
+  // Okno SPS sa otvára len na stlačenie myši. Klávesnica a naše link.click() posielajú iba „click“, preto ho otvoríme za ne.
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest && e.target.closest('#order-shipping-methods a.specify-shipping-method');
+    if (!a || e.detail !== 0) return;
+    e.preventDefault();
+    (a.querySelector('.specified-shipping-method') || a).dispatchEvent(new MouseEvent('mousedown', { bubbles: true, cancelable: true }));
+  });
+
   // 3) Návrat so serverovou chybou: nasmerovať na riadok dopravy.
   function onLoad() {
     var err = document.querySelector('.msg-error');
@@ -89,10 +103,13 @@
   // Odkaz „Zvoľte odberné miesto“ ako tlačidlo; po výbere miesta zrušiť zvýraznenie (text odkazu sa zmení).
   function sync() {
     document.querySelectorAll('#order-shipping-methods .sublabel a').forEach(function (a) {
-      a.classList.toggle('ps-pickup-btn', /Zvoľte odberné miesto/i.test(a.textContent));
+      /* SPS na adresu otvára formulár s adresou, Shoptet mu však dáva rovnaký text ako výdajným miestam */
+      var t = a.querySelector('.specified-shipping-method');
+      if (t && /Zvoľte odberné miesto/i.test(t.textContent) && naAdresu(a.closest('.radio-wrapper'))) t.textContent = 'Zadajte adresu';
+      a.classList.toggle('ps-pickup-btn', NEVYBRANE.test(a.textContent));
     });
     document.querySelectorAll('.ps-pickup-needed').forEach(function (w) {
-      if (!chooseLink(w)) clearHint(w);
+      if (w !== activeWrapper() || !chooseLink(w)) clearHint(w);
     });
   }
   sync();

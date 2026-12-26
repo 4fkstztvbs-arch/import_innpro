@@ -28,15 +28,17 @@ function precitaj(html) {
 }
 
 async function nacitaj(url) {
+  let stav = '';
   for (let pokus = 0; pokus < 3; pokus++) {
     try {
       const r = await fetch(WEB + url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; homepage-produkty)' } });
       if (r.status === 404) return null;
       if (r.ok) return precitaj(await r.text());
-    } catch (e) { /* skúsi znova */ }
+      stav = 'HTTP ' + r.status;
+    } catch (e) { stav = e.message; }
     await new Promise((ok) => setTimeout(ok, 1500 * (pokus + 1)));
   }
-  throw new Error('nedostupné: ' + url);
+  throw new Error('nedostupné (' + stav + '): ' + url);
 }
 
 (async () => {

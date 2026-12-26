@@ -1,0 +1,50 @@
+{
+ "id": "Z-20261226-vecerny-audit",
+ "datum": "2026-12-26",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Opravy overených bodov večerného auditu webu: doručenie SPS na adresu v pokladni, údaje na homepage až po overení, celé menu kategórií, súvisiace kategórie a fotka pri zavážacích loďkách, úplnejšie údaje o obchode pre vyhľadávače.",
+ "polozky": [
+  {
+   "typ": "sablona",
+   "kod": "premiumstore-checkout-pickup-20261016.js, premiumstore-checkout-combos-20261024.js, pokladna.css, dizajn.js, dizajn.css, premiumstore-pdp-schema-20261102.js, premiumstore-search-rank-20261222.js",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "pokladňa, SPS na adresu": {
+     "pred": "text „Zvoľte odberné miesto“, okno sa neotvorilo klávesnicou ani tlačidlom Pokračovať, stlačené polia",
+     "po": "text „Zadajte adresu“, okno sa otvorí vždy, prehľadný formulár"
+    },
+    "homepage": {
+     "pred": "po 3 sekundách sa ukázal uložený údaj, aj keď sa nepodarilo ho overiť",
+     "po": "neoverený údaj sa nezobrazí, karta má odkaz „Zobraziť“"
+    },
+    "menu Produkty": {
+     "pred": "najviac 15 podkategórií",
+     "po": "všetky podkategórie, pri tretej úrovni odkaz na všetky s počtom"
+    },
+    "zavážacie loďky": {
+     "pred": "nesúvisiace kategórie, v záhlaví batéria",
+     "po": "súvisiace kategórie, v záhlaví loďka"
+    },
+    "štruktúrované údaje": {
+     "pred": "Organization len s kontaktom, doručenie presne 3 dni",
+     "po": "doplnená adresa, logo, vrátenie; doručenie 3 až 5 dní ako na stránke"
+    },
+    "stránky značiek": {
+     "pred": "dlhý text nad výrobkami",
+     "po": "krátky úvod pri nadpise, dlhý text pod výrobkami (Martin schválil 26. 12.)"
+    },
+    "vyhľadávanie a stránky značiek": {
+     "pred": "obsah po načítaní poskočil (posun 0,2 až 0,7)",
+     "po": "obsah sa ukáže hotový, miesto pre filter je vopred (posun do 0,1)"
+    }
+   }
+  }
+ ],
+ "overenie": {
+  "stav": "caka",
+  "kedy": "2026-12-27",
+  "poznamka": ""
+ }
+}
