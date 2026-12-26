@@ -1,0 +1,51 @@
+{
+ "id": "Z-20261226-obsah-davka7",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01; nové napísanie po prepise importom INNPRO",
+ "zhrnutie": "Anglické popisy z importu nahradené slovenským AI popisom: Creality Hyper ABS biely, CR-PETG, GameSir G7 HE",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "064741",
+   "guid": "1067816e-bc6b-11f1-8814-bc2411e8af0e",
+   "model": "Creality Hyper ABS biely",
+   "polia": {
+    "description": {
+     "pred": "anglický popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "064763",
+   "guid": "712e6dac-92c5-11f1-bccc-bc2411833e01",
+   "model": "Creality CR-PETG priehľadný modrý",
+   "polia": {
+    "description": {
+     "pred": "anglický popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "068936",
+   "guid": "87465302-92c5-11f1-be4f-bc2411833e01",
+   "model": "GameSir G7 HE",
+   "polia": {
+    "description": {
+     "pred": "anglický popis z importu INNPRO",
+     "po": "nový slovenský AI popis"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "synchronizácia popisu v importe INNPRO vypnutá 25. 12.",
+ "navrat": "história Shoptetu"
+}
