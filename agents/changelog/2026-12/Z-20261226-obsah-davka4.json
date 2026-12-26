@@ -1,0 +1,51 @@
+{
+ "id": "Z-20261226-obsah-davka4",
+ "datum": "2026-12-26",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "pravidlo Martin 2026-12-01; obnova po prepise importom INNPRO",
+ "zhrnutie": "Obnova slovenských popisov Anycubic Photon Mono 4 Ultra, Besen LX30, ELEGOO Jupiter 2",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "074612",
+   "guid": "a0e0a5d8-92c5-11f1-9ced-bc2411833e01",
+   "model": "Anycubic Photon Mono 4 Ultra",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261112-obsah-davka3.074612.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "075465",
+   "guid": "acbe913a-92c5-11f1-a68f-bc2411833e01",
+   "model": "Besen LX30 22 kW",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261113-obsah-davka1.075465.po-popis.html"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "085805",
+   "guid": "37a16ab6-92c6-11f1-92fc-bc2411833e01",
+   "model": "ELEGOO Jupiter 2",
+   "polia": {
+    "description": {
+     "pred": "(anglický popis z importu INNPRO)",
+     "po": "obnovený text zo súboru Z-20261112-obsah-davka3.085805.po-popis.html"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "synchronizácia popisu v importe INNPRO vypnutá 25. 12.",
+ "navrat": "história Shoptetu"
+}
