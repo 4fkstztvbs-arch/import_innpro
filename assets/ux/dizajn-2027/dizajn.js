@@ -629,11 +629,16 @@
         var u = h.nextElementSibling; if (!u || u.tagName !== 'UL') return false;
         var b = uzol('<section id="d7-balenie"><h2>V balení</h2></section>'); u.className = 'd7-balenie'; b.appendChild(u); h.remove(); pravy.appendChild(b); nav.push(['d7-balenie', 'V balení']); return true;
       });
-      /* tabuľka v popise, ktorá len opakuje parametre */
-      var kluce = par.map(function (p) { return p[0].toLowerCase(); });
+      /* z tabuľky v popise sa skryje len to, čo je v parametroch s rovnakým názvom aj hodnotou */
+      var norm = function (x) { return x.toLowerCase().replace(/\s+/g, '').replace(/:$/, '').replace(/,(?=\d)/g, '.').replace(/×/g, 'x'); };
+      var hodn = {};
+      par.forEach(function (p) { hodn[norm(p[0])] = norm(p[1]); });
       $$('table', di).forEach(function (t) {
-        var r = $$('tr', t).map(function (x) { return x.children.length === 2 ? txt(x.children[0]).replace(/:$/, '').toLowerCase() : null; }).filter(Boolean);
-        if (r.length > 2 && r.filter(function (x) { return kluce.indexOf(x) > -1; }).length >= r.length * 0.7) t.classList.add('d7-dupl');
+        var r = $$('tr', t).filter(function (x) { return $('td', x); });
+        var dupl = r.filter(function (x) { return x.children.length === 2 && hodn[norm(txt(x.children[0]))] === norm(txt(x.children[1])); });
+        if (r.length < 3 || $('[rowspan]', t)) return;
+        if (dupl.length === r.length) t.classList.add('d7-dupl');
+        else if (dupl.length >= r.length * 0.7) dupl.forEach(function (x) { x.classList.add('d7-dupl'); });
       });
     }
     if (par.length) {
