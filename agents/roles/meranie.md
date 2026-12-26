@@ -51,3 +51,10 @@ Martin potvrdil, že iný platený zdroj než Google reklamu cez Shoptet kampane
 - trafficheap.com (referral, umelá návštevnosť: 502 relácií, nula nákupov) je z meraní vylúčená. Schválil Martin 14. 12.
 - Vylúčenie platí pre všetky výpočty a reporty: podiel zdrojov, GA4 porovnania, týždenné prehľady, handoffy. Ak sa referral z tejto domény zobrazí v pomeroch, nezapočítava sa.
 - V GA4 sa vylúčenie robí filtrom na úrovni reportu alebo dátového toku, ak to Martin potvrdí. Zmena v GA4 je nastavenie účtu, preto ju meranie len navrhne, nevykoná sama.
+
+## Kontrola po zmene dizajnu (od 26. 12. 2026, Martin)
+
+- Denne sledovať: organické vyhľadávanie (kliky, CTR, pozícia zo Search Console), podiel AI zdrojov (GA4, kanál AI Assistant) a podiel organiky (GA4) oproti východiskovému oknu 1.–23. 12. 2026.
+- Východiskový stav je v súkromnom súbore metrics/baseline-dizajn-2026-12-24.md. Do repozitára sa zapisujú len percentá a pozície.
+- Porovnanie nie je spoľahlivé počas sviatkov (24. 12.–6. 1.), pri pozastavenej reklame a pri hromadnom preklade popisov (26. 12.). Hodnotiť až po ustálení, cca od 20. 1. 2027 (4 týždne po sviatkoch).
+- Zmeny dizajnu nepripisovať poklesom, ktoré sú pred 24. 12.
