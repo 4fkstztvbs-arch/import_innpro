@@ -67,3 +67,9 @@ test('český popisok obrázka nahradí názov výrobku', () => {
   assert.equal(tidyAttributes('<img alt="Přehled funkcí" src="a.jpg">', 'Termostat 5"'), '<img alt="Termostat 5&quot;" src="a.jpg">');
   assert.equal(tidyAttributes('<img alt="AB 740" src="a.jpg">', 'X'), '<img alt="AB 740" src="a.jpg">');
 });
+test('kontrola prijme 12 V za 12V a tretie strany slovom', () => {
+  assert.deepEqual(P.check('Napájení 12V', 'Napájanie 12 V'), []);
+  assert.deepEqual(P.check('Rozsah 250-260V', 'Rozsah 250–260 V'), []);
+  assert.deepEqual(P.check('Aplikace 3 stran', 'Aplikácie tretích strán'), []);
+  assert.ok(P.check('Napájení 12V', 'Napájanie 24 V').length);
+});
