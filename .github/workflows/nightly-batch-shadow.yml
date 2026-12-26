@@ -75,7 +75,6 @@ jobs:
           KB_EXCLUDE_UNAVAILABLE: '1'
           KB_CHECK_ENERGY_LABELS: '1'
           KB_OUT: output/kb.xml
-          HEUREKA_PRICE_OVERRIDE: '1'
         run: node scripts/transform-kb.js
 
       - name: Enrich K-B with Icecat data
@@ -107,7 +106,6 @@ jobs:
           SOLIGHT_OUT: output/solight.xml
           SOLIGHT_IMAGE_PROXY_BASE: ${{ secrets.SOLIGHT_IMAGE_PROXY_BASE }}
           SOLIGHT_EXCLUDE_UNAVAILABLE: '1'
-          HEUREKA_PRICE_OVERRIDE: '1'
         run: node scripts/transform-solight.js
 
       # --- BASYS ---
@@ -117,7 +115,6 @@ jobs:
           BASYS_URL: ${{ secrets.BASYS_URL }}
           BASYS_OUT: output/basys.xml
           BASYS_EXCLUDE_UNAVAILABLE: '1'
-          HEUREKA_PRICE_OVERRIDE: '1'
         run: node scripts/transform-basys.js
 
       # --- InnPro ---
@@ -130,7 +127,6 @@ jobs:
           INNPRO_MIN_COST: '0.50'
           INNPRO_OUT: output/innpro.xml
           INNPRO_EXCLUDE_UNAVAILABLE: '1'
-          HEUREKA_PRICE_OVERRIDE: '1'
         run: node scripts/transform-innpro.js
 
       # --- ATOS ---
@@ -151,7 +147,6 @@ jobs:
           ATOS_MARKUP: '15'
           ATOS_MIN_COST: '0.50'
           ATOS_OUT: output/atos.xml
-          HEUREKA_PRICE_OVERRIDE: '1'
           ATOS_EXCLUDE_UNAVAILABLE: '1'
           ATOS_IMAGE_PROXY_BASE: ${{ secrets.ATOS_IMAGE_PROXY_BASE }}
         run: node scripts/transform-atos.js
@@ -173,7 +168,6 @@ jobs:
           PENTA_USERNAME: ${{ secrets.PENTA_USERNAME }}
           PENTA_PASSWORD: ${{ secrets.PENTA_PASSWORD }}
           PENTA_OUT: output/penta.xml
-          HEUREKA_PRICE_OVERRIDE: '1'
           PENTA_ONLY_MAPPED_CATEGORIES: '1'
         run: node scripts/transform-penta.js
 
