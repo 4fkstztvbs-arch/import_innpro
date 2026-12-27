@@ -2,7 +2,7 @@
 id: T-20261227-obsah-ceske-parametre-zvysok
 nazov: Preložiť zvyšné české parametre výrobkov, ktoré import nemení
 rola: obsah
-stav: nova
+stav: pripravene
 priorita: 1
 vytvoril: ux-cro
 vytvorene: 2026-12-27
