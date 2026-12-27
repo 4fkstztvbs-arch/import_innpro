@@ -1,0 +1,91 @@
+{
+  "datum": "2026-12-27",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261227-obsah-davka3",
+  "zhrnutie": "Obnova popisov po prepise importom INNPRO: anglické texty nahradené slovenským AI popisom s FAQ, bez b2b.innpro.sk odkazov.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "068938",
+      "guid": "87511526-92c5-11f1-b292-bc2411833e01",
+      "model": "GameSir G7 HE biely",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069079",
+      "guid": "7f361878-92c5-11f1-ba1e-bc2411833e01",
+      "model": "Ancel BA101",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069080",
+      "guid": "7f40bc60-92c5-11f1-89a2-bc2411833e01",
+      "model": "Ancel AD410 PRO",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069082",
+      "guid": "90d707e4-9dc5-11f1-8fa0-bc2411e8af0e",
+      "model": "Ancel W655",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069084",
+      "guid": "7fa75ba0-92c5-11f1-a5cc-bc2411833e01",
+      "model": "Ancel AS100/AC100",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    }
+  ]
+}
