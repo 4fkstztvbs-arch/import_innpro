@@ -9039,6 +9039,7 @@ ABS
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -47758,6 +47759,7 @@ Počet kusov
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.37</WEIGHT></LOGISTIC>
@@ -85620,10 +85622,12 @@ Hmotnosť
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>48.90</PRICE_VAT>
 <PURCHASE_PRICE>34.58</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -88947,81 +88951,6 @@ Ano, verze 4.2
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Zvukový mixér a zvuková karta AMC2 Neo – Maono | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Zvukový mixér a zvuková karta AMC2 Neo od Maono. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Inteligentná zásuvka MEROSS MSS315CFH-EU s meraním spotreby energie (Matter)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Inteligentná zásuvka MEROSS MSS315CFH-EU s meraním spotreby energie (Matter) Inteligentná zásuvka MEROSS MSS315CFH-EU je kľúčom k úplnej kontrole spotreby energie vo vašej domácnosti. Funkcia…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Inteligentná zásuvka MEROSS MSS315CFH-EU s meraním spotreby energie (Matter)</h3>
-<p>Inteligentná zásuvka MEROSS MSS315CFH-EU je kľúčom k úplnej kontrole spotreby energie vo vašej domácnosti. Funkcia monitorovania spotreby energie poskytuje správy v reálnom čase a históriu spotreby, čo vám umožňuje znížiť účty za elektrinu. Vďaka podpore Matter je nastavenie aj prevádzka zásuvky mimoriadne jednoduchá. Pokročilé bezpečnostné funkcie zabezpečujú bezpečnosť vašich údajov a podpora viacerých správcov vám poskytuje väčšiu slobodu pri výbere spôsobu ovládania vašich zariadení. Poznámka: na fungovanie zariadenia je potrebný jeden z rozbočovačov uvedených v špecifikáciách (nie je súčasťou balenia).</p>
-<p>
-<img alt="Smartphone zobrazujúci aplikáciu na monitorovanie spotreby energie inteligentnej zásuvky pripojenej k ventilátoru stojacemu na drevenej komode" border="0" src="https://assets.innpro.pl/15260/19148/4.jpg"/>
-</p><h3>Monitorujte svoju spotrebu energie</h3>
-<p>Teraz môžete vedieť, koľko energie spotrebúvajú vaše zariadenia. Zásuvka Meross poskytuje správy v reálnom čase o množstve energie spotrebovanej pripojenými zariadeniami. S aplikáciou Meross získate tiež neobmedzený prístup k historickým údajom, čo vám umožní preskúmať podrobnosti a analyzovať trendy v spotrebe energie vo vašej domácnosti. Navyše, aplikácia vám tiež umožňuje merať energiu, ktorú vyrábate – je to perfektné riešenie na monitorovanie energie zo solárnych panelov na vašom balkóne.</p>
-<p>
-<img alt="Fialový smartphone s aplikáciou na monitorovanie energie plávajúci vedľa bielej inteligentnej zásuvky na pozadí pastelových grafických prvkov a grafov" border="0" src="https://assets.innpro.pl/15260/19148/2.jpg"/>
-</p><h3>Budúcnosť inteligentnej domácnosti</h3>
-<p>Inteligentná zásuvka Meross je založená na najnovšom štandarde Matter. To umožňuje zásuvke pripojiť sa k rôznym aplikáciám, ovládať všetky zariadenia a dokonca sa pripojiť k rôznym cloudovým službám, vrátane Apple Home, Amazon Alexa, SmartThings a Google Home. Toto riešenie otvára nové možnosti a poskytuje vám flexibilitu pri vytváraní integrovaného ekosystému vo vašej domácnosti.</p>
-<p>
-<img alt="Rez modelom trojposchodového domu znázorňujúci integráciu inteligentných domácich zariadení s logom Meross a ikonami inteligentných zariadení" border="0" src="https://assets.innpro.pl/15260/19148/1.jpg"/>
-</p><h3>Ešte jednoduchšie nastavenie</h3>
-<p>Nastavenie zariadenia pre vás nebude žiadnym problémom. Štandard Matter tento proces ešte viac zjednodušuje. Stačí naskenovať QR kód, aby ste mohli zásuvku spustiť a využívať všetky jej funkcie. Už nemusíte strácať čas zložitým nastavovaním! Je však dôležité poznamenať, že bez jedného z hlasových rozbočovačov uvedených v špecifikáciách nebudete môcť produkt aktivovať. Rozbočovač hrá kľúčovú úlohu pri zabezpečovaní plnej funkčnosti zariadenia, takže sa pred začatím nastavovania uistite, že máte všetky potrebné príslušenstvo.</p>
-<p>
-<img alt="Tri inteligentné reproduktory Amazon Echo v čiernej, oranžovej a čiernej farbe umiestnené na stole pred inteligentnou zásuvkou pripojenou k elektrickej zásuvke a lampou na drevenej polici" border="0" src="https://assets.innpro.pl/15260/19148/7.jpg"/>
-</p>
-<h3>Obsah balenia</h3>
-<ul class="list-disc pl-5"><li>inteligentná zásuvka</li><li>používateľská príručka</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Meross</td></tr><tr><th>Model</th><td>MSS315CFH-EU</td></tr><tr><th>Vstupný prúd</th><td>100–240 V, 50/60 Hz</td></tr><tr><th>Výstupný prúd</th><td>16 A (max.)</td></tr><tr><th>Kompatibilita</th><td>Amazon Alexa (pre správnu funkciu vyžaduje Echo / Echo Dot 3rd / Echo Dot 4th / Echo Dot 5th / Echo Show 1st Gen / Echo Show 2nd Gen / Echo Show 3rd Gen), Google Home (pre správnu funkciu vyžaduje Nest Wi-Fi Pro, Google Home, Nest Audio alebo Nest Hub), Apple Home (pre správnu funkciu vyžaduje zariadenie HomePod, HomePod mini alebo Apple TV 4K)</td></tr><tr><th>Bezdrôtová bezpečnosť</th><td>Podporuje WEP 64/128 bit, WPA-PSK/WPA2-PSK/WPA3-PSK</td></tr><tr><th>Systémové požiadavky</th><td>iOS 16.1 alebo novší, Android 8.1 alebo novší</td></tr><tr><th>Rozmery</th><td>5 x 5 x 6,4 cm</td></tr><tr><th>Prevádzková teplota</th><td>0 °C ~ 40 °C</td></tr><tr><th>Skladovacia teplota</th><td>-40 °C ~ 70 °C</td></tr><tr><th>Prevádzková vlhkosť okolia</th><td>10 % ~ 90 % (bez kondenzácie)</td></tr><tr><th>Skladovacia vlhkosť okolia</th><td>5 % ~ 90 % (bez kondenzácie)</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=70596_35717_pol_3016a2990b73b4cd84d4e27cfbe1c106" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/smart-domacnost-zariadenia-smart-zasuvky/">Smart zásuvky</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Meross]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>057355</CODE>
-<EAN>6973696568830</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart zásuvky]]></CATEGORY>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_CATEGORY_ID>5879</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Inteligentná zásuvka MEROSS MSS315CFH-EU s meraním spotreby energie (Matter) - obrázok 1">https://b2b.innpro.sk/hpeciai/fb84427aaf1e41707dfc5e9796f7a950/35717_2.jpg</IMAGE>
-  <IMAGE description="Inteligentná zásuvka MEROSS MSS315CFH-EU s meraním spotreby energie (Matter) - obrázok 2">https://b2b.innpro.sk/hpeciai/fdee1bebdc0edab54370ec4200f945b8/35717_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Aplikácia]]></NAME>
-    <VALUE><![CDATA[Amazon Alexa]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pripojenie]]></NAME>
-    <VALUE><![CDATA[Wi-Fi]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Uzemnenie]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>12.50</PRICE_VAT>
-<PURCHASE_PRICE>8.73</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Inteligentná zásuvka MEROSS MSS315CFH-EU s meraním… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Inteligentná zásuvka MEROSS MSS315CFH-EU s meraním spotreby energie (Matter): aplikácia Amazon Alexa, pripojenie Wi-Fi, uzemnenie Áno. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Chránič vrtule Sunnylife pre DJI Mini 4 Pro (N4P-KC712)]]></NAME>
@@ -95069,6 +94998,92 @@ Prevádzková nadmorská výška
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Inteligentný bezdrôtový spínač Zigbee Sonoff… | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Inteligentný bezdrôtový spínač Zigbee Sonoff SNZB-01P (okrúhly ovládač): komunikacja ZigBee 3.0, aplikácia eWeLink. PremiumStore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[Inteligentný termostatický radiátorový ventil Sonoff TRVZB Zigbee 3.0]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Inteligentný termostatický radiátorový ventil Sonoff TRVZB Zigbee 3.0 V digitálnej ére je ovládanie vykurovania v domácnosti nielen pohodlnejšie, ale aj efektívnejšie. Inteligentná termostatická…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Inteligentný termostatický radiátorový ventil Sonoff TRVZB Zigbee 3.0</h3>
+<p>V digitálnej ére je ovládanie vykurovania v domácnosti nielen pohodlnejšie, ale aj efektívnejšie. Inteligentná termostatická hlavica Sonoff TRVZB Zigbee 3.0 ponúka používateľom bezkonkurenčnú kontrolu nad teplotou v ich domovoch. Vďaka možnosti diaľkového ovládania, regulácii v jednotlivých miestnostiach, plánovaniu, detekcii okien a funkcii detského zámku stanovuje tento výrobok nové štandardy v oblasti domácej automatizácie.</p>
+<p><img src="https://assets.innpro.pl/2624/2797/5.jpg" border="0" alt=""></p>
+
+<h3>Diaľkové ovládanie</h3>
+<p>Termostatická hlavica Sonoff TRVZB umožňuje ovládanie teploty z ktoréhokoľvek miesta na svete. Vďaka bezdrôtovému pripojeniu Zigbee 3.0 môžu používatelia upravovať nastavenia vykurovania prostredníctvom mobilnej aplikácie. Toto pohodlie umožňuje riadiť teplotu v domácnosti z práce, z ciest alebo dokonca z postele.</p>
+<p><img src="https://assets.innpro.pl/2624/2797/6.jpg" border="0" alt=""></p>
+
+<h3>Individuálna regulácia miestnosti</h3>
+<p>Jedinečnou vlastnosťou tejto termostatickej hlavice je možnosť regulovať teplotu v každej miestnosti samostatne. Prispôsobenie tepla potrebám jednotlivých obyvateľov sa stáva jednoduchým a intuitívnym. Je to ideálne riešenie pre rodiny, kde má každý svoje teplotné preferencie.</p>
+<p><img src="https://assets.innpro.pl/2624/2797/7.jpg" border="0" alt=""></p>
+
+<h3>Chytré rozvrhy</h3>
+<p>Hlavice ponúka možnosť nastavenia plánov, ktoré umožňujú automatické zapínanie a vypínanie vykurovania podľa vopred definovaného plánu. To nielen zvyšuje komfort, ale aj šetrí energiu, pretože vykurovanie funguje efektívne len vtedy, keď je to potrebné.</p>
+<p><img src="https://assets.innpro.pl/2624/2797/4.jpg" border="0" alt=""></p>
+
+<h3>Detekcia okien</h3>
+<p>Integrovaná detekcia otvoreného okna je funkcia, ktorá automaticky vypne radiátor, keď sa miestnosť vetrá. Toto inteligentné riešenie zabraňuje plytvaniu teplom a energiou, čo vedie k nižším účtom a lepšej energetickej účinnosti.</p>
+<p><img src="https://assets.innpro.pl/2624/2797/3.jpg" border="0" alt=""></p>
+
+<h3>Detský zámok a ďalšie funkcie</h3>
+<p>Funkcia detského zámku zabraňuje neoprávneným zmenám nastavení deťmi. Okrem toho termostatická hlavica ponúka hlasové ovládanie a prístup k historickým údajom v aplikácii, čo umožňuje presnú analýzu spotreby energie. Inteligentné scény umožňujú vytvárať scenáre, ktoré automaticky upravujú teplotu pre rôzne denné činnosti.</p>
+<p><img src="https://assets.innpro.pl/2624/2797/1.jpg" border="0" alt=""></p>
+
+<h3>Package Contents</h3>
+<p>Thermostatic Head x 1</p>
+<p>QR Code Card x 1</p>
+<p>Instruction Manual x 1</p>
+<p>Valve Adapter x 6</p>
+<p>Screw x 1</p>
+<p>Nut x 1</p>
+<p>Mounting Anchors x 4</p>
+<div class="table-wrapper"><p>&nbsp;</p><h3></h3><table><tbody><tr><th>Brand</th><td>Sonoff</td></tr><tr><th>Model</th><td>TRVZB</td></tr><tr><th>Color</th><td>White</td></tr><tr><th>Input</th><td>4. 5V (3 x 1.5V AA batteries)</td></tr><tr><th>Battery Model</th><td>1.5V LR6 Alkaline Battery</td></tr><tr><th>Wireless Connection</th><td>Zigbee 3.0</td></tr><tr><th>Screw Connection</th><td>M30 x 1. 5mm</td></tr><tr><th>Operating Temperature</th><td>-10°C~50°C</td></tr><tr><th>Operating Humidity</th><td>5%-95% RH (non-condensing)</td></tr><tr><th>Material</th><td>PC</td></tr><tr><th>Weight</th><td>154g</td></tr><tr><th>Dimensions</th><td>59. 4 x 59.4 x 95mm</td></tr><tr><th>Isolation Means</th><td>Type 1.B</td></tr><tr><th>Startup Degree</th><td>2</td></tr><tr><th>Rated Impulse Voltage</th><td>500V</td></tr><tr><th>Temperature Setting Range</th><td>4°C-35°C</td></tr></tbody></table></div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=70913_36450_pol_b7e0f43d2db5f9148edd2f0547e65d2a" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
+<p>Ďalšie produkty nájdete v kategórii <a href="/smart-termostaty-a-hlavice/">Smart termostaty a hlavice</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Sonoff]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>057376</CODE>
+<EAN>6920075740950</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart termostaty a hlavice]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
+</CATEGORIES>
+<HEUREKA_CATEGORY_ID>3936</HEUREKA_CATEGORY_ID>
+<IMAGES>
+  <IMAGE description="Inteligentný termostatický radiátorový ventil Sonoff TRVZB Zigbee 3.0 - obrázok 1">https://b2b.innpro.sk/hpeciai/0c811c6442af38a4f42db6e7ea245afb/36450_2.webp</IMAGE>
+  <IMAGE description="Inteligentný termostatický radiátorový ventil Sonoff TRVZB Zigbee 3.0 - obrázok 2">https://b2b.innpro.sk/hpeciai/079ae0d75bac461c99776e7112023d85/36450_3.webp</IMAGE>
+  <IMAGE description="Inteligentný termostatický radiátorový ventil Sonoff TRVZB Zigbee 3.0 - obrázok 3">https://b2b.innpro.sk/hpeciai/82b7710c3fc2fa7278f9bd50d5dca162/36450_5.webp</IMAGE>
+  <IMAGE description="Inteligentný termostatický radiátorový ventil Sonoff TRVZB Zigbee 3.0 - obrázok 4">https://b2b.innpro.sk/hpeciai/4302b21127b34375d717fe6b2ca1b750/36450_4.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Aplikácia]]></NAME>
+    <VALUE><![CDATA[eWeLink]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Ďalšie]]></NAME>
+    <VALUE><![CDATA[vyhrievanie]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Pripojenie]]></NAME>
+    <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>32.00</PRICE_VAT>
+<PURCHASE_PRICE>22.67</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Inteligentný termostatický radiátorový ventil… | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Inteligentný termostatický radiátorový ventil Sonoff TRVZB Zigbee 3.0: aplikácia eWeLink, inne Ogrzewanie, komunikacja ZigBee 3.0. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Sieťová nabíjačka Blitzwolf BW-i100 5v1 120 W]]></NAME>
@@ -106774,6 +106789,7 @@ Niimbot D110/D11
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -117130,10 +117146,12 @@ Dancing Circle
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.60</PRICE_VAT>
 <PURCHASE_PRICE>2.52</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -123116,6 +123134,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -123216,6 +123235,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
@@ -127846,6 +127866,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.19</WEIGHT></LOGISTIC>
@@ -159449,6 +159470,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -168082,6 +168104,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -168747,14 +168770,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73561_48996_pol_6132b894596c1c6844bb93bfeadf6feb" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/tasky-a-kufre-pre-drony/">Tašky a kufre pre drony</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ochranne-skla-a-folie-pre-kamery/">Ochranné sklá a fólie pre kamery</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>073522</CODE>
 <EAN>5907085523224</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Skladovacie vrecko Sunnylife DJI NEO">https://b2b.innpro.sk/hpeciai/6b6d25ced5585c70114bf3eee2764d0d/48996_1.jpg</IMAGE>
@@ -199377,6 +199400,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.01</WEIGHT></LOGISTIC>
@@ -204018,6 +204042,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -221718,6 +221743,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.26</WEIGHT></LOGISTIC>
@@ -247861,10 +247887,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>71.90</PRICE_VAT>
 <PURCHASE_PRICE>53.35</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -259199,6 +259227,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
@@ -259275,6 +259304,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -272938,10 +272968,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>1</FREE_SHIPPING>
 <PRICE_VAT>186.00</PRICE_VAT>
 <PURCHASE_PRICE>131.61</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -314754,6 +314786,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.76</WEIGHT></LOGISTIC>
@@ -328381,6 +328414,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.30</WEIGHT></LOGISTIC>
@@ -331506,108 +331540,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Infračervený teplomer Uni-T UT303A+. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Infračervený teplomer Uni-T UT302A+]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Infračervený teplomer Uni-T UT302A+ Infračervený teplomer Uni-T UT302A+ je praktické a spoľahlivé zariadenie na bezkontaktné meranie povrchovej teploty v rozsahu od -32 °C do 700 °C, ktoré ponúka…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Infračervený teplomer Uni-T UT302A+</h3>
-<p>Infračervený teplomer Uni-T UT302A+ je praktické a spoľahlivé zariadenie na bezkontaktné meranie povrchovej teploty v rozsahu od -32 °C do 700 °C, ktoré ponúka rýchlu odozvu 250 ms a vysokú presnosť ±1,5 °C alebo ±1,5 % pri teplotách ≥0 °C, zatiaľ čo pri teplotách pod bodom mrazu chyba sa určuje podľa vzorca ±(1,5 °C + 0,1 °C/°C). Model je vybavený jedným laserovým ukazovateľom pre ľahké zameriavanie, nastaviteľnou emisiou (0,1–1,0) a prehľadným podsvieteným displejom, čo umožňuje pohodlnú obsluhu v rôznych podmienkach.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/21383/28306/1.jpg"/>
-</p><h3>Funkčnosť a jednoduchosť použitia</h3>
-<p>Uni-T UT302A+ poskytuje prístup k základným meracím funkciám, ako sú MAX / MIN / AVG / DIFF a HOLD, ktoré umožňujú rýchlu analýzu výsledkov. Vďaka pomeru D:S 20:1 je možné vykonávať merania z bezpečnej vzdialenosti pri zachovaní dostatočnej presnosti. Zariadenie sa vyznačuje ergonomickým dizajnom, intuitívnym ovládaním a odolným puzdrom, ktoré vydrží pády z výšky až 1 metra, čo sa prejavuje pohodlím pri každodennom používaní.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/21383/28306/2.jpg"/>
-</p>
-<h3>Súčasťou balenia</h3>
-<ul class="list-disc pl-5"><li>Infračervený teplomer Uni-T UT302A+</li><li>9V batéria</li><li>Puzdro na prenášanie</li><li>Návod na použitie</li><li>Blistrové balenie</li><li>Obal výrobcu</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Uni-T</td></tr><tr><th>Model</th><td>UT302A+</td></tr><tr><th>Rozsah merania teploty</th><td>-32 °C ~ 700 °C</td></tr><tr><th>Opakovateľnosť</th><td>0,7 °C alebo 0,7 %</td></tr><tr><th>Pomer D:S</th><td>20:1</td></tr><tr><th>Doba odozvy</th><td>250 ms</td></tr><tr><th>Nastavenie emisiivity</th><td>0,1 – 1,0</td></tr><tr><th>Spektrálny rozsah</th><td>8–14 μm</td></tr><tr><th>Laser</th><td>jednoduchý</td></tr><tr><th>Režimy merania</th><td>MAX / MIN / AVG / DIFF</td></tr><tr><th>Alarmy</th><td>vizuálne + zvukové</td></tr><tr><th>Prevádzková teplota</th><td>0 °C ~ 50 °C</td></tr><tr><th>Skladovacia teplota</th><td>-20 °C ~ 60 °C</td></tr><tr><th>Prevádzková vlhkosť</th><td>&lt;90 % RH (bez kondenzácie)</td></tr><tr><th>Test pádom</th><td>1 m</td></tr><tr><th>Napájanie</th><td>9 V batéria</td></tr><tr><th>Hmotnosť</th><td>310 g</td></tr><tr><th>Rozmery</th><td>172 x 113,5 x 53 mm</td></tr><tr><th>Upevnenie na statív</th><td>Áno</td></tr><tr></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/infrateplomery-a-termokamery/">Infrateplomery a termokamery</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[UNI-T]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>085028</CODE>
-<EAN>6935750530276</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Infrateplomery a termokamery]]></CATEGORY>
-  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
-  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Infračervený teplomer Uni-T UT302A+">https://b2b.innpro.sk/hpeciai/16a7e3e37ec3bac61223f30fd24cd513/58088_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[UNI-T]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozsah merania teploty]]></NAME>
-    <VALUE><![CDATA[-32 °C ~ 700 °C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Opakovateľnosť]]></NAME>
-    <VALUE><![CDATA[0,7 °C alebo 0,7 %]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pomer D:S]]></NAME>
-    <VALUE><![CDATA[20:1]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Doba odozvy]]></NAME>
-    <VALUE><![CDATA[250 ms]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Nastavenie emisivity]]></NAME>
-    <VALUE><![CDATA[0,1 – 1,0]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Spektrálny rozsah]]></NAME>
-    <VALUE><![CDATA[8–14 μm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Laser]]></NAME>
-    <VALUE><![CDATA[jednoduchý]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Režimy merania]]></NAME>
-    <VALUE><![CDATA[MAX / MIN / AVG / DIFF]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Alarmy]]></NAME>
-    <VALUE><![CDATA[vizuálne + zvukové]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Prevádzková teplota]]></NAME>
-    <VALUE><![CDATA[0 °C ~ 50 °C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.53</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<FREE_SHIPPING>0</FREE_SHIPPING>
-<PRICE_VAT>46.90</PRICE_VAT>
-<PURCHASE_PRICE>33.12</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Infračervený teplomer Uni-T UT302A+ | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Infračervený teplomer Uni-T UT302A+. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Filament Sunlu PETG (azúrový)]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Filament Sunlu PETG (cyan) Filament Sunlu PETG v bielej farbe je vynikajúcou voľbou pre tých, ktorí od 3D tlače očakávajú nielen esteticky príťažlivé výsledky, ale aj vysokú odolnosť hotových…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Filament Sunlu PETG (cyan)</h3>
@@ -331798,70 +331730,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[PETG vlákno Sunlu (čierne) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[PETG vlákno Sunlu (čierne): druh PETG, podporované filamenty PETG. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Filament Sunlu PETG (béžový)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Filament Sunlu PETG (béžový) Filament Sunlu PETG v bielej farbe je vynikajúcou voľbou pre tých, ktorí od 3D tlače očakávajú nielen esteticky príťažlivé výsledky, ale aj vysokú odolnosť hotových…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Filament Sunlu PETG (béžový)</h3>
-<p>Filament Sunlu PETG v bielej farbe je vynikajúcou voľbou pre tých, ktorí od 3D tlače očakávajú nielen esteticky príťažlivé výsledky, ale aj vysokú odolnosť hotových modelov. Materiál sa vyznačuje vynikajúcou priľnavosťou medzi vrstvami, čo sa prejavuje hladkými, konzistentnými a pevnými výtlačkami s veľmi dobrou konštrukčnou integritou. Tým sa znižuje riziko deformácie, vďaka čomu je celý proces tlače predvídateľnejší a pohodlnejší. Je to filament, ktorý preukáže svoju hodnotu všade tam, kde záleží na kvalite, odolnosti a dôvere vo finálny výsledok.</p>
-<p>
-<img alt="Farebné vlákna a hotové figúrky robotov a dekoratívne vázy na svetlom pozadí." border="0" src="https://assets.innpro.pl/20633/27445/1.jpg"/>
-</p><h3>Odolnosť, ktorá obstojí v skúške času</h3>
-<p>PETG je známy svojou odolnosťou a v tomto ohľade prekonáva mnoho iných populárnych vlákien. Sunlu PETG vám umožňuje vytvárať odolné, robustné diely, ktoré vydržia každodenné používanie, čo ho robí ideálnym pre tlač komponentov vystavených veľkým zaťaženiam a intenzívnemu používaniu. Vysoká odolnosť proti nárazom znamená, že výtlačky lepšie odolávajú nárazom, otrasom alebo náhodným pádom a zachovávajú si svoj tvar bez prasklín alebo poškodenia. Je to ideálna voľba pre projekty, kde záleží na vzhľade, funkčnosti aj životnosti.</p>
-<p>
-<img alt="Cievky tmavohnedého, fialového a modrého vlákna spolu s modelom pretekárskeho auta na pozadí balónov." border="0" src="https://assets.innpro.pl/20633/27445/2.jpg"/>
-</p><h3>Vždy odolné výtlačky</h3>
-<p>Hotové modely vyrobené z PETG si dlho zachovávajú svoje vlastnosti, vďaka čomu je tento materiál veľmi univerzálny v použití. Filament Sunlu PETG je vhodný na vytváranie funkčných interiérových prvkov aj dielov určených na vonkajšie použitie, kde je odolnosť voči poveternostným vplyvom nevyhnutná. Je to riešenie pre používateľov, ktorí chcú tlačiť odolné, pružné modely pripravené na použitie v náročnejších prostrediach.</p>
-<p>
-<img alt="Biela 3D tlačiareň vedľa veľkého čierneho ozubeného kolesa a cievok materiálu na drevenej pracovnej doske v dielni." border="0" src="https://assets.innpro.pl/20633/27445/3.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Sunlu</td></tr><tr><th>Model</th><td>PETG Be</td></tr><tr><th>Farba</th><td>Béžová</td></tr><tr><th>Hustota</th><td>1,27 g/cm³</td></tr><tr><th>Teplota zmäkčenia podľa Vicata</th><td>68 °C</td></tr><tr><th>Teplota tepelnej deformácie</th><td>68 °C</td></tr><tr><th>Teplota topenia</th><td>195 °C</td></tr><tr><th>Rýchlosť toku taveniny</th><td>5,3 g/10 min</td></tr><tr><th>Pevnosť v ťahu</th><td>53 MPa</td></tr><tr><th>Predĺženie pri zlome</th><td>17,3 %</td></tr><tr><th>Pevnosť v ohybe</th><td>77 MPa</td></tr><tr><th>Modul ohybu</th><td>2226 MPa</td></tr><tr><th>Rázová pevnosť</th><td>2,7 kJ/m</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/petg-filamenty/">PETG filamenty</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Sunlu]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>085186</CODE>
-<EAN>6933582314217</EAN>
-<CATEGORIES><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač > PETG filamenty]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač]]></CATEGORY></CATEGORIES>
-<HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Filament Sunlu PETG (béžový) - obrázok 1">https://b2b.innpro.sk/hpeciai/c500dc1e1ff56cc3b195b60df30cfb40/58096_1.jpg</IMAGE>
-  <IMAGE description="Filament Sunlu PETG (béžový) - obrázok 2">https://b2b.innpro.sk/hpeciai/ce3689e25c9141ded43df9a466953bee/58096_2.jpg</IMAGE>
-  <IMAGE description="Filament Sunlu PETG (béžový) - obrázok 3">https://b2b.innpro.sk/hpeciai/cbd2ee71edbf2b0b0542655f713033f2/58096_3.jpg</IMAGE>
-  <IMAGE description="Filament Sunlu PETG (béžový) - obrázok 4">https://b2b.innpro.sk/hpeciai/20eeff8a186a10be1d98a9c927122d96/58096_4.jpg</IMAGE>
-  <IMAGE description="Filament Sunlu PETG (béžový) - obrázok 5">https://b2b.innpro.sk/hpeciai/81112ff29741bfd410b4c6b27d6c675f/58096_5.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[PETG]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Podporované filamenty]]></NAME>
-    <VALUE><![CDATA[PETG]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.33</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>11.90</PRICE_VAT>
-<PURCHASE_PRICE>8.94</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Filament Sunlu PETG (béžový) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Filament Sunlu PETG (béžový): druh PETG, podporované filamenty PETG. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[PETG vlákno Sunlu (sivé)]]></NAME>
@@ -337784,6 +337652,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.59</WEIGHT></LOGISTIC>
@@ -337874,6 +337743,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.62</WEIGHT></LOGISTIC>
@@ -342604,6 +342474,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.33</WEIGHT></LOGISTIC>
@@ -345402,6 +345273,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>29.72</WEIGHT></LOGISTIC>
@@ -354351,6 +354223,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
@@ -379104,6 +378977,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
@@ -387178,7 +387052,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <UNIT>ks</UNIT>
 <CODE>086522</CODE>
 <EAN>6955974968006</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="UV-C lampa SUNSUN CUV-224">https://b2b.innpro.sk/hpeciai/9fecc4d824e46ae871a5539b64c058f3/60029_1_1.webp</IMAGE>
 </IMAGES>
@@ -392445,14 +392322,18 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=77808_60111_pol_540c4826c7850b2412dcfeb601c3956f" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zvonceky-2/">Domové a video zvončeky</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ip-kamery-3/">Wi-Fi kamery pre domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088131</CODE>
 <EAN>0810150546163</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Domové a video zvončeky]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>1899</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Inteligentný videozvonček SwitchBot - obrázok 1">https://b2b.innpro.sk/hpeciai/b4ed1d459b3cd207b30411aa53005ad8/60111_1.webp</IMAGE>
@@ -416309,6 +416190,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -418252,6 +418134,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.16</WEIGHT></LOGISTIC>
@@ -419284,6 +419167,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -419442,6 +419326,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -439517,10 +439402,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.04</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>5.30</PRICE_VAT>
 <PURCHASE_PRICE>3.75</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -449697,10 +449584,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>23.50</PRICE_VAT>
 <PURCHASE_PRICE>16.57</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -451414,10 +451303,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>42.50</PRICE_VAT>
 <PURCHASE_PRICE>30.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -538241,6 +538132,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.12</WEIGHT></LOGISTIC>
@@ -552913,14 +552805,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87897_64814_pol_24ad3eefdfd9e4458b86ab5cd5d1eacd" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/detektory/">Detektory a lokátory</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/outdoor/">Turistika a outdoor</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[GARRETT]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>093318</CODE>
 <EAN>0786156007598</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Detektory a lokátory]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 1">https://b2b.innpro.sk/hpeciai/f177506e358e8ba9d52ced99d614d344/64814_1_1.webp</IMAGE>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 2">https://b2b.innpro.sk/hpeciai/ad6c696968907fc4cc7a65260ff6287f/64814_2_1.webp</IMAGE>
@@ -593381,6 +593276,133 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Interaktívny stolný robot ENERGIZE LAB Eilik DQ. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
+<NAME><![CDATA[Mini interaktívna súprava ENERGIZE LAB Eiliko (ružová)]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[ENERGIZE LAB Eiliko – interaktívny minirobot (ružový) ENERGIZE LAB Eiliko je malý robot, ktorý reaguje na dotyk a vstavané hlasové príkazy a na svojom 1,28-palcovom displeji zobrazuje animácie…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>ENERGIZE LAB Eiliko – interaktívny minirobot (ružový)</h3>
+<p>ENERGIZE LAB Eiliko je malý robot, ktorý reaguje na dotyk a vstavané hlasové príkazy a na svojom 1,28-palcovom displeji zobrazuje animácie znázorňujúce päť nálad. Vďaka pripojeniu k Wi-Fi sieti s frekvenciou 2,4 GHz a aplikácii Energize Lab umožňuje aj konverzácie s využitím umelej inteligencie (AI). Vstavané infračervené senzory mu umožňujú detekovať iné roboty Eiliko v okolí. Zariadenie váži len 70 g, má ABS puzdro a na jedno nabitie ponúka až približne 150 minút nepretržitej prevádzky. Vďaka priloženému šnúrku na krk si ho môžete ľahko vziať so sebou. Je to zaujímavý elektronický spoločník pre deti od 3 rokov aj pre dospelých.</p>
+<p>
+<img alt="Bielo-svetlomodrý mini robot Eiliko zavesený na šnúrke s reťazou na pozadí s modrým prechodom." border="0" src="https://assets.innpro.pl/25570/33817/16-3fe6f7df-2abf-40e7-8382-638b6fffc74c.jpg"/>
+</p><h3>Päť nálad a animované emócie</h3>
+<p>Eiliko dokáže vyjadriť päť nálad prostredníctvom animácií zobrazených na jeho obrazovke. Zobrazené mimické výrazy a emócie mu dodávajú jedinečnú osobnosť a zároveň mu umožňujú hravým spôsobom odrážať náladu používateľa. Vďaka tomu sa robot môže stať malým spoločníkom pri každodenných činnostiach a spôsobom, ako vyjadriť emócie bez použitia slov.</p>
+<p>
+<img alt="Žena s veľkou hnedou kabelkou, na ktorej je pripevnený bielo-ružový prívesok na kľúče v podobe mini robota Eiliko." border="0" src="https://assets.innpro.pl/25570/33817/2-839c6e69-2b9e-47b4-b006-265e74d6c053.jpg"/>
+</p><h3>Reaguje na dotyk a hlasové príkazy</h3>
+<p>Vďaka vstavanému dotykovému senzoru Eiliko reaguje na dotyk alebo pohladkanie po hlave zobrazením príslušných animácií a emócií. Robot tiež podporuje sadu vstavaných hlasových príkazov, ktoré spúšťajú konkrétne reakcie. To vám umožňuje hrať sa s ním bez nutnosti používať ďalšie tlačidlá alebo ovládač.</p>
+<p>
+<img alt="Bielo-ružový prívesok na kľúče v podobe mini robota Eiliko pripevnený k veľkej hnedej kabelke, ktorú nesie žena." border="0" src="https://assets.innpro.pl/25570/33817/3-f62c9f91-5b54-4b3e-be0b-a405bf02cb9d.jpg"/>
+</p><h3>Konverzácie s využitím umelej inteligencie</h3>
+<p>Eiliko dokáže viesť konverzácie vďaka umelej inteligencii. Ak chcete túto funkciu aktivovať, pripojte robota k Wi-Fi sieti 2,4 GHz prostredníctvom aplikácie Energize Lab. Schopnosť viesť konverzácie dopĺňa štandardné reakcie a animácie a poskytuje ďalší spôsob interakcie so zariadením. Používanie tejto funkcie vyžaduje správne sieťové pripojenie a konfiguráciu v rámci aplikácie.</p>
+<p>
+<img alt="Mini roboty slúžiace ako ozdobné prívesky na kľúče, visiace zo žltej a hnedej kabelky." border="0" src="https://assets.innpro.pl/25570/33817/9-70440d4e-c78d-4171-a416-e7a4be754164.jpg"/>
+</p><h3>Detekuje ostatné roboty Eiliko</h3>
+<p>Dva vstavané infračervené senzory umožňujú detekciu ostatných robotov Eiliko v blízkosti. Vďaka tomu môžu zariadenia navzájom komunikovať. Každý robot Eiliko je možné spárovať len raz, čím je toto prepojenie jedinečné. Ide o dodatočnú funkciu pre tých, ktorí vlastnia viac ako jeden robot Eiliko. Na využívanie interakcií medzi robotmi je potrebný druhý robot Eiliko, ktorý sa predáva samostatne.</p>
+<p>
+<img alt="Usmievajúca sa žena držiaca v ruke malého robota Eiliko, oblečená v plášti a držiaca trojzubec." border="0" src="https://assets.innpro.pl/25570/33817/13-1ad52a8d-9327-492d-a2f7-0e9b2d101747.jpg"/>
+</p><h3>Vezmite si ho so sebou</h3>
+<p>S rozmermi 68 × 56 × 84 mm sa Eiliko ľahko zmestí do batohu alebo tašky. Vďaka nízkej hmotnosti nebude predstavovať žiadnu dodatočnú záťaž pri cestovaní ani pri každodenných výletoch. Vďaka priloženému šnúrku na krk môžete robota pohodlne nosiť a mať ho v rôznych situáciách vždy po ruke.</p>
+<p>
+<img alt="Prívesok v tvare malého robota Eiliko pripevnený k čiernej kabelke, ktorú drží v ruke." border="0" src="https://assets.innpro.pl/25570/33817/11-0fafac15-3bba-4e43-844b-9cffb6d90370.jpg"/>
+</p><h3>Až 150 minút prevádzky na jedno nabitie</h3>
+<p>Vstavaná batéria s kapacitou 400 mAh poskytuje pri plnom nabití až 150 minút nepretržitej prevádzky. Nabíjanie prebieha cez port USB-C a úplné nabitie z 0 na 100 % trvá pri teplote 25 °C približne 40 minút. Vďaka tomu sa robot môže rýchlo vrátiť do prevádzky. Súčasťou sady je USB nabíjací kábel; napájací adaptér však nie je súčasťou balenia.</p>
+<p>
+<img alt="Kompaktný bielo-ružový robot Eiliko s digitálnym displejom, ktorý drží používateľ v rukách." border="0" src="https://assets.innpro.pl/25570/33817/14-d3d54e60-7723-4123-a77c-fc1fdc9c6d3b.jpg"/>
+</p>
+<h3>Obsah balenia</h3>
+<ul class="list-disc pl-5"><li>Interaktívny mini robot ENERGIZE LAB Eiliko (ružový)</li><li>Šnúrka na krk</li><li>USB nabíjací kábel</li><li>Návod na použitie</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>ENERGIZE LAB</td></tr><tr><th>Model</th><td>CP.RT.WJ0000011.01</td></tr><tr><th>Typ produktu</th><td>interaktívny mini robot</td></tr><tr><th>Farba</th><td>ružová</td></tr><tr><th>Odporúčaný vek</th><td>od 3 rokov</td></tr><tr><th>Displej</th><td>1,28 palca</td></tr><tr><th>Senzory</th><td>1 × dotykový senzor, 2 × infračervené senzory</td></tr><tr><th>Reproduktor</th><td>0,5 W</td></tr><tr><th>Funkcie</th><td>5 nálad, animované emócie, reakcie na dotyk, vstavané hlasové príkazy, konverzácie s umelou inteligenciou, detekcia iných robotov Eiliko</td></tr><tr><th>Pripojenie</th><td>Wi-Fi 2,4 GHz (pre funkcie umelej inteligencie)</td></tr><tr><th>Aplikácia</th><td>Energize Lab</td></tr><tr><th>Materiál krytu</th><td>ABS</td></tr><tr><th>Kapacita batérie</th><td>400 mAh</td></tr><tr><th>Napätie batérie</th><td>3,7 V</td></tr><tr><th>Doba prevádzky</th><td>až približne 150 minút</td></tr><tr><th>Doba nabíjania</th><td>približne 40 minút (0 až 100 %, pri 25 °C)</td></tr><tr><th>Nabíjací port</th><td>USB-C</td></tr><tr><th>Špecifikácie napájania</th><td>5 V / 600 mA</td></tr><tr><th>Rozmery robota</th><td>68 × 56 × 84 mm</td></tr><tr><th>Hmotnosť robota</th><td>približne 70 g</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/hracky/">Hračky</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Energize Lab]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>096150</CODE>
+<EAN>6975240500198</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Hračky]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
+<HEUREKA_CATEGORY_ID>1306</HEUREKA_CATEGORY_ID>
+<IMAGES>
+  <IMAGE description="Mini interaktívna súprava ENERGIZE LAB Eiliko (ružová) - obrázok 1">https://b2b.innpro.sk/hpeciai/e8edfd0b7b17dad7f6d24780efaa81a0/66480_1_1.webp</IMAGE>
+  <IMAGE description="Mini interaktívna súprava ENERGIZE LAB Eiliko (ružová) - obrázok 2">https://b2b.innpro.sk/hpeciai/4f4a402cee23fec646b835e659e5dcd7/66480_2_1.webp</IMAGE>
+  <IMAGE description="Mini interaktívna súprava ENERGIZE LAB Eiliko (ružová) - obrázok 3">https://b2b.innpro.sk/hpeciai/d024aa47894c9dab95d88d919efb9c4f/66480_3_1.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[Energize Lab]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ produktu]]></NAME>
+    <VALUE><![CDATA[interaktívny mini robot]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Farba]]></NAME>
+    <VALUE><![CDATA[ružová]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Odporúčaný vek]]></NAME>
+    <VALUE><![CDATA[od 3 rokov]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Displej]]></NAME>
+    <VALUE><![CDATA[1,28 palca]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Senzory]]></NAME>
+    <VALUE><![CDATA[1 × dotykový senzor, 2 × infračervené senzory]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Reproduktor]]></NAME>
+    <VALUE><![CDATA[0,5 W]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Pripojenie]]></NAME>
+    <VALUE><![CDATA[Wi-Fi 2,4 GHz (pre funkcie umelej inteligencie)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Aplikácia]]></NAME>
+    <VALUE><![CDATA[Energize Lab]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Materiál krytu]]></NAME>
+    <VALUE><![CDATA[ABS]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kapacita batérie]]></NAME>
+    <VALUE><![CDATA[400 mAh]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Konektivita]]></NAME>
+    <VALUE><![CDATA[Wi-Fi, USB-C]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[24 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>82.90</PRICE_VAT>
+<PURCHASE_PRICE>55.83</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Mini interaktívna súprava ENERGIZE LAB Eiliko… | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Mini interaktívna súprava ENERGIZE LAB Eiliko (ružová). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
 <NAME><![CDATA[Pamäťová karta DDPAI 64GB microSD U3]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Pamäťová karta DDPAI 64 GB microSD U3 Pamäťová karta DDPAI 64 GB microSD U3 ponúka 64 GB úložného priestoru na ukladanie a uchovávanie súborov, čím poskytuje priestor pre rozsiahlu knižnicu nahrávok…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Pamäťová karta DDPAI 64 GB microSD U3</h3>
@@ -609260,10 +609282,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>34.00</PRICE_VAT>
 <PURCHASE_PRICE>24.17</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -610731,15 +610755,15 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>057375</CODE>
-    <EAN>6920075740622</EAN>
+    <CODE>057355</CODE>
+    <EAN>6973696568830</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>057376</CODE>
-    <EAN>6920075740950</EAN>
+    <CODE>057375</CODE>
+    <EAN>6920075740622</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -617549,6 +617573,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>085028</CODE>
+    <EAN>6935750530276</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>085029</CODE>
     <EAN>6935750573013</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -617768,6 +617799,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>085182</CODE>
     <EAN>6933582315078</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>085186</CODE>
+    <EAN>6933582314217</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -618863,7 +618901,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>Meross MRS200MA-EU – Wi-Fi navíjací mechanizmus na rolety</SEO_TITLE><META_DESCRIPTION>Inteligentný navíjací mechanizmus Meross MRS200MA-EU na rolety s Wi-Fi. Overte si kompatibilitu, napájanie a podmienky montáže.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>087765</CODE>
     <EAN>6942349202094</EAN>
@@ -619129,7 +619167,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>MINIS FORUM X1 Pro-370 – mini PC s Ryzen AI 9 HX370</SEO_TITLE><META_DESCRIPTION>MINIS FORUM X1 Pro-370 s Ryzen AI 9 HX370 v základnej zostave. Overte si presnú konfiguráciu, možnosti rozšírenia a dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>088360</CODE>
     <EAN>4897118837217</EAN>
@@ -622661,13 +622699,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>096149</CODE>
     <EAN>6975240500174</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
-    <CODE>096150</CODE>
-    <EAN>6975240500198</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
