@@ -1,0 +1,55 @@
+{
+  "datum": "2026-12-27",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261227-obsah-davka6",
+  "zhrnutie": "Obnova popisov po prepise importom INNPRO: anglické texty nahradené slovenským AI popisom s FAQ, bez b2b.innpro.sk odkazov.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "070690",
+      "guid": "347bf5ce-b3c6-11f1-b3b3-bc2411833e01",
+      "model": "GameSir T4n Lite fialový",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "075408",
+      "guid": "a43f4478-92c5-11f1-ba41-bc2411833e01",
+      "model": "GameSir X3 Pro",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "075410",
+      "guid": "a4569cae-92c5-11f1-ba66-bc2411833e01",
+      "model": "GameSir T4n Lite Nova",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    }
+  ]
+}
