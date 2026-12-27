@@ -1,0 +1,91 @@
+{
+  "datum": "2026-12-27",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261227-obsah-davka2",
+  "zhrnutie": "Anycubic ABS-Like Pro 2 (4 farby): anglické/importné popisy nahradené slovenským AI popisom s FAQ, bez odkazov b2b.innpro.sk, meta bez „skladom“.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "065341",
+      "guid": "732ca0f6-92c5-11f1-8576-bc2411833e01",
+      "model": "Živica Anycubic ABS-Like Pro 2 (čierna)",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "065342",
+      "guid": "73383326-92c5-11f1-a804-bc2411833e01",
+      "model": "Živica Anycubic ABS-Like Pro 2 (sivá)",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        },
+        "shortDescription": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "090208",
+      "guid": "03aa8a74-a8c6-11f1-a188-bc2411e8af0e",
+      "model": "Živica Anycubic ABS-Like Pro 2 (priehľadná)",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        },
+        "shortDescription": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "090209",
+      "guid": "60cd8054-d8bd-11f1-a737-bc2411e8af0e",
+      "model": "ANYCUBIC ABS-Like Resin Pro 2 (sivá)",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        },
+        "shortDescription": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (pozri Shoptet história)",
+          "po": "slovenský AI popis"
+        }
+      }
+    }
+  ]
+}
