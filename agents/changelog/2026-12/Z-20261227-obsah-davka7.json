@@ -1,0 +1,51 @@
+{
+  "datum": "2026-12-27",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261227-obsah-davka7",
+  "zhrnutie": "Obnova popisov po prepise importom INNPRO: anglické texty nahradené slovenským AI popisom s FAQ, bez b2b.innpro.sk odkazov.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "076269",
+      "guid": "ab30d1b6-92c5-11f1-9767-bc2411833e01",
+      "model": "GameSir SuperNova T4n Pro modrý",
+      "polia": {
+        "description": {
+          "pred": "strojový/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "076270",
+      "guid": "ab3b98bc-92c5-11f1-83c5-bc2411833e01",
+      "model": "GameSir SuperNova T4n Pro ružový",
+      "polia": {
+        "description": {
+          "pred": "strojový/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "077717",
+      "guid": "bd173906-92c5-11f1-b2c6-bc2411833e01",
+      "model": "Ancel S160",
+      "polia": {
+        "description": {
+          "pred": "strojový/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    }
+  ]
+}
