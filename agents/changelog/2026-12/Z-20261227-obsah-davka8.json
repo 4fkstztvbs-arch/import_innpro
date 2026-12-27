@@ -1,0 +1,51 @@
+{
+  "datum": "2026-12-27",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261227-obsah-davka8",
+  "zhrnutie": "Obnova popisov po prepise importom INNPRO: anglické texty nahradené slovenským AI popisom s FAQ, bez b2b.innpro.sk odkazov.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "077721",
+      "guid": "bd375b82-92c5-11f1-83fd-bc2411833e01",
+      "model": "Ancel PB500",
+      "polia": {
+        "description": {
+          "pred": "importný text s odkazom b2b (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "077725",
+      "guid": "bd58bb7e-92c5-11f1-bae5-bc2411833e01",
+      "model": "Ancel BZ700",
+      "polia": {
+        "description": {
+          "pred": "importný text s odkazom b2b (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "077735",
+      "guid": "bd77d1b2-92c5-11f1-b13f-bc2411833e01",
+      "model": "Ancel MT700",
+      "polia": {
+        "description": {
+          "pred": "importný text s odkazom b2b (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    }
+  ]
+}
