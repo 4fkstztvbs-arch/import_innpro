@@ -1,0 +1,59 @@
+{
+  "datum": "2026-12-27",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261227-obsah-davka5",
+  "zhrnutie": "Obnova popisov po prepise importom INNPRO: anglické texty nahradené slovenským AI popisom s FAQ, bez b2b.innpro.sk odkazov.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "069514",
+      "guid": "810efd04-92c5-11f1-853d-bc2411833e01",
+      "model": "Creality CR-Scan Otter",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069515",
+      "guid": "89aca9ca-a733-11f1-a383-bc2411833e01",
+      "model": "Creality CR-Scan Raptor",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "070688",
+      "guid": "871ab166-92c5-11f1-812b-bc2411833e01",
+      "model": "GameSir K1 Flux",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    }
+  ]
+}
