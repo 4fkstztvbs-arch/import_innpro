@@ -1,0 +1,295 @@
+{
+ "id": "Z-20261227-obsah-davka1",
+ "datum": "2026-12-27",
+ "rola": "obsah",
+ "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+ "experiment": "",
+ "system": "shoptet",
+ "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+ "zhrnutie": "Flytec V030 (loďka so sonarom, batéria samostatne) a RingConn Gen 2 Air (farba v názvoch)",
+ "polozky": [
+  {
+   "typ": "produkt",
+   "kod": "078896",
+   "guid": "07e5dab0-95ea-11f1-bba4-bc24110eff41",
+   "model": "Flytec V030 so sonarom",
+   "polia": {
+    "name": {
+     "pred": "názov/popis ako samostatný sonar",
+     "po": "loďka so sonarom a GPS, batéria samostatne"
+    },
+    "metaTitle": {
+     "pred": "názov/popis ako samostatný sonar",
+     "po": "loďka so sonarom a GPS, batéria samostatne"
+    },
+    "metaDescription": {
+     "pred": "názov/popis ako samostatný sonar",
+     "po": "loďka so sonarom a GPS, batéria samostatne"
+    },
+    "shortDescription": {
+     "pred": "názov/popis ako samostatný sonar",
+     "po": "loďka so sonarom a GPS, batéria samostatne"
+    },
+    "description": {
+     "pred": "názov/popis ako samostatný sonar",
+     "po": "loďka so sonarom a GPS, batéria samostatne"
+    },
+    "xmlFeedName": {
+     "pred": "názov/popis ako samostatný sonar",
+     "po": "loďka so sonarom a GPS, batéria samostatne"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "078895",
+   "guid": "07d8e49a-95ea-11f1-8b8b-bc24110eff41",
+   "model": "Flytec V030 Basic",
+   "polia": {
+    "xmlFeedName": {
+     "pred": "české znenie",
+     "po": "slovenské znenie"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "082720",
+   "guid": "99672d42-afb5-11f1-8b69-bc2411833e01",
+   "model": "RingConn Gen 2 Air 10 strieborná",
+   "polia": {
+    "name": {
+     "pred": "bez farby v názve, popis z importu",
+     "po": "farba v názve, AI popis"
+    },
+    "metaTitle": {
+     "pred": "bez farby v názve, popis z importu",
+     "po": "farba v názve, AI popis"
+    },
+    "metaDescription": {
+     "pred": "bez farby v názve, popis z importu",
+     "po": "farba v názve, AI popis"
+    },
+    "shortDescription": {
+     "pred": "bez farby v názve, popis z importu",
+     "po": "farba v názve, AI popis"
+    },
+    "description": {
+     "pred": "bez farby v názve, popis z importu",
+     "po": "farba v názve, AI popis"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "082730",
+   "guid": "99896416-afb5-11f1-8f16-bc2411833e01",
+   "model": "RingConn Gen 2 Air 10 zlatý",
+   "polia": {
+    "name": {
+     "pred": "v názve interný kód, popis z importu",
+     "po": "farba v názve, AI popis"
+    },
+    "metaTitle": {
+     "pred": "v názve interný kód, popis z importu",
+     "po": "farba v názve, AI popis"
+    },
+    "metaDescription": {
+     "pred": "v názve interný kód, popis z importu",
+     "po": "farba v názve, AI popis"
+    },
+    "shortDescription": {
+     "pred": "v názve interný kód, popis z importu",
+     "po": "farba v názve, AI popis"
+    },
+    "description": {
+     "pred": "v názve interný kód, popis z importu",
+     "po": "farba v názve, AI popis"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e2af8ae2-92c5-11f1-a54c-bc2411833e01",
+   "model": "RingConn Gen 2 Air 6 strieborná",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e2ba503a-92c5-11f1-a7d9-bc2411833e01",
+   "model": "RingConn Gen 2 Air 7 strieborná",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e2dab67c-92c5-11f1-a697-bc2411833e01",
+   "model": "RingConn Gen 2 Air 9 strieborná",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "ec9b3c7e-b6ea-11f1-8d8a-bc2411e8af0e",
+   "model": "RingConn Gen 2 Air 11 strieborná",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "eca5cfa4-b6ea-11f1-95f7-bc2411e8af0e",
+   "model": "RingConn Gen 2 Air 13 strieborná",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e31ca190-92c5-11f1-9eeb-bc2411833e01",
+   "model": "RingConn Gen 2 Air 14 strieborná",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e2faca20-92c5-11f1-a4ea-bc2411833e01",
+   "model": "RingConn Gen 2 Air 12 strieborná",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "a7be4d44-e3bd-11f1-904b-bc24110eff41",
+   "model": "RingConn Gen 2 Air 8 strieborná",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "997aada4-afb5-11f1-9c14-bc2411833e01",
+   "model": "RingConn Gen 2 Air 6 zlatý",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e3336614-92c5-11f1-9ddd-bc2411833e01",
+   "model": "RingConn Gen 2 Air 7 zlatý",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "99825cd4-afb5-11f1-b83b-bc2411833e01",
+   "model": "RingConn Gen 2 Air 8 zlatý",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e34901a4-92c5-11f1-b4de-bc2411833e01",
+   "model": "RingConn Gen 2 Air 9 zlatý",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e35ecd54-92c5-11f1-8f7c-bc2411833e01",
+   "model": "RingConn Gen 2 Air 11 zlatý",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e374f71e-92c5-11f1-b8d4-bc2411833e01",
+   "model": "RingConn Gen 2 Air 13 zlatý",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  },
+  {
+   "typ": "produkt",
+   "kod": "",
+   "guid": "e36a06ec-92c5-11f1-9cba-bc2411833e01",
+   "model": "RingConn Gen 2 Air 12 zlatý",
+   "polia": {
+    "name": {
+     "pred": "bez farby alebo s interným kódom",
+     "po": "názov s farbou"
+    }
+   }
+  }
+ ],
+ "overenie": "product_update vrátil updatedFields",
+ "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+ "navrat": "história Shoptetu"
+}
