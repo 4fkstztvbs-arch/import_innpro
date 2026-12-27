@@ -1,0 +1,91 @@
+{
+  "datum": "2026-12-27",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261227-obsah-davka4",
+  "zhrnutie": "Obnova popisov po prepise importom INNPRO: anglické texty nahradené slovenským AI popisom s FAQ, bez b2b.innpro.sk odkazov.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "069086",
+      "guid": "7fbc9dbc-92c5-11f1-96f2-bc2411833e01",
+      "model": "Ancel AD310/AC103",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069087",
+      "guid": "7fca734c-92c5-11f1-9751-bc2411833e01",
+      "model": "Ancel AD530",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069364",
+      "guid": "7f07baaa-92c5-11f1-8fce-bc2411833e01",
+      "model": "Ancel BA201",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069365",
+      "guid": "7f12cc10-92c5-11f1-b617-bc2411833e01",
+      "model": "Ancel BST600",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "069511",
+      "guid": "81258a42-92c5-11f1-b097-bc2411833e01",
+      "model": "Creality Halot R6",
+      "polia": {
+        "description": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "metaDescription": {
+          "pred": "anglický/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    }
+  ]
+}
