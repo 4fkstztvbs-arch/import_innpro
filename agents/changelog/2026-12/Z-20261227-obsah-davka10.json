@@ -1,0 +1,51 @@
+{
+  "datum": "2026-12-27",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261227-obsah-davka10",
+  "zhrnutie": "Obnova popisov po prepise importom INNPRO: anglické texty nahradené slovenským AI popisom s FAQ, bez b2b.innpro.sk odkazov.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "079690",
+      "guid": "c890821a-92c5-11f1-9b9e-bc2411833e01",
+      "model": "GameSir T3 GY Tegenaria Lite",
+      "polia": {
+        "description": {
+          "pred": "strojový text s odkazom b2b (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "079691",
+      "guid": "c89bbc48-92c5-11f1-8a68-bc2411833e01",
+      "model": "GameSir X5 Lite GN",
+      "polia": {
+        "description": {
+          "pred": "strojový text s odkazom b2b (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "080751",
+      "guid": "e01bd11e-92c5-11f1-a59d-bc2411833e01",
+      "model": "GameSir X5s",
+      "polia": {
+        "description": {
+          "pred": "strojový text s odkazom b2b (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    }
+  ]
+}
