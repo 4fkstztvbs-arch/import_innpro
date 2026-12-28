@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601104,
+    "nextCardNumber": 202601108,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6620,6 +6620,30 @@
         "nazov": "Bellissima 11926 STEAM RITUAL",
         "dodavatel": "kb",
         "code": "100002202177"
+      },
+      "5411397150196": {
+        "kod": "202601104",
+        "nazov": "DOMO DO727BL",
+        "dodavatel": "kb",
+        "code": "100001771915"
+      },
+      "4961818042063": {
+        "kod": "202601105",
+        "nazov": "Hori Racing Wheel Apex Formula",
+        "dodavatel": "kb",
+        "code": "100002205298"
+      },
+      "8595235804797": {
+        "kod": "202601106",
+        "nazov": "Maxxo vakuovací rolky 28x300cm 2+1",
+        "dodavatel": "kb",
+        "code": "100002200460"
+      },
+      "6970995788198": {
+        "kod": "202601107",
+        "nazov": "Roborock Floor Cleaner Fluid 1000 ml",
+        "dodavatel": "kb",
+        "code": "100002202264"
       }
     }
   },
