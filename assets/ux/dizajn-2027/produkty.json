@@ -103,33 +103,6 @@
   "merach"
  ],
  "produkty": {
-  "ottocast": {
-   "nazov": "Multimediálny adaptér Ottocast OTTOAIBOX P3 Pro",
-   "url": "/bezdrotovy-adapter-ottocast-ottoaibox-p3-pro-pre-android/",
-   "foto": "ottocast",
-   "cena": 228,
-   "povodna": null,
-   "skladom": true,
-   "kod": "087844"
-  },
-  "ddpai": {
-   "nazov": "Autokamera DDPAI Z50 Pro 4K",
-   "url": "/autokamera-ddpai-z50-pro/",
-   "foto": "ddpai",
-   "cena": 89.5,
-   "povodna": null,
-   "skladom": true,
-   "kod": "093884"
-  },
-  "utrai": {
-   "nazov": "Štartovací box UTRAI JS40",
-   "url": "/utrai-js40-multifunkcny-starter-do-auta/",
-   "foto": "utrai",
-   "cena": 79.9,
-   "povodna": null,
-   "skladom": true,
-   "kod": "087178"
-  },
   "obd": {
    "nazov": "Diagnostika OBDeleven 3",
    "url": "/diagnosticky-skener-obdeleven-3/",
@@ -446,5 +419,5 @@
    "kod": "SOL_KP05"
   }
  },
- "aktualizovane": "2026-12-28T07:42:19.546Z"
+ "aktualizovane": "2026-12-28T22:46:56.009Z"
 }
