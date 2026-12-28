@@ -1,0 +1,51 @@
+{
+  "datum": "2026-12-28",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261228-obsah-davka5",
+  "zhrnutie": "Slovenské AI popisy: DDPAI Z50 Pro Dual 4G (096057, meta bez ceny a dostupnosti), Eilik modrý (096146) a ružový (096147).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "096057",
+      "guid": "0bbb6cf4-d72b-11f1-91ee-bc2411833e01",
+      "model": "DDPAI Z50 Pro Dual 4G",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "096146",
+      "guid": "8855fb86-e7ab-11f1-8314-bc2411e8af0e",
+      "model": "Eilik modrý",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "096147",
+      "guid": "88561c06-e7ab-11f1-97ca-bc2411e8af0e",
+      "model": "Eilik ružový",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    }
+  ]
+}
