@@ -18,5 +18,5 @@
    }
   }
  ],
- "overenie": { "stav": "caka", "kedy": "2026-12-28", "poznamka": "Zverejneny zoznam.json overeny, kontrola vyberu presla. Vzhlad v prehliadaci neovereny (Chrome nedostupny)." }
+ "overenie": { "stav": "ok", "kedy": "2026-12-28", "poznamka": "Homepage na mobile aj pocitaci: novy vyber zobrazeny, bez chybnych obrazkov a chyb skriptov." }
 }
