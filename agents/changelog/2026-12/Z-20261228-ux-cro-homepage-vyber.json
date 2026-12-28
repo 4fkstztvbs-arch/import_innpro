@@ -1,0 +1,22 @@
+{
+ "id": "Z-20261228-ux-cro-homepage-vyber",
+ "datum": "2026-12-28",
+ "rola": "ux-cro",
+ "uloha": "",
+ "system": "sablona",
+ "zhrnutie": "Pondelkova vymena produktov na homepage (uvod): zimna sezona. Najpredavanejsie ostavaju z 25. 12., statistika predajov bola nedostupna.",
+ "polozky": [
+  {
+   "typ": "subor",
+   "kod": "zoznam.json",
+   "url": "https://www.premiumstore.sk/",
+   "polia": {
+    "uvod": {
+     "pred": "prosinus1000, avatto, viture, v060, ottocast, kobrax",
+     "po": "prosinus1000, konvektor, gmktec, avatto, ottocast, kobrax"
+    }
+   }
+  }
+ ],
+ "overenie": { "stav": "caka", "kedy": "", "poznamka": "" }
+}
