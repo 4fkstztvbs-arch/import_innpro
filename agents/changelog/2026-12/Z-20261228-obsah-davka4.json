@@ -1,0 +1,51 @@
+{
+  "datum": "2026-12-28",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261228-obsah-davka4",
+  "zhrnutie": "Slovenské AI popisy: Even Realities G2A hnedé (093227) a zelené (093228), SJCAM SJ30 (093524); odstránené odkazy b2b.innpro.sk, opravená rozbitá tabuľka.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "093227",
+      "guid": "6355eee6-bd34-11f1-acf8-bc24110eff41",
+      "model": "Even Realities G2A hnedé",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "093228",
+      "guid": "635af40e-bd34-11f1-bfe1-bc24110eff41",
+      "model": "Even Realities G2A zelené",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "093524",
+      "guid": "09cb33dc-b234-11f1-9fd4-bc2411e8af0e",
+      "model": "SJCAM SJ30",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    }
+  ]
+}
