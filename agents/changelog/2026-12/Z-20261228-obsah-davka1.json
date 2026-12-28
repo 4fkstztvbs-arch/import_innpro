@@ -1,0 +1,67 @@
+{
+  "datum": "2026-12-28",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261228-obsah-davka1",
+  "zhrnutie": "CSV INNPRO: slovenské AI popisy GameSir G8, Magcubic HY450/HY450C; názov HY450 opravený na 700 ANSI lm podľa parametrov dodávateľa.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "081127",
+      "guid": "dd32b35a-92c5-11f1-a999-bc2411833e01",
+      "model": "GameSir G8 Galileo",
+      "polia": {
+        "description": {
+          "pred": "strojový text s odkazom b2b (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "082632",
+      "guid": "ee1731aa-92c5-11f1-914d-bc2411833e01",
+      "model": "GameSir G8+ MFi",
+      "polia": {
+        "description": {
+          "pred": "strojový text s odkazom b2b (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "086339",
+      "guid": "17bc04cc-92c6-11f1-8ce9-bc2411833e01",
+      "model": "Magcubic HY450C",
+      "polia": {
+        "description": {
+          "pred": "strojový text s odkazom b2b (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "086340",
+      "guid": "17c6a72e-92c6-11f1-b841-bc2411833e01",
+      "model": "Magcubic HY450",
+      "polia": {
+        "name": {
+          "pred": "…, 900 ANSI lm",
+          "po": "…, 700 ANSI lm"
+        },
+        "description": {
+          "pred": "strojový text s odkazom b2b (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    }
+  ]
+}
