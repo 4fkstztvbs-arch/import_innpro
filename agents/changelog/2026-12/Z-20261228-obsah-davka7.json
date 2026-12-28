@@ -1,0 +1,51 @@
+{
+  "datum": "2026-12-28",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261228-obsah-davka7",
+  "zhrnutie": "RingConn Gen 2: AI popis veľkosť 6 strieborný (082687); názvy opravené: veľkosť 9 strieborný, veľkosť 7 zlatý (bez interného kódu).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "082687",
+      "guid": "e17c9f3e-92c5-11f1-943c-bc2411833e01",
+      "model": "RingConn Gen 2 v6 strieborný",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "n/a",
+      "guid": "e19bb856-92c5-11f1-b386-bc2411833e01",
+      "model": "RingConn Gen 2 v9 strieborný",
+      "polia": {
+        "name": {
+          "pred": "Inteligentný prsteň RingConn Gen 2, veľkosť 9",
+          "po": "Inteligentný prsteň RingConn Gen 2, veľkosť 9, strieborný"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "082697",
+      "guid": "e1ea6dfc-92c5-11f1-a2e3-bc2411833e01",
+      "model": "RingConn Gen 2 v7 zlatý",
+      "polia": {
+        "name": {
+          "pred": "Inteligentný prsteň RingConn Gen 2, veľkosť 7 (082697)",
+          "po": "Inteligentný prsteň RingConn Gen 2, veľkosť 7, zlatý"
+        }
+      }
+    }
+  ]
+}
