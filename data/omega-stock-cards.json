@@ -1,7 +1,7 @@
 {
   "_comment": "Skladove karty v Omege pre sklad 'Eshop' (kod 03) - jediny sklad, s ktorym tento nastroj pracuje (sklad 'Predajna' sa rieši rucne priamo v Omege, mimo tohto nastroja). EAN -> cislo karty. Cislovanie novych kariet v Eshope zacina od 202600001 (vlastne nastavenie, rovnake ako cislovanie dokladov prijemky) a tento nastroj si ho sam pripocitava - 'nextCardNumber' je dalsie volne cislo, KTORE SA MUSI DRZAT V SUHLASE SO SKUTOCNYM STAVOM V OMEGE (ak niekto zalozi kartu v Eshope inak/rucne, treba toto cislo rucne opravit, inak hrozi kolizia).",
   "eshop": {
-    "nextCardNumber": 202601110,
+    "nextCardNumber": 202601113,
     "cards": {
       "98795183": {
         "kod": "202600115",
@@ -6656,6 +6656,24 @@
         "nazov": "VODAFONE Předplacenka – 15 GB",
         "dodavatel": "kb",
         "code": "100001915675"
+      },
+      "8592847001408": {
+        "kod": "202601110",
+        "nazov": "Vypínač plastový + 2m flexi. kabelu LFM (2x0,75/120+80Z) zlatý, 1pól. 1000277",
+        "dodavatel": "atos",
+        "code": "ELE-1000277"
+      },
+      "0101010101012": {
+        "kod": "202601111",
+        "nazov": "pcs Sat držák LNB Mascom plastový držák OP80 (TE)",
+        "dodavatel": "atos",
+        "code": ""
+      },
+      "5908254854941": {
+        "kod": "202601112",
+        "nazov": "LED svítilna nouzová Virone LT-33 s dynamem a solárním nabíjením",
+        "dodavatel": "atos",
+        "code": "ATO-LT-33"
       }
     }
   },
