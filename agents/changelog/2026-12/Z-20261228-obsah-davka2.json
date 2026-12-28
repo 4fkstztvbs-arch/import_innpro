@@ -1,0 +1,55 @@
+{
+  "datum": "2026-12-28",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261228-obsah-davka2",
+  "zhrnutie": "CSV INNPRO: slovenské AI popisy GameSir G7 Pro 8K (Aimlabs, Champion) a Utrai JS5.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "086657",
+      "guid": "5d3414cc-c2b4-11f1-bcf1-bc24110eff41",
+      "model": "GameSir G7 Pro 8K Aimlabs",
+      "polia": {
+        "description": {
+          "pred": "strojový/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "086658",
+      "guid": "5f18d314-d406-11f1-b533-bc24110eff41",
+      "model": "GameSir G7 Pro 8K Champion",
+      "polia": {
+        "description": {
+          "pred": "strojový/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "087168",
+      "guid": "1d4844be-92c6-11f1-94a7-bc2411833e01",
+      "model": "Utrai JS5",
+      "polia": {
+        "description": {
+          "pred": "strojový/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        },
+        "shortDescription": {
+          "pred": "strojový/importný text (história Shoptet)",
+          "po": "slovenský AI popis"
+        }
+      }
+    }
+  ]
+}
