@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-28",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261228-obsah-davka10",
+  "zhrnutie": "RingConn Gen 2: strieborný v14, zlatý v8 a v9 – slovenský AI popis a krátky popis.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "n/a",
+      "guid": "e1d483ac-92c5-11f1-8616-bc2411833e01",
+      "model": "RingConn Gen 2 v14 strieborný",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis",
+          "po": "slovenský AI popis s FAQ"
+        },
+        "shortDescription": {
+          "pred": "importovaný krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "n/a",
+      "guid": "e1f6a6f8-92c5-11f1-a528-bc2411833e01",
+      "model": "RingConn Gen 2 v8 zlatý",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis",
+          "po": "slovenský AI popis s FAQ"
+        },
+        "shortDescription": {
+          "pred": "importovaný krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "n/a",
+      "guid": "e2019f68-92c5-11f1-bad1-bc2411833e01",
+      "model": "RingConn Gen 2 v9 zlatý",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis",
+          "po": "slovenský AI popis s FAQ"
+        },
+        "shortDescription": {
+          "pred": "importovaný krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    }
+  ]
+}
