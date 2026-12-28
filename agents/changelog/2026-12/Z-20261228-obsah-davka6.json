@@ -1,0 +1,39 @@
+{
+  "datum": "2026-12-28",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261228-obsah-davka6",
+  "zhrnutie": "Slovenské AI popisy: Eilik DQ (096148), GL.iNet Puli (090441).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "096148",
+      "guid": "88563c18-e7ab-11f1-ac9f-bc2411e8af0e",
+      "model": "Eilik DQ",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "090441",
+      "guid": "3ec007e4-92c6-11f1-8dff-bc2411833e01",
+      "model": "GL.iNet Puli",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    }
+  ]
+}
