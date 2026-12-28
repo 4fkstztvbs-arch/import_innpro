@@ -1,0 +1,51 @@
+{
+  "datum": "2026-12-28",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261228-obsah-davka3",
+  "zhrnutie": "Slovenské AI popisy: Moes BHT-002 (087531), GL.iNet Flint (090440), Even Realities G2A sivé (093226); odstránené odkazy b2b.innpro.sk.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "087531",
+      "guid": "38aaac02-a021-11f1-8b92-bc24110eff41",
+      "model": "Moes BHT-002",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "090440",
+      "guid": "3eb5b85c-92c6-11f1-9a48-bc2411833e01",
+      "model": "GL.iNet Flint",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "093226",
+      "guid": "63513342-bd34-11f1-b875-bc24110eff41",
+      "model": "Even Realities G2A",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis (b2b odkaz, bez FAQ)",
+          "po": "slovenský AI popis s FAQ"
+        }
+      }
+    }
+  ]
+}
