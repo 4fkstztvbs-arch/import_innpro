@@ -602,6 +602,66 @@
     stav();
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(stav);
   }
+  /* Len natívne možnosti pre 1 ks: žiadne odhadované ceny ani dopravcovia. Pri nejasnom variante
+     alebo neúplných údajoch sa otvorí natívny prehľad bez tvrdenia o cene. */
+  function dopravyPre(form) {
+    var neutral = [['balik', 'Možnosti doručenia', 'zobraziť', 1]];
+    var nat = $('a.shipping-options[href]', form), mnoz = $('input[name="amount"]', form);
+    if (!nat || !mnoz || String(mnoz.value).trim() !== '1' ||
+        $('.p-variants-block select, .p-variants-block input:not([type="hidden"]), .variant-select, [name*="parameterValueId"], [name="variantId"]', form)) return neutral;
+    var ponuky = $$('[itemprop="offers"][itemtype="https://schema.org/Offer"]', form);
+    if (ponuky.length !== 1) return neutral;
+    var ponuka = ponuky[0], zaznamy = $$('[itemprop="shippingDetails"][itemtype="https://schema.org/OfferShippingDetails"]', ponuka);
+    function obsah(s, obal) {
+      var z = $$(s, obal);
+      return z.length === 1 ? (z[0].getAttribute('content') || '').trim() : '';
+    }
+    var moznosti = [], chybne = false;
+    zaznamy.forEach(function (z) {
+      if (z.parentElement !== ponuka) { chybne = true; return; }
+      var kraj = obsah('[itemprop="shippingDestination"] [itemprop="addressCountry"]', z);
+      if (kraj && kraj !== 'SK') return;
+      var meno = obsah('[itemprop="shippingLabel"]', z);
+      var suma = obsah('[itemprop="shippingRate"][itemtype="https://schema.org/MonetaryAmount"] [itemprop="value"]', z);
+      var mena = obsah('[itemprop="shippingRate"][itemtype="https://schema.org/MonetaryAmount"] [itemprop="currency"]', z);
+      if (kraj !== 'SK' || !meno || mena !== 'EUR' || !/^\d+(?:\.\d{1,2})?$/.test(suma) || !isFinite(Number(suma))) { chybne = true; return; }
+      var cena = Number(suma), rovnake = moznosti.filter(function (m) { return m.meno.toLowerCase() === meno.toLowerCase(); })[0];
+      if (rovnake) { if (rovnake.cena !== cena) chybne = true; return; }
+      moznosti.push({ meno: meno, cena: cena, odber: /^osobn[ýy] odber\b/i.test(meno), adresa: /na adresu/i.test(meno) });
+    });
+    if (chybne || !moznosti.length) return neutral;
+    function najlacnejsia(v) {
+      return v.reduce(function (a, m) { return !a || m.cena < a.cena ? m : a; }, null);
+    }
+    var dorucenia = moznosti.filter(function (m) { return !m.odber; });
+    var prve = najlacnejsia(dorucenia), dalsie = prve && !prve.adresa ? najlacnejsia(dorucenia.filter(function (m) { return m.adresa; })) : null;
+    var vyber = [prve, dalsie, najlacnejsia(moznosti.filter(function (m) { return m.odber; }))].filter(Boolean);
+    var riadky = vyber.map(function (m) { return [m.odber ? 'dom' : m.adresa ? 'auto' : 'balik', m.meno, m.cena === 0 ? 'zadarmo' : m.cena.toFixed(2).replace('.', ',') + ' €', 1]; });
+    if (moznosti.length > vyber.length) riadky.push(['balik', 'Ďalšie možnosti doručenia', 'zobraziť', 1]);
+    return riadky.length ? riadky : neutral;
+  }
+  function dopravaProdukt(form) {
+    var ul = uzol('<ul class="d7-dor"></ul>'), posledne = '';
+    function prekresli() {
+      var r = dopravyPre(form);
+      r.push(['spat', 'Vrátenie online', 'do 14 dní']);
+      var kluc = JSON.stringify(r);
+      if (kluc === posledne) return; posledne = kluc;
+      var fokus = ul.contains(document.activeElement);
+      ul.innerHTML = r.map(function (x) { return '<li>' + ik(x[0], 23) + (x[3] ? '<button type="button">' + esc(x[1]) + '</button>' : '<span>' + esc(x[1]) + '</span>') + '<strong>' + esc(x[2]) + '</strong></li>'; }).join('');
+      if (fokus) { var prvy = $('button', ul); if (prvy) prvy.focus(); }
+    }
+    ul.addEventListener('click', function (e) {
+      if (!e.target.closest('button')) return;
+      var c = $('a.shipping-options[href]', form) || $('a.ps-ship[href]', form);
+      if (c) c.click(); else location.href = '/doprava-a-platba/';
+    });
+    form.appendChild(ul); prekresli();
+    /* Natívny formulár zostáva jediným zdrojom; pri zmene počtu balíkov neponechať starú cenu. */
+    form.addEventListener('input', prekresli);
+    form.addEventListener('change', prekresli);
+    form.addEventListener('click', function (e) { if (e.target.closest('.quantity')) setTimeout(prekresli, 0); });
+  }
   function produkt() {
     var inner = $('.p-detail-inner'), data = $('.p-data-wrapper'), form = $('#product-detail-form'), hlava = $('.p-detail-inner-header', data || document);
     if (!inner || !data || !form || !hlava || $('.d7-gal')) return;
@@ -632,13 +692,7 @@
     var lab = $$('.availability-label', form), je = lab.length === 1 ? dostupnost(lab[0]) : null;
     if (je && je.t) form.insertBefore(uzol('<p class="d7-dost"><strong class="' + (je.je ? 'je' : '') + '">' + esc(je.t) + '</strong>' + (je.je ? ', doručenie orientačne 3 až 5 pracovných dní' : '') + '</p>'), form.firstChild);
     else form.classList.add('d7-viac-dost');
-    var lod = $('a.ps-ship', form), nat = $('a.shipping-options', form), dt = txt($('.ps-ship__text strong', lod || document)).replace(/^\s*Doprava\s+/, '');
-    var zad = lod && lod.classList.contains('ps-ship--free');
-    var r = zad ? [['balik', 'Doprava cez Packetu', 'zadarmo', 1]] : dt === 'od 4,90 €' ? [['balik', 'Výdajné miesto a boxy', 'od 4,90 €', 1], ['auto', 'Kuriér SPS na adresu', '9,90 €', 1]] : dt ? [['balik', 'Doprava', dt, 1]] : [['balik', 'Možnosti doručenia', 'zobraziť', 1]];
-    r.push(['dom', 'Predajňa Národná 2, Banská Bystrica', 'zadarmo'], ['spat', 'Vrátenie online', 'do 14 dní']);
-    var ul = uzol('<ul class="d7-dor">' + r.map(function (x) { return '<li>' + ik(x[0], 23) + (x[3] ? '<button type="button">' + x[1] + '</button>' : '<span>' + x[1] + '</span>') + '<strong>' + esc(x[2]) + '</strong></li>'; }).join('') + '</ul>');
-    $$('button', ul).forEach(function (b) { b.addEventListener('click', function () { var c = lod || nat; if (c) c.click(); else location.href = '/doprava-a-platba/'; }); });
-    form.appendChild(ul);
+    dopravaProdukt(form);
 
     udaje(par, data, form, viac);
     popis(par);
