@@ -564,13 +564,13 @@
   function parametre() {
     if (!p1Produkt(false)) return parametrePovodne();
     var v = [], bolo = Object.create(null);
-    $('#extendedDescription table tr, .extended-description table tr').forEach(function (r) {
+    $$('#extendedDescription table tr, .extended-description table tr').forEach(function (r) {
       var th = $('th', r), td = $('td', r); if (!th || !td) return;
       var k = txt(th).replace(/\s*[?:]+\s*$/, '').replace(/[?:]\s*$/, '').trim(), h = txt(td);
       if (!k || !h) return;
       if (/^záruka$/i.test(k) && /^\d+$/.test(h)) h += ' mesiacov';
       if (/^hmotnosť$/i.test(k)) h = h.replace(/(\d)\.(\d)/, '$1,$2');
-      var kluc = parKluc(k,h) + '\n' + $('a[href]',td).map(function(a){return a.getAttribute('href');}).join('\n');
+      var kluc = parKluc(k,h) + '\n' + $$('a[href]',td).map(function(a){return a.getAttribute('href');}).join('\n');
       if (bolo[kluc]) return;
       bolo[kluc] = 1; v.push([k, h, td]);
     });
@@ -594,7 +594,7 @@
   }
   function parametrePovodne() {
     var v = [], bolo = {};
-    $('#extendedDescription table tr, .extended-description table tr').forEach(function (r) {
+    $$('#extendedDescription table tr, .extended-description table tr').forEach(function (r) {
       var th = $('th', r), td = $('td', r); if (!th || !td) return;
       var k = txt(th).replace(/\s*[?:]+\s*$/, '').replace(/[?:]\s*$/, '').trim(), h = txt(td);
       if (!k || !h || bolo[k.toLowerCase()]) return;
@@ -755,8 +755,8 @@
       bolo[parKluc(k,h)] = 1; vs.push([k.charAt(0).toUpperCase()+k.slice(1),h]);
     }
     par.forEach(function(p){pridaj(p[0],p[1]);});
-    $('#description table tr').forEach(function(x){if(x.children.length===2)pridaj(txt(x.children[0]),txt(x.children[1]));});
-    var bk = $('.breadcrumbs a[href]'), kat = bk.length ? cesta(bk[bk.length-1].getAttribute('href')) : '';
+    $$('#description table tr').forEach(function(x){if(x.children.length===2)pridaj(txt(x.children[0]),txt(x.children[1]));});
+    var bk = $$('.breadcrumbs a[href]'), kat = bk.length ? cesta(bk[bk.length-1].getAttribute('href')) : '';
     var v=vyberUdaje(vs,kat,produktIdentita('/whirlpool-wpd-0736w-ads-ee/','KB_100002203672','8003437062643'));
     if(v.length) data.insertBefore(uzol('<dl class="d7-udaje">'+v.map(function(p){return '<div><dt>'+esc(p[0])+'</dt><dd>'+esc(pevne(p[1]))+'</dd></div>';}).join('')+'</dl>'),form);
     var o = uzol('<p class="d7-otazka"><a href="mailto:obchod@premiumstore.sk?subject=' + encodeURIComponent('Otázka k výrobku: ' + txt($('h1'))) + '">Opýtať sa na tento výrobok</a></p>');
@@ -772,7 +772,7 @@
       bolo[k.toLowerCase()] = 1; vs.push([k.charAt(0).toUpperCase() + k.slice(1), h]);
     }
     par.forEach(function (p) { pridaj(p[0], p[1]); });
-    $('#description table tr').forEach(function (x) { if (x.children.length === 2) pridaj(txt(x.children[0]), txt(x.children[1])); });
+    $$('#description table tr').forEach(function (x) { if (x.children.length === 2) pridaj(txt(x.children[0]), txt(x.children[1])); });
     var nie = /^(kategória|záruka|hmotnosť|ean|značka|výrobca|model|farba|kód|typ produktu|materiál|stav|certifik|balenie|v balení|rozmery)/i;
     var poradie = [/^kompatib/i, /pripojen|konektiv/i, /výkon|kapacit|dosah|nosnos|uhlopriečk|rozlíšen|objem|zaťažen/i, /napájan|napätie|batéri|výdrž/i, /rozsah|príkon|rýchlos|hlučnos|svetelný|procesor|pamäť|úložisk|veľkos|priemer|frekvenc|krytie|citlivos|operačný/i];
     var mozne = vs.filter(function (p) { return !nie.test(p[0]) && p[0].length <= 24 && p[1].length <= 46 && !/^(áno|nie|-)$/i.test(p[1]); });
@@ -792,10 +792,10 @@
     if(!p1Produkt(false))return;
     var di=$('#description'), links=[];
     function existujuci(h) {
-      return !!(di && $('a[href]',di).some(function(a){return cesta(a.getAttribute('href'))===h;}));
+      return !!(di && $$('a[href]',di).some(function(a){return cesta(a.getAttribute('href'))===h;}));
     }
     function maVariant(h) {
-      return $('.products-related-wrapper a.name[href], .products-alternative-wrapper a.name[href]').some(function(a){return cesta(a.getAttribute('href'))===h;});
+      return $$('.products-related-wrapper a.name[href], .products-alternative-wrapper a.name[href]').some(function(a){return cesta(a.getAttribute('href'))===h;});
     }
     function link(h,label){links.push([h,label]);}
     var biela='/catlink-open-x-inteligentna-samocistiaca-toaleta-pre-macky--biela/',
@@ -864,8 +864,8 @@
       var norm = function (x) { return x.toLowerCase().replace(/\s+/g, '').replace(/:$/, '').replace(/,(?=\d)/g, '.').replace(/×/g, 'x'); };
       var hodn = {};
       par.forEach(function (p) { if(pilot)hodn[parKluc(p[0],p[1])]=true; else hodn[norm(p[0])] = norm(p[1]); });
-      $('table', di).forEach(function (t) {
-        var r = $('tr', t).filter(function (x) { return $('td', x); });
+      $$('table', di).forEach(function (t) {
+        var r = $$('tr', t).filter(function (x) { return $('td', x); });
         /* Na pilotných produktoch ponecháme rozdielne hodnoty a odkazy aj v tabuľkách popisu. */
         var dupl = r.filter(function(x){
           if(x.children.length!==2)return false;
