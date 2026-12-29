@@ -3915,11 +3915,8 @@ try {
     }
     if (t) t.classList.toggle('d7p-viac', $$('input.amount', t).some(function (i) { return +i.value > 1; }));
     if (x && !$('.d7p-doruc', x)) {
-      x.appendChild(uzol('<section class="d7p-doruc"><h2>Koľko stojí doručenie</h2><ul>' +
-        '<li>' + IK.box + '<span><strong>Výdajné miesto alebo box</strong>Packeta, Balíkobox, AlzaBox</span><b>od 4,90 €</b></li>' +
-        '<li>' + IK.auto + '<span><strong>Na adresu</strong>Slovenská pošta 4,90 €, kuriér SPS 9,90 €</span><b>od 4,90 €</b></li>' +
-        '<li>' + IK.dom + '<span><strong>Predajňa v Banskej Bystrici</strong>Národná 2, po až pia 9:00 – 17:00</span><b>zadarmo</b></li></ul>' +
-        '<p>Presnú cenu uvidíte v ďalšom kroku. Tovar skladom doručíme orientačne za 3 až 5 pracovných dní.</p></section>'));
+      x.appendChild(uzol('<section class="d7p-doruc"><h2>Možnosti doručenia</h2>' +
+        '<p>Dostupné spôsoby dopravy a presné ceny pre obsah vášho košíka uvidíte v nasledujúcom kroku Doprava a platba. Možnosti sa líšia podľa tovaru a množstva.</p></section>'));
     }
     text($('.summary .price-label.price-primary'), 'Spolu za tovar');
     text($('.summary .price-label.price-secondary'), 'Bez DPH');
