@@ -1192,7 +1192,7 @@ Maximálne zaťaženie 3680 W (16 A pri 230 V~) zabezpečuje bezpečnú prevádz
 <LOGISTIC><WEIGHT>6.50</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>87.90</PRICE_VAT>
+<PRICE_VAT>83.90</PRICE_VAT>
 <PURCHASE_PRICE>49.71</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -1423,7 +1423,7 @@ Navrhnutý pre zaťaženie do 2300 W (10 A pri 230 V~). Vďaka 2-metrovému káb
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.48</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>15.00</PRICE_VAT>
+<PRICE_VAT>14.50</PRICE_VAT>
 <PURCHASE_PRICE>8.56</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -1676,7 +1676,6 @@ Navrhnutý pre zaťaženie do 2300 W (10 A pri 230 V~). Vďaka 3-metrovému káb
   <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Elektroinštalácia > Predlžovacie káble a vidlice]]></CATEGORY>
   <DEFAULT_CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Elektroinštalácia > Predlžovacie káble a vidlice > Predlžovacie prívody]]></DEFAULT_CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Solight predlžovací prívod, 5 zásuviek, biely, 6x vypínač, 3m - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/pp144.jpg?v2</IMAGE>
   <IMAGE description="Solight predlžovací prívod, 5 zásuviek, biely, 6x vypínač, 3m - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/pp144_1.jpg?v2</IMAGE>
@@ -2414,7 +2413,7 @@ Maximálne zaťaženie 2300 W (10 A pri 230 V~) je ideálne pre bežné spotrebi
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>19.00</PRICE_VAT>
+<PRICE_VAT>18.50</PRICE_VAT>
 <PURCHASE_PRICE>10.86</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -2586,7 +2585,7 @@ Výhodou vymeniteľných nadstavcov je, že si na cesty beriete len ten, ktorý 
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>16.50</PRICE_VAT>
+<PRICE_VAT>15.90</PRICE_VAT>
 <PURCHASE_PRICE>8.51</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -2886,7 +2885,10 @@ Balenie: sáčok</p>
   <MINIMAL_AMOUNT>10</MINIMAL_AMOUNT>
 </STOCK>
 <EAN>8592718022808</EAN>
-<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > AV káble]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
+  <DEFAULT_CATEGORY><![CDATA[TV, audio, video a foto technika > AV káble]]></DEFAULT_CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>2769</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Solight HDMI spojka, HDMI zdierka - HDMI zdierka, priama, sáčok - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/ssv5310e.jpg?v2</IMAGE>
@@ -3695,7 +3697,7 @@ LED pásik je opatrený silikónovou izoláciou s krytím IP65, ktorá ho chrán
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.23</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>14.50</PRICE_VAT>
+<PRICE_VAT>13.90</PRICE_VAT>
 <PURCHASE_PRICE>8.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -3770,7 +3772,7 @@ Krytie IP65 chráni reflektor proti striekajúcej vode, čo umožňuje jeho bezp
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.30</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>43.90</PRICE_VAT>
+<PRICE_VAT>42.00</PRICE_VAT>
 <PURCHASE_PRICE>24.03</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -5001,7 +5003,8 @@ Zariadenie ponúka široký detekčný uhol 160°, čo umožňuje pokryť väč�
 <HEUREKA_CATEGORY_ID>1663</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Solight PIR interiérový senzor, do krabičky od vypínačov, funkcia zapnutia-vypnutia senzoru, biely - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir01.jpg?v2</IMAGE>
-  <IMAGE description="Solight PIR interiérový senzor, do krabičky od vypínačov, funkcia zapnutia-vypnutia senzoru, biely - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir01_a.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR interiérový senzor, do krabičky od vypínačov, funkcia zapnutia-vypnutia senzoru, biely - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir01_2.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR interiérový senzor, do krabičky od vypínačov, funkcia zapnutia-vypnutia senzoru, biely - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir01_a.jpg?v2</IMAGE>
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
@@ -5035,7 +5038,7 @@ Zariadenie ponúka široký detekčný uhol 160°, čo umožňuje pokryť väč�
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.11</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>12.90</PRICE_VAT>
+<PRICE_VAT>12.50</PRICE_VAT>
 <PURCHASE_PRICE>4.96</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -5094,8 +5097,8 @@ Zariadenie ponúka široký detekčný uhol 160°, čo umožňuje pokryť väč�
     <VALUE><![CDATA[230 V]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 29.12.2026]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 29.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.04</WEIGHT></LOGISTIC>
@@ -7743,8 +7746,8 @@ Rozbočovač s dvoma zásuvkami zvládne celkovú záťaž až 3680 W a umožní
     <VALUE><![CDATA[IP20]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 29.12.2026]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 29.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -8406,7 +8409,7 @@ Svietidlo je vybavené Li-Ion akumulátorom s kapacitou 2200 mAh, ktorý zabezpe
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>12.50</PRICE_VAT>
+<PRICE_VAT>12.00</PRICE_VAT>
 <PURCHASE_PRICE>5.84</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -9343,7 +9346,7 @@ Stĺpik je vybavený štyrmi zásuvkami s krytkami, ktoré ich chránia pred vlh
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.47</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>15.50</PRICE_VAT>
+<PRICE_VAT>14.90</PRICE_VAT>
 <PURCHASE_PRICE>8.05</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -10048,7 +10051,10 @@ Univerzálna nabíjačka pre Li-Ion, LiFePO4 a Ni-MH/CD batérie rôznych veľko
 <UNIT>ks</UNIT>
 <CODE>DN27</CODE>
 <EAN>8592718026424</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Energia a napájanie > Nabíjačky batérií a akumulátorov]]></CATEGORY><CATEGORY><![CDATA[Energia a napájanie]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Energia a napájanie]]></CATEGORY>
+  <DEFAULT_CATEGORY><![CDATA[Energia a napájanie > Nabíjačky batérií a akumulátorov]]></DEFAULT_CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>4206</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Solight nabíjačka batérií Li-Ion, LiFePO4, Ni-MH/CD, AA, AAA, 18650, 2000mA, 2 kanály, LCD displej - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/dn27.jpg?v2</IMAGE>
@@ -10367,7 +10373,7 @@ Rozbočovač s vypínačom sa hodí všade tam, kde je z bezpečnostných dôvod
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.11</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>6.50</PRICE_VAT>
+<PRICE_VAT>6.30</PRICE_VAT>
 <PURCHASE_PRICE>3.59</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -13356,7 +13362,6 @@ LED pásik je vybavený 180 LED diódami (60 LED/m) a poskytuje svetelný tok 35
   <DEFAULT_CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Osvetlenie > LED osvetlenie > LED pásiky a príslušenstvo]]></DEFAULT_CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>2890</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Solight LED stmievateľný pásik s bezdotykovým ovládaním, 3m, 180 LED, 4000K, IP65, 230V - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wm505.jpg?v2</IMAGE>
   <IMAGE description="Solight LED stmievateľný pásik s bezdotykovým ovládaním, 3m, 180 LED, 4000K, IP65, 230V - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wm505_1.jpg?v2</IMAGE>
@@ -14085,7 +14090,7 @@ Lampička ponúka užitočný svetelný tok až 700 lm v uhle 120°, čo zaruču
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.36</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>47.50</PRICE_VAT>
+<PRICE_VAT>45.50</PRICE_VAT>
 <PURCHASE_PRICE>27.93</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -15127,8 +15132,8 @@ Priebežná zásuvka s vypínačom sa hodí všade tam, kde je z bezpečnostnýc
     <VALUE><![CDATA[230 V]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 2.3.2027]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 2.3.2027]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
@@ -15323,7 +15328,10 @@ Táto mikroprocesorom riadená nabíjačka ponúka 4 samostatné nabíjacie kan�
 <UNIT>ks</UNIT>
 <CODE>DN25</CODE>
 <EAN>8592718015886</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Energia a napájanie > Nabíjačky batérií a akumulátorov]]></CATEGORY><CATEGORY><![CDATA[Energia a napájanie]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Energia a napájanie]]></CATEGORY>
+  <DEFAULT_CATEGORY><![CDATA[Energia a napájanie > Nabíjačky batérií a akumulátorov]]></DEFAULT_CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>4206</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Solight nabíjačka s LCD displejom, AC 230V, 450mA, 4 kanály, AA/AAA, riadená mikroprocesorom - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/dn25.jpg?v2</IMAGE>
@@ -15341,7 +15349,7 @@ Táto mikroprocesorom riadená nabíjačka ponúka 4 samostatné nabíjacie kan�
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>18.90</PRICE_VAT>
+<PRICE_VAT>18.50</PRICE_VAT>
 <PURCHASE_PRICE>10.48</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -17569,7 +17577,8 @@ Zariadenie pracuje pri napätí 220 - 240 V / AC a frekvencii 50 - 60 Hz, čo za
 <HEUREKA_CATEGORY_ID>1663</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Solight PIR stropný senzor, interiérový, biely - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir02.jpg?v2</IMAGE>
-  <IMAGE description="Solight PIR stropný senzor, interiérový, biely - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir02_a.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR stropný senzor, interiérový, biely - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/WPIR02_1.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR stropný senzor, interiérový, biely - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir02_a.jpg?v2</IMAGE>
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
@@ -19413,7 +19422,7 @@ Maximálna záťaž 3680 W (16 A pri 230 V~) zabezpečuje bezpečnú prevádzku 
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>3.30</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>50.90</PRICE_VAT>
+<PRICE_VAT>48.50</PRICE_VAT>
 <PURCHASE_PRICE>28.70</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -19639,7 +19648,7 @@ Svietidlo je vybavené výkonným Li-Ion akumulátorom s kapacitou 2800 mAh, kto
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.35</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>22.00</PRICE_VAT>
+<PRICE_VAT>21.00</PRICE_VAT>
 <PURCHASE_PRICE>11.59</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -20219,7 +20228,11 @@ Zariadenie umožňuje nastaviť dobu svietenia v rozmedzí 10 sekúnd až 7 min�
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>1663</HEUREKA_CATEGORY_ID>
 <IMAGES>
-  <IMAGE description="Solight PIR senzor nástenný, vonkajší, biely">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-w.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR senzor nástenný, vonkajší, biely - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-w.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR senzor nástenný, vonkajší, biely - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-w_1.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR senzor nástenný, vonkajší, biely - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-w_2.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR senzor nástenný, vonkajší, biely - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-w_3.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR senzor nástenný, vonkajší, biely - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-w_4.jpg?v2</IMAGE>
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
@@ -20439,7 +20452,7 @@ Veľký podsvietený vypínač umožňuje jednoduché zapnutie aj vypnutie prív
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.31</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>10.50</PRICE_VAT>
+<PRICE_VAT>10.00</PRICE_VAT>
 <PURCHASE_PRICE>5.37</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -22051,7 +22064,11 @@ Vďaka nízkej hmotnosti nezaberie v batožine takmer žiadne miesto. Ideálnym 
 <UNIT>ks</UNIT>
 <CODE>CA01B</CODE>
 <EAN>8592718023690</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Hodiny a budíky]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti]]></CATEGORY>
+  <DEFAULT_CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Hodiny a budíky]]></DEFAULT_CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Solight hodiny s budíkom, biele LED podsvietenie, tri budíky, nastaviteľná intenzita podsvietenia, teplomer, dekor: čierne drevo - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/ca01b.jpg?v2</IMAGE>
   <IMAGE description="Solight hodiny s budíkom, biele LED podsvietenie, tri budíky, nastaviteľná intenzita podsvietenia, teplomer, dekor: čierne drevo - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/ca01b_1.jpg?v2</IMAGE>
@@ -22450,13 +22467,13 @@ Toto LED osvetlenie ponúka príkon 36 W, svetelný tok 3420 lm a neutrálne bie
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 6.1.2027]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 6.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 5.1.2027]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 5.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.05</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>30.50</PRICE_VAT>
+<PRICE_VAT>29.00</PRICE_VAT>
 <PURCHASE_PRICE>17.81</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -22897,7 +22914,7 @@ Napriek svojim kompaktným rozmerom 7 x 6,8 x 23 cm zvládne stĺpik prúd až 1
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.50</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>13.90</PRICE_VAT>
+<PRICE_VAT>13.50</PRICE_VAT>
 <PURCHASE_PRICE>7.44</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -23410,7 +23427,7 @@ LED pásik je vybavený obojstrannou samolepiacou 3M páskou na zadnej strane pr
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>13.90</PRICE_VAT>
+<PRICE_VAT>13.50</PRICE_VAT>
 <PURCHASE_PRICE>8.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -23966,7 +23983,7 @@ Maximálna záťaž 3680 W (16 A pri 230 V~) zabezpečuje bezpečnú prevádzku 
 <LOGISTIC><WEIGHT>3.30</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>50.90</PRICE_VAT>
+<PRICE_VAT>48.50</PRICE_VAT>
 <PURCHASE_PRICE>28.70</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -24042,7 +24059,7 @@ LED reťaz je navrhnutý na vnútorné aj vonkajšie použitie, čo zaisťuje st
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>6.20</PRICE_VAT>
+<PRICE_VAT>5.90</PRICE_VAT>
 <PURCHASE_PRICE>3.28</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -25179,7 +25196,7 @@ Lampička ponúka užitočný svetelný tok až 700 lm v uhle 120°, čo zaruču
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.36</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>45.50</PRICE_VAT>
+<PRICE_VAT>43.50</PRICE_VAT>
 <PURCHASE_PRICE>27.93</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -26831,7 +26848,7 @@ Maximálne zaťaženie 3680 W (16 A pri 230 V~) zabezpečuje bezpečnú prevádz
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>3.20</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>41.00</PRICE_VAT>
+<PRICE_VAT>39.00</PRICE_VAT>
 <PURCHASE_PRICE>23.31</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -27211,7 +27228,7 @@ LED pásik SMD2835 pracuje pri napätí 12 V, dosahuje maximálny príkon 10 W/m
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>12.90</PRICE_VAT>
+<PRICE_VAT>12.50</PRICE_VAT>
 <PURCHASE_PRICE>7.12</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -28477,7 +28494,11 @@ Zariadenie umožňuje nastaviť dobu svietenia v rozmedzí 10 sekúnd až 7 min�
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>1663</HEUREKA_CATEGORY_ID>
 <IMAGES>
-  <IMAGE description="Solight PIR senzor nástenný, vonkajší, čierny">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-b.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR senzor nástenný, vonkajší, čierny - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-b.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR senzor nástenný, vonkajší, čierny - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-b_1.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR senzor nástenný, vonkajší, čierny - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-b_2.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR senzor nástenný, vonkajší, čierny - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-b_3.jpg?v2</IMAGE>
+  <IMAGE description="Solight PIR senzor nástenný, vonkajší, čierny - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/wpir04-b_a.jpg?v2</IMAGE>
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
@@ -28887,8 +28908,8 @@ Svetlo ponúka široký uhol svietenia 110° a detekčný uhol senzora 90°, pri
     <VALUE><![CDATA[IP65+]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 6.1.2027]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 6.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 5.1.2027]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 5.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.50</WEIGHT></LOGISTIC>
@@ -30665,7 +30686,7 @@ Svetelný reťaz ponúka 8 rôznych svetelných módov, medzi ktorými nájdete 
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.46</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>10.50</PRICE_VAT>
+<PRICE_VAT>10.00</PRICE_VAT>
 <PURCHASE_PRICE>5.85</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -31385,7 +31406,6 @@ Jednoducho zapojíte, doladíte zisk podľa potreby – a sledujete digitálne v
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti]]></CATEGORY>
   <DEFAULT_CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Meteostanice]]></DEFAULT_CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Solight meteostanica, extra veľký farebný LCD, teplota, vlhkosť, tlak, RCC, USb nabíjanie, čierna - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/te81.jpg?v2</IMAGE>
   <IMAGE description="Solight meteostanica, extra veľký farebný LCD, teplota, vlhkosť, tlak, RCC, USb nabíjanie, čierna - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/te81_001.jpg?v2</IMAGE>
@@ -31833,7 +31853,7 @@ Prívod je navrhnutý pre maximálne prúdové zaťaženie 32 A pri napätí v s
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>5.00</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>93.90</PRICE_VAT>
+<PRICE_VAT>89.50</PRICE_VAT>
 <PURCHASE_PRICE>55.71</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -32394,7 +32414,7 @@ LED pásik SMD2835 ponúka životnosť až 30 000 hodín a index podania farieb 
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>17.00</PRICE_VAT>
+<PRICE_VAT>16.50</PRICE_VAT>
 <PURCHASE_PRICE>9.37</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -33179,7 +33199,12 @@ LED žiarovka GX53 je ideálnou voľbou pre moderné domácnosti aj komerčné p
 <UNIT>ks</UNIT>
 <CODE>V50</CODE>
 <EAN>8592718027186</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače > Kliešťové merače]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače]]></CATEGORY>
+  <DEFAULT_CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače > Kliešťové merače]]></DEFAULT_CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>3762</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Solight kliešťový multimeter, max. AC 600V/600A, max. DC 600V, test diódy, bzučiak, odpor, teplota - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/v50.jpg?v2</IMAGE>
@@ -33422,7 +33447,6 @@ Táto LED žiarovka je navrhnutá na dlhodobé používanie – životnosť LED 
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie]]></CATEGORY>
   <DEFAULT_CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Dezinfekčné UV lampy]]></DEFAULT_CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Solight dezinfekčná UV lampa 38W - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/gl05-38.jpg?v2</IMAGE>
   <IMAGE description="Solight dezinfekčná UV lampa 38W - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/gl05-38_1.jpg?v2</IMAGE>
@@ -33722,7 +33746,7 @@ Veľký podsvietený vypínač umožňuje jednoduché zapnutie a vypnutie prívo
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.49</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>12.90</PRICE_VAT>
+<PRICE_VAT>12.50</PRICE_VAT>
 <PURCHASE_PRICE>6.59</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -33863,8 +33887,8 @@ Svietidlo ponúka možnosť voľby príkonu medzi 15, 18 a 20 W, pričom maximá
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 6.1.2027]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 6.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 5.1.2027]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 5.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.47</WEIGHT></LOGISTIC>
@@ -35074,7 +35098,7 @@ Základňa so štyrmi montážnymi otvormi umožňuje jednoduché a stabilné up
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.46</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>24.50</PRICE_VAT>
+<PRICE_VAT>23.50</PRICE_VAT>
 <PURCHASE_PRICE>13.09</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -35830,8 +35854,7 @@ Maximálne zaťaženie 3680 W (16 A pri 230 V~) zabezpečuje bezpečnú prevádz
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>6.50</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>78.50</PRICE_VAT>
+<PRICE_VAT>74.90</PRICE_VAT>
 <PURCHASE_PRICE>45.95</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -35976,8 +35999,8 @@ Maximálne zaťaženie 3680 W (16 A pri 230 V~) zabezpečuje bezpečnú prevádz
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.03</WEIGHT></LOGISTIC>
@@ -37655,7 +37678,7 @@ Užite si viac priestoru a dokonale upravený interiér - s konzolovým televíz
 <LOGISTIC><WEIGHT>6.75</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>38.50</PRICE_VAT>
+<PRICE_VAT>37.00</PRICE_VAT>
 <PURCHASE_PRICE>21.64</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -38593,7 +38616,7 @@ Robustná konštrukcia z tlakovo liateho hliníka a krytie IP65 chránia reflekt
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>6.40</PRICE_VAT>
+<PRICE_VAT>6.10</PRICE_VAT>
 <PURCHASE_PRICE>3.67</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -38756,7 +38779,7 @@ LED pás možno skrátiť podľa potreby, pričom zvyšné časti je možné ďa
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>16.50</PRICE_VAT>
+<PRICE_VAT>15.90</PRICE_VAT>
 <PURCHASE_PRICE>9.37</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -39136,7 +39159,7 @@ Základňa so štyrmi montážnymi otvormi umožňuje jednoduché a stabilné up
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.67</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>26.90</PRICE_VAT>
+<PRICE_VAT>25.90</PRICE_VAT>
 <PURCHASE_PRICE>14.27</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -41626,7 +41649,7 @@ Nástavec pre automatický ventil (schrader) je predvolený spôsob, ostatné n�
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.90</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>52.90</PRICE_VAT>
+<PRICE_VAT>50.50</PRICE_VAT>
 <PURCHASE_PRICE>27.86</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -41943,7 +41966,7 @@ LED mini panel je vyrobený z kvalitného hliníka a PMMA, čo zaisťuje jeho dl
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.00</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>20.00</PRICE_VAT>
+<PRICE_VAT>19.00</PRICE_VAT>
 <PURCHASE_PRICE>11.75</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -43021,7 +43044,7 @@ Základňa so štyrmi montážnymi otvormi umožňuje jednoduché a stabilné up
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.68</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>26.90</PRICE_VAT>
+<PRICE_VAT>25.90</PRICE_VAT>
 <PURCHASE_PRICE>14.27</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -43524,7 +43547,7 @@ Maximálne zaťaženie 3680 W (16 A pri 230 V~) je ideálne na napájanie vysáv
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.45</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>22.50</PRICE_VAT>
+<PRICE_VAT>22.00</PRICE_VAT>
 <PURCHASE_PRICE>13.24</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -44746,7 +44769,7 @@ Kompaktný tvar s čistými líniami a farebnými detailmi pôsobí moderne a z�
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.76</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>24.90</PRICE_VAT>
+<PRICE_VAT>23.90</PRICE_VAT>
 <PURCHASE_PRICE>14.80</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -45074,7 +45097,7 @@ Crotone ponúka príjemné teplé svetlo s teplotou chromatickosti 3000 K a svet
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.81</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>30.50</PRICE_VAT>
+<PRICE_VAT>29.00</PRICE_VAT>
 <PURCHASE_PRICE>18.03</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -47360,7 +47383,7 @@ LED pásik SMD2835 sa vyznačuje dlhou životnosťou až 30 000 hodín a vysoký
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>17.00</PRICE_VAT>
+<PRICE_VAT>16.50</PRICE_VAT>
 <PURCHASE_PRICE>9.37</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -47801,7 +47824,11 @@ Tradičné biele prevedenie s klasickým vzhľadom sa hodí do každej domácnos
   <MINIMAL_AMOUNT>2</MINIMAL_AMOUNT>
 </STOCK>
 <EAN>8592718033101</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart zásuvky]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
+  <DEFAULT_CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť > Smart zásuvky]]></DEFAULT_CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>5879</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Solight WIFI zásuvka s meraním spotreby - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/dty01wifi.jpg?v2</IMAGE>
@@ -48782,7 +48809,7 @@ Zásuvka je vybavená detskou poistkou na bezpečné používanie. Prívodný k�
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.67</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>43.50</PRICE_VAT>
+<PRICE_VAT>41.50</PRICE_VAT>
 <PURCHASE_PRICE>22.28</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -49756,7 +49783,7 @@ Prívod je navrhnutý pre maximálne zaťaženie 3680 W, tzn. prúdové zaťaže
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>2.95</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>43.50</PRICE_VAT>
+<PRICE_VAT>41.50</PRICE_VAT>
 <PURCHASE_PRICE>22.96</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -50424,7 +50451,6 @@ Maximálna záťaž až 3200 W (13,9 A pri 230 V~) zabezpečuje bezpečnú prev�
   <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Elektroinštalácia > Predlžovacie káble a vidlice]]></CATEGORY>
   <DEFAULT_CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Elektroinštalácia > Predlžovacie káble a vidlice > Predlžovacie prívody]]></DEFAULT_CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Solight predlžovací prívod na bubne 10m, 3 zásuvky, sivý kábel, 3x 1,5mm2 - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/pb25.jpg?v2</IMAGE>
   <IMAGE description="Solight predlžovací prívod na bubne 10m, 3 zásuvky, sivý kábel, 3x 1,5mm2 - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/pb25_1.jpg?v2</IMAGE>
@@ -51542,7 +51568,7 @@ Zásuvka je vybavená detskou poistkou na bezpečné používanie. Prívodný k�
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.67</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>43.50</PRICE_VAT>
+<PRICE_VAT>41.50</PRICE_VAT>
 <PURCHASE_PRICE>22.28</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -51796,7 +51822,7 @@ Prívod je navrhnutý pre maximálne zaťaženie 3680 W, tzn. prúdové zaťaže
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.39</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>6.30</PRICE_VAT>
+<PRICE_VAT>6.00</PRICE_VAT>
 <PURCHASE_PRICE>3.49</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -52172,8 +52198,8 @@ Osvetlený kábel s dĺžkou 15 m s rozostupmi žiaroviek 60 cm ponúka dostatok
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 1.1.2027]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 1.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 4.1.2027]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 4.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.77</WEIGHT></LOGISTIC>
@@ -53129,7 +53155,6 @@ Maximálna záťaž až 2300 W (10 A pri 230 V~) zabezpečuje bezpečnú prevád
   <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Elektroinštalácia > Predlžovacie káble a vidlice]]></CATEGORY>
   <DEFAULT_CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Elektroinštalácia > Predlžovacie káble a vidlice > Predlžovacie prívody]]></DEFAULT_CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Solight predlžovací prívod na bubne 10m, USB A+C, 2 zásuvky, sivý kábel, 3x 1,0mm2 - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/pb25c.jpg?v2</IMAGE>
   <IMAGE description="Solight predlžovací prívod na bubne 10m, USB A+C, 2 zásuvky, sivý kábel, 3x 1,0mm2 - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/pb25c_1.jpg?v2</IMAGE>
@@ -55864,7 +55889,7 @@ Veľký podsvietený vypínač umožňuje jednoduché zapnutie a vypnutie prívo
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.44</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>13.50</PRICE_VAT>
+<PRICE_VAT>12.90</PRICE_VAT>
 <PURCHASE_PRICE>6.96</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -56217,7 +56242,7 @@ Terni ponúka príjemné teplé svetlo s teplotou chromatickosti 3000 K a svetel
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.53</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>18.50</PRICE_VAT>
+<PRICE_VAT>17.90</PRICE_VAT>
 <PURCHASE_PRICE>11.26</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -57077,7 +57102,7 @@ Modul je kompatibilný so všetkými variantmi Solight PP128 - od základného m
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.05</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>16.90</PRICE_VAT>
+<PRICE_VAT>16.50</PRICE_VAT>
 <PURCHASE_PRICE>8.92</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -57626,7 +57651,7 @@ LED pásik je možné jednoducho skrátiť podľa potreby a zvyšné časti ďal
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>11.50</PRICE_VAT>
+<PRICE_VAT>11.00</PRICE_VAT>
 <PURCHASE_PRICE>6.25</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -59905,7 +59930,7 @@ LED pásik má príkon 7 W/m, šírku 8 mm a svetelný uhol 120°, čo zabezpeč
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.49</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>9.40</PRICE_VAT>
+<PRICE_VAT>9.20</PRICE_VAT>
 <PURCHASE_PRICE>5.36</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -61022,8 +61047,8 @@ Decentne podsvietený vypínač umožňuje jednoduché vypnutie napájania všet
     <VALUE><![CDATA[Áno]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 9.2.2027]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 9.2.2027]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 29.12.2026]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 29.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
@@ -61100,7 +61125,7 @@ Decentne podsvietený vypínač umožňuje jednoduché vypnutie napájania všet
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.46</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>145.90</PRICE_VAT>
+<PRICE_VAT>138.90</PRICE_VAT>
 <PURCHASE_PRICE>83.07</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -61843,7 +61868,7 @@ Reflektor je vybavený vodeodolným konektorom pre rýchle a bezpečné prepojen
 <LOGISTIC><WEIGHT>0.50</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>7.90</PRICE_VAT>
+<PRICE_VAT>7.60</PRICE_VAT>
 <PURCHASE_PRICE>4.57</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -67723,6 +67748,76 @@ S rozmermi 82 x 22 mm sa baterka pohodlne zmestí do vrecka, batohu alebo kabelk
 <META_DESCRIPTION><![CDATA[Solight LED nabíjacie vreckové svietidlo, 120lm, Li-Ion, USB, hliník, čierna. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
+<NAME><![CDATA[LED vianočná krajinka s domčekom Solight 1V264, 18 cm, 10 LED, 2 × AAA]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[<!-- ps-christmas:start --><div class="ps-christmas-bridge" data-christmas-group="dekoracie"><strong>Vyberáte vianočné osvetlenie?</strong><span>Porovnajte svetielka podľa druhu, farby a miesta použitia.</span><div><a href="/vianocne-osvetlenie/?pv39=18732" data-christmas-link="group">Svietiace dekorácie →</a><a href="/vianocne-osvetlenie/" data-christmas-link="all">Všetko vianočné osvetlenie →</a></div></div><!-- ps-christmas:end -->
+LED vianočná dekorácia pre útulnú zimnú atmosféru Zasnežená krajina s domčekom je krásna LED dekorácia, ktorá vnesie do vášho domova čaro zimných večerov. Vďaka jemnému osvetleniu desiatimi teplými…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<!-- ps-christmas:start --><div class="ps-christmas-bridge" data-christmas-group="dekoracie"><strong>Vyberáte vianočné osvetlenie?</strong><span>Porovnajte svetielka podľa druhu, farby a miesta použitia.</span><div><a href="/vianocne-osvetlenie/?pv39=18732" data-christmas-link="group">Svietiace dekorácie →</a><a href="/vianocne-osvetlenie/" data-christmas-link="all">Všetko vianočné osvetlenie →</a></div></div><!-- ps-christmas:end -->
+<p><b>LED vianočná dekorácia pre útulnú zimnú atmosféru</b><br>
+Zasnežená krajina s domčekom je krásna LED dekorácia, ktorá vnesie do vášho domova čaro zimných večerov. Vďaka jemnému osvetleniu desiatimi teplými bielymi LED diódami vytvorí príjemnú a pokojnú atmosféru, ideálnu pre chvíle pohody s rodinou aj priateľmi. Dekorácia je navrhnutá na vnútorné použitie a jej rozmery 18 x 11,5 x 11,5 cm umožňujú jednoduché umiestnenie na stôl, poličku alebo parapet. Kombinácia dreva a plastu v bielej farbe podčiarkuje zimný motív a prináša do interiéru elegantný doplnok, ktorý zaujme na prvý pohľad.</p>
+<p><b>Praktické napájanie a jednoduché použitie</b><br>
+LED dekorácia je napájaná dvoma AAA batériami, ktoré nie sú súčasťou balenia, čo zaisťuje maximálnu flexibilitu pri umiestnení bez nutnosti pripojenia k elektrickej sieti. Stupeň krytia IP20 je vhodný na bezpečné použitie v interiéri, kde dekorácia vynikne napríklad na slávnostne prestretom stole alebo v detskej izbe. Zasnežená krajina s domčekom je ideálnou voľbou pre všetkých, ktorí chcú svojmu domovu dodať originálny vianočný nádych a vytvoriť nezabudnuteľnú sviatočnú atmosféru.</p>
+<UL>
+<LI>LED vianočná dekorácia - zasnežená krajina s domčekom</LI>
+<LI>počet LED diód: 10</LI>
+<LI>farba svetla: teplá biela</LI>
+<LI>napájanie: 2x AAA batérie (nie sú súčasťou)</LI>
+<LI>stupeň krytia: IP20 (vnútorné použitie)</LI>
+<LI>rozmery: 18 x 11,5 x 11,5 cm</LI>
+<LI>materiál: drevo, plast</LI>
+<LI>farba: biela</LI>
+</UL><p><a href="https://www.solight.sk/documents/1v264_cz%20n%C3%A1vod.pdf" target="_blank" rel="noopener">Stiahnuť: Návod (CZ)</a></p><p><a href="https://www.solight.sk/documents/1v264_en%20manual.pdf" target="_blank" rel="noopener">Stiahnuť: Manual (EN)</a></p><p><a href="https://www.solight.sk/documents/1v264_produktov%C3%BD%20list.pdf" target="_blank" rel="noopener">Stiahnuť: Produktový list</a></p><p><a href="https://www.solight.sk/documents/1v264_prohl%C3%A1%C5%A1en%C3%AD%20o%20shod%C4%9B.pdf" target="_blank" rel="noopener">Stiahnuť: Prohlášení o shodě</a></p><p><a href="https://www.solight.sk/documents/1v264_sk%20n%C3%A1vod.pdf" target="_blank" rel="noopener">Stiahnuť: Návod (SK)</a></p>
+<p>Ďalšie produkty nájdete v kategórii <a href="/vianocne-osvetlenie/">Vianočné osvetlenie a dekorácie</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[Solight]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>1V264</CODE>
+<STOCK>
+  <MINIMAL_AMOUNT>2</MINIMAL_AMOUNT>
+</STOCK>
+<EAN>8592718033972</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Osvetlenie]]></CATEGORY>
+  <DEFAULT_CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Osvetlenie > Vianočné osvetlenie a dekorácie]]></DEFAULT_CATEGORY>
+</CATEGORIES>
+<HEUREKA_CATEGORY_ID>5551</HEUREKA_CATEGORY_ID>
+<IMAGES>
+  <IMAGE description="Solight LED vianočné dekorácie, zasnežená krajina s domčekom, 18cm, 10x LED, 2x AAA - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v264.jpg?v2</IMAGE>
+  <IMAGE description="Solight LED vianočné dekorácie, zasnežená krajina s domčekom, 18cm, 10x LED, 2x AAA - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v264_1.jpg?v2</IMAGE>
+  <IMAGE description="Solight LED vianočné dekorácie, zasnežená krajina s domčekom, 18cm, 10x LED, 2x AAA - obrázok 3">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v264_2.jpg?v2</IMAGE>
+  <IMAGE description="Solight LED vianočné dekorácie, zasnežená krajina s domčekom, 18cm, 10x LED, 2x AAA - obrázok 4">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v264_3.jpg?v2</IMAGE>
+  <IMAGE description="Solight LED vianočné dekorácie, zasnežená krajina s domčekom, 18cm, 10x LED, 2x AAA - obrázok 5">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1v264_4.jpg?v2</IMAGE>
+</IMAGES>
+<INFORMATION_PARAMETERS><INFORMATION_PARAMETER><NAME><![CDATA[Druh vianočného osvetlenia]]></NAME><VALUE><![CDATA[Svietiace dekorácie]]></VALUE></INFORMATION_PARAMETER><INFORMATION_PARAMETER><NAME><![CDATA[Napájanie osvetlenia]]></NAME><VALUE><![CDATA[Batérie]]></VALUE></INFORMATION_PARAMETER></INFORMATION_PARAMETERS>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Stupeň krytia (IP)]]></NAME>
+    <VALUE><![CDATA[IP20]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ napájania]]></NAME>
+    <VALUE><![CDATA[Batériové]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Farva svetla]]></NAME>
+    <VALUE><![CDATA[Teplá biela]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.32</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>7.10</PRICE_VAT>
+<PURCHASE_PRICE>3.72</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[LED vianočná krajinka s domčekom Solight 1V264, 18 cm, 10 LED, 2 × AAA]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Solight LED vianočné dekorácie, zasnežená krajina s domčekom, 18cm, 10x LED, 2x AAA. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
 <NAME><![CDATA[Solight rozbočovač 3x 16A, USB A+C rychlonabíjačka 20W PD, biely]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Rozbočka a USB rýchlonabíjačka v jednom Táto praktická rozbočka s integrovanou USB nabíjačkou je ideálne riešenie pre domácnosti, kde potrebujete pripojiť viacero zariadení na jednom mieste –…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<p><b>Rozbočka a USB rýchlonabíjačka v jednom</b><br>
@@ -68118,8 +68213,7 @@ Oceneníte možnosť aktivácie časovača 6h/18h – po zapnutí svieti hviezda
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.19</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>12.00</PRICE_VAT>
+<PRICE_VAT>11.50</PRICE_VAT>
 <PURCHASE_PRICE>6.38</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -69032,7 +69126,7 @@ Prívod je navrhnutý na maximálne zaťaženie 2300 W, t.j. prúdové zaťažen
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.75</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>12.50</PRICE_VAT>
+<PRICE_VAT>12.00</PRICE_VAT>
 <PURCHASE_PRICE>6.49</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -69840,8 +69934,8 @@ Zásuvka je navrhnutá pre maximálne zaťaženie 3680 W, t.j. prúdové zaťaž
     <VALUE><![CDATA[Vonkajšie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 29.12.2026]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 29.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -70293,8 +70387,8 @@ Rozbočka s vypínačom sa hodí všade tam, kde je z bezpečnostných dôvodov 
     <VALUE><![CDATA[230 V]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 1.3.2027]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 1.3.2027]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
@@ -70349,7 +70443,7 @@ Kompatibilita: modely Dyson <b>V11, SV14, SV15, SV17, SV22, SV28</b><br>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.12</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>5.90</PRICE_VAT>
+<PRICE_VAT>5.80</PRICE_VAT>
 <PURCHASE_PRICE>3.62</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -70651,7 +70745,6 @@ Toto LED svítidlo nabízí vysoký světelný tok 3 x 265 lm při nízkém př�
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti]]></CATEGORY>
   <DEFAULT_CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Vybavenie kuchyne a domácnosti > Meteostanice]]></DEFAULT_CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Solight meteostanica, extra veľký farebný LCD, teplota, vlhkosť, tlak, RCC, USB nabíjanie, biela - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/te81w.jpg?v2</IMAGE>
   <IMAGE description="Solight meteostanica, extra veľký farebný LCD, teplota, vlhkosť, tlak, RCC, USB nabíjanie, biela - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/te81w_001.jpg?v2</IMAGE>
@@ -70808,7 +70901,7 @@ Prívod je navrhnutý pre maximálne zaťaženie 2300 W, t.j. prúdové zaťaže
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.50</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>8.60</PRICE_VAT>
+<PRICE_VAT>8.30</PRICE_VAT>
 <PURCHASE_PRICE>4.74</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -71105,7 +71198,7 @@ Dekorácia ponúka tri režimy – zapnuté, vypnuté a časovač. Časovač umo
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.19</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>10.50</PRICE_VAT>
+<PRICE_VAT>11.00</PRICE_VAT>
 <PURCHASE_PRICE>5.85</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -71741,7 +71834,7 @@ Solight digitálny mini kompresor je skvelým pomocníkom pre každého, kto oce
 <LOGISTIC><WEIGHT>1.90</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>46.90</PRICE_VAT>
+<PRICE_VAT>46.00</PRICE_VAT>
 <PURCHASE_PRICE>26.80</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -72355,7 +72448,7 @@ Súčasťou balenia je diaľkový ovládač, ktorým možno svetlo plynulo stmie
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.40</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>36.00</PRICE_VAT>
+<PRICE_VAT>34.50</PRICE_VAT>
 <PURCHASE_PRICE>22.10</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -72482,7 +72575,6 @@ Woody je vybavený špeciálnym prepínačom, ktorý umožňuje jednoduché nast
   <CATEGORY><![CDATA[Energia a napájanie]]></CATEGORY>
   <DEFAULT_CATEGORY><![CDATA[Energia a napájanie > Fotovoltaika]]></DEFAULT_CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Solight Growat BMS (batériový riadiaci systém) pre batérie ARK-2,5H-A1 a meniče Growatt radu SPH">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/fv-bms-hvc60050-a1.jpg?v2</IMAGE>
 </IMAGES>
@@ -72797,7 +72889,12 @@ Tento ventilátor s guľôčkovými kovovými ložiskami je ideálny pre sprchy,
 <UNIT>ks</UNIT>
 <CODE>V52</CODE>
 <EAN>8592718041564</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače > Kliešťové merače]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače]]></CATEGORY>
+  <DEFAULT_CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače > Kliešťové merače]]></DEFAULT_CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>3762</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Solight profesionálný kliešťový multimeter, 10mA - 1000A - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/v52.jpg?v2</IMAGE>
@@ -73134,8 +73231,8 @@ Osvetlenie umožňuje nastaviť teplotu svetla podľa potreby – na výber je t
     <VALUE><![CDATA[3000-6000 K]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 6.1.2027]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 6.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 5.1.2027]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 5.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.21</WEIGHT></LOGISTIC>
@@ -74045,7 +74142,7 @@ Prívod je navrhnutý pre maximálne zaťaženie 2300 W, tzn. prúdové zaťaže
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.40</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>7.30</PRICE_VAT>
+<PRICE_VAT>7.00</PRICE_VAT>
 <PURCHASE_PRICE>4.03</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -74441,7 +74538,12 @@ Tento ventilátor s guľôčkovými kovovými ložiskami je ideálny pre sprchy,
   <MINIMAL_AMOUNT>2</MINIMAL_AMOUNT>
 </STOCK>
 <EAN>8592718041557</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače > Kliešťové merače]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače]]></CATEGORY>
+  <DEFAULT_CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Multimetre a kliešťové merače > Kliešťové merače]]></DEFAULT_CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>3762</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Solight kliešťový multimeter, 20 - 200A - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/v51.jpg?v2</IMAGE>
@@ -77825,7 +77927,6 @@ Tento ventilátor s časovačom je ideálny pre sprchy, kúpeľne, kuchyne a WC.
   <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie]]></CATEGORY>
   <DEFAULT_CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Klimatizácie, ventilátory a vykurovanie > Ventilátory]]></DEFAULT_CATEGORY>
 </CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Solight ventilátor do kúpeľne s časovačom - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/av06t.jpg?v2</IMAGE>
   <IMAGE description="Solight ventilátor do kúpeľne s časovačom - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/av06t_1.jpg?v2</IMAGE>
@@ -78129,7 +78230,7 @@ Základňa so štyrmi montážnymi otvormi umožňuje jednoduché a stabilné up
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.51</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>24.50</PRICE_VAT>
+<PRICE_VAT>23.50</PRICE_VAT>
 <PURCHASE_PRICE>13.09</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -80220,7 +80321,7 @@ Kompatibilita s modelmi <b>V7, V8, V10, V11, V12, V15, Gen5</b><br>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.42</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>49.90</PRICE_VAT>
+<PRICE_VAT>47.50</PRICE_VAT>
 <PURCHASE_PRICE>22.70</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -82576,7 +82677,7 @@ Prívod je navrhnutý na maximálne zaťaženie 3680 W, tzn. prúdové zaťažen
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>2.75</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>35.00</PRICE_VAT>
+<PRICE_VAT>33.50</PRICE_VAT>
 <PURCHASE_PRICE>20.40</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -83014,8 +83115,8 @@ Zásuvka je vybavená detskou poistkou pre bezpečnú prevádzku. Prívodný ká
     <VALUE><![CDATA[Nie]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.37</WEIGHT></LOGISTIC>
@@ -83373,7 +83474,7 @@ Prívod je navrhnutý pre maximálne zaťaženie 3680 W, tzn. prúdové zaťaže
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.70</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>20.50</PRICE_VAT>
+<PRICE_VAT>19.50</PRICE_VAT>
 <PURCHASE_PRICE>11.42</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -83613,7 +83714,7 @@ Kompatibilita: <b>V8 Slim, V10 Slim, V12 Detect Slim, V15 Detect Slim</b><br>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>26.50</PRICE_VAT>
+<PRICE_VAT>26.00</PRICE_VAT>
 <PURCHASE_PRICE>16.26</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -83752,7 +83853,6 @@ Panel je vyrobený z kvalitného hliníka a PMMA, čo zaručuje dlhú životnos�
   <DEFAULT_CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť]]></DEFAULT_CATEGORY>
 </CATEGORIES>
 <HEUREKA_CATEGORY_ID>1899</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
 <IMAGES>
   <IMAGE description="Solight vonkajšia IP kamera - obrázok 1">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1d79.jpg?v2</IMAGE>
   <IMAGE description="Solight vonkajšia IP kamera - obrázok 2">https://solight-image-proxy.dt7vy7byn2.workers.dev/userdata/cache/images/storecards/550/1d79_1.jpg?v2</IMAGE>
@@ -84271,8 +84371,8 @@ Rozbočovač s dvoma zásuvkami zvládne celkovú záťaž až 3680 W a umožní
     <VALUE><![CDATA[24 mesiacov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 30.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -85632,7 +85732,7 @@ Prívod je navrhnutý pre maximálne zaťaženie 2300 W, t.j. prúdové zaťaže
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.09</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>7.30</PRICE_VAT>
+<PRICE_VAT>7.20</PRICE_VAT>
 <PURCHASE_PRICE>3.73</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -86204,8 +86304,7 @@ Reflektor spĺňa krytie IP65, čo znamená úplnú ochranu proti prachu a strie
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>2.90</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>47.50</PRICE_VAT>
+<PRICE_VAT>45.50</PRICE_VAT>
 <PURCHASE_PRICE>27.21</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -86627,8 +86726,8 @@ Svietidlo s príkonom 24 W poskytuje svetelný tok 2280 lm v neutrálnej bielej 
     <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 6.1.2027]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 6.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 5.1.2027]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 5.1.2027]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.75</WEIGHT></LOGISTIC>
@@ -89077,7 +89176,7 @@ Gari ponúka možnosť voľby teploty svetla pomocou špeciálneho prepínača �
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.40</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>13.00</PRICE_VAT>
+<PRICE_VAT>12.50</PRICE_VAT>
 <PURCHASE_PRICE>7.93</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -90386,7 +90485,7 @@ Prívod je navrhnutý pre maximálne zaťaženie 3680 W, t.j. prúdové zaťaže
 <LOGISTIC><WEIGHT>0.32</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>7.00</PRICE_VAT>
+<PRICE_VAT>6.70</PRICE_VAT>
 <PURCHASE_PRICE>4.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -91730,7 +91829,7 @@ Toto 3v1 LED osvetlenie možno jednoducho inštalovať priamo na zrkadlo, na ste
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.42</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>23.50</PRICE_VAT>
+<PRICE_VAT>23.00</PRICE_VAT>
 <PURCHASE_PRICE>13.83</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -92453,7 +92552,7 @@ Maximálne zaťaženie 3680 W (16 A pri 230 V~) zabezpečuje bezpečnú prevádz
 <LOGISTIC><WEIGHT>6.50</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<PRICE_VAT>83.90</PRICE_VAT>
+<PRICE_VAT>79.90</PRICE_VAT>
 <PURCHASE_PRICE>49.71</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -93501,7 +93600,7 @@ Kombinácia materiálov železo, ABS a PC zabezpečuje vysokú odolnosť voči p
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.61</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>10.50</PRICE_VAT>
+<PRICE_VAT>10.00</PRICE_VAT>
 <PURCHASE_PRICE>6.54</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -94672,7 +94771,7 @@ Maximálne zaťaženie 3680 W (16 A pri 230 V~) zabezpečuje bezpečnú prevádz
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>3.65</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>49.50</PRICE_VAT>
+<PRICE_VAT>47.50</PRICE_VAT>
 <PURCHASE_PRICE>29.52</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -95128,8 +95227,8 @@ Prívod je navrhnutý pre maximálne zaťaženie 3680 W, t.j. prúdové zaťaže
     <VALUE><![CDATA[24 mesiacov]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Dostupné od 28.12.2026]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 28.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
+<AVAILABILITY><![CDATA[Dostupné od 29.12.2026]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Dostupné od 29.12.2026]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.42</WEIGHT></LOGISTIC>
@@ -95984,13 +96083,6 @@ Vďaka nízkej hmotnosti nezaberie v batožine takmer žiadne miesto. Ideálny s
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
-    <CODE>1V264</CODE>
-    <EAN>8592718033972</EAN>
-    <AVAILABILITY>Vypredané</AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
-    <VISIBILITY>detailOnly</VISIBILITY>
-  </SHOPITEM>
-  <SHOPITEM>
     <CODE>1V265</CODE>
     <EAN>8592718033989</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -96409,7 +96501,7 @@ Vďaka nízkej hmotnosti nezaberie v batožine takmer žiadne miesto. Ideálny s
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>Solight kefka na filter Dyson Airwrap | PremiumStore.sk</SEO_TITLE><META_DESCRIPTION>Kefka Solight na čistenie filtra pre Dyson Airwrap. Pozrite si informácie o príslušenstve, aktuálnu cenu a dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>DSP-DYV8MS</CODE>
     <EAN>8592718038731</EAN>
