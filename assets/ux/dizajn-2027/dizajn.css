@@ -640,7 +640,7 @@ html.d27 .in-moja-objednavka .overall-wrapper{background:#fff}
 html.d27 .in-moja-objednavka #order-withdraw{background:var(--ice)!important;border-radius:var(--r3);min-height:0!important}
 
 html.d27 .cart-empty{display:block!important;background:none!important;box-shadow:none!important;border:0!important;padding:0!important;margin:0!important;width:100%!important}
-html.d27 .cart-empty>:not(.d7-prazdno){display:none!important}
+html.d27 .cart-empty.d7-prazdno-hotovo>:not(.d7-prazdno){display:none!important}
 html.d27 .d7-prazdno{padding:20px 0 40px!important;text-align:left;color:var(--ink)}
 html.d27 .d7-prazdno h1{margin:0!important;padding:0!important;font-size:44px!important;line-height:50px!important;font-weight:800!important;letter-spacing:-1.4px!important;text-align:left;color:var(--ink)}
 html.d27 .d7-prazdno>p{margin:14px 0 24px!important;font-size:17px;line-height:27px;color:var(--mid);max-width:38em}
