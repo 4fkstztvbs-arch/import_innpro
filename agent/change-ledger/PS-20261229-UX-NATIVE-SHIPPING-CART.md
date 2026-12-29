@@ -1,0 +1,25 @@
+# PS-20261229-UX-NATIVE-SHIPPING-CART
+
+- CHANGE_ID: PS-20261229-UX-NATIVE-SHIPPING-CART
+- DATE: 29.12.2026
+- ACTOR: PremiumStore UX/SEO team
+- AREA: UX/CRO, pre-checkout cart presentation
+- URL/PAGE/SCOPE: https://www.premiumstore.sk/kosik/ only, neutral display of shipping before step 1 (no change to cart, payment, checkout, shipping settings or eligibility logic)
+- AFFECTED_PRODUCTS/PAGES: all nonempty carts showing `.d7p-doruc`; particular impact heavy products or restricted/free shipping and mixed carts
+- DESCRIPTION: replace guessed methods/prices with neutral truthful text directing customer to real available methods and precise rates in existing next step Doprava a platba. Same existing panel class, no new CTA/requests, no JS behaviour changes outside its markup.
+- REASON: verified misleading cart display for heavy products.
+- HYPOTHESIS: removes false price expectations before checkout and avoids customer surprise; expected trust/checkout benefit, not a measured conversion uplift.
+- BASELINE: live precheckout cart showed "Výdajné miesto alebo box" Packeta/Balíkobox/AlzaBox od €4.90; address Post €4.90 / SPS €9.90 od €4.90 for a single Whirlpool WPD 0736W ADS EE (€627.90). Checkout step 1 actually offers ONLY GEIS pallet shipping €24.90 and free pickup; total €652.80 (no purchase). TP-Link AX12 (€44.90) checkout expands all seven delivery rates and default Packeta €4.90 (total €49.80). Native PDP OfferShippingDetails and official modal agree with checkout. The live v46 JS matched original blob `263176b4e6dd44fb558cb2115646574789279fb6`.
+- PRIMARY_METRIC: zero guessed/fabricated shipping methods/amounts in precheckout shipping panel across heavy/light/free/mixed/unknown cart contents; diagnostic cart-to-checkout completion and actual purchases.
+- GUARDRAIL_METRICS: no changes in checkout shipping choices/rates, prices, stock, order/cart mechanics, payment, tax or settings; native next-step CTA still visible and functional; no clipping or JS errors; no regressions in checkout conversion/performance.
+- IMPLEMENTATION: replace only literal HTML of `.d7p-doruc` with heading and paragraph "Dostupné spôsoby dopravy a presné ceny pre obsah vášho košíka uvidíte v nasledujúcom kroku Doprava a platba. Možnosti sa líšia podľa tovaru a množstva." Existing native Doprava a platba CTA stays unchanged. No invented timing.
+- FILES_CHANGED: `assets/ux/premiumstore-bundle-20261009.js`, `scripts/test-cart-native-doprava-summary.js`, this change ledger.
+- COMMIT / PR: code `711c7b9b3b1aa4df9ca7d5c0c9a47f9e451d8df1`; tests `0a4790e743e72ec82eb5e6200d19e64375445774`; [draft PR #390](https://github.com/4fkstztvbs-arch/import_innpro/pull/390).
+- APPROVAL / APPROVER: Martin Mačka 29.12.2026 20:18 CET approved correcting purchase-decision barriers incl. shipping display; root approved separately scoped patch on 29.12.2026. Prepared on draft branch only; required checks and independent review remain mandatory.
+- EXPERIMENT_ID: none; corrective bug fix, not an experiment.
+- PRE_DEPLOY_VALIDATION: PASS full JS syntax; 3/3 tests (no fictional prices/method eligibility, correct explanatory text, idempotent panel insertion, missing panel parent safe). Actual cloud test initially empty basket, one Whirlpool then one AX12, inspected only checkout delivery step with native data, no order/personal data/payment; restored empty basket after each. No live code changed. PENDING predeploy responsive rendered preview (local cloud browser executable missing and cloud browser localhost connection refused), final CI and root review. Separate AJAX last-item removal blank display issue is outside this PR.
+- DEPLOYED_AT: not deployed
+- POST_DEPLOY_VALIDATION: reopen initially empty isolated basket; add one confirmed heavy, verify neutral panel and unchanged checkout GEIS/pickup; repeat light, inspect mixed/quantity changes if safe, no submitted order. Remove test-only items, verify empty. Mobile 390px/desktop widths, CTA, no horizontal overflow/JS errors; verify homepage/category/PDP and native checkout unaffected. Monitor actual cart-to-purchase outcomes on comparable periods.
+- RESULT: prepared but not deployed. Concrete mismatch confirmed in actual checkout; conversion improvement LIKELY IMPACT, not measured.
+- DECISION: pending independent visual validation, CI and merge authorization by root under project governance.
+- ROLLBACK / ROLLBACK_COMMIT: revert only code commit `711c7b9b3b1aa4df9ca7d5c0c9a47f9e451d8df1`; original blob `263176b4e6dd44fb558cb2115646574789279fb6`. Preserve any other later bundle edits. Verify actual live asset and relevant surfaces; no direct main writes.
