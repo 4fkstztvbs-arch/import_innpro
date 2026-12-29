@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — monacor — 2026-12-27
+# Cenové anomálie vynechané z feedu — monacor — 2026-12-29
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -57,7 +57,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | STM-720-BK | 8051706393165 | Kondenzátorový hraničný mikrofón, čierny | nulová/neplatná cena |  | 0.00 € |  |  |
 | STM-720-WH | 8051706393172 | Kondenzátorový hraničný mikrofón, biely | nulová/neplatná cena |  | 0.00 € |  |  |
 | GM-5212C | 4712832616002 | Elektretový mikrofón na husom krku s káblom | nulová/neplatná cena |  | 0.00 € |  |  |
-| T-208A | 4007754026047 | Monacor T-208A 6.3 mm mono zástrčka | cena mimo 8x rozsah mediánu kategórie | 5.00 € | 0.60 € | 1/8.3x | 29 |
 | AIRMT-130 | 4007754250268 | Monacor AIRMT-130 Špičkový výškový reproduktor AIR MOTION TRANSFORMER, 60 W, 8 Ω | cena mimo 8x rozsah mediánu kategórie | 35.95 € | 305.00 € | 8.5x | 26 |
 | ATT-19100 | 4007754205626 | Monacor ATT-19100 6-pásmový ovládač hlasitosti PA pre 482 mm (19") inštaláciu do | cena mimo 8x rozsah mediánu kategórie | 41.50 € | 378.00 € | 9.1x | 35 |
 | ATT-20 | 4007754146288 | Monacor ATT-20 Otočný gombík, biely | cena mimo 8x rozsah mediánu kategórie | 41.50 € | 2.80 € | 1/14.8x | 35 |
