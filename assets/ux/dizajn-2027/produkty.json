@@ -103,6 +103,33 @@
   "merach"
  ],
  "produkty": {
+  "ottocast": {
+   "nazov": "Multimediálny adaptér Ottocast OTTOAIBOX P3 Pro",
+   "url": "/bezdrotovy-adapter-ottocast-ottoaibox-p3-pro-pre-android/",
+   "foto": "ottocast",
+   "cena": 228,
+   "povodna": null,
+   "skladom": true,
+   "kod": "087844"
+  },
+  "ddpai": {
+   "nazov": "Autokamera DDPAI Z50 Pro 4K",
+   "url": "/autokamera-ddpai-z50-pro/",
+   "foto": "ddpai",
+   "cena": 88,
+   "povodna": null,
+   "skladom": true,
+   "kod": "093884"
+  },
+  "utrai": {
+   "nazov": "Štartovací box UTRAI JS40",
+   "url": "/utrai-js40-multifunkcny-starter-do-auta/",
+   "foto": "utrai",
+   "cena": 79.9,
+   "povodna": null,
+   "skladom": true,
+   "kod": "087178"
+  },
   "obd": {
    "nazov": "Diagnostika OBDeleven 3",
    "url": "/diagnosticky-skener-obdeleven-3/",
@@ -134,7 +161,7 @@
    "nazov": "Záložný zdroj Kemot PROsinus 1000 s batériou",
    "url": "/zdroj-zalozni-kemot-prosinus-1000-urz3406-lfp4--700w-12v-baterie/",
    "foto": "prosinus1000",
-   "cena": 233.5,
+   "cena": 232.9,
    "povodna": null,
    "skladom": true,
    "kod": "AT_VB-URZ3406-LFP4"
@@ -161,7 +188,7 @@
    "nazov": "Rádio s powerbankou Kruger & Matz KM0837",
    "url": "/radio-kruger-matz-km0837-sos-fm--am--powerbanka-10000mah--svitilna--solar--dynamo/",
    "foto": "km0837",
-   "cena": 39.5,
+   "cena": 41,
    "povodna": null,
    "skladom": true,
    "kod": "AT_LEC-KM0837"
@@ -179,7 +206,7 @@
    "nazov": "Termostatická hlavica SONOFF TRVZB, 2 ks",
    "url": "/termostaticka-hlavica-sonoff-zigbee-trvzb-balenie-po-2-kusoch/",
    "foto": "trvzb",
-   "cena": 67,
+   "cena": 63.9,
    "povodna": null,
    "skladom": true,
    "kod": "088084"
@@ -197,7 +224,7 @@
    "nazov": "Wi-Fi kamera TP-Link Tapo C100",
    "url": "/kamera-tp-link-tapo-c100-ip--fhd--wifi--prisvit/",
    "foto": "tapo",
-   "cena": 30,
+   "cena": 28.5,
    "povodna": null,
    "skladom": true,
    "kod": "PEN_52932345"
@@ -215,7 +242,7 @@
    "nazov": "Zavážacia loďka Flytec V802 PRO",
    "url": "/flytec-v802-pro-12000mah-navnada-lod--cierna/",
    "foto": "v802",
-   "cena": 151.5,
+   "cena": 159,
    "povodna": null,
    "skladom": true,
    "kod": "079985"
@@ -251,7 +278,7 @@
    "nazov": "3D tlačiareň Anycubic Kobra X",
    "url": "/3d-tlaciaren-anycubic-kobra-x/",
    "foto": "kobrax",
-   "cena": 344.9,
+   "cena": 341,
    "povodna": null,
    "skladom": true,
    "kod": "087042"
@@ -287,7 +314,7 @@
    "nazov": "Mini PC GMKtec G3 Plus",
    "url": "/mini-pc-gmktec-g3-plus-s-procesorom-intel-n150-8-gb-ram-a-512-gb/",
    "foto": "gmktec",
-   "cena": 425,
+   "cena": 419,
    "povodna": null,
    "skladom": true,
    "kod": "096332"
@@ -350,7 +377,7 @@
    "nazov": "Smart termostat Moes BHT-002",
    "url": "/moes-bht-002-wi-fi-lcd-termostat/",
    "foto": "moes",
-   "cena": 29,
+   "cena": 30,
    "povodna": null,
    "skladom": true,
    "kod": "087531"
@@ -404,7 +431,7 @@
    "nazov": "Adaptér Carlinkit 2AIR-T pre CarPlay",
    "url": "/bezdrotovy-adapter-carlinkit-2air-t-pre-carplay-android-auto/",
    "foto": "carlinkit",
-   "cena": 29,
+   "cena": 28,
    "povodna": null,
    "skladom": true,
    "kod": "088003"
@@ -419,5 +446,5 @@
    "kod": "SOL_KP05"
   }
  },
- "aktualizovane": "2026-12-28T22:46:56.009Z"
+ "aktualizovane": "2026-12-29T07:27:44.242Z"
 }
