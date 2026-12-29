@@ -1,0 +1,90 @@
+{
+  "id": "Z-20261229-ux-cro-pdp-rozhodovanie",
+  "datum": "2026-12-29",
+  "rola": "ux-cro",
+  "uloha": null,
+  "experiment": "E-20261229-pdp-rozhodovanie",
+  "system": "sablona",
+  "schvalenie": null,
+  "zhrnutie": "Príprava pilotu zvýraznených faktov, presných doplnkov a bezpečnej vizuálnej deduplikácie na deviatich PDP; iba JS/CSS, návrh na vetve.",
+  "polozky": [
+    {
+      "typ": "subor",
+      "kod": "assets/ux/dizajn-2027/dizajn.js",
+      "polia": {
+        "content": {
+          "pred": "blob 901cd30abf70f0b01d6db0e4a622d1691187fd8e (main 754130289c09ac0f4b8b0fdc5379b33c1d42e0bc)",
+          "po": "blob d826c063b177fcc6dea44d58f7b4c562d7e86f95 (návrh, iba 9 presných pilotných identít)"
+        }
+      }
+    },
+    {
+      "typ": "subor",
+      "kod": "assets/ux/dizajn-2027/dizajn.css",
+      "polia": {
+        "content": {
+          "pred": "blob 602993efeb62d0c201af059c3b431493421465b4",
+          "po": "blob 86a23e0a9d0a0bdf0f7cac61338538437c754 (len nový štýl .d7-pred-kupou)"
+        }
+      }
+    }
+  ],
+  "pilot": [
+    {
+      "url": "https://www.premiumstore.sk/whirlpool-wpd-0736w-ads-ee/",
+      "sku": "KB_100002203672",
+      "gtin": "8003437062643"
+    },
+    {
+      "url": "https://www.premiumstore.sk/tp-link-archer-ax12-wifi-router/",
+      "sku": "KB_100001956886",
+      "gtin": "4895252500875"
+    },
+    {
+      "url": "https://www.premiumstore.sk/akumulator-lipo-3-7v-200ma-502025-nabijeci-baterie-li-pol/",
+      "sku": "AT_ATO-R615B",
+      "gtin": "8596425220946"
+    },
+    {
+      "url": "https://www.premiumstore.sk/bezdrotova-nerezova-fontana-davkovac-vody-pre-psov-a-macky-3-2-l-rojeco/",
+      "sku": "084338",
+      "gtin": "6975116295678"
+    },
+    {
+      "url": "https://www.premiumstore.sk/smartring-ringconn-air-gen-2--velkost-10--strieborna-galaxia/",
+      "sku": "082720",
+      "gtin": "6975377554880"
+    },
+    {
+      "url": "https://www.premiumstore.sk/smartring-ringconn-air-gen-2--velkost-10--zlata/",
+      "sku": "082730",
+      "gtin": "6975377554873"
+    },
+    {
+      "url": "https://www.premiumstore.sk/catlink-open-x-inteligentna-samocistiaca-toaleta-pre-macky--biela/",
+      "sku": "081492",
+      "gtin": "6972884752426"
+    },
+    {
+      "url": "https://www.premiumstore.sk/catlink-open-x-inteligentna-samocistiaca-toaleta-pre-macky--siva/",
+      "sku": "081493",
+      "gtin": "6972884752433"
+    },
+    {
+      "url": "https://www.premiumstore.sk/catlink-open-x-vrecka-do-toaletnych-misiek/",
+      "sku": "081494",
+      "gtin": "6972884752365"
+    }
+  ],
+  "zdroj": "Aktuálne verejné HTML/produktový katalóg; presné zdroje údajov o modeli; Natívne kompatibilné odkazy Rojeco/RingConn, Catlink výrobca https://www.catlinkus.com/products/catlink-waste-bag-for-scooper-open-x",
+  "overeniePredNasadenim": {
+    "syntax": "PASS",
+    "dom": "10/10 kópií originálnych HTML, schéma/Offer, nákupný formulár, SKU/GTIN, canonical a natívne parametre rovnaké ako baseline",
+    "viewport": "20/20 izolovaných náhľadov desktop1366 a mobil390, žiadny horizontálny presah, CTA zachované z hľadiska šírky a dotykové odkazy >=44px. Časť externého CSS/foto pri prvom behu nedostupná, preto vizuálna zhoda so živým webom sa nevyhlasuje.",
+    "testSkupiny": "Kontrola šiestich registrov; Ottocast 087844 TEST vynechaný. Návrh nezasahuje do ostatných produktov."
+  },
+  "overenie": null,
+  "trvanlivost": null,
+  "navrat": null,
+  "planNavratu": "Revert iba rozsah tohto PR, uchovať nezávislé zmeny dopravy; overiť verejné PDP a natívny košík, bez odoslania objednávky."
+}

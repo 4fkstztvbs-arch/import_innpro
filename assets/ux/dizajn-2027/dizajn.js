@@ -548,9 +548,53 @@
   }
 
   /* ---------- produkt ---------- */
+  /* Porovnávame celý pár názov + hodnota; rôzne hodnoty rovnakej vlastnosti ostávajú. */
+  function enNorm(x) {
+    return String(x == null ? '' : x).toLowerCase().trim().replace(/\s+/g,' ').replace(/:\s*$/,'').replace(/,(?=\d)/g,'.').replace(/×/g,'x');
+  }
+  function parKluc(k,h) { return enNorm(k) + '\n' + enNorm(h); }
+  function produktIdentita(c, sku, ean) {
+    var kan = $('link[rel="canonical"]'), s = $('[itemprop="sku"]'), g = $('[itemprop="gtin13"]');
+    return cesta(location.href) === c && kan && cesta(kan.href) === c &&
+      s && (s.getAttribute('content') || txt(s)) === sku && g && (g.getAttribute('content') || txt(g)) === ean;
+  }
+  /* P1 pilot: iba presné neexperimentálne produkty. Ostatné stránky zachovávajú pôvodný výber aj odstraňovanie duplicít. */
+  var D7_P1_PILOT = [["/whirlpool-wpd-0736w-ads-ee/","KB_100002203672","8003437062643"],["/tp-link-archer-ax12-wifi-router/","KB_100001956886","4895252500875"],["/akumulator-lipo-3-7v-200ma-502025-nabijeci-baterie-li-pol/","AT_ATO-R615B","8596425220946"],["/bezdrotova-nerezova-fontana-davkovac-vody-pre-psov-a-macky-3-2-l-rojeco/","084338","6975116295678"],["/smartring-ringconn-air-gen-2--velkost-10--strieborna-galaxia/","082720","6975377554880"],["/smartring-ringconn-air-gen-2--velkost-10--zlata/","082730","6975377554873"],["/catlink-open-x-inteligentna-samocistiaca-toaleta-pre-macky--biela/","081492","6972884752426"],["/catlink-open-x-inteligentna-samocistiaca-toaleta-pre-macky--siva/","081493","6972884752433"],["/catlink-open-x-vrecka-do-toaletnych-misiek/","081494","6972884752365"]];
+  function p1Produkt(fakty) { return D7_P1_PILOT.slice(0,fakty ? 3 : D7_P1_PILOT.length).some(function(p){return produktIdentita(p[0],p[1],p[2]);}); }
   function parametre() {
+    if (!p1Produkt(false)) return parametrePovodne();
+    var v = [], bolo = Object.create(null);
+    $('#extendedDescription table tr, .extended-description table tr').forEach(function (r) {
+      var th = $('th', r), td = $('td', r); if (!th || !td) return;
+      var k = txt(th).replace(/\s*[?:]+\s*$/, '').replace(/[?:]\s*$/, '').trim(), h = txt(td);
+      if (!k || !h) return;
+      if (/^záruka$/i.test(k) && /^\d+$/.test(h)) h += ' mesiacov';
+      if (/^hmotnosť$/i.test(k)) h = h.replace(/(\d)\.(\d)/, '$1,$2');
+      var kluc = parKluc(k,h) + '\n' + $('a[href]',td).map(function(a){return a.getAttribute('href');}).join('\n');
+      if (bolo[kluc]) return;
+      bolo[kluc] = 1; v.push([k, h, td]);
+    });
+    return v;
+  }
+  /* Iba preukázaný logistický placeholder a presná duplicitná vlastnosť. Údaje v pôvodnom HTML ostávajú. */
+  function parametreNaZobrazenie(par) {
+    function jedina(k,h) {
+      var a=par.filter(function(p){return enNorm(p[0])===enNorm(k);});
+      return a.length>0 && a.every(function(p){return enNorm(p[1])===enNorm(h);});
+    }
+    var whirl = produktIdentita('/whirlpool-wpd-0736w-ads-ee/', 'KB_100002203672','8003437062643') &&
+      jedina('Hmotnosť','16 kg') && jedina('Čistá hmotnosť spotrebiča','73 kg');
+    var roj = produktIdentita('/bezdrotova-nerezova-fontana-davkovac-vody-pre-psov-a-macky-3-2-l-rojeco/', '084338','6975116295678') &&
+      jedina('Typ napájania','Batériové') && jedina('Napájanie','Batériové');
+    return par.filter(function(p){
+      if ($('a[href]',p[2])) return true;
+      return !(whirl && parKluc(p[0],p[1])===parKluc('Hmotnosť','16 kg')) &&
+             !(roj && parKluc(p[0],p[1])===parKluc('Napájanie','Batériové'));
+    });
+  }
+  function parametrePovodne() {
     var v = [], bolo = {};
-    $$('#extendedDescription table tr, .extended-description table tr').forEach(function (r) {
+    $('#extendedDescription table tr, .extended-description table tr').forEach(function (r) {
       var th = $('th', r), td = $('td', r); if (!th || !td) return;
       var k = txt(th).replace(/\s*[?:]+\s*$/, '').replace(/[?:]\s*$/, '').trim(), h = txt(td);
       if (!k || !h || bolo[k.toLowerCase()]) return;
@@ -641,11 +685,86 @@
     form.appendChild(ul);
 
     udaje(par, data, form, viac);
-    popis(par);
+    predKupou(form);
+    popis(parametreNaZobrazenie(par));
     podobne();
   }
-  /* najviac tri údaje, podľa ktorých sa zákazník rozhoduje: z parametrov a z tabuliek v popise */
+  /* Výber faktov je založený na skutočných parametroch danej stránky, nie na odhade podľa názvu. */
+  function vyberUdaje(vs, kat, whirl) {
+    var v = [];
+    function najdi(r) {
+      var a=vs.filter(function(p){return r.test(p[0]);});
+      if(!a.length || !a.every(function(p){return enNorm(p[1])===enNorm(a[0][1]);})) return null;
+      var p=a[0]; return p[1].length <= 72 && !/^(áno|nie|-)$/i.test(p[1]) ? p : null;
+    }
+    function vloz(p,k,h) {
+      if (!p || v.length>=3) return;
+      k=k||p[0]; h=h||p[1];
+      if (h.length<=72 && !v.some(function(q){return enNorm(q[0])===enNorm(k)||enNorm(q[1])===enNorm(h);})) v.push([k,h]);
+    }
+    if (kat==='/pracky/') {
+      var p= najdi(/^náplň prania$/i), s = najdi(/^kapacita sušenia$/i);
+      /* U tohto overeného modelu je dodávateľský názov kombinovaného cyklu nepresný. Výsledok len pri zhodných zdrojových hodnotách. */
+      if (whirl && p && enNorm(p[1])==='10 kg') {
+        var c=najdi(/^kapacita prania a sušenia$/i);
+        if(c && enNorm(c[1])==='7 kg') s=c;
+      }
+      if(p && s && /^\d+(?:[,.]\d+)?\s*kg$/i.test(p[1]) && /^\d+(?:[,.]\d+)?\s*kg$/i.test(s[1])) vloz(p,'Pranie / sušenie',p[1].replace(/\s*kg$/i,'')+' / '+s[1]);
+      else vloz(p,'Náplň prania');
+      var e=najdi(/^energetická trieda \(pranie \/ pranie so sušením\)$/i);
+      if(e && /^[a-g]\s*\/\s*[a-g]$/i.test(e[1])) vloz(e,'Trieda pranie / cyklus');
+      else vloz(najdi(/^energetická trieda$/i));
+      vloz(najdi(/^otáčky odstreďovania$/i),'Odstreďovanie');
+      if(v.length) return v;
+    } else if(kat==='/wifi-routery-a-sietove-karty-wifi-routery/') {
+      vloz(najdi(/^štandard(?:\s+(?:wi-?fi|wlan))?$/i),'Štandard Wi-Fi');
+      vloz(najdi(/^(?:max\.\s*)?rýchlosť(?:\s+wi-?fi)?$/i),'Max. Wi-Fi rýchlosť');
+      var porty=najdi(/^(?:ethernet(?:ové)?\s+porty|wan\/lan|porty wan\/lan)$/i);
+      if(porty && /wan/i.test(porty[1]) && /lan/i.test(porty[1])) vloz(porty,'Ethernet');
+      else {
+        var wan=najdi(/^(?:porty?\s+)?wan(?:\s+porty?)?$/i), lan=najdi(/^(?:porty?\s+)?lan(?:\s+porty?)?$/i);
+        if(wan && lan) vloz(wan,'WAN / LAN',wan[1]+' / '+lan[1]);
+        else if(najdi(/^pásmo 5\s*GHz$/i) && najdi(/^pásmo 2[,.]4\s*GHz$/i)) vloz(['Pásma','5 GHz / 2,4 GHz']);
+      }
+      if(v.length) return v;
+    } else if(kat==='/akumulatory-a-baterie/') {
+      var n=najdi(/^(?:menovité )?napätie$/i), a=najdi(/^kapacita$/i);
+      if(n&&a&&/^\d+(?:[,.]\d+)?\s*V$/i.test(n[1])&&/^\d+(?:[,.]\d+)?\s*(mAh|Ah)$/i.test(a[1])) vloz(n,'Napätie / kapacita',n[1]+' / '+a[1]);
+      else { vloz(n); vloz(a); }
+      vloz(najdi(/^konektor$/i));
+      vloz(najdi(/^celkové rozmery$/i),'Celkové rozmery');
+      if(v.length) return v;
+    }
+    var nie = /^(kategória|záruka|hmotnosť|ean|značka|výrobca|model|farba|kód|typ produktu|materiál|stav|certifik|balenie|v balení|rozmery)/i;
+    var poradie = [/^kompatib/i, /pripojen|konektiv/i, /výkon|kapacit|dosah|nosnos|uhlopriečk|rozlíšen|objem|zaťažen/i, /napájan|napätie|batéri|výdrž/i, /rozsah|príkon|rýchlos|hlučnos|svetelný|procesor|pamäť|úložisk|veľkos|priemer|frekvenc|krytie|citlivos|operačný/i];
+    var mozne=vs.filter(function(p){
+      return !nie.test(p[0]) && p[0].length<=24 && p[1].length<=46 && !/^(áno|nie|-)$/i.test(p[1]) &&
+        vs.filter(function(q){return enNorm(q[0])===enNorm(p[0]);}).every(function(q){return enNorm(q[1])===enNorm(p[1]);});
+    });
+    poradie.forEach(function(r){ vloz(mozne.filter(function(p){return r.test(p[0])&&!v.some(function(q){return enNorm(q[0])===enNorm(p[0]);});})[0]); });
+    mozne.forEach(function(p){if(poradie.some(function(r){return r.test(p[0]);}))vloz(p);});
+    if(v.length<2 && mozne.length>2) mozne.forEach(function(p){vloz(p);});
+    return v;
+  }
   function udaje(par, data, form, viac) {
+    if (!p1Produkt(true)) return udajePovodne(par,data,form,viac);
+    var vs = [], bolo = Object.create(null);
+    function pridaj(k, h) {
+      k = k.replace(/\s*[?:]+\s*$/, '');
+      if (!k || !h || bolo[parKluc(k,h)]) return;
+      bolo[parKluc(k,h)] = 1; vs.push([k.charAt(0).toUpperCase()+k.slice(1),h]);
+    }
+    par.forEach(function(p){pridaj(p[0],p[1]);});
+    $('#description table tr').forEach(function(x){if(x.children.length===2)pridaj(txt(x.children[0]),txt(x.children[1]));});
+    var bk = $('.breadcrumbs a[href]'), kat = bk.length ? cesta(bk[bk.length-1].getAttribute('href')) : '';
+    var v=vyberUdaje(vs,kat,produktIdentita('/whirlpool-wpd-0736w-ads-ee/','KB_100002203672','8003437062643'));
+    if(v.length) data.insertBefore(uzol('<dl class="d7-udaje">'+v.map(function(p){return '<div><dt>'+esc(p[0])+'</dt><dd>'+esc(pevne(p[1]))+'</dd></div>';}).join('')+'</dl>'),form);
+    var o = uzol('<p class="d7-otazka"><a href="mailto:obchod@premiumstore.sk?subject=' + encodeURIComponent('Otázka k výrobku: ' + txt($('h1'))) + '">Opýtať sa na tento výrobok</a></p>');
+    if (viac) o.insertBefore(viac, o.firstChild);
+    data.insertBefore(o, form);
+  }
+  /* najviac tri údaje, podľa ktorých sa zákazník rozhoduje: z parametrov a z tabuliek v popise */
+  function udajePovodne(par, data, form, viac) {
     var vs = [], bolo = {}, v = [];
     function pridaj(k, h) {
       k = k.replace(/\s*[?:]+\s*$/, '');
@@ -653,7 +772,7 @@
       bolo[k.toLowerCase()] = 1; vs.push([k.charAt(0).toUpperCase() + k.slice(1), h]);
     }
     par.forEach(function (p) { pridaj(p[0], p[1]); });
-    $$('#description table tr').forEach(function (x) { if (x.children.length === 2) pridaj(txt(x.children[0]), txt(x.children[1])); });
+    $('#description table tr').forEach(function (x) { if (x.children.length === 2) pridaj(txt(x.children[0]), txt(x.children[1])); });
     var nie = /^(kategória|záruka|hmotnosť|ean|značka|výrobca|model|farba|kód|typ produktu|materiál|stav|certifik|balenie|v balení|rozmery)/i;
     var poradie = [/^kompatib/i, /pripojen|konektiv/i, /výkon|kapacit|dosah|nosnos|uhlopriečk|rozlíšen|objem|zaťažen/i, /napájan|napätie|batéri|výdrž/i, /rozsah|príkon|rýchlos|hlučnos|svetelný|procesor|pamäť|úložisk|veľkos|priemer|frekvenc|krytie|citlivos|operačný/i];
     var mozne = vs.filter(function (p) { return !nie.test(p[0]) && p[0].length <= 24 && p[1].length <= 46 && !/^(áno|nie|-)$/i.test(p[1]); });
@@ -666,6 +785,40 @@
     var o = uzol('<p class="d7-otazka"><a href="mailto:obchod@premiumstore.sk?subject=' + encodeURIComponent('Otázka k výrobku: ' + txt($('h1'))) + '">Opýtať sa na tento výrobok</a></p>');
     if (viac) o.insertBefore(viac, o.firstChild);
     data.insertBefore(o, form);
+  }
+  /* Presné odkazy len k overeným produktom. EAN, SKU aj kanonická URL musia súhlasiť. */
+  function predKupou(form) {
+    var t=$('.p-to-cart-block',form); if(!t || $('.d7-pred-kupou',form))return;
+    if(!p1Produkt(false))return;
+    var di=$('#description'), links=[];
+    function existujuci(h) {
+      return !!(di && $('a[href]',di).some(function(a){return cesta(a.getAttribute('href'))===h;}));
+    }
+    function maVariant(h) {
+      return $('.products-related-wrapper a.name[href], .products-alternative-wrapper a.name[href]').some(function(a){return cesta(a.getAttribute('href'))===h;});
+    }
+    function link(h,label){links.push([h,label]);}
+    var biela='/catlink-open-x-inteligentna-samocistiaca-toaleta-pre-macky--biela/',
+        siva='/catlink-open-x-inteligentna-samocistiaca-toaleta-pre-macky--siva/',
+        vrecka='/catlink-open-x-vrecka-do-toaletnych-misiek/',
+        ring='/suprava-na-urcovanie-velkosti-kruzkov-ringconn/',
+        filter='/filtry-do-fontan-rojeco-sspwf-310b/';
+    if(produktIdentita('/bezdrotova-nerezova-fontana-davkovac-vody-pre-psov-a-macky-3-2-l-rojeco/','084338','6975116295678')&&existujuci(filter)) {
+      link(filter,'Kompatibilné náhradné filtre');
+    } else if((produktIdentita('/smartring-ringconn-air-gen-2--velkost-10--strieborna-galaxia/','082720','6975377554880') ||
+                produktIdentita('/smartring-ringconn-air-gen-2--velkost-10--zlata/','082730','6975377554873')) && existujuci(ring)) {
+      link(ring,'Súprava na určenie veľkosti prsteňa');
+    } else if(produktIdentita(biela,'081492','6972884752426')) {
+      link(vrecka,'Vrecká pre Catlink Open X'); if(maVariant(siva))link(siva,'Sivý variant');
+    } else if(produktIdentita(siva,'081493','6972884752433')) {
+      link(vrecka,'Vrecká pre Catlink Open X'); if(maVariant(biela))link(biela,'Biely variant');
+    } else if(produktIdentita(vrecka,'081494','6972884752365')) {
+      link(biela,'Catlink Open X – biela'); link(siva,'Catlink Open X – sivá');
+    }
+    if(!links.length)return;
+    var n=uzol('<div class="d7-pred-kupou" aria-label="Pred kúpou">'+
+      links.map(function(x){return '<a href="'+esc(x[0])+'">'+esc(x[1])+'</a>';}).join('')+'</div>');
+    t.parentNode.insertBefore(n,t.nextSibling);
   }
   /* s čím výrobok funguje: tlačidlo, ktoré vedie na celé znenie v popise alebo v parametroch */
   function kompatibilita(par) {
@@ -707,12 +860,17 @@
         var b = uzol('<section id="d7-balenie"><h2>V balení</h2></section>'); u.className = 'd7-balenie'; b.appendChild(u); h.remove(); pravy.appendChild(b); nav.push(['d7-balenie', 'V balení']); return true;
       });
       /* z tabuľky v popise sa skryje len to, čo je v parametroch s rovnakým názvom aj hodnotou */
+      var pilot=p1Produkt(false);
       var norm = function (x) { return x.toLowerCase().replace(/\s+/g, '').replace(/:$/, '').replace(/,(?=\d)/g, '.').replace(/×/g, 'x'); };
       var hodn = {};
-      par.forEach(function (p) { hodn[norm(p[0])] = norm(p[1]); });
-      $$('table', di).forEach(function (t) {
-        var r = $$('tr', t).filter(function (x) { return $('td', x); });
-        var dupl = r.filter(function (x) { return x.children.length === 2 && hodn[norm(txt(x.children[0]))] === norm(txt(x.children[1])); });
+      par.forEach(function (p) { if(pilot)hodn[parKluc(p[0],p[1])]=true; else hodn[norm(p[0])] = norm(p[1]); });
+      $('table', di).forEach(function (t) {
+        var r = $('tr', t).filter(function (x) { return $('td', x); });
+        /* Na pilotných produktoch ponecháme rozdielne hodnoty a odkazy aj v tabuľkách popisu. */
+        var dupl = r.filter(function(x){
+          if(x.children.length!==2)return false;
+          return pilot ? (!$('a[href]',x) && hodn[parKluc(txt(x.children[0]),txt(x.children[1]))]) : hodn[norm(txt(x.children[0]))]===norm(txt(x.children[1]));
+        });
         if (r.length < 3 || $('[rowspan]', t)) return;
         if (dupl.length === r.length) t.classList.add('d7-dupl');
         else if (dupl.length >= r.length * 0.7) dupl.forEach(function (x) { x.classList.add('d7-dupl'); });

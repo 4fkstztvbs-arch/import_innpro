@@ -940,3 +940,7 @@ html.d27 .d7-zn-text{margin-top:40px;padding-top:32px;border-top:1px solid var(-
 html.d27 .d7-zn-viac{font-weight:600;color:var(--brand)!important;white-space:nowrap}
 html.d27 .type-manufacturer-detail .manufacturerDetail:not(.d7-zn-text){margin-bottom:0}
 html.d27 .type-manufacturer-detail .manufacturerDetail:not(.d7-zn-text)>p{max-width:860px;margin-bottom:16px}
+
+/* Overená kompatibilita a príslušenstvo bezprostredne pod natívnym tlačidlom nákupu. */
+html.d27 .d7-pred-kupou{display:flex;flex-wrap:wrap;column-gap:18px;row-gap:4px;padding-top:10px;font-size:14px;line-height:20px;overflow-wrap:anywhere}
+html.d27 .d7-pred-kupou a{display:inline-flex;align-items:center;min-height:44px;color:var(--brand)!important;text-decoration:underline!important;text-underline-offset:3px;font-weight:700}
