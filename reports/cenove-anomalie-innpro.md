@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-28
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-29
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -268,22 +268,11 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 097132 | 5905156115309 | Label printer XPRINTER BX1 thermal, USB+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097133 | 6974657415453 | Tlačiareň etikiet XPRINTER MP2 termálna (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097134 | 6974657415361 | Portable printer A4 XPRINTER P83 thermal, USB+BT (grey) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097938 | 6975179761684 | AI okuliare INMO GO3 rám na dioptrické šošovky s magnetickým slnečným klipom (či | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097935 | 6975179766016 | Frame for perscription lens INMO for GO3 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097936 | 6975179762438 | Magnetic sunglass clip INMO for GO3 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 097937 | 6975179763732 | Puzdro na okuliare INMO pre GO3 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098216 | 6979469752550 | Termokamera pre smartfóny HIKMICRO MiniK | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098217 | 6979469752574 | Termokamera pre smartfóny HIKMICRO MINI2 V3 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098227 | 6974004644734 | Termokamera pre smartfón HIKMICRO Mini2Plus V2 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098218 | 6974004643966 | Termokamera pre smartfóny HIKMICRO Mini3 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098219 | 6974004646257 | Termokamera pre smartfóny HIKMICRO MiniX | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098228 | 6974004648831 | Termokamera HIKMICRO ECO LITE | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098220 | 6974004642914 | Termokamera HIKMICRO Eco | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098221 | 6974004642921 | Termovízna kamera HIKMICRO Eco-V | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098222 | 6974004644765 | Termokamera HIKMICRO B20S | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098229 | 6974004644789 | Termovízna kamera HIKMICRO B21LS | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098230 | 6974004642945 | Termokamera HIKMICRO PocketE | nulová/neplatná cena |  | 0.00 € |  |  |
-| 098231 | 6974004641245 | Termokamera HIKMICRO Pocket 2 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098223 | 6974004642860 | Termokamera HIKMICRO M11 | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098224 | 6974004642853 | Termovízna kamera HIKMICRO M11W | nulová/neplatná cena |  | 0.00 € |  |  |
 | 098225 | 6974004642013 | Termovízna kamera HIKMICRO M20 | nulová/neplatná cena |  | 0.00 € |  |  |
