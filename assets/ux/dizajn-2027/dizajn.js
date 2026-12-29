@@ -987,15 +987,21 @@
     return s;
   }
   function prazdnyKosik() {
-    var w = $('#cart-wrapper');
-    if (!w) return;
     function skontroluj() {
-      var p = $('.cart-empty', w);
-      if (!p || $('.d7-prazdno', p)) return;
-      p.appendChild(rozcestnik('Košík je zatiaľ prázdny', 'Nájdite tovar podľa názvu, značky alebo kódu, prípadne si vyberte kategóriu. S výberom vám poradíme aj po telefóne.'));
+      var w = $('#cart-wrapper'), p = w && $('.cart-empty', w);
+      if (!p) return;
+      p.classList.remove('d7-prazdno-hotovo');
+      try {
+        var obsah = $('.d7-prazdno', p);
+        if (!obsah) obsah = p.appendChild(rozcestnik('Košík je zatiaľ prázdny', 'Nájdite tovar podľa názvu, značky alebo kódu, prípadne si vyberte kategóriu. S výberom vám poradíme aj po telefóne.'));
+        if (obsah.parentNode === p) p.classList.add('d7-prazdno-hotovo');
+      } catch (e) {
+        /* Pri chybe ponechať vždy viditeľný natívny prázdny košík. */
+        if (window.console) console.error('Dizajn 2027: prázdny košík', e);
+      }
     }
+    document.addEventListener('ShoptetDOMCartContentLoaded', skontroluj);
     skontroluj();
-    new MutationObserver(skontroluj).observe(w, { childList: true, subtree: true });
   }
   function nenajdene() {
     var e = $('.empty-content-404');
