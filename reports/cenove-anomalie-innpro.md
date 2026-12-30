@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-29
+# Cenové anomálie vynechané z feedu — innpro — 2026-12-30
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -244,12 +244,6 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096813 | 6978414652372 | Keyboard switches AKKO Creamy Purple U1 45pcs | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096814 | 6978414652365 | Keyboard switches AKKO Crystal Silver U1 45pcs | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096815 | 6978414652389 | Keyboard switches AKKO Piano U1 45pcs | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096842 | 6937120331551 | 3D tlačiareň FLASHFORGE Creator 5 | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096843 | 6937120331568 | 3D tlačiareň FLASHFORGE Creator 5 Pro | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096844 | 6937120334842 | Sušička vlákien FLASHFORGE VDS | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096845 | 6937120321248 | 3D tlačiareň FLASHFORGE Adventurer 5M | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096846 | 6937120307525 | 3D tlačiareň FLASHFORGE Adventurer 5M Pro | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096847 | 6937120323860 | 3D tlačiareň FLASHFORGE AD5X | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096567 | 5905156115057 | Inšpekčná kamera INSKAM S50 6 mm, 1 m, s jedným objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097118 | 6974657419925 | Thermal label printer XPRINTER XP-410B, USB + LAN (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 097119 | 6980485250029 | Label printer XPRINTER XP-410B thermal, USB+WIFI (black) | nulová/neplatná cena |  | 0.00 € |  |  |
