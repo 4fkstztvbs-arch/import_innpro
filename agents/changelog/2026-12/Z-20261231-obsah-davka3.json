@@ -1,0 +1,63 @@
+{
+  "datum": "2026-12-31",
+  "rola": "obsah",
+  "uloha": "T-20261110-obsah-preklad-ceskych-textov",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261231-obsah-davka3",
+  "zhrnutie": "RingConn Gen 2 čierny v7, v8, v9: slovenský AI popis a krátky popis. Všetky veľkosti Gen 2 hotové okrem testovacej zlatej v14.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "n/a",
+      "guid": "e25065e4-92c5-11f1-a116-bc2411833e01",
+      "model": "RingConn Gen 2 v7 čierny",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis",
+          "po": "slovenský AI popis s FAQ"
+        },
+        "shortDescription": {
+          "pred": "importovaný krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "n/a",
+      "guid": "e25be356-92c5-11f1-a4db-bc2411833e01",
+      "model": "RingConn Gen 2 v8 čierny",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis",
+          "po": "slovenský AI popis s FAQ"
+        },
+        "shortDescription": {
+          "pred": "importovaný krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "n/a",
+      "guid": "e266e6c0-92c5-11f1-bebc-bc2411833e01",
+      "model": "RingConn Gen 2 v9 čierny",
+      "polia": {
+        "description": {
+          "pred": "importovaný popis",
+          "po": "slovenský AI popis s FAQ"
+        },
+        "shortDescription": {
+          "pred": "importovaný krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    }
+  ]
+}
