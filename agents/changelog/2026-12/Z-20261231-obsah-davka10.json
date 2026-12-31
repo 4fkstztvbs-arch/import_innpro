@@ -1,0 +1,39 @@
+{
+  "datum": "2026-12-31",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261231-obsah-davka10",
+  "zhrnutie": "Preklad českých parametrov: Sonos Arc (ARCG1EU1), držiak Sonos Beam biely (BM1WMWW1).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "ARCG1EU1",
+      "guid": "0fc981ee-94c5-11f1-a915-bc2411afdf74",
+      "model": "Sonos Arc biely",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "BM1WMWW1",
+      "guid": "0a4be18a-94c5-11f1-a57a-bc2411afdf74",
+      "model": "Nástenný držiak Sonos Beam biely",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        }
+      }
+    }
+  ]
+}
