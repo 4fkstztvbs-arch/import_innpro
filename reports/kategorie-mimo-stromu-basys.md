@@ -1,5 +1,5 @@
 # Kategórie mimo stromu — basys
 
-Kontrola z 2026-12-31 05:59 UTC.
+Kontrola z 2026-12-31 11:45 UTC.
 
 Žiadne — všetky kategórie v tomto feede existujú v našom strome.
