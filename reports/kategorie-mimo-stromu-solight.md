@@ -1,5 +1,5 @@
 # Kategórie mimo stromu — solight
 
-Kontrola z 2026-12-31 03:03 UTC.
+Kontrola z 2026-12-31 05:59 UTC.
 
 Žiadne — všetky kategórie v tomto feede existujú v našom strome.
