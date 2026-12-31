@@ -1,0 +1,47 @@
+{
+  "datum": "2026-12-31",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261231-obsah-davka7",
+  "zhrnutie": "Preklad parametrov a českého krátkeho popisu: HMS MP12 (AT_ABL-17-63-085), Rebel Active RBA-4500-OR (AT_LEC-RBA-4500-OR).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-63-085",
+      "guid": "53d087b2-a8ce-11f1-9b40-bc2411833e01",
+      "model": "HMS MP12",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "shortDescription": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-RBA-4500-OR",
+      "guid": "6238d368-9460-11f1-b88f-bc2411e8af0e",
+      "model": "Rebel Active RBA-4500-OR",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "shortDescription": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    }
+  ]
+}
