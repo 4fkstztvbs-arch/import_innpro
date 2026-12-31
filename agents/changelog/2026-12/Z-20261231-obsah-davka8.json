@@ -1,0 +1,35 @@
+{
+  "datum": "2026-12-31",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261231-obsah-davka8",
+  "zhrnutie": "Preklad parametrov, krátkeho popisu a meta popisu: Teesa TSA3238 (AT_LEC-TSA3238).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-TSA3238",
+      "guid": "9171c2fa-93db-11f1-8e83-bc2411833e01",
+      "model": "Teesa TSA3238 Supreme+",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české a nepoužiteľné parametre",
+          "po": "slovenské technické parametre"
+        },
+        "shortDescription": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        },
+        "metaDescription": {
+          "pred": "meta s nepriľnavým povrchom",
+          "po": "meta s keramickým kameňom"
+        }
+      }
+    }
+  ]
+}
