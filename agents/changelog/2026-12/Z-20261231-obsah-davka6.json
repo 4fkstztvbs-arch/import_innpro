@@ -1,0 +1,31 @@
+{
+  "datum": "2026-12-31",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261231-obsah-davka6",
+  "zhrnutie": "Preklad parametrov a českého krátkeho popisu: Dospel VIVI 25 W (AT_D-012-9784_C); odstránené duplicitné a nepravdivé parametre (Konektivita Wi-Fi).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_D-012-9784_C",
+      "guid": "648c80c4-9460-11f1-9d16-bc2411e8af0e",
+      "model": "Dospel VIVI 25 W",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české hodnoty (Jak to funguje, Kontroler nabíjení, Priemer rotoru…), duplicity Farba/Výkon, nepravdivé Konektivita Wi-Fi",
+          "po": "12 slovenských parametrov"
+        },
+        "shortDescription": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    }
+  ]
+}
