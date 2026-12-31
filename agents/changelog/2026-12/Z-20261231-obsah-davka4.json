@@ -1,0 +1,27 @@
+{
+  "datum": "2026-12-31",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261231-obsah-davka4",
+  "zhrnutie": "Pokus na jednom výrobku: preklad parametrov (descriptiveParameters) Kruger&Matz KM2261. Overené, že product_update nahradí celý zoznam parametrov (bez duplicít a bez straty ostatných).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-KM2261",
+      "guid": "c06c5372-93db-11f1-9d27-bc2411833e01",
+      "model": "Detektor dymu Krüger&Matz KM2261",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "České hodnoty: Detekovaný plyn „Kouř Spolehlivé odhalení…“, Životnosť senzoru „10 let Garance…“, Výdrž batérií „3 roky Minimální nároky…“, Relativní vlhkosť „<95 % (bez kondenzace) Výborná…“, Rozmery „85 x 47 mm Nenápadný…“",
+          "po": "Slovenské hodnoty bez marketingových dovetkov; názvy Životnosť senzora, Relatívna vlhkosť"
+        }
+      }
+    }
+  ]
+}
