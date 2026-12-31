@@ -7125,7 +7125,7 @@ CE / FCC
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Komunikácia]]></NAME>
-    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+    <VALUE><![CDATA[RF 433MHz]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aplikácia]]></NAME>
@@ -7147,7 +7147,7 @@ CE / FCC
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Inteligentný spínač WiFi SONOFF 4CHPROR3 | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Inteligentný spínač WiFi SONOFF 4CHPROR3: komunikacja Wi-Fi, aplikácia eWeLink, pripojenie Wi-Fi. PremiumStore.sk.]]></META_DESCRIPTION>
+<META_DESCRIPTION><![CDATA[Inteligentný spínač WiFi SONOFF 4CHPROR3: komunikacja RF 433MHz, aplikácia eWeLink, pripojenie Wi-Fi. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Inteligentný bezdrôtový dverový/okenný senzor Sonoff DW2 WiFi]]></NAME>
@@ -9118,6 +9118,7 @@ ABS
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -19545,7 +19546,7 @@ PC V0
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Komunikácia]]></NAME>
-    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+    <VALUE><![CDATA[eWeLink-Remote]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aplikácia]]></NAME>
@@ -19567,7 +19568,7 @@ PC V0
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Inteligentný spínač WiFi Sonoff Dual R3 | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Inteligentný spínač WiFi Sonoff Dual R3: komunikacja Wi-Fi, aplikácia eWeLink, pripojenie WiFi 2.4 GHz. PremiumStore.sk.]]></META_DESCRIPTION>
+<META_DESCRIPTION><![CDATA[Inteligentný spínač WiFi Sonoff Dual R3: komunikacja eWeLink-Remote, aplikácia eWeLink, pripojenie WiFi 2.4 GHz. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Podpera pozadia pre fotoštúdio Puluz PU3054B 67 cm]]></NAME>
@@ -30371,7 +30372,7 @@ Pracovná teplota
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Komunikácia]]></NAME>
-    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+    <VALUE><![CDATA[eWeLink-Remote]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aplikácia]]></NAME>
@@ -30393,7 +30394,7 @@ Pracovná teplota
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Inteligentný prepínač WiFi WiFi Sonoff Dual R3 Lite | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Inteligentný prepínač WiFi WiFi Sonoff Dual R3 Lite: komunikacja Wi-Fi, aplikácia eWeLink, pripojenie WiFi 2.4 GHz. PremiumStore.sk.]]></META_DESCRIPTION>
+<META_DESCRIPTION><![CDATA[Inteligentný prepínač WiFi WiFi Sonoff Dual R3 Lite: komunikacja eWeLink-Remote, aplikácia eWeLink, pripojenie WiFi 2.4 GHz. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Sada 4 filtrov PGYTECH ND-PL 8/16/32/64 pre DJI Mavic 3 / Mavic 3 CINE (P-26A-034)]]></NAME>
@@ -48054,6 +48055,7 @@ Počet kusov
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.37</WEIGHT></LOGISTIC>
@@ -56254,7 +56256,7 @@ Kapsule: Kompatibilita: Nespresso, Dolce Gusto, Kcup, E.S.E.
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>3.88</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>130.90</PRICE_VAT>
+<PRICE_VAT>124.50</PRICE_VAT>
 <PURCHASE_PRICE>77.11</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -72265,7 +72267,7 @@ IEEE 802.11b/g/n 2,4 GHz
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Komunikácia]]></NAME>
-    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+    <VALUE><![CDATA[eWeLink-Remote]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aplikácia]]></NAME>
@@ -72287,7 +72289,7 @@ IEEE 802.11b/g/n 2,4 GHz
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Inteligentný mini spínač WiFi Sonoff MINIR4 | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Inteligentný mini spínač WiFi Sonoff MINIR4: komunikacja Wi-Fi, aplikácia eWeLink, pripojenie WiFi 2.4 GHz. PremiumStore.sk.]]></META_DESCRIPTION>
+<META_DESCRIPTION><![CDATA[Inteligentný mini spínač WiFi Sonoff MINIR4: komunikacja eWeLink-Remote, aplikácia eWeLink, pripojenie WiFi 2.4 GHz. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Potápačská maska Telesin s odnímateľným držiakom na akčnú kameru]]></NAME>
@@ -86659,10 +86661,12 @@ Hmotnosť
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>48.90</PRICE_VAT>
 <PURCHASE_PRICE>34.58</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -96748,7 +96752,7 @@ Rozmery
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Komunikácia]]></NAME>
-    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+    <VALUE><![CDATA[eWeLink-Remote]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aplikácia]]></NAME>
@@ -96766,7 +96770,7 @@ Rozmery
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Inteligentný prepínač WiFi Sonoff S-MATE2 (bez… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Inteligentný prepínač WiFi Sonoff S-MATE2 (bez neutrálu): komunikacja Wi-Fi, aplikácia eWeLink. PremiumStore.sk.]]></META_DESCRIPTION>
+<META_DESCRIPTION><![CDATA[Inteligentný prepínač WiFi Sonoff S-MATE2 (bez neutrálu): komunikacja eWeLink-Remote, aplikácia eWeLink. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Inteligentný spínač WiFi Sonoff BASICR4]]></NAME>
@@ -96985,7 +96989,7 @@ Hmotnosť
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Komunikácia]]></NAME>
-    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+    <VALUE><![CDATA[eWeLink-Remote]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Napájanie]]></NAME>
@@ -107770,6 +107774,7 @@ Niimbot D110/D11
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -112205,6 +112210,9 @@ Farba
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>061835</CODE>
+<STOCK>
+  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
+</STOCK>
 <EAN>6976788020506</EAN>
 <CATEGORIES><CATEGORY><![CDATA[Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom > Puzdrá na mobilné telefóny]]></CATEGORY><CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY><CATEGORY><![CDATA[Počítače, mobily a tablety > Príslušenstvo k mobilom a tabletom]]></CATEGORY></CATEGORIES>
 <HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
@@ -118376,10 +118384,12 @@ Dancing Circle
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.60</PRICE_VAT>
 <PURCHASE_PRICE>2.52</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -124358,6 +124368,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -124458,6 +124469,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
@@ -129340,6 +129352,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.19</WEIGHT></LOGISTIC>
@@ -152355,7 +152368,7 @@ Obsah balenia:
 <UNIT>ks</UNIT>
 <CODE>070758</CODE>
 <STOCK>
-  <MINIMAL_AMOUNT>4</MINIMAL_AMOUNT>
+  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
 </STOCK>
 <EAN>6977388392109</EAN>
 <CATEGORIES>
@@ -152735,14 +152748,14 @@ Obsah balenia:
 </tbody>
 </table>
 </div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace/">Kuchynské roboty a krájače</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace-mixery-a-slahace/">Mixéry a šľahače</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[amzchef]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>069813</CODE>
 <EAN>0798038994353</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Mixéry a šľahače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
 <IMAGES>
   <IMAGE description="Šálkový mixér AMZCHEF ZM5003-GA (sivý)">https://b2b.innpro.sk/hpeciai/237d60397f393b52a57322fa10c3cce4/46534_1.jpg</IMAGE>
 </IMAGES>
@@ -156526,6 +156539,10 @@ Balenie obsahuje:
   <TEXT_PROPERTY>
     <NAME><![CDATA[Ďalšie]]></NAME>
     <VALUE><![CDATA[vyhrievanie]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
@@ -161232,6 +161249,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -168414,7 +168432,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.64</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>166.90</PRICE_VAT>
+<PRICE_VAT>164.90</PRICE_VAT>
 <PURCHASE_PRICE>124.08</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
@@ -169981,6 +169999,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -170646,14 +170665,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73561_48996_pol_6132b894596c1c6844bb93bfeadf6feb" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/tasky-a-kufre-pre-drony/">Tašky a kufre pre drony</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ochranne-skla-a-folie-pre-kamery/">Ochranné sklá a fólie pre kamery</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>073522</CODE>
 <EAN>5907085523224</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Skladovacie vrecko Sunnylife DJI NEO">https://b2b.innpro.sk/hpeciai/6b6d25ced5585c70114bf3eee2764d0d/48996_1.jpg</IMAGE>
@@ -193872,6 +193891,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Aplikácia]]></NAME>
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -200983,6 +201006,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.01</WEIGHT></LOGISTIC>
@@ -205622,6 +205646,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -216288,6 +216313,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Aplikácia]]></NAME>
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -224062,6 +224091,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.26</WEIGHT></LOGISTIC>
@@ -239228,6 +239258,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Kategória]]></NAME>
     <VALUE><![CDATA[Ovládače roliet]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -239240,7 +239274,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Sonoff MINI-ZBRBS inteligentný mini spínač ZigBee | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Sonoff MINI-ZBRBS inteligentný mini spínač ZigBee: pripojenie ZigBee, kategória Ovládače roliet. PremiumStore.sk.]]></META_DESCRIPTION>
+<META_DESCRIPTION><![CDATA[Sonoff MINI-ZBRBS inteligentný mini spínač ZigBee: pripojenie ZigBee, kategória Ovládače roliet, komunikacja ZigBee 3.0. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Sonoff CAM-B1P 2K vonkajšia WiFi inteligentná kamera]]></NAME>
@@ -250652,10 +250686,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>71.90</PRICE_VAT>
 <PURCHASE_PRICE>53.35</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -254944,6 +254980,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Aplikácia]]></NAME>
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -255030,6 +255070,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aplikácia]]></NAME>
     <VALUE><![CDATA[Google Home]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
@@ -255121,6 +255165,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Aplikácia]]></NAME>
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -255205,6 +255253,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Aplikácia]]></NAME>
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -255288,6 +255340,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aplikácia]]></NAME>
     <VALUE><![CDATA[Google Home]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
@@ -261821,6 +261877,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
@@ -261897,6 +261954,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -275356,10 +275414,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>1</FREE_SHIPPING>
 <PRICE_VAT>182.00</PRICE_VAT>
 <PURCHASE_PRICE>131.61</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -277254,14 +277314,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Súprava Dreame Aqua10 Ultra Track Complete, Aqua10 Ultra Track, Aqua 10 Pro Track, Aqua10 Track]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Súprava príslušenstva pre robotický vysávač Dreame Aqua10 Track Series Súprava príslušenstva pre robotický vysávač Dreame je kompletná sada náhradných dielov, vďaka ktorej bude vaše zariadenie…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Súprava príslušenstva pre robotický vysávač Dreame Aqua10 Track Series</h3>
-<p>Súprava príslušenstva pre robotický vysávač Dreame je kompletná sada náhradných dielov, vďaka ktorej bude vaše zariadenie fungovať na najvyššej úrovni. Súprava obsahuje prachový sáčok a filter do zásobníka na prach, ktoré zabezpečujú účinnú filtráciu a hygienickú prevádzku zariadenia. Súčasťou súpravy je aj hlavica Detangling DuoBrush a dve bočné kefy, ktoré sú ideálne na dôkladné zachytávanie prachu, vlasov a nečistôt. Súpravu dopĺňajú mopové podložky a čistič podláh AWH6, vďaka ktorým dosiahnete svieži a lesklý výsledok na akomkoľvek povrchu. Je to perfektná súprava pre komplexnú starostlivosť o váš robotický vysávač Dreame.</p>
+<SHORT_DESCRIPTION><![CDATA[Súprava príslušenstva pre robotický vysávač Dreame Aqua10 zo série Track Súprava príslušenstva pre robotický vysávač Dreame je kompletná sada náhradných dielov, vďaka ktorej bude vaše zariadenie…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Súprava príslušenstva pre robotický vysávač Dreame Aqua10 zo série Track</h3>
+<p>Súprava príslušenstva pre robotický vysávač Dreame je kompletná sada náhradných dielov, vďaka ktorej bude vaše zariadenie fungovať v najlepšej možnej forme. Súprava obsahuje prachový sáčok a filter do zásobníka na prach, ktoré zabezpečujú účinnú filtráciu a hygienickú prevádzku zariadenia. Súčasťou súpravy je aj hlavica Detangling DuoBrush a dve bočné kefy, ktoré sú ideálne na dôkladné zachytávanie prachu, vlasov a nečistôt. Súpravu dopĺňajú mopové podložky a čistič podláh AWH6, vďaka ktorým dosiahnete svieži a lesklý výsledok na akomkoľvek povrchu. Je to perfektná súprava pre komplexnú starostlivosť o váš robotický vysávač Dreame.</p>
 <p>
-<img alt="Sada príslušenstva pre robotické vysávače Dreame na sivom pozadí" border="0" src="https://assets.innpro.pl/18919/25236/1.jpg"/>
+<img alt="Súprava príslušenstva pre robotické vysávače Dreame na sivom pozadí." border="0" src="https://assets.innpro.pl/18919/32736/1-iop-f01f5ab8-5cda-4728-8807-89d81153f80b.jpg"/>
 </p>
 <h3>Obsah balenia</h3>
-<ul class="list-disc pl-5"><li>vrecko na prach x2</li><li>filter do zásobníka na prach x2</li><li>čistič podláh AWH6</li><li>hlavná kefa Detangling DuoBrush</li><li>bočné kefy x2</li><li>utierky na mop x3</li></ul>
+<ul class="list-disc pl-5"><li>vrecko na prach x2</li><li>filter do zásobníka na prach x2</li><li>čistič podláh AWH6</li><li>hlavná kefa Detangling DuoBrush</li><li>bočné kefy x2</li><li>utierky na mop x2</li></ul>
 <div class="table-wrapper">
 <p> </p>
 <h3></h3>
@@ -299545,6 +299605,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Kategória]]></NAME>
     <VALUE><![CDATA[Spínače]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -299557,7 +299621,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Sonoff MINI-ZB2GS Dvojkanálový miniprepínač ZigBee | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Sonoff MINI-ZB2GS Dvojkanálový miniprepínač ZigBee: pripojenie ZigBee, kategória Spínače. PremiumStore.sk.]]></META_DESCRIPTION>
+<META_DESCRIPTION><![CDATA[Sonoff MINI-ZB2GS Dvojkanálový miniprepínač ZigBee: pripojenie ZigBee, kategória Spínače, komunikacja ZigBee 3.0. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Sonoff MINI-2GS Matter dvojkanálový miniprepínač]]></NAME>
@@ -299635,6 +299699,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Kategória]]></NAME>
     <VALUE><![CDATA[Spínače]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -299647,7 +299715,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Sonoff MINI-2GS Matter dvojkanálový miniprepínač | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Sonoff MINI-2GS Matter dvojkanálový miniprepínač: pripojenie Wi-Fi, kategória Spínače. PremiumStore.sk.]]></META_DESCRIPTION>
+<META_DESCRIPTION><![CDATA[Sonoff MINI-2GS Matter dvojkanálový miniprepínač: pripojenie Wi-Fi, kategória Spínače, komunikacja Wi-Fi. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Dažďový senzor RainPoint]]></NAME>
@@ -317125,6 +317193,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.76</WEIGHT></LOGISTIC>
@@ -330167,6 +330236,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.30</WEIGHT></LOGISTIC>
@@ -339163,6 +339233,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.59</WEIGHT></LOGISTIC>
@@ -339253,6 +339324,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.62</WEIGHT></LOGISTIC>
@@ -341595,6 +341667,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Aplikácia]]></NAME>
     <VALUE><![CDATA[Google Home]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[Wi-Fi]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -341682,6 +341758,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aplikácia]]></NAME>
     <VALUE><![CDATA[Google Home]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
@@ -343898,6 +343978,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.33</WEIGHT></LOGISTIC>
@@ -345400,6 +345481,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Kategória]]></NAME>
     <VALUE><![CDATA[Spínače]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -345412,7 +345497,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Dvojkanálový mini prepínač bez N Sonoff… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Dvojkanálový mini prepínač bez N Sonoff MINI-ZB2GS-L ZigBee: pripojenie ZigBee, kategória Spínače. PremiumStore.sk.]]></META_DESCRIPTION>
+<META_DESCRIPTION><![CDATA[Dvojkanálový mini prepínač bez N Sonoff MINI-ZB2GS-L ZigBee: pripojenie ZigBee, kategória Spínače, komunikacja ZigBee 3.0. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[SONOFF MINI-ZBDIM-E ZigBee inteligentný nástenný vypínač/stmievač]]></NAME>
@@ -346611,6 +346696,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>29.72</WEIGHT></LOGISTIC>
@@ -355353,6 +355439,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
@@ -379601,6 +379688,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
@@ -387610,7 +387698,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <UNIT>ks</UNIT>
 <CODE>086522</CODE>
 <EAN>6955974968006</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="UV-C lampa SUNSUN CUV-224">https://b2b.innpro.sk/hpeciai/9fecc4d824e46ae871a5539b64c058f3/60029_1_1.webp</IMAGE>
 </IMAGES>
@@ -392912,14 +393003,18 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=77808_60111_pol_540c4826c7850b2412dcfeb601c3956f" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zvonceky-2/">Domové a video zvončeky</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ip-kamery-3/">Wi-Fi kamery pre domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088131</CODE>
 <EAN>0810150546163</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Domové a video zvončeky]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>1899</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Inteligentný videozvonček SwitchBot - obrázok 1">https://b2b.innpro.sk/hpeciai/b4ed1d459b3cd207b30411aa53005ad8/60111_1.webp</IMAGE>
@@ -416854,6 +416949,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -418797,6 +418893,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.16</WEIGHT></LOGISTIC>
@@ -419791,6 +419888,9 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088979</CODE>
+<STOCK>
+  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
+</STOCK>
 <EAN>6976230001350</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[3D tlač a digitálna výroba > Lisy na potlač textilu]]></CATEGORY>
@@ -419826,6 +419926,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -419984,6 +420085,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -420540,6 +420642,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <TEXT_PROPERTY>
     <NAME><![CDATA[Aplikácia]]></NAME>
     <VALUE><![CDATA[Ostatné]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
@@ -421597,67 +421703,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Náhradná utierka na mop DREAME MIRA MOP 10 | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Náhradná utierka na mop DREAME MIRA MOP 10. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Súprava príslušenstva DREAME pre stanicu Z30]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Súprava príslušenstva pre vysávač Dreame Z30 Station Rozšírte možnosti svojho vysávača Dreame Z30 Station o funkciu mopovania. Táto súprava obsahuje hlavicu vybavenú dvoma mopovacími utierkami a…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Súprava príslušenstva pre vysávač Dreame Z30 Station</h3>
-<p>Rozšírte možnosti svojho vysávača Dreame Z30 Station o funkciu mopovania. Táto súprava obsahuje hlavicu vybavenú dvoma mopovacími utierkami a odmerku na tekutinu, vďaka čomu môžete súčasne vysávať a mopovať povrchy, čo uľahčuje každodenné upratovanie.</p>
-<p>
-<img alt="Tmavošedý, priehľadný mopovací nástavec Dreame s čiernym konektorom na svetlom pozadí" border="0" src="https://assets.innpro.pl/23337/30569/1.jpg"/>
-</p>
-<h3>Obsah balenia:</h3>
-<ul class="list-disc pl-5"><li>Nástavec s dvoma mopovacími podložkami</li><li>Odmerka</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Dreame</td></tr><tr><th>Model</th><td>VZV26B</td></tr><tr><th>Kompatibilita</th><td>Dreame Z30 Station</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=78272_61106_pol_5651bcc8d2ec2d005fdf91fd06a6fa39" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/vysavace/">Vysávače</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[DREAME]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>088153</CODE>
-<EAN>6977328062291</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Súprava príslušenstva DREAME pre stanicu Z30">https://b2b.innpro.sk/hpeciai/f619d975ba939f32200bb0214310dd49/61106_1_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[DREAME]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[Dreame Z30 Station]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.52</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>90.50</PRICE_VAT>
-<PURCHASE_PRICE>64.03</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Súprava príslušenstva DREAME pre stanicu Z30 | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Súprava príslušenstva DREAME pre stanicu Z30. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Náhradná utierka DREAME pre modely R10S Aqua/R20 Aqua/R10 Pro Aqua]]></NAME>
@@ -437413,6 +437458,9 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>089612</CODE>
+<STOCK>
+  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
+</STOCK>
 <EAN>5905156106369</EAN>
 <CATEGORIES>
   <CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY>
@@ -439302,6 +439350,9 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>089645</CODE>
+<STOCK>
+  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
+</STOCK>
 <EAN>5905156106956</EAN>
 <CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Statívy, držiaky a upevnenie pre kamery > Držiaky a montážne úchyty pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Statívy, držiaky a upevnenie pre kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>855</HEUREKA_CATEGORY_ID>
@@ -440302,10 +440353,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.04</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.40</PRICE_VAT>
 <PURCHASE_PRICE>2.37</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -449141,7 +449194,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.09</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>14.50</PRICE_VAT>
 <PURCHASE_PRICE>10.28</PURCHASE_PRICE>
@@ -449267,7 +449320,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.42</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.41</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>46.00</PRICE_VAT>
 <PURCHASE_PRICE>32.51</PURCHASE_PRICE>
@@ -449381,7 +449434,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.23</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>26.90</PRICE_VAT>
 <PURCHASE_PRICE>18.98</PURCHASE_PRICE>
@@ -449611,7 +449664,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.31</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.30</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>33.50</PRICE_VAT>
 <PURCHASE_PRICE>23.52</PURCHASE_PRICE>
@@ -449727,7 +449780,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.13</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.16</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>15.90</PRICE_VAT>
 <PURCHASE_PRICE>11.18</PURCHASE_PRICE>
@@ -449849,7 +449902,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.28</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.29</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>56.50</PRICE_VAT>
 <PURCHASE_PRICE>39.89</PURCHASE_PRICE>
@@ -449969,7 +450022,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.34</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.33</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>40.50</PRICE_VAT>
 <PURCHASE_PRICE>28.72</PURCHASE_PRICE>
@@ -450086,7 +450139,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.62</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>1.59</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>109.00</PRICE_VAT>
 <PURCHASE_PRICE>77.06</PURCHASE_PRICE>
@@ -450467,7 +450520,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.31</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.32</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>39.00</PRICE_VAT>
 <PURCHASE_PRICE>27.72</PURCHASE_PRICE>
@@ -450985,7 +451038,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.33</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.35</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>33.00</PRICE_VAT>
 <PURCHASE_PRICE>23.44</PURCHASE_PRICE>
@@ -451110,7 +451163,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.40</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.43</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>32.50</PRICE_VAT>
 <PURCHASE_PRICE>23.02</PURCHASE_PRICE>
@@ -451231,7 +451284,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.79</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.77</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <FREE_SHIPPING>1</FREE_SHIPPING>
 <PRICE_VAT>187.90</PRICE_VAT>
@@ -451359,7 +451412,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.53</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.54</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>43.50</PRICE_VAT>
@@ -452971,7 +453024,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.21</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>10.00</PRICE_VAT>
@@ -453197,7 +453250,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.34</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.35</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>15.90</PRICE_VAT>
@@ -453308,7 +453361,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.25</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>26.00</PRICE_VAT>
@@ -453423,7 +453476,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.25</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>18.50</PRICE_VAT>
@@ -453538,7 +453591,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.49</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.50</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>40.90</PRICE_VAT>
@@ -453581,7 +453634,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>7.70</PRICE_VAT>
 <PURCHASE_PRICE>5.43</PURCHASE_PRICE>
@@ -453820,7 +453873,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.16</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>13.50</PRICE_VAT>
 <PURCHASE_PRICE>9.38</PURCHASE_PRICE>
@@ -453941,7 +453994,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.23</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>0.21</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>16.50</PRICE_VAT>
@@ -455628,10 +455681,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>23.50</PRICE_VAT>
 <PURCHASE_PRICE>16.57</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -457345,10 +457400,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>41.00</PRICE_VAT>
 <PURCHASE_PRICE>30.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -460307,6 +460364,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <TEXT_PROPERTY>
     <NAME><![CDATA[Pripojenie]]></NAME>
     <VALUE><![CDATA[WiFi 2.4 GHz]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[Wi-Fi]]></VALUE>
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
@@ -522735,7 +522796,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>3.52</WEIGHT></LOGISTIC>
+<LOGISTIC><WEIGHT>2.68</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
 <PRICE_VAT>324.00</PRICE_VAT>
 <PURCHASE_PRICE>229.17</PURCHASE_PRICE>
@@ -544733,6 +544794,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.12</WEIGHT></LOGISTIC>
@@ -558602,14 +558664,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87897_64814_pol_24ad3eefdfd9e4458b86ab5cd5d1eacd" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/detektory/">Detektory a lokátory</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/outdoor/">Turistika a outdoor</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[GARRETT]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>093318</CODE>
 <EAN>0786156007598</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Detektory a lokátory]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 1">https://b2b.innpro.sk/hpeciai/f177506e358e8ba9d52ced99d614d344/64814_1_1.webp</IMAGE>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 2">https://b2b.innpro.sk/hpeciai/ad6c696968907fc4cc7a65260ff6287f/64814_2_1.webp</IMAGE>
@@ -566034,6 +566099,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <NAME><![CDATA[Pripojenie]]></NAME>
     <VALUE><![CDATA[ZigBee]]></VALUE>
   </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Komunikácia]]></NAME>
+    <VALUE><![CDATA[ZigBee 3.0]]></VALUE>
+  </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
@@ -566046,7 +566115,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Inteligentný vypínač SONOFF MINI ONE PM ZigBee | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Inteligentný vypínač SONOFF MINI ONE PM ZigBee: pripojenie ZigBee. PremiumStore.sk.]]></META_DESCRIPTION>
+<META_DESCRIPTION><![CDATA[Inteligentný vypínač SONOFF MINI ONE PM ZigBee: pripojenie ZigBee, komunikacja ZigBee 3.0. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Inteligentný vypínač SONOFF MINI ONE Wi-Fi]]></NAME>
@@ -613116,45 +613185,45 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Mini PC GMKTEC G3 PLUS s procesorom Intel N150, 8 GB RAM a 512 GB: system operacyjny Tak, pojemność dysku 512, maksymalna pojemność pamięci ram 32.…]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[AI okuliare INMO GO3 rám na dioptrické šošovky s magnetickým slnečným klipom (čierne)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Okuliare INMO GO3 s umelou inteligenciou (červené) INMO GO3 sú špičkové okuliare s umelou inteligenciou, ktoré uľahčujú komunikáciu v minimálne 98 jazykoch, pomáhajú pri organizácii práce a usmerňujú…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Okuliare INMO GO3 s umelou inteligenciou (červené)</h3>
-<p>INMO GO3 sú špičkové okuliare s umelou inteligenciou, ktoré uľahčujú komunikáciu v minimálne 98 jazykoch, pomáhajú pri organizácii práce a usmerňujú používateľov v neznámom prostredí. Ponúkajú preklad v reálnom čase, funkciu teleprompteru, automatické zapisovanie poznámok a zhrnutia zo schôdzí, navigáciu s rozšírenou realitou (AR) a prístup k asistentovi poháňanému technológiami ChatGPT a Gemini. Displej Micro-LED pre obe oči vám umožňuje pohodlne čítať informácie priamo vo vašom zornom poli. Vďaka ľahkej konštrukcii, vyberateľnej batérii s výdržou až 8 hodín a systému štyroch mikrofónov s potlačením šumu sú tieto okuliare ideálne na každodenné použitie, ako aj na služobné cesty, stretnutia alebo prezentácie.</p>
+<NAME><![CDATA[Okuliare s umelou inteligenciou INMO GO3]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Okuliare INMO GO3 s umelou inteligenciou (čierne) Okuliare INMO GO3 sú špičkové okuliare s umelou inteligenciou, ktoré uľahčujú komunikáciu v minimálne 98 jazykoch, pomáhajú pri organizácii práce a…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Okuliare INMO GO3 s umelou inteligenciou (čierne)</h3>
+<p>Okuliare INMO GO3 sú špičkové okuliare s umelou inteligenciou, ktoré uľahčujú komunikáciu v minimálne 98 jazykoch, pomáhajú pri organizácii práce a usmerňujú používateľov v neznámom prostredí. Ponúkajú preklad v reálnom čase, funkciu teleprompteru, automatické zapisovanie poznámok a zhrnutia zo schôdzí, navigáciu s rozšírenou realitou (AR) a prístup k asistentovi poháňanému technológiami ChatGPT a Gemini. Displej Micro-LED pre obe oči vám umožňuje pohodlne čítať informácie priamo vo vašom zornom poli. Vďaka ľahkej konštrukcii, vyberateľnej batérii s výdržou až 8 hodín a systému štyroch mikrofónov s potlačením šumu sú tieto okuliare ideálne na každodenné použitie, ako aj na služobné cesty, stretnutia alebo prezentácie.</p>
 <p>
 <img alt="Muž v čiernom saku má na sebe inteligentné okuliare INMO GO3 a dotýka sa ich rámu." border="0" src="https://assets.innpro.pl/26557/35171/5-49e59092-f758-47ec-a925-d8983314a8e0.jpg"/>
 </p><h3>Komunikujte bez jazykových bariér</h3>
-<p>Vďaka prekladu v reálnom čase sa ľahko spojíte s ľuďmi, ktorí hovoria inými jazykmi. Okuliare INMO GO3 podporujú najmenej 98 jazykov a prekladajú konverzácie v oboch smeroch, čím uľahčujú prirodzenú komunikáciu. Máte tiež k dispozícii režim offline prekladu, ktorý sa hodí napríklad pri cestovaní lietadlom a v ďalších situáciách. Môžete dokonca prekladať text z fotografie, napríklad nápis v cudzom jazyku alebo dopravnú značku.</p>
+<p>Vďaka prekladu v reálnom čase sa ľahko spojíte s ľuďmi, ktorí hovoria inými jazykmi. Okuliare INMO GO3 podporujú najmenej 98 jazykov a prekladajú konverzácie v oboch smeroch, čím uľahčujú prirodzenú komunikáciu. Máte tiež prístup k režimu offline prekladu, ktorý sa hodí napríklad pri cestovaní lietadlom a v ďalších situáciách. Môžete dokonca prekladať text z fotografie, napríklad nápis v cudzom jazyku alebo dopravnú značku.</p>
 <p>
-<img alt="Muž v saku a tmavom roláku s okuliarmi INMO GO3 s umelou inteligenciou na oranžovom pozadí." border="0" src="https://assets.innpro.pl/26557/35171/1-03ae4e16-db92-4bc2-83f9-062654866093.jpg"/>
+<img alt="Muž v blejzri a tmavom roláku má na sebe AI okuliare INMO GO3 na oranžovom pozadí." border="0" src="https://assets.innpro.pl/26557/35171/1-03ae4e16-db92-4bc2-83f9-062654866093.jpg"/>
 </p><h3>Väčšia istota pri prezentáciách</h3>
 <p>Prednášajte a hovorte pred publikom bez toho, aby ste museli neustále hľadieť do poznámok. Vstavaný teleprompter poháňaný umelou inteligenciou zobrazuje text priamo vo vašom zornom poli, čo uľahčuje plynulé hovorenie a udržiavanie očného kontaktu s publikom. Ide o praktické riešenie pre obchodné prezentácie, konferencie a iné podujatia, ktoré vyžadujú prednesený pripravený obsah.</p>
 <p>
-<img alt="Muž v elegantnom obleku a okuliaroch INMO GO3 rozpráva so ženou, ktorá sedí naproti nemu." border="0" src="https://assets.innpro.pl/26557/35171/2-7f3381d8-df17-4ebe-9b23-f4335d4ea4ea.jpg"/>
+<img alt="Muž v elegantnom obleku a okuliaroch INMO GO3 sa rozpráva so ženou, ktorá sedí naproti nemu." border="0" src="https://assets.innpro.pl/26557/35171/2-7f3381d8-df17-4ebe-9b23-f4335d4ea4ea.jpg"/>
 </p><h3>Sústreďte sa na konverzáciu namiesto zapisovania poznámok</h3>
 <p>Automatické vytváranie poznámok zo stretnutí a generovanie súhrnov vám pomáha usporiadať najdôležitejšie informácie bez toho, aby ste si museli každý detail zapisovať sami. Systém štyroch mikrofónov s potlačením šumu uľahčuje nahrávanie reči tým, že minimalizuje vplyv okolitého hluku. To vám umožňuje aktívne sa zapájať do diskusie bez toho, aby vám unikli dôležité body.</p>
 <p>
 <img alt="Žena a muž v elegantných čiernych oblekoch s inteligentnými okuliarmi INMO GO3." border="0" src="https://assets.innpro.pl/26557/35171/7-715eb3e9-7253-4326-868a-62e79f524d97.jpg"/>
 </p><h3>Užitočné informácie vždy na dosah</h3>
-<p>Asistent poháňaný technológiami ChatGPT a Gemini vám poskytuje podporu pri vykonávaní každodenných úloh. Okuliare INMO GO3 tiež zobrazujú upozornenia a ponúkajú navigáciu s rozšírenou realitou, vďaka čomu môžete pohodlne kontrolovať smery trasy. Displej Micro-LED pre obe oči má zorné pole 30° a maximálny jas 1 500 nitov, čo zaručuje dobrú čitateľnosť zobrazeného obsahu.</p>
+<p>Asistent poháňaný technológiami ChatGPT a Gemini vám poskytuje podporu pri vykonávaní každodenných úloh. Okuliare INMO GO3 tiež zobrazujú upozornenia a ponúkajú navigáciu s využitím rozšírenej reality, vďaka čomu môžete pohodlne kontrolovať smery trasy. Displej Micro-LED pre obe oči má zorné pole 30° a maximálny jas 1 500 nitov, čo zaručuje dobrú čitateľnosť zobrazeného obsahu.</p>
 <p>
 <img alt="Žena v elegantnom oblečení sedí v lietadle, má na sebe inteligentné okuliare a používa tablet." border="0" src="https://assets.innpro.pl/26557/35171/8-b870ccd9-f549-4e86-a05e-1ac75b82abe8.jpg"/>
 </p><h3>Dlhá výdrž batérie a rýchla výmena batérie</h3>
-<p>S okuliarmi si užijete až 8 hodín používania. Vyberateľnú batériu zariadenia možno rýchlo vybrať a znovu vložiť, čo zvyšuje flexibilitu používania. Súčasťou balenia je nabíjacie puzdro, vďaka ktorému môžete batériu pohodlne dobíjať, čo je obzvlášť užitočné počas náročných pracovných dní a ciest.</p>
+<p>S okuliarmi si užijete až 8 hodín používania. Vyberateľnú batériu zariadenia možno rýchlo vybrať a opäť vložiť, čo zvyšuje flexibilitu používania. Súčasťou balenia je nabíjacie puzdro, vďaka ktorému môžete batériu pohodlne dobíjať, čo je obzvlášť užitočné počas náročných pracovných dní a ciest.</p>
 <p>
 <img alt="Žena s inteligentnými okuliarmi sa počas obchodného stretnutia rozpráva s inou osobou pri stole." border="0" src="https://assets.innpro.pl/26557/35171/4-0a998f02-cb1b-4ccd-84f3-b4a5a1ea37f1.jpg"/>
 </p><h3>Pohodlie pri nosení a ochrana súkromia</h3>
-<p>Okuliare INMO GO3 vážia len 58 g a ich premyslený dizajn zaručuje pohodlie a stabilné nosenie počas každodenného používania. Červené akcenty im dodávajú výrazný charakter a zdôrazňujú ich moderný vzhľad. Výrobca zohľadnil aj vaše súkromie – keď kameru nepoužívate, môžete objektív zakryť priloženým krytom.</p>
+<p>Okuliare INMO GO3 vážia len 58 g a ich premyslený dizajn zaručuje pohodlie a bezpečné uchytenie pri každodennom nosení. Výrobca zohľadnil aj vaše súkromie – keď kameru nepoužívate, môžete objektív zakryť priloženým krytom.</p>
 <p>
 <img alt="Čierne inteligentné okuliare INMO GO3 s kamerou v rámčeku a čírymi sklami, záber z uhla." border="0" src="https://assets.innpro.pl/26557/35171/9-iop-85f0e72b-33a5-43fb-a1af-087746892de3.jpg"/>
 </p>
-<h3>Súčasť balenia</h3>
-<ul class="list-disc pl-5"><li>Okuliare INMO GO3 (červené)</li><li>Nabíjacie puzdro</li><li>Vymeniteľná batéria</li><li>Kryt objektívu</li></ul>
+<h3>Súčasťou balenia</h3>
+<ul class="list-disc pl-5"><li>Okuliare INMO GO3</li><li>Nabíjacie puzdro</li><li>Vymeniteľná batéria</li><li>Kryt kamery</li></ul>
 <div class="table-wrapper">
 <p> </p>
 <h3></h3>
 <table>
 <tbody>
-<tr><th>Výrobca</th><td>INMO</td></tr><tr><th>Model</th><td>GO3</td></tr><tr><th>Farba</th><td>červená</td></tr><tr><th>Hmotnosť</th><td>58 g</td></tr><tr><th>Displej</th><td>Micro-LED pre obe oči</td></tr><tr><th>Zorné pole</th><td>30°</td></tr><tr><th>Maximálny jas</th><td>1 500 nitov</td></tr><tr><th>Výdrž batérie</th><td>až 8 hodín</td></tr><tr><th>Batéria</th><td>vymeniteľná, dobíjateľná</td></tr><tr><th>Mikrofóny</th><td>4 mikrofóny s potlačením šumu</td></tr><tr><th>Počet podporovaných jazykov</th><td>minimálne 98</td></tr><tr><th>Režimy prekladu</th><td>preklad v reálnom čase, obojsmerný preklad konverzácie, offline preklad, preklad textu z fotografií</td></tr><tr><th>Podporované riešenia umelej inteligencie</th><td>ChatGPT, Gemini</td></tr><tr><th>Ďalšie funkcie</th><td>teleprompter, automatické poznámky zo stretnutí, generovanie súhrnov, asistent umelej inteligencie, navigácia s rozšírenou realitou, zobrazenie upozornení</td></tr><tr></tr>
+<tr><th>Výrobca</th><td>INMO</td></tr><tr><th>Model</th><td>GO3</td></tr><tr><th>Farba</th><td>čierna</td></tr><tr><th>Hmotnosť</th><td>58 g</td></tr><tr><th>Displej</th><td>Micro-LED pre obe oči</td></tr><tr><th>Zorné pole</th><td>30°</td></tr><tr><th>Maximálny jas</th><td>1 500 nitov</td></tr><tr><th>Výdrž batérie</th><td>až 8 hodín</td></tr><tr><th>Batéria</th><td>vymeniteľná, dobíjateľná</td></tr><tr><th>Mikrofóny</th><td>4 mikrofóny s potlačením šumu</td></tr><tr><th>Počet podporovaných jazykov</th><td>minimálne 98</td></tr><tr><th>Režimy prekladu</th><td>preklad v reálnom čase, obojsmerný preklad konverzácie, offline preklad, preklad textu z fotografií</td></tr><tr><th>Podporované riešenia umelej inteligencie</th><td>ChatGPT, Gemini</td></tr><tr><th>Ďalšie funkcie</th><td>teleprompter, automatické poznámky zo stretnutí, generovanie súhrnov, AI asistent, AR navigácia, zobrazenie upozornení</td></tr><tr></tr>
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=88736_67577_pol_3b6223c7270d2f5204083ea293fffcce" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
@@ -613172,11 +613241,11 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
 </CATEGORIES>
 <IMAGES>
-  <IMAGE description="AI okuliare INMO GO3 rám na dioptrické šošovky s magnetickým slnečným klipom (čierne) - obrázok 1">https://b2b.innpro.sk/hpeciai/3a9c3063b853d2e463900a6181df1274/67577_3_1.webp</IMAGE>
-  <IMAGE description="AI okuliare INMO GO3 rám na dioptrické šošovky s magnetickým slnečným klipom (čierne) - obrázok 2">https://b2b.innpro.sk/hpeciai/780b917108a8140494c17cf0f6a259a3/67577_1_1.webp</IMAGE>
-  <IMAGE description="AI okuliare INMO GO3 rám na dioptrické šošovky s magnetickým slnečným klipom (čierne) - obrázok 3">https://b2b.innpro.sk/hpeciai/c4f0f6087793a2a7c5d4323eaa1b954b/67577_2_1.webp</IMAGE>
-  <IMAGE description="AI okuliare INMO GO3 rám na dioptrické šošovky s magnetickým slnečným klipom (čierne) - obrázok 4">https://b2b.innpro.sk/hpeciai/819299224378f311cf087d1b03f79ca9/67577_4_1.webp</IMAGE>
-  <IMAGE description="AI okuliare INMO GO3 rám na dioptrické šošovky s magnetickým slnečným klipom (čierne) - obrázok 5">https://b2b.innpro.sk/hpeciai/3bb55a105c2a87298b5aab76243ff7fb/67577_5_1.webp</IMAGE>
+  <IMAGE description="Okuliare s umelou inteligenciou INMO GO3 - obrázok 1">https://b2b.innpro.sk/hpeciai/3a9c3063b853d2e463900a6181df1274/67577_3_1.webp</IMAGE>
+  <IMAGE description="Okuliare s umelou inteligenciou INMO GO3 - obrázok 2">https://b2b.innpro.sk/hpeciai/780b917108a8140494c17cf0f6a259a3/67577_1_1.webp</IMAGE>
+  <IMAGE description="Okuliare s umelou inteligenciou INMO GO3 - obrázok 3">https://b2b.innpro.sk/hpeciai/c4f0f6087793a2a7c5d4323eaa1b954b/67577_2_1.webp</IMAGE>
+  <IMAGE description="Okuliare s umelou inteligenciou INMO GO3 - obrázok 4">https://b2b.innpro.sk/hpeciai/819299224378f311cf087d1b03f79ca9/67577_4_1.webp</IMAGE>
+  <IMAGE description="Okuliare s umelou inteligenciou INMO GO3 - obrázok 5">https://b2b.innpro.sk/hpeciai/3bb55a105c2a87298b5aab76243ff7fb/67577_5_1.webp</IMAGE>
 </IMAGES>
 <TEXT_PROPERTIES>
   <TEXT_PROPERTY>
@@ -613185,7 +613254,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[červená]]></VALUE>
+    <VALUE><![CDATA[čierna]]></VALUE>
   </TEXT_PROPERTY>
   <TEXT_PROPERTY>
     <NAME><![CDATA[Hmotnosť]]></NAME>
@@ -613238,8 +613307,8 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE>445.70</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[AI okuliare INMO GO3 rám na dioptrické šošovky s… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[AI okuliare INMO GO3 rám na dioptrické šošovky s magnetickým slnečným klipom (čierne). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+<SEO_TITLE><![CDATA[Okuliare s umelou inteligenciou INMO GO3 | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Okuliare s umelou inteligenciou INMO GO3. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Puzdro na okuliare INMO pre GO3]]></NAME>
@@ -614509,6 +614578,388 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[3D UV tlačiareň FLASHFORGE CJ270: podporované filamenty żywice światłoczułe. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
+<NAME><![CDATA[Vysávač s vertikálnou konštrukciou PROSCENIC P18]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Vysávač Proscenic P18 Vyčistite podlahy, čalúnený nábytok a ťažko dostupné rohy bez zamotávania kábla. Vysávač Proscenic s motorom o výkone 680 W poskytuje sací výkon až 60 000 Pa a na jedno nabitie…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Vysávač Proscenic P18</h3>
+<p>Vyčistite podlahy, čalúnený nábytok a ťažko dostupné rohy bez zamotávania kábla. Vysávač Proscenic s motorom o výkone 680 W poskytuje sací výkon až 60 000 Pa a na jedno nabitie vydrží v prevádzke až 80 minút s menšími nadstavcami alebo až 70 minút s podlahovou kefou. Usporiadanie štetín do tvaru V zabraňuje zamotávaniu vlasov a chlpov domácich zvierat okolo valčeka, zelené LED svetlo CelesTect zvýrazňuje jemný prach a ohybná rúrka Flex-Wand s uhlom ohybu 180° uľahčuje čistenie pod nábytkom bez nutnosti sa ohýbať. Zariadenie ponúka aj tri prevádzkové režimy, šesťstupňový filtračný systém HEPA s účinnosťou 99,99 % a prehľadný LED displej. Vymeniteľná batéria, nízka hlučnosť (menej ako 59 dB) a komplexná sada príslušenstva zvyšujú komfort každodenného upratovania.</p>
+<p>
+<img alt="Žena predvádza rôzne spôsoby použitia bezdrôtového vysávača: na koberci, na pohovke a v blízkosti stropu." border="0" src="https://assets.innpro.pl/26709/35383/3-ce6a2ed8-668f-4c53-a1b6-d3445624864e.jpg"/>
+</p><h3>Výkon prispôsobený povrchu</h3>
+<p>Sací výkon až 60 000 Pa účinne zachytáva prach, omrvinky, chlpy domácich zvierat a rozsypanú mačaciu podstielku. Tri prevádzkové režimy vám umožňujú prispôsobiť intenzitu čistenia typu povrchu a stupňu znečistenia. Režim „Podlaha“ je ideálny na čistenie dlaždíc, drevených podláh a laminátu, zatiaľ čo režim „Koberec“ pomáha odstraňovať nečistoty z hlbších vrstiev vlákien kobercov a koberčekov. Na mimoriadne odolné nečistoty stačí použiť režim „Turbo“.</p>
+<p>
+<img alt="Bezdrôtový vysávač, ktorý odstraňuje nečistoty z kobercov a drevených podláh vďaka silnému sacému výkonu." border="0" src="https://assets.innpro.pl/26709/35383/4-39061231-8902-4784-a4f8-3e39eb6c4751.jpg"/>
+</p><h3>Menej zamotaných vlasov</h3>
+<p>Podlahová kefa je vybavená špeciálnym valčekom so štetinami usporiadanými do tvaru V. Tým sa dlhé vlasy a chlpy domácich zvierat smerujú k saciemu otvoru, čím sa minimalizuje ich zamotávanie na valčeku. Vďaka tomu budete musieť kefu čistiť ručne menej často, čo vám ušetrí čas. Toto riešenie je ideálne pre domácnosti s domácimi zvieratami.</p>
+<p>
+<img alt="Elektrická kefa vysávača so zelenými LED diódami a valčekom v tvare V vyťahuje vlasy z koberca." border="0" src="https://assets.innpro.pl/26709/35383/1-c101e2fd-ca05-4d78-947a-627cbfeb51e8.jpg"/>
+</p><h3>Odhaľte skrytý prach</h3>
+<p>Technológia CelesTect využíva zelené LED svetlo so širokým uhlom 160°, ktoré odhalí aj tie najmenšie častice nečistôt, ktoré sú voľným okom ťažko viditeľné. Osvetlenie uľahčuje vysávanie slabo osvetlených miest pod posteľami, skriňami a iným nábytkom. Vďaka tomu môžete presnejšie odstrániť nečistoty z miest, ktoré sa pri každodennom upratovaní ľahko prehliadnu.</p>
+<p>
+<img alt="Žena vysáva koberec pomocou vertikálneho vysávača s ohybnou hadicou, pričom hladká psa ležiaceho na pohovke." border="0" src="https://assets.innpro.pl/26709/35383/2-2d686bc9-1520-4cd7-89b3-d41b4369681e.jpg"/>
+</p><h3>Upratujte bez ohýbania sa</h3>
+<p>Ohybná rúrka Flex-Wand s uhlom ohybu 180° umožňuje ľahký prístup do priestorov pod nízkym nábytkom. Môžete vysávať podlahu pod pohovkou, posteľou alebo konferenčným stolíkom, pričom stojíte v prirodzenej vzpriamenej polohe. Prístroj zostáva samostatne v zvislej polohe, takže môžete kedykoľvek prerušiť upratovanie bez toho, aby ste museli vysávač oprieť o stenu alebo ho položiť na podlahu.</p>
+<p>
+<img alt="Elektrická kefa vysávača so zeleným LED podsvietením osvetľuje jemný prach na podlahe." border="0" src="https://assets.innpro.pl/26709/35383/6-cd9c909f-9991-40dd-b48d-bb4f1db14612.jpg"/>
+</p><h3>Dlhšia výdrž, plná kontrola</h3>
+<p>Vysokokapacitná batéria poskytuje až 80 minút prevádzky s menším príslušenstvom alebo až 70 minút s podlahovou kefou. Batériu môžete nabíjať buď priamo vo vysávači, alebo po jej vyňatí, a vďaka priloženému nástennému držiaku je uskladnenie zariadenia veľmi jednoduché. Prehľadný LED displej zobrazuje aktuálny stav nabitia batérie a zvolený režim sania. Upozorňuje vás tiež na poruchy, ako je upchaná kefa alebo zablokovaný sací systém.</p>
+<p>
+<img alt="Vysávač Proscenic P18 s LED displejom odstraňuje omrvinky z podlahy a koberca pomocou podsvietenej kefy." border="0" src="https://assets.innpro.pl/26709/35383/8-23e2b15f-9e91-4699-aa74-c233f952369e.jpg"/>
+</p><h3>Čistejší vzduch, menej hluku</h3>
+<p>Šesťstupňový filtračný systém HEPA zachytáva 99,99 % častíc s veľkosťou až 0,3 µm, čím zabraňuje uvoľňovaniu prachu a alergénov z domácich zvierat späť do prostredia. Táto funkcia je obzvlášť užitočná pre majiteľov psov a mačiek. Ďalšou výhodou vysávača je nízka hlučnosť, ktorá podľa výrobcu nepresahuje 59 dB. Vďaka tomu je každodenné upratovanie menej rušivé pre ostatných členov domácnosti aj domáce zvieratá.</p>
+<p>
+<img alt="Žena čistí drevené schodnice pomocou bezdrôtového vertikálneho vysávača Proscenic P18 v ručnom režime." border="0" src="https://assets.innpro.pl/26709/35383/11-d4c3d7a3-0841-42c0-9707-0c9db1a441d4.jpg"/>
+</p><h3>Od podlahy po strop</h3>
+<p>Vďaka vymeniteľným nadstavcom je vysávač Proscenic ideálny aj na čistenie schodov, interiérov áut a čalúneného nábytku. Kefa 2 v 1 s vysúvateľnými štetinami sa osvedčí ako na tvrdých povrchoch, tak aj na jemných tkaninách, zatiaľ čo štrbinová hubica uľahčuje odstraňovanie nečistôt z úzkych priestorov a rohov. Hlavná jednotka v kombinácii s rúrkou Flex-Wand a štrbinovou hubicou váži len 1,5 kg, čo uľahčuje vysávanie vysokých plôch. Podlahovú kefu je možné pripojiť priamo k hlavnej jednotke aj bez použitia rúrky.</p>
+<p>
+<img alt="Žena zdvihne ľahký bezdrôtový vysávač Proscenic P18, aby povysávala závesnú tyč pri strope v obývacej izbe." border="0" src="https://assets.innpro.pl/26709/35383/12-53b8e279-6739-465d-98aa-732f5789f992.jpg"/>
+</p>
+<h3>Súčasťou sady je</h3>
+<ul class="list-disc pl-5"><li>Hlavná jednotka</li><li>Batéria</li><li>Podlahová kefa</li><li>Nastaviteľná rúrka Flex-Wand</li><li>HEPA filter x 2</li><li>Kefa 2 v 1</li><li>Štrbinová hubica</li><li>Držiak na stenu</li><li>Nabíjačka</li><li>Čistiaci nástroj</li><li>Návod na použitie</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>Proscenic</td></tr><tr><th>Výkon motora</th><td>680 W</td></tr><tr><th>Sací výkon</th><td>Až 60 000 Pa</td></tr><tr><th>Doba prevádzky</th><td>Až 80 minút s menším príslušenstvom, až 70 minút s podlahovou kefou</td></tr><tr><th>Prevádzkové režimy</th><td>Podlaha, Koberec, Turbo</td></tr><tr><th>Hlučnosť</th><td>Menej ako 59 dB</td></tr><tr><th>Filtračný systém</th><td>Šesťstupňový s filtrom HEPA</td></tr><tr><th>Účinnosť filtrácie</th><td>99,99 % častíc s veľkosťou 0,3 µm</td></tr><tr><th>Osvetlenie kefy</th><td>Zelené LED diódy, CelesTect 160°</td></tr><tr><th>Kefa</th><td>Štetiny v tvare V na minimalizáciu zamotávania vlasov</td></tr><tr><th>Rúrka</th><td>Flex-Wand 180°</td></tr><tr><th>Displej</th><td>LED</td></tr><tr><th>Batéria</th><td>Vymeniteľná</td></tr><tr><th>Spôsoby nabíjania</th><td>Priamo v zariadení alebo po vyňatí batérie</td></tr><tr><th>Funkcia vertikálneho samonastavenia</th><td>Áno</td></tr><tr><th>Hmotnosť</th><td>1,5 kg (hlavná jednotka s rúrkou Flex-Wand a štrbinovou hubicou)</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/vysavace/">Vysávače</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[PROSCENIC]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>098713</CODE>
+<EAN>6924843251761</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače]]></CATEGORY>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="Vysávač s vertikálnou konštrukciou PROSCENIC P18 - obrázok 1">https://b2b.innpro.sk/hpeciai/ca2de1a65290b00851229949554abdf0/68185_1_5.webp</IMAGE>
+  <IMAGE description="Vysávač s vertikálnou konštrukciou PROSCENIC P18 - obrázok 2">https://b2b.innpro.sk/hpeciai/29fbb5cd4ba7785e013470e84218c88c/68185_2_5.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[PROSCENIC]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Výkon motora]]></NAME>
+    <VALUE><![CDATA[680 W]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Sací výkon]]></NAME>
+    <VALUE><![CDATA[Až 60 000 Pa]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Doba prevádzky]]></NAME>
+    <VALUE><![CDATA[Až 80 minút s menším príslušenstvom, až 70 minút s podlahovou kefou]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Prevádzkové režimy]]></NAME>
+    <VALUE><![CDATA[Podlaha, Koberec, Turbo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Hlučnosť]]></NAME>
+    <VALUE><![CDATA[Menej ako 59 dB]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Filtračný systém]]></NAME>
+    <VALUE><![CDATA[Šesťstupňový s filtrom HEPA]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Účinnosť filtrácie]]></NAME>
+    <VALUE><![CDATA[99,99 % častíc s veľkosťou 0,3 µm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Osvetlenie kefy]]></NAME>
+    <VALUE><![CDATA[Zelené LED diódy, CelesTect 160°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kefa]]></NAME>
+    <VALUE><![CDATA[Štetiny v tvare V na minimalizáciu zamotávania vlasov]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Rúrka]]></NAME>
+    <VALUE><![CDATA[Flex-Wand 180°]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Výkon]]></NAME>
+    <VALUE><![CDATA[680 W]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[24 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>127.50</PRICE_VAT>
+<PURCHASE_PRICE>90.07</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Vysávač s vertikálnou konštrukciou PROSCENIC P18 | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Vysávač s vertikálnou konštrukciou PROSCENIC P18. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[Vysávač s vertikálnou konštrukciou PROSCENIC P19]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Vysávač PROSCENIC P19 Udržujte svoje podlahy, koberce a ťažko dostupné rohy čisté bez obťažovania s káblom. Vysávač PROSCENIC P19 ponúka sací výkon až 65 000 Pa, tri prevádzkové režimy a vyberateľnú…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Vysávač PROSCENIC P19</h3>
+<p>Udržujte svoje podlahy, koberce a ťažko dostupné rohy čisté bez obťažovania s káblom. Vysávač PROSCENIC P19 ponúka sací výkon až 65 000 Pa, tri prevádzkové režimy a vyberateľnú batériu s kapacitou 2 500 mAh, ktorá v režime Floor umožňuje vysávať až 100 minút. Vylepšená valcová kefa v tvare V znižuje zamotávanie vlasov a chlpov domácich zvierat o 99 % a zelené LED podsvietenie zvýrazňuje jemné nečistoty na tvrdých podlahách. Päťstupňový filtračný systém zachytáva až 99,99 % častíc s veľkosťou už od 0,3 µm. Pohodlie každodenného upratovania ďalej zvyšuje ohybná hadica, prehľadný LED displej, 1,5-litrová nádoba na prach a nástenný držiak s funkciou nabíjania.</p>
+<p>
+<img alt="Žena vysáva pod pohovkou bezdrôtovým vysávačom s ohybnou hadicou a zeleným LED osvetlením." border="0" src="https://assets.innpro.pl/26711/35387/1-6f104ff8-732b-42b3-aa5c-76fc8b065de8.jpg"/>
+</p><h3>Nastavenie sacieho výkonu</h3>
+<p>Tri prevádzkové režimy vám umožňujú prispôsobiť intenzitu sania typu povrchu a stupňu znečistenia. Režim „Podlaha“ poskytuje prevádzkovú dobu až 100 minút a je ideálny na každodenné upratovanie tvrdých podláh, zatiaľ čo režim „Koberec“ ponúka až 45 minút vysávania kobercov a koberčekov. Režim „Turbo“ si poradí s odolnými nečistotami a ponúka prevádzkovú dobu až 25 minút. Nastavenia môžete zmeniť stlačením jediného tlačidla a prehľadný LED displej zobrazuje úroveň výkonu a percentuálny stav nabitia batérie, ako aj upozorňuje na upchatie vzduchového kanála a zaseknutie valčeka. Po zapnutí vysávač štandardne pracuje na strednom výkone.</p>
+<p>
+<img alt="Elektrická kefa vysávača zbiera jemný piesok usporiadaný tak, aby vytvoril nápis „65000Pa“, čo označuje sací výkon." border="0" src="https://assets.innpro.pl/26711/35387/9-648b66e6-e257-4f2a-8b8e-bfa4df37d425.jpg"/>
+</p><h3>Upratujte svojím vlastným tempom</h3>
+<p>8-článková lítium-iónová batéria vysávača s kapacitou 2500 mAh poskytuje na jedno nabitie prevádzkovú dobu až 100 minút. V režime „Podlaha“ to stačí na vyčistenie viac ako 260 m² podlahovej plochy. Nástenná nabíjačka automaticky začne nabíjať, keď na ňu vysávač umiestnite, a zároveň uľahčuje uskladnenie zariadenia bez toho, aby zaberalo miesto na podlahe. Batériu môžete nabíjať aj priamo v ručnom vysávači alebo samostatne po jej vyňatí z jednotky.</p>
+<p>
+<img alt="Kefa bezdrôtového vysávača odstraňuje chlpy domáceho maznáčika z koberca vedľa psa odpočívajúceho vo svojom peliešku." border="0" src="https://assets.innpro.pl/26711/35387/11-37b04606-ae4e-43b7-8237-5efdb42e0e58.jpg"/>
+</p><h3>Dostanete sa pod nábytok</h3>
+<p>Odstráňte prach spod nábytku bez toho, aby ste sa museli hlboko ohýbať. Keď ohnete rúrku, dostanete sa až 70 cm hlboko pod pohovky, postele a skrine. Kĺbová konštrukcia zvyšuje manévrovateľnosť kefy a uľahčuje dôkladné vysávanie ťažko dostupných miest bez nutnosti presúvať nábytok.</p>
+<p>
+<img alt="Bezdrôtový vysávač s ohybnou hadicou zbiera rozsypané krmivo pre domáce zvieratá pod kreslom, kde leží pes." border="0" src="https://assets.innpro.pl/26711/35387/3-1cd67a36-500a-4a6d-b979-580155c18216.jpg"/>
+</p><h3>Menej zamotaných vlasov</h3>
+<p>Vylepšená kefa s valčekom v tvare písmena V účinne zachytáva dlhé vlasy a chlpy domácich zvierat, zatiaľ čo špeciálny hrebeň zabraňuje ich zamotávaniu okolo valčeka. Toto riešenie znižuje zamotávanie vlasov o 99 %, takže kefu budete musieť čistiť ručne menej často. Integrované zelené LED osvetlenie s uhlom vyžarovania 120° a dosahom 63,5 cm zlepšuje viditeľnosť prachu a jemných nečistôt na tvrdých podlahách, a to aj v slabo osvetlených priestoroch.</p>
+<p>
+<img alt="Elektrická kefa bezdrôtového vysávača s ohybnou hadicou vysáva koberec vedľa pohovky, kde spí pes." border="0" src="https://assets.innpro.pl/26711/35387/4-93536e6e-f62d-4ae5-ad37-656be8e0c65a.jpg"/>
+</p><h3>Päťstupňová filtrácia</h3>
+<p>Za účinné oddeľovanie nečistôt zo vzduchu zodpovedá päťstupňový filtračný systém, ktorý pozostáva z cyklónovej separácie, nerezovej sieťky, kužeľového separátora, filtra H11 HEPA a hubkového filtra na výstupe vzduchu. Každá z týchto súčastí zachytáva nečistoty rôznych veľkostí a zabraňuje ich uvoľneniu späť do prostredia. Celý systém zachytáva až 99,99 % prachových častíc a iných nečistôt s veľkosťou už od 0,3 µm.</p>
+<p>
+<img alt="Žena vyprázdňuje nádobu na prach z vertikálneho vysávača priamo do odpadkového koša." border="0" src="https://assets.innpro.pl/26711/35387/5-adf00c5c-3788-4818-a147-46f155094839.jpg"/>
+</p><h3>Menej prerušení počas upratovania</h3>
+<p>1,5-litrovú nádobu na prach nie je potrebné často vyprázdňovať, čo ocenia najmä majitelia domácich zvierat. Stačí stlačiť tlačidlo, aby sa otvoril spodný kryt, a nádobu vyprázdniť bez toho, aby ste sa dotkli nečistôt. Nízka hlučnosť približne 60 dB zvyšuje komfort členov domácnosti počas vysávania.</p>
+<p>
+<img alt="Vysávač Proscenic P19 s veľkou nádobou na prach odstraňuje drobné nečistoty zo skrine." border="0" src="https://assets.innpro.pl/26711/35387/7-7dea2d88-d16f-41d8-b059-a147146fa7ab.jpg"/>
+</p><h3>Nielen podlahy</h3>
+<p>PROSCENIC P19 môže slúžiť aj ako ručný vysávač. Kefa na prach 2 v 1 je užitočná na čistenie pohoviek a iného nábytku, kobercov a čalúnenia v aute. Štrbinová hubica zase uľahčuje odstraňovanie omrviniek a prachu z rohov, medzier medzi vankúšmi a iných ťažko dostupných miest. Vďaka vymeniteľným nadstavcom vám na čistenie rôznych povrchov v domácnosti aj v aute stačí jediný prístroj.</p>
+<p>
+<img alt="Stojanový vysávač Proscenic na nástennom držiaku a rôzne spôsoby nabíjania batérie v obývacej izbe." border="0" src="https://assets.innpro.pl/26711/35387/6-85fc3e40-44bb-446c-be71-271a54bc2577.jpg"/>
+</p>
+<h3>Súčasťou sady je</h3>
+<ul class="list-disc pl-5"><li>Vysávač</li><li>Vyberateľná batéria</li><li>Kĺbová rúrka</li><li>Elektrická kefa so zeleným LED podsvietením</li><li>Kefa na prach 2 v 1</li><li>Štrbinová hubica</li><li>Nástenný držiak s funkciou nabíjania</li><li>Filtre x 2</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>PROSCENIC</td></tr><tr><th>Model</th><td>P19</td></tr><tr><th>Typ</th><td>Bezdrôtový vertikálny vysávač</td></tr><tr><th>Sací výkon</th><td>Až 65 000 Pa</td></tr><tr><th>Kapacita batérie</th><td>2 500 mAh</td></tr><tr><th>Typ batérie</th><td>Lítium-iónová, 8-článková, vyberateľná</td></tr><tr><th>Doba prevádzky</th><td>Až 100 min (podlaha), až 45 min (koberec), až 25 min (turbo)</td></tr><tr><th>Prevádzkové režimy</th><td>Podlaha, koberec, turbo</td></tr><tr><th>Objem zásobníka na prach</th><td>1,5 l</td></tr><tr><th>Filtračný</th><td>systém    5-stupňový</td></tr><tr><th>Filter</th><td>HEPA H11</td></tr><tr><th>Účinnosť filtrácie</th><td>Až 99,99 % častíc s veľkosťou už od 0,3 µm</td></tr><tr><th>Typ kefy</th><td>V-tvarová, so systémom zabraňujúcim zamotávaniu vlasov</td></tr><tr><th>Osvetlenie kefy</th><td>Zelené LED diódy</td></tr><tr><th>Uhol vyžarovania</th><td>120°</td></tr><tr><th>Dosah osvetlenia</th><td>63,5 cm</td></tr><tr><th>Dosah pri ohnutej hadici</th><td>Až 70 cm</td></tr><tr><th>Hlučnosť</th><td>Približne 60 dB</td></tr><tr><th>Displej</th><td>LED</td></tr><tr><th>Nástenný držiak s funkciou nabíjania</th><td>Áno</td></tr><tr><th>Vyprázdňovanie nádoby na prach jedným tlačidlom</th><td>Áno</td></tr><tr></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/vysavace/">Vysávače</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[PROSCENIC]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>098714</CODE>
+<EAN>6924843252768</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače]]></CATEGORY>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="Vysávač s vertikálnou konštrukciou PROSCENIC P19 - obrázok 1">https://b2b.innpro.sk/hpeciai/03c988b434c68cfcc794595cb54fb7c9/68186_1_5.webp</IMAGE>
+  <IMAGE description="Vysávač s vertikálnou konštrukciou PROSCENIC P19 - obrázok 2">https://b2b.innpro.sk/hpeciai/56531e030c8151a16bcb4794235f72e8/68186_2_5.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[PROSCENIC]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ]]></NAME>
+    <VALUE><![CDATA[Bezdrôtový vertikálny vysávač]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Sací výkon]]></NAME>
+    <VALUE><![CDATA[Až 65 000 Pa]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kapacita batérie]]></NAME>
+    <VALUE><![CDATA[2 500 mAh]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ batérie]]></NAME>
+    <VALUE><![CDATA[Lítium-iónová, 8-článková, vyberateľná]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Doba prevádzky]]></NAME>
+    <VALUE><![CDATA[Až 100 min (podlaha), až 45 min (koberec), až 25 min (turbo)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Prevádzkové režimy]]></NAME>
+    <VALUE><![CDATA[Podlaha, koberec, turbo]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Objem zásobníka na prach]]></NAME>
+    <VALUE><![CDATA[1,5 l]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Filtračný]]></NAME>
+    <VALUE><![CDATA[systém 5-stupňový]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Filter]]></NAME>
+    <VALUE><![CDATA[HEPA H11]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Účinnosť filtrácie]]></NAME>
+    <VALUE><![CDATA[Až 99,99 % častíc s veľkosťou už od 0,3 µm]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[24 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>136.90</PRICE_VAT>
+<PURCHASE_PRICE>96.71</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Vysávač s vertikálnou konštrukciou PROSCENIC P19 | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Vysávač s vertikálnou konštrukciou PROSCENIC P19. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
+<NAME><![CDATA[Vysávač s vertikálnou konštrukciou PROSCENIC P20]]></NAME>
+<SHORT_DESCRIPTION><![CDATA[Vysávač PROSCENIC P20 Udržujte svoje podlahy, koberce a čalúnený nábytok čisté vďaka bezdrôtovému vertikálnemu vysávaču PROSCENIC P20. Prístroj ponúka sací výkon až 70 000 Pa, tri prevádzkové režimy…]]></SHORT_DESCRIPTION>
+<DESCRIPTION><![CDATA[<h3>Vysávač PROSCENIC P20</h3>
+<p>Udržujte svoje podlahy, koberce a čalúnený nábytok čisté vďaka bezdrôtovému vertikálnemu vysávaču PROSCENIC P20. Prístroj ponúka sací výkon až 70 000 Pa, tri prevádzkové režimy a technológiu Dirt Detect, ktorá automaticky zvyšuje sací výkon pri detekcii nečistôt. Vyberateľná 8-článková batéria s kapacitou 2 200 mAh zabezpečuje prevádzku až 70 minút a šesťstupňový filtračný systém s filtrom HEPA zachytáva až 99,99 % častíc s veľkosťou už od 0,3 µm. Vysávač je vybavený funkciou súčasného vysávania a mopovania, podlahovou kefou so zeleným podsvietením a systémom, ktorý zabraňuje zamotávaniu vlasov, ako aj kĺbovou rúrkou, ktorá uľahčuje čistenie pod nábytkom. Každodenné pohodlie ďalej zvyšuje inteligentný displej, nádoba na prach s objemom 650 ml a možnosť skladovať vysávač vo zvislej polohe bez dodatočnej opory.</p>
+<p>
+<img alt="Vysávanie podlahy vertikálnym vysávačom s LED osvetlením v svetlej obývačke so psom v pozadí." border="0" src="https://assets.innpro.pl/26712/35388/8-140826f7-be74-4c49-91b9-2bd05b3b1973.jpg"/>
+</p><h3>Výkon prispôsobený nečistotám</h3>
+<p>Účinne odstraňuje prach, omrvinky, chlpy domácich zvierat a iné nečistoty z rôznych povrchov. Vysávač ponúka tri prevádzkové režimy – Podlaha (30 000 Pa), Koberec (50 000 Pa) a Turbo (70 000 Pa) – vďaka čomu si môžete intenzitu čistenia prispôsobiť aktuálnym potrebám. Technológia Dirt Detect automaticky zvyšuje sací výkon pri detekcii nečistôt, čím zabezpečuje dôkladné čistenie kobercov. Navyše, keď je zariadenie vypnuté v režime Podlaha, aktivuje sa dodatočná fáza sania, ktorá pomáha odstrániť všetky zvyšné nečistoty zo sacieho systému. Vďaka hladine hluku len 59 dB je čistenie menej rušivé pre členov domácnosti a domáce zvieratá.</p>
+<p>
+<img alt="Elektrická kefa vysávača so zeleným LED osvetlením a označením „70 kPa“ zbiera prach z podlahy." border="0" src="https://assets.innpro.pl/26712/35388/1-82b61edc-f1c8-4bdb-834a-377d9745734c.jpg"/>
+</p><h3>Vysávanie a mopovanie súčasne</h3>
+<p>Vďaka odnímateľnej nádrži na vodu s objemom 230 ml vám model PROSCENIC P20 umožňuje súčasne vysávať a mopovať tvrdé podlahy. Vylepšená kefa so štetinami v tvare V účinne zachytáva dlhé vlasy a chlpy domácich zvierat, pričom špeciálny systém znižuje zamotávanie až o 99 %. To znamená, že valček budete musieť ručne čistiť menej často. Zelené podsvietenie elektrickej kefy zvýrazňuje prachové častice, ktoré sú pri bežnom osvetlení ťažko viditeľné.</p>
+<p>
+<img alt="Bezdrôtový vertikálny vysávač s ohybnou hadicou odstraňuje omrvinky spod stola pomocou LED osvetlenia." border="0" src="https://assets.innpro.pl/26712/35388/2-04d1515a-cca3-442d-a1c1-c53f36e33ce0.jpg"/>
+</p><h3>Dostanete sa aj pod nízky nábytok</h3>
+<p>Čistenie pod posteľou, pohovkou alebo komodou už nemusí znamenať neustále ohýbanie sa. Kĺb, ktorý sa ohýba až o 180°, zvyšuje manévrovateľnosť a dosah kefy po ohnutí rúrky je až 65 cm. Vďaka tomu sa ľahšie dostanete do zákutí a štrbín a odstránite tam nahromadenú nečistotu bez toho, aby ste museli presúvať nábytok.</p>
+<p>
+<img alt="Elektrická kefa vysávača s mopovým nástavcom čistí laminátovú podlahu, zatiaľ čo druhá kefa zbiera suché psie krmivo z koberca." border="0" src="https://assets.innpro.pl/26712/35388/3-60d83487-14b8-42e9-a859-a264ea6713e5.jpg"/>
+</p><h3>Účinná filtrácia vzduchu</h3>
+<p>Šesťstupňový filtračný systém zachytáva až 99,99 % prachových častíc a iných nečistôt s veľkosťou už od 0,3 µm. Odstredivé oddeľovanie, nerezové sito, kužeľový separátor, penový filter, filter HEPA a penová vložka na výstupe vzduchu spoločne zabraňujú uvoľňovaniu jemných častíc späť do prostredia. Zásobník na prach s objemom 650 ml je ideálny aj pre domácnosti s domácimi zvieratami. Môžete ho vyprázdniť jedným jednoduchým pohybom priamo do odpadkového koša bez toho, aby ste sa dotkli nečistôt.</p>
+<p>
+<img alt="Tri spôsoby nabíjania vysávača: v nástennom držiaku, priamo v zariadení a vyberaním batérie." border="0" src="https://assets.innpro.pl/26712/35388/6-79136b08-b237-46ca-8d0f-d6b23ba77136.jpg"/>
+</p><h3>Až 70 minút čistenia</h3>
+<p>Výkonná 8-článková lítium-iónová batéria s kapacitou 2200 mAh poskytuje prevádzkovú dobu až 70 minút, čo stačí na vyčistenie plochy viac ako 230 m². Vyberateľná batéria ponúka veľkú flexibilitu pri nabíjaní. Batériu môžete nabíjať pomocou nástenného držiaka, pripojením napájacieho adaptéra priamo k vysávaču alebo po vyňatí batérie zo zariadenia. To znamená, že nemusíte mať celé zariadenie v blízkosti elektrickej zásuvky.</p>
+<p>
+<img alt="Bezdrôtový stojací vysávač v obývacej izbe, s detailným záberom na kĺb kefy zaistený v uhle 90 stupňov." border="0" src="https://assets.innpro.pl/26712/35388/4-8aad7853-ff36-4e28-acec-273fb1685bae.jpg"/>
+</p><h3>Pohodlná obsluha a skladovanie</h3>
+<p>Inteligentný displej poskytuje rýchly prístup k informáciám o stave nabitia batérie, zvolenom prevádzkovom režime a stave funkcie automatického zvýšenia sacieho výkonu. Upozorní vás tiež, keď je potrebné vyčistiť HEPA filter, a pomocou tlačidla v spodnej časti displeja môžete prepínať medzi prevádzkovými režimami. Vďaka 90° aretácii kĺbu vysávač samostatne stojí vo zvislej polohe. Zariadenie je preto možné uskladniť bez montáže držiaka alebo vŕtania otvorov do steny.</p>
+<p>
+<img alt="Vyprázdňovanie nádoby na prach z vertikálneho vysávača priamo do koša pomocou páčky." border="0" src="https://assets.innpro.pl/26712/35388/7-1e652daa-794f-4d08-9d44-55140d9c2301.jpg"/>
+</p><h3>Príslušenstvo pre rôzne povrchy</h3>
+<p>V ručnej verzii je model PROSCENIC P20 ideálny na čistenie pohoviek, kresiel alebo interiérov áut. Štrbinová hubica uľahčuje odstraňovanie nečistôt z úzkych priestorov, okrajov a zákutí nábytku, zatiaľ čo kefa na prach 2 v 1 je skvelá na čistenie klávesníc, čalúnenia a autosedačiek. Mini elektrická kefa s mäkkými štetinami preniká hlboko medzi vlákna matracov a čalúnenia, čím pomáha odstraňovať prach, roztoče, zvieracie alergény a iné alergény bez poškodenia tkaniny.</p>
+<p>
+<img alt="Kefa vysávača upratuje rozsypané suché krmivo pre psov z drevenej podlahy vedľa psieho lôžka." border="0" src="https://assets.innpro.pl/26712/35388/9-7cb077a4-8fab-4697-8dda-652edb03b7c1.jpg"/>
+</p>
+<h3>Súčasťou sady je</h3>
+<ul class="list-disc pl-5"><li>Vysávač PROSCENIC P20 s batériou</li><li>Kĺbová rúrka</li><li>Podlahová kefa</li><li>Mini kefa</li><li>Štrbinová hubica</li><li>Kefa na prach 2 v 1</li><li>Nádrž na vodu</li><li>Nástavec na mopovanie</li><li>Nástenný držiak s funkciou nabíjania</li><li>HEPA filtre x 2</li></ul>
+<div class="table-wrapper">
+<p> </p>
+<h3></h3>
+<table>
+<tbody>
+<tr><th>Výrobca</th><td>PROSCENIC</td></tr><tr><th>Model</th><td>P20</td></tr><tr><th>Maximálny sací výkon</th><td>70 000 Pa</td></tr><tr><th>Prevádzkové režimy</th><td>Podlaha (30 000 Pa), Koberec (50 000 Pa), Turbo (70 000 Pa)</td></tr><tr><th>Automatická detekcia nečistôt</th><td>Áno, Dirt Detect</td></tr><tr><th>Typ batérie</th><td>Lítium-iónová, 8 článkov</td></tr><tr><th>Kapacita batérie</th><td>2 200 mAh</td></tr><tr><th>Maximálna doba prevádzky</th><td>70 min</td></tr><tr><th>Plocha na upratovanie</th><td>Viac ako 230 m²</td></tr><tr><th>Hlučnosť</th><td>59 dB</td></tr><tr><th>Objem nádoby na prach</th><td>650 ml</td></tr><tr><th>Objem nádrže na vodu</th><td>230 ml</td></tr><tr><th>Funkcia mopovania</th><td>Áno</td></tr><tr><th>Filtračný systém</th><td>6-stupňový s filtrom HEPA</td></tr><tr><th>Účinnosť filtrácie</th><td>Až 99,99 % častíc s veľkosťou už od 0,3 µm</td></tr><tr><th>Dosah kefy pod nábytok pri ohnutí rúrky</th><td>65 cm</td></tr><tr><th>Rozsah ohybu kĺbu</th><td>Až 180°</td></tr><tr><th>Osvetlenie kefy</th><td>Áno, zelené</td></tr><tr><th>Systém zabraňujúci zamotávaniu vlasov</th><td>Áno</td></tr><tr><th>Displej</th><td>Áno</td></tr><tr><th>Stojí samostatne vo zvislej polohe</th><td>Áno</td></tr><tr><th>Vyberateľná batéria</th><td>Áno</td></tr>
+</tbody>
+</table>
+</div>
+<p>Ďalšie produkty nájdete v kategórii <a href="/vysavace/">Vysávače</a>.</p>]]></DESCRIPTION>
+<MANUFACTURER><![CDATA[PROSCENIC]]></MANUFACTURER>
+<WARRANTY>24</WARRANTY>
+<ITEM_TYPE>product</ITEM_TYPE>
+<UNIT>ks</UNIT>
+<CODE>098715</CODE>
+<EAN>6924843235655</EAN>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače]]></CATEGORY>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň]]></CATEGORY>
+</CATEGORIES>
+<IMAGES>
+  <IMAGE description="Vysávač s vertikálnou konštrukciou PROSCENIC P20 - obrázok 1">https://b2b.innpro.sk/hpeciai/71d4756fa4bef10becee816ff46a8ac1/68187_1_5.webp</IMAGE>
+  <IMAGE description="Vysávač s vertikálnou konštrukciou PROSCENIC P20 - obrázok 2">https://b2b.innpro.sk/hpeciai/2c40391b89a9a70c8c8f7bc557593859/68187_2_5.webp</IMAGE>
+</IMAGES>
+<TEXT_PROPERTIES>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Značka]]></NAME>
+    <VALUE><![CDATA[PROSCENIC]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Maximálny sací výkon]]></NAME>
+    <VALUE><![CDATA[70 000 Pa]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Prevádzkové režimy]]></NAME>
+    <VALUE><![CDATA[Podlaha (30 000 Pa), Koberec (50 000 Pa), Turbo (70 000 Pa)]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Automatická detekcia nečistôt]]></NAME>
+    <VALUE><![CDATA[Áno, Dirt Detect]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Typ batérie]]></NAME>
+    <VALUE><![CDATA[Lítium-iónová, 8 článkov]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Kapacita batérie]]></NAME>
+    <VALUE><![CDATA[2 200 mAh]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Maximálna doba prevádzky]]></NAME>
+    <VALUE><![CDATA[70 min]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Plocha na upratovanie]]></NAME>
+    <VALUE><![CDATA[Viac ako 230 m²]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Hlučnosť]]></NAME>
+    <VALUE><![CDATA[59 dB]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Objem nádoby na prach]]></NAME>
+    <VALUE><![CDATA[650 ml]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Objem nádrže na vodu]]></NAME>
+    <VALUE><![CDATA[230 ml]]></VALUE>
+  </TEXT_PROPERTY>
+  <TEXT_PROPERTY>
+    <NAME><![CDATA[Záruka]]></NAME>
+    <VALUE><![CDATA[24 mesiacov]]></VALUE>
+  </TEXT_PROPERTY>
+</TEXT_PROPERTIES>
+<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
+<VISIBLE>1</VISIBLE>
+<VISIBILITY>visible</VISIBILITY>
+<LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
+<CURRENCY>EUR</CURRENCY>
+<PRICE_VAT>148.00</PRICE_VAT>
+<PURCHASE_PRICE>104.69</PURCHASE_PRICE>
+<PURCHASE_VAT>23</PURCHASE_VAT>
+<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
+<SEO_TITLE><![CDATA[Vysávač s vertikálnou konštrukciou PROSCENIC P20 | premiumstore.sk]]></SEO_TITLE>
+<META_DESCRIPTION><![CDATA[Vysávač s vertikálnou konštrukciou PROSCENIC P20. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
+</SHOPITEM>
+<SHOPITEM>
 <NAME><![CDATA[EJEAS E1PRO Bluetooth Helmet Mounted Headphone]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[EJEAS E1PRO Bluetooth Helmet Mounted Headphone The EJEAS E1PRO is the ideal choice for motorcyclists who want reliable communication without sacrificing riding comfort and safety. Equipped with…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>EJEAS E1PRO Bluetooth Helmet Mounted Headphone</h3>
@@ -614600,10 +615051,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>34.00</PRICE_VAT>
 <PURCHASE_PRICE>24.17</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -624280,7 +624733,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>Meross MRS200MA-EU – Wi-Fi navíjací mechanizmus na rolety</SEO_TITLE><META_DESCRIPTION>Inteligentný navíjací mechanizmus Meross MRS200MA-EU na rolety s Wi-Fi. Overte si kompatibilitu, napájanie a podmienky montáže.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>087765</CODE>
     <EAN>6942349202094</EAN>
@@ -624520,6 +624973,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>088153</CODE>
+    <EAN>6977328062291</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>088158</CODE>
     <EAN>6978515252679</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -624539,7 +624999,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>MINIS FORUM X1 Pro-370 – mini PC s Ryzen AI 9 HX370</SEO_TITLE><META_DESCRIPTION>MINIS FORUM X1 Pro-370 s Ryzen AI 9 HX370 v základnej zostave. Overte si presnú konfiguráciu, možnosti rozšírenia a dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>088360</CODE>
     <EAN>4897118837217</EAN>
