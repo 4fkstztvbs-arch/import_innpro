@@ -1,0 +1,47 @@
+{
+  "datum": "2026-12-31",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261231-obsah-davka9",
+  "zhrnutie": "Preklad parametrov a českého krátkeho popisu: HMS YM10 (AT_ABL-17-44-220), HMS MGS01 (AT_ABL-17-44-285).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-44-220",
+      "guid": "9f44c2c0-c12a-11f1-9b33-bc2411833e01",
+      "model": "HMS YM10",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "shortDescription": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-44-285",
+      "guid": "cdf2cabc-9d04-11f1-8321-bc2411833e01",
+      "model": "HMS Premium MGS01",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "shortDescription": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    }
+  ]
+}
