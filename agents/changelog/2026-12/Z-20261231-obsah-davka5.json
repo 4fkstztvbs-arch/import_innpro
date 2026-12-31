@@ -1,0 +1,47 @@
+{
+  "datum": "2026-12-31",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20261231-obsah-davka5",
+  "zhrnutie": "Preklad parametrov a českého krátkeho popisu: HMS DD501 (AT_ABL-17-45-059), HMS ONK01 (AT_ABL-17-47-319).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-45-059",
+      "guid": "717c307e-b173-11f1-b9cc-bc2411833e01",
+      "model": "HMS DD501",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "Materiál „ocel, PP, pěna“, Opěrné body, Trieda „není určené ke komerčnímu“; krátky popis česky",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "shortDescription": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-47-319",
+      "guid": "febec842-c385-11f1-a629-bc2411833e01",
+      "model": "HMS ONK01",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "Řemínek, Počet vyjímatelných závaží, Zapínání, Trieda česky; krátky popis česky",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "shortDescription": {
+          "pred": "český krátky popis",
+          "po": "slovenský krátky popis"
+        }
+      }
+    }
+  ]
+}
