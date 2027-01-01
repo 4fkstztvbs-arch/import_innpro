@@ -1,0 +1,27 @@
+{
+  "datum": "2027-01-01",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270101-obsah-davka6",
+  "zhrnutie": "Preklad českých parametrov: Sonos Move biely (MOVE1EU1); odstránené nezmyselné parametre z feedu (typ pohonu, 3D/AR podpora, dĺžka kábla), opravené označenia zosilňovača a reproduktorov.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "MOVE1EU1",
+      "guid": "0f54ac8e-94c5-11f1-9d28-bc2411afdf74",
+      "model": "Sonos Move biely",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        }
+      }
+    }
+  ]
+}
