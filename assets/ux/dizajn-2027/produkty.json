@@ -163,7 +163,7 @@
    "foto": "prosinus1000",
    "cena": 228.5,
    "povodna": null,
-   "skladom": true,
+   "skladom": false,
    "kod": "AT_VB-URZ3406-LFP4"
   },
   "prosinus800": {
@@ -350,7 +350,7 @@
    "nazov": "Digitálny multimeter UNI-T UT15B MAX",
    "url": "/digitalny-multimeter-uni-t-true-rms-ut15b-max/",
    "foto": "ut15b",
-   "cena": 68,
+   "cena": 71,
    "povodna": null,
    "skladom": true,
    "kod": "084836"
@@ -446,5 +446,5 @@
    "kod": "SOL_KP05"
   }
  },
- "aktualizovane": "2026-12-31T17:23:46.572Z"
+ "aktualizovane": "2027-01-01T07:19:05.318Z"
 }
