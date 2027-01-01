@@ -35,10 +35,10 @@ Skupiny nie sú náhodné; testové mali v základe viac zobrazení, preto porov
 
 Vyhodnotené 1. 1. 2027 na požiadavku koordinátora, z dostupných dát Search Console (filter AI funkcií), skoro pred plánovaným termínom. Údaje siahajú do 29. 12. 2026.
 
-- Skutočne zmenené testové stránky: 17 (nie 40). Zvyšné stránky v súbore skupín sú bez zmeny a v tomto vyhodnotení nie sú. Kontrolných párov: 17.
-- Východisko (28 dní do 16. 12.): AI CTR testových cca 14,6 %, kontrolných cca 17,5 %.
-- Po zmene (17. až 29. 12., 13 dní): AI CTR testových cca 17,8 % (+3,2 percentuálneho bodu), kontrolných cca 27,3 % (+9,8 pb).
-- Rozdiel v zmene: test o cca 6,6 pb horšie než kontrola. Zlepšenie popisu sa tak nepreukázalo.
-- Zobrazenia AI na deň klesli v oboch skupinách (testové cca o 38 %, kontrolné cca o 75 %). Je to skôr celkový pokles viditeľnosti než účinok zmeny.
+- Zmenené testové stránky: 40 (17 z prvej dávky 16. 12. a 23 z rozšírenia 16. 12. večer, podľa changelogu Z-20261216-obsah-davka1 až 7). Kontrolných párov: 40.
+- Východisko (28 dní do 16. 12.; rozšírenie 28 dní do 15. 12.): AI CTR testových cca 15,9 %, kontrolných cca 16,7 %.
+- Po zmene (17. až 29. 12., 13 dní): AI CTR testových cca 17,8 % (+1,9 percentuálneho bodu), kontrolných cca 16,7 % (0 pb).
+- Rozdiel v zmene: test cca o 1,9 pb lepší než kontrola. Nie je to preukázané.
+- Zobrazenia AI na deň: testové cca o 41 % menej, kontrolné cca o 43 % viac. Ide o presun zobrazení, nie o výsledok zmeny.
 
-Záver: nerozhodne. Vzorka je príliš malá (desiatky zobrazení v oboch skupinách za 13 dní), a od 24. 12. 19:17 sa na eshope zmenil dizajn, takže sa na obe skupiny navrstvil ďalší vplyv. Návrh: test nezrušiť ani nerozširovať. Po stabilizácii od cca 20. 1. 2027 ho zopakovať na väčšom počte stránok (aspoň 15 na skupinu) a doplniť GA4 návštevy z ChatGPT, ktoré sme v tomto vyhodnotení nekontrolovali. Číselné detaily sú v súkromnom súbore /mnt/project-files/eshop-agents/experiments-ai-styl-vyhodnotenie-2027-01-01.md.
+Záver: nerozhodne. Vzorka je malá (desiatky zobrazení v oboch skupinách za 13 dní). Dáta AI sú z top 1000 stránok podľa kliknutí, takže stránky bez záznamu sú počítané ako nula. Od 24. 12. 19:17 sa na eshope zmenil dizajn, takže sa na obe skupiny navrstvil ďalší vplyv. Návrh: test nezrušiť ani nerozširovať. Po stabilizácii od cca 20. 1. 2027 ho zopakovať na väčšom počte stránok (aspoň 15 na skupinu) a doplniť GA4 návštevy z ChatGPT, ktoré sme v tomto vyhodnotení nekontrolovali. Číselné detaily sú v súkromnom súbore /mnt/project-files/eshop-agents/experiments-ai-styl-vyhodnotenie-2027-01-01.md.
