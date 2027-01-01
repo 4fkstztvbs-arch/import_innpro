@@ -1,6 +1,6 @@
 # Kategórie mimo nášho stromu
 
-Kontrola z 2026-12-31 12:46 UTC, proti `data/known-categories.json` (586 kategórií).
+Kontrola z 2027-01-01 13:16 UTC, proti `data/known-categories.json` (586 kategórií).
 
 Žiadna **nová** oproti základnej čiare — nižšie uvedené sú už známe.
 
