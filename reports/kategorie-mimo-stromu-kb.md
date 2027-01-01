@@ -1,5 +1,5 @@
 # Kategórie mimo stromu — kb
 
-Kontrola z 2027-01-01 00:17 UTC.
+Kontrola z 2027-01-01 00:26 UTC.
 
 Žiadne — všetky kategórie v tomto feede existujú v našom strome.
