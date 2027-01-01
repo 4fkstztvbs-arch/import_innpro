@@ -1,0 +1,31 @@
+{
+  "datum": "2027-01-01",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270101-obsah-davka1",
+  "zhrnutie": "Preklad českých parametrov a xmlFeedName: držiak Sonos Era 100 čierny (E10MTWW1BLK).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "E10MTWW1BLK",
+      "guid": "0c88d4ee-94c5-11f1-baa6-bc2411afdf74",
+      "model": "Nástenný držiak Sonos Era 100 čierny",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "xmlFeedName": {
+          "pred": "Sonos Era 100 Wall Mount - černá",
+          "po": "Sonos Era 100 nástenný držiak – čierny"
+        }
+      }
+    }
+  ]
+}
