@@ -1,0 +1,31 @@
+{
+  "datum": "2027-01-01",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270101-obsah-davka10",
+  "zhrnutie": "Preklad českých parametrov a oprava meta popisu (IP67): Sonos Roam SL čierny (RMSL1R21BLK); odstránené neoverené parametre NFC, dĺžka kábla a duplicitná výdrž.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "RMSL1R21BLK",
+      "guid": "0f8cdd7a-94c5-11f1-b8c2-bc2411afdf74",
+      "model": "Sonos Roam SL čierny",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "metaDescription": {
+          "pred": "odolnosť IP56",
+          "po": "odolnosť IP67"
+        }
+      }
+    }
+  ]
+}
