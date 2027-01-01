@@ -72,7 +72,7 @@
   "TV, audio, video a foto technika > Antény a satelity > LNB konvertory": 2
  },
  "Druhy > ANTÉNY  SATELITY > LNB konvertory > Quad 4 TV": {
-  "TV, audio, video a foto technika > Antény a satelity > LNB konvertory": 7
+  "TV, audio, video a foto technika > Antény a satelity > LNB konvertory": 8
  },
  "Druhy > ANTÉNY  SATELITY > LNB konvertory > Quattro (H/V)": {
   "TV, audio, video a foto technika > Antény a satelity > LNB konvertory": 6
@@ -525,7 +525,7 @@
   "Auto-moto > Autožiarovky a osvetlenie": 41
  },
  "Druhy > AUTO MOTO > Vybavení auta > Cestovní doplňky": {
-  "Auto-moto > Príslušenstvo do auta > Cestovné doplnky": 95
+  "Auto-moto > Príslušenstvo do auta > Cestovné doplnky": 94
  },
  "Druhy > AUTO MOTO > Vybavení auta > Clony a roletky": {
   "Auto-moto > Príslušenstvo do auta > Clony, roletky a poistky": 25
@@ -2916,7 +2916,7 @@
   "Energia a napájanie > Záložné zdroje a UPS": 5
  },
  "Druhy > ENERGIE > Záložní zdroje a UPS > Záložní zdroje pro oběhová čerpadla": {
-  "Energia a napájanie > Záložné zdroje a UPS": 54
+  "Energia a napájanie > Záložné zdroje a UPS": 55
  },
  "Druhy > FOTOVOLTAIKA > Elektroměry > 1 fázové elektroměry": {
   "Energia a napájanie > Fotovoltaika > Elektromery pre fotovoltiku": 15
@@ -3191,6 +3191,9 @@
  "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Baterie k AKU nářadí": {
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 1
  },
+ "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Brusky": {
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 1
+ },
  "Druhy > NÁŘADÍ  DÍLNA > Elektrické a AKU nářadí > Nabíječky k AKU nářadí": {
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Tavné lepiace pištole": 1
  },
@@ -3321,7 +3324,7 @@
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie": 4
  },
  "Druhy > NÁŘADÍ  DÍLNA > Mechanické nářadí > Nářadí pro ženy": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie": 5
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie": 4
  },
  "Druhy > NÁŘADÍ  DÍLNA > Mechanické nářadí > Nože a nůžky > Náhradní břity": {
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie": 1
@@ -3363,7 +3366,7 @@
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie > Gola sady a nástrčné hlavice": 2
  },
  "Druhy > NÁŘADÍ  DÍLNA > Mechanické nářadí > Sady nářadí": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie": 21
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie": 20
  },
  "Druhy > NÁŘADÍ  DÍLNA > Mechanické nářadí > Sešívání": {
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie": 2
@@ -3462,7 +3465,7 @@
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 1
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Ostatní": {
-  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 16
+  "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 17
  },
  "Druhy > NÁŘADÍ  DÍLNA > Nářadí pro broušení, vrtání, řezání a pilování > Pilníky": {
   "Dielňa, náradie a záhrada > Ručné a elektrické náradie > Vrtáky, brúsivo a rezacie kotúče": 4
@@ -3522,7 +3525,7 @@
   "Dielňa, náradie a záhrada > Dielenské vybavenie > Ochranné pracovné pomôcky": 34
  },
  "Druhy > NÁŘADÍ  DÍLNA > Ostatní": {
-  "Dielňa, náradie a záhrada > Dielenské vybavenie": 11
+  "Dielňa, náradie a záhrada > Dielenské vybavenie": 12
  },
  "Druhy > NÁŘADÍ  DÍLNA > PÁJECÍ TECHNIKA > Chemie pro pájení": {
   "Dielňa, náradie a záhrada > Spájkovacia technika": 7
@@ -3693,7 +3696,7 @@
   "Cestovanie, šport a outdoor > Bojové športy": 4
  },
  "Druhy > SPORT HRAČKY > Bojové sporty > Zátěžové vesty": {
-  "Cestovanie, šport a outdoor > Bojové športy": 11
+  "Cestovanie, šport a outdoor > Bojové športy": 13
  },
  "Druhy > SPORT HRAČKY > Cyklistika": {
   "Cestovanie, šport a outdoor > Cyklistika": 2
@@ -3813,10 +3816,10 @@
   "Dielňa, náradie a záhrada > Meracia technika": 2
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Činky a příslušenství > Činky jednoruční": {
-  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Činky a závažia": 49
+  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Činky a závažia": 51
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Činky a příslušenství > Činky nastavitelné": {
-  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Činky a závažia": 13
+  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Činky a závažia": 14
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Činky a příslušenství > Činky obouruční, osy": {
   "Cestovanie, šport a outdoor > Posilňovanie a fitness > Činky a závažia": 15
@@ -3855,13 +3858,13 @@
   "Cestovanie, šport a outdoor > Posilňovanie a fitness": 45
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Pomůcky na cvičení > Zátěžové vesty": {
-  "Cestovanie, šport a outdoor > Posilňovanie a fitness": 20
+  "Cestovanie, šport a outdoor > Posilňovanie a fitness": 22
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Pomůcky na cvičení > Závaží na kotníky a zápěstí": {
   "Cestovanie, šport a outdoor > Posilňovanie a fitness": 15
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Posilovací lavice": {
-  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Posilňovacie lavice a podložky": 20
+  "Cestovanie, šport a outdoor > Posilňovanie a fitness > Posilňovacie lavice a podložky": 21
  },
  "Druhy > SPORT HRAČKY > Posilování a fitness > Posilovací stroje": {
   "Cestovanie, šport a outdoor > Posilňovanie a fitness": 16
@@ -3927,7 +3930,7 @@
   "Cestovanie, šport a outdoor > Turistika a outdoor": 48
  },
  "Druhy > SPORT HRAČKY > Turistika > Cestování a outdoor": {
-  "Cestovanie, šport a outdoor > Turistika a outdoor": 32
+  "Cestovanie, šport a outdoor > Turistika a outdoor": 33
  },
  "Druhy > SPORT HRAČKY > Turistika > Chladící tašky a boxy": {
   "Cestovanie, šport a outdoor > Turistika a outdoor": 10
@@ -3948,7 +3951,7 @@
   "Cestovanie, šport a outdoor > Turistika a outdoor": 2
  },
  "Druhy > SPORT HRAČKY > Turistika > Turistické vybavení": {
-  "Cestovanie, šport a outdoor > Turistika a outdoor": 59
+  "Cestovanie, šport a outdoor > Turistika a outdoor": 61
  },
  "Druhy > SPORT HRAČKY > Turistika > Vysílačky": {
   "Cestovanie, šport a outdoor > Turistika a outdoor": 1
@@ -3960,7 +3963,7 @@
   "Cestovanie, šport a outdoor > Zdravotné a rehabilitačné pomôcky": 1
  },
  "Druhy > SPORT HRAČKY > Zdravotní potřeby > Masážní nástroje": {
-  "Cestovanie, šport a outdoor > Zdravotné a rehabilitačné pomôcky": 16
+  "Cestovanie, šport a outdoor > Zdravotné a rehabilitačné pomôcky": 15
  },
  "Druhy > SPORT HRAČKY > Zdravotní potřeby > Osoušeče rukou": {
   "Cestovanie, šport a outdoor > Zdravotné a rehabilitačné pomôcky": 1
