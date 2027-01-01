@@ -1,0 +1,43 @@
+{
+  "datum": "2027-01-01",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270101-obsah-davka3",
+  "zhrnutie": "Preklad českých parametrov: nástenné držiaky Sonos Era 300 čierne (E30MPWW1BLK; preložený aj xmlFeedName), Sonos Five čierny (FIVE1EU1BLK).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "E30MPWW1BLK",
+      "guid": "0c157b66-94c5-11f1-bbf6-bc2411afdf74",
+      "model": "Nástenné držiaky Sonos Era 300 čierne",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "xmlFeedName": {
+          "pred": "Sonos Era 300 Wall Mount Pair - černá",
+          "po": "Sonos Era 300 nástenné držiaky (pár) – čierne"
+        }
+      }
+    },
+    {
+      "typ": "produkt",
+      "kod": "FIVE1EU1BLK",
+      "guid": "0d6953fc-94c5-11f1-98df-bc2411afdf74",
+      "model": "Sonos Five čierny",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        }
+      }
+    }
+  ]
+}
