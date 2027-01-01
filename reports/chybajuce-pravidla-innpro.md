@@ -1,6 +1,6 @@
 # Chýbajúce pravidlá zaradenia — innpro
 
-Kontrola z 2026-12-31 21:39 UTC.
+Kontrola z 2027-01-01 00:51 UTC.
 
 **12 ciest bez pravidla, 32 produktov bez kategórie.**
 

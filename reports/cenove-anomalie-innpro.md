@@ -1,4 +1,4 @@
-# Cenové anomálie vynechané z feedu — innpro — 2026-12-31
+# Cenové anomálie vynechané z feedu — innpro — 2027-01-01
 
 Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede dodávateľa, nie skutočná zmena ceny. Treba ručne overiť a prípadne opraviť/vylúčiť natrvalo.
 
@@ -180,33 +180,33 @@ Tieto produkty boli vynechané z tohto importu — pravdepodobne chyba vo feede 
 | 096547 | 5905156114951 | Inšpekčná kamera INSKAM S23 s dvojitým objektívom 6 mm | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096549 | 5905156114968 | Inšpekčná kamera s displejom INSKAM G10 8 mm, 5 m, s dvojitým objektívom | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096560 | 5905156114999 | Inšpekčná kamera INSKAM S23 s dvojitým objektívom 8,5 mm | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096730 | 6978414651849 | Magnetic keyboard AKKO RAY68-HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096731 | 6978414651856 | Magnetic keyboard AKKO RAY68-HE (pink) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096732 | 6978414651962 | Magnetic keyboard AKKO RAY68-HE (purple) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096733 | 6978414651979 | Magnetic keyboard AKKO RAY68-HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096734 | 6978414651986 | Magnetic keyboard AKKO RAY68-HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096735 | 6978414651993 | Magnetic keyboard AKKO RAY68-HE (green) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096730 | 6978414651849 | Magnetická klávesnica AKKO RAY68-HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096731 | 6978414651856 | Magnetická klávesnica AKKO RAY68-HE (ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096732 | 6978414651962 | Magnetická klávesnica AKKO RAY68-HE (fialová) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096733 | 6978414651979 | Magnetická klávesnica AKKO RAY68-HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096734 | 6978414651986 | Magnetická klávesnica AKKO RAY68-HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096735 | 6978414651993 | Magnetická klávesnica AKKO RAY68-HE (zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096736 | 6978414657735 | Wireless keyboard AKKO MOD68-TMR 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096738 | 6978414659524 | Magnetic keyboard AKKO MOD68-HE The Legend of Hei (white-green) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096738 | 6978414659524 | Magnetická klávesnica AKKO MOD68-HE The Legend of Hei (bielo-zelená) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096739 | 6927388500578 | mechanical keyboard AKKO 5075 V5-HE RSG RGB 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096816 | 6978414651405 | Magnetic keyboard AKKO MOD007 V5 HE (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096817 | 6978414659098 | Magnetic keyboard AKKO MOD007 V5 HE (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096742 | 6978414654581 | Wireless keyboard AKKO 5087 V5-TMR (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096743 | 6978414659494 | Wireless keyboard AKKO 5087 V5-TMR (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096744 | 6925758630528 | Wireless keyboard AKKO MU01 Mountain Seclusion 2.4G+BT (brown) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096745 | 6978414651207 | Wireless Keyboard AKKO Air 01 Cloud Switch (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096746 | 6978414653058 | Wireless Keyboard AKKO Air 01 drift switch (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096747 | 6978414653065 | Wireless Keyboard AKKO Air 01 Summer switch (white) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096749 | 6978414653027 | Wireless Keyboard AKKO Air 01 Cloud Switch (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096750 | 6978414652976 | Wireless Keyboard AKKO Air 01 drift switch (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096751 | 6978414654369 | Wireless keyboard AKKO Air 01 2.4G+BT (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096752 | 6978414653041 | Wireless Keyboard AKKO Air 01 Winter Switch (gray) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096754 | 6978414653591 | Mechanical Keyboard AKKO 3108 V3 (gold) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096755 | 6978414653607 | Mechanical keyboard AKKO 3108 V3 Glacier (white-blue) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096756 | 6978414653584 | Mechanical keyboard AKKO 3108 V3 Prunus Lannesiana (white-pink) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096758 | 6975351385950 | Wireless keyboard AKKO MonsGeek FUN60 Pro-ST 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096762 | 6975351386049 | Wireless keyboard AKKO MonsGeek FUN60 Ultra-ST (black) | nulová/neplatná cena |  | 0.00 € |  |  |
-| 096765 | 6975351386834 | Wireless keyboard AKKO MonsGeek M1 V5 HE 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096816 | 6978414651405 | Magnetická klávesnica AKKO MOD007 V5 HE (hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096817 | 6978414659098 | Magnetická klávesnica AKKO MOD007 V5 HE (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096742 | 6978414654581 | Bezdrôtová klávesnica AKKO 5087 V5-TMR (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096743 | 6978414659494 | Bezdrôtová klávesnica AKKO 5087 V5-TMR (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096744 | 6925758630528 | Bezdrôtová klávesnica AKKO MU01 Mountain Seclusion 2.4G+BT (hnedá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096745 | 6978414651207 | Bezdrôtová klávesnica AKKO Air 01 Cloud Switch (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096746 | 6978414653058 | Bezdrôtová klávesnica AKKO Air 01 s driftovým spínačom (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096747 | 6978414653065 | Bezdrôtová klávesnica AKKO Air 01 so spínačmi Summer (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096749 | 6978414653027 | Bezdrôtová klávesnica AKKO Air 01 Cloud Switch (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096750 | 6978414652976 | Bezdrôtová klávesnica AKKO Air 01 s prepínačom typu „drift“ (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096751 | 6978414654369 | Bezdrôtová klávesnica AKKO Air 01 2,4 G+BT (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096752 | 6978414653041 | Bezdrôtová klávesnica AKKO Air 01 Winter Switch (sivá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096754 | 6978414653591 | Mechanická klávesnica AKKO 3108 V3 (zlatá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096755 | 6978414653607 | Mechanická klávesnica AKKO 3108 V3 Glacier (bielo-modrá) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096756 | 6978414653584 | Mechanická klávesnica AKKO 3108 V3 Prunus Lannesiana (bielo-ružová) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096758 | 6975351385950 | Bezdrôtová klávesnica AKKO MonsGeek FUN60 Pro-ST 2.4G+BT (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096762 | 6975351386049 | Bezdrôtová klávesnica AKKO MonsGeek FUN60 Ultra-ST (čierna) | nulová/neplatná cena |  | 0.00 € |  |  |
+| 096765 | 6975351386834 | Bezdrôtová klávesnica AKKO MonsGeek M1 V5 HE 2.4G+BT (biela) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096767 | 6975351386940 | Wireless keyboard AKKO MonsGeek M3 V5 HE 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096768 | 6975351386957 | Wireless keyboard AKKO MonsGeek M3 V5 HE 2.4G+BT (white) | nulová/neplatná cena |  | 0.00 € |  |  |
 | 096769 | 6975351386889 | Wireless keyboard AKKO MonsGeek M2 V5 HE RGB 2.4G+BT (black) | nulová/neplatná cena |  | 0.00 € |  |  |

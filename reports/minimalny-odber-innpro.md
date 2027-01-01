@@ -1,13 +1,13 @@
 # Minimálny odber — InnPro
 
-Kontrola z 2026-12-31 21:39 UTC.
+Kontrola z 2027-01-01 00:51 UTC.
 
-InnPro pri **360** produktoch uvádza minimálny odber väčší než 1 kus.
+InnPro pri **362** produktoch uvádza minimálny odber väčší než 1 kus.
 Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 
 | Kód | Produkt | Maloobchodné | Veľkoobchodné |
 |---|---|---:|---:|
-| `016534` | Baseus Grain nabíjačka do auta 2x USB 5V 3,1A (čierna) | — | 5 |
+| `016534` | Baseus Grain nabíjačka do auta 2x USB 5V 3,1A (čierna) | — | 4 |
 | `016562` | Baseus Yiven Lightning kábel 180 cm 2A (červený) | — | 5 |
 | `018159` | Baseus Cafule USB Lightning kábel 1,5 A 2 m (sivý+čierny) | — | 5 |
 | `018671` | Čiapka Puluz s držiakom pre športovú kameru (DJI, GoPro, Ins | — | 5 |
@@ -16,6 +16,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `019497` | Čelenka Puluz s držiakom športovej kamery (napr. Osmo Action | — | 5 |
 | `019499` | Držiak J-Hook Puluz pre športové kamery (DJI, GoPro, Insta36 | — | 5 |
 | `019505` | Skladacie mäkké svetlo s bleskom Puluz PU5120 20cm | — | 5 |
+| `019506` | Fotoblesk Puluz 5w1 + puzdro | — | 5 |
 | `020113` | Baseus Cafule USB Lightning kábel 2,4 A 1 m (červený+čierny) | — | 5 |
 | `020305` | Držiak na popruh 360° RUIGPRO pre DJI Osmo Action | — | 5 |
 | `022733` | LED panel Puluz 60 cm, 30 W, 1690 lumenov pre stan bez tieňo | — | 5 |
@@ -164,6 +165,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `071867` | Sunnylife protective case for 3 batteries for DJI Neo | — | 5 |
 | `071892` | Sunnylife overlay for DJI Neo | — | 5 |
 | `071893` | Sunnylife tempered glass for DJI Action 5 Pro | — | 5 |
+| `072407` | Puzdro Vention KUHB0-20 pre iPhone 16 Plus MagSafe (čierne) | — | 5 |
 | `072565` | Etui Vention KUHM0-40 pre iPhone 16 Pro Max MagSafe (Záložný | — | 5 |
 | `069348` | Decorative cover / cap for T5 SONOFF Cartoon 1C touch switch | — | 5 |
 | `069349` | Decorative cover / cap for T5 SONOFF Cartoon 2C touch switch | — | 5 |
@@ -208,7 +210,6 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `080532` | Niimbot T50*70-110 tepelné nálepky (biele) | — | 5 |
 | `080533` | Niimbot T100*100-75 tepelné nálepky (biele) | — | 5 |
 | `080658` | Tvrdené sklo puluz DJI Osmo 360 (číre) | — | 5 |
-| `080661` | PULUZ DJI Osmo 360 silikónový stojan (čierny) | — | 5 |
 | `080663` | Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý) | — | 2 |
 | `080664` | PULUZ silikónový kryt objektívu DJI Osmo 360 (čierny) | — | 5 |
 | `080679` | Telesin DJI Osmo 360 sada ochranných skiel | — | 5 |
@@ -316,6 +317,7 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `088983` | HTVRONT škrabka na vinyl | — | 5 |
 | `087006` | Filter MOVA pre zberný box na prach Z60 Ultra Roller | — | 5 |
 | `087007` | Filter MOVA pre modely V50, P50 a MOBIUS | — | 5 |
+| `087022` | Filter MOVA pre S4 Detect | — | 5 |
 | `087023` | Filter MOVA pre modely M10/M10Pro/M10Station/K20/K20Pro/M50 | — | 5 |
 | `087027` | Filter MOVA pre stanicu G70 | — | 5 |
 | `087997` | Hlavná kefa pre modely MOVA P10 Ultra/E30 Ultra/S10/S10 Plus | — | 5 |
