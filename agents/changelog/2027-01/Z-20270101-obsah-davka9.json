@@ -1,0 +1,31 @@
+{
+  "datum": "2027-01-01",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270101-obsah-davka9",
+  "zhrnutie": "Preklad českých parametrov a oprava meta popisu (IP67 namiesto IP56): Sonos Roam 2 olivový (ROAM2R21OGRN); farba v parametroch upravená z výpisu všetkých farieb na olivovú.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "ROAM2R21OGRN",
+      "guid": "0e99eb56-94c5-11f1-a3e0-bc2411afdf74",
+      "model": "Sonos Roam 2 olivový",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "metaDescription": {
+          "pred": "odolnosť IP56",
+          "po": "odolnosť IP67"
+        }
+      }
+    }
+  ]
+}
