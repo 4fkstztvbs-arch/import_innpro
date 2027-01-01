@@ -9121,6 +9121,7 @@ ABS
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -48080,6 +48081,7 @@ Počet kusov
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.37</WEIGHT></LOGISTIC>
@@ -86484,10 +86486,12 @@ Hmotnosť
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>48.90</PRICE_VAT>
 <PURCHASE_PRICE>34.58</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -107272,6 +107276,7 @@ Niimbot D110/D11
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -117881,10 +117886,12 @@ Dancing Circle
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.60</PRICE_VAT>
 <PURCHASE_PRICE>2.53</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -123863,6 +123870,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -123963,6 +123971,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
@@ -128716,6 +128725,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.19</WEIGHT></LOGISTIC>
@@ -152150,14 +152160,14 @@ Obsah balenia:
 </tbody>
 </table>
 </div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace/">Kuchynské roboty a krájače</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace-mixery-a-slahace/">Mixéry a šľahače</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[amzchef]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>069813</CODE>
 <EAN>0798038994353</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Mixéry a šľahače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
 <IMAGES>
   <IMAGE description="Šálkový mixér AMZCHEF ZM5003-GA (sivý)">https://b2b.innpro.sk/hpeciai/237d60397f393b52a57322fa10c3cce4/46534_1.jpg</IMAGE>
 </IMAGES>
@@ -161051,6 +161061,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -169803,6 +169814,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -170468,14 +170480,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73561_48996_pol_6132b894596c1c6844bb93bfeadf6feb" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/tasky-a-kufre-pre-drony/">Tašky a kufre pre drony</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ochranne-skla-a-folie-pre-kamery/">Ochranné sklá a fólie pre kamery</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>073522</CODE>
 <EAN>5907085523224</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Skladovacie vrecko Sunnylife DJI NEO">https://b2b.innpro.sk/hpeciai/6b6d25ced5585c70114bf3eee2764d0d/48996_1.jpg</IMAGE>
@@ -178767,94 +178779,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Elektrický obojok proti kôrovcom Rojeco 1000m PD529 (čierny). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Dávkovač Rojeco 3L WiFi verzia Smart Feed (biely)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Inteligentný dávkovač krmiva pre domáce zvieratá Rojeco s objemom 3 l a WiFi (biely) Dávkovač krmiva Rojeco vám umožňuje presne spravovať porcie jedla vášho domáceho maznáčika z aplikácie alebo…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Inteligentný dávkovač krmiva pre domáce zvieratá Rojeco s objemom 3 l a WiFi (biely)</h3>
-<p>Dávkovač krmiva Rojeco vám umožňuje presne spravovať porcie jedla vášho domáceho maznáčika z aplikácie alebo zabudovaného panela. Vďaka pokročilým funkciám, ako sú personalizované nastavenia jedla a systém dvojitého napájania, poskytuje pohodlie a pokoj pre majiteľa aj jeho domáceho miláčika. Dávkovač je vhodný pre 2-10 mm suchého krmiva.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12336/14676/5.jpg"/>
-</p><h3>Personalizované nastavenia jedál</h3>
-<p>Dávkovač Rojeco umožňuje naplánovať až 10 jedál denne s maximálnym počtom 40 porcií na jedno jedlo. Všetky nastavenia sú prístupné z aplikácie alebo na zabudovanom paneli. To znamená, že sa nemusíte obávať neskorého podávania jedál ani pri nabitom programe.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12336/14676/4.jpg"/>
-</p><h3>Duálny bezpečnostný systém</h3>
-<p>Zariadenie je vybavené dvojitým zabezpečovacím mechanizmom, ktorý udrží jedlo dlhšie čerstvé. Použitie vysúšadla navyše chráni potraviny pred vlhkosťou, čo zaručuje ich chuť a výživovú hodnotu.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12336/14676/8.jpg"/>
-</p><h3>Personalizovaná hlasová správa</h3>
-<p>Rojeco vám dáva možnosť nahrať 10-sekundovú hlasovú správu, ktorou privoláte svojho domáceho miláčika na jedlo. Vďaka tomu váš domáci miláčik pocíti vašu prítomnosť, aj keď ste mimo domova, a časy jedla sa tak stanú príjemnejšími a menej stresujúcimi.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12336/14676/9.jpg"/>
-</p><h3>Veľká kapacita a jednoduché čistenie</h3>
-<p>Trojlitrová nádržka na krmivo vystačí až na 15 dní kŕmenia, takže dávkovač je ideálnou voľbou na kratšie cesty. Všetky komponenty (okrem základne) sa navyše dajú ľahko vybrať a umyť, vďaka čomu zostane dávkovač dokonale čistý.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12336/14676/3.jpg"/>
-</p><h3>Bezpečnosť a spoľahlivosť</h3>
-<p>Rojeco má duálny systém napájania - funguje na elektrinu aj na batérie, čo chráni pred výpadkami prúdu. Zabudovaný systém proti zablokovaniu zabraňuje zaseknutiu potravín, vďaka čomu je proces podávania hladký a spoľahlivý.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12336/14676/2.jpg"/>
-</p>
-<h3>Súčasťou balenia je</h3>
-<ul class="list-disc pl-5"><li>dávkovač</li><li>kryt dávkovača</li><li>zásobník na krmivo</li><li>miska na jedlo z nehrdzavejúcej ocele</li><li>stojan na misku</li><li>USB kábel</li><li>napájací adaptér</li><li>prostriedok na pohlcovanie vlhkosti</li><li>užívateľská príručka</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Rojeco</td></tr><tr><th>Model</th><td>RWSQXBWFO-3L</td></tr><tr><th>Farba</th><td>biela</td></tr><tr><th>Vstupné napätie</th><td>AC 100-240 V 50/60 Hz</td></tr><tr><th>Výstupné napätie</th><td>DC 5V</td></tr><tr><th>Napájanie</th><td>Sieť / D x3 batérie (nie sú súčasťou dodávky)</td></tr><tr><th>Rozmery</th><td>27,5 x 30 x 16,7 cm</td></tr><tr><th>Materiál</th><td>ABS</td></tr><tr><th>Dĺžka kábla</th><td>1.5 m</td></tr><tr><th>Kapacita</th><td>3 l</td></tr><tr><th>Wi-Fi</th><td>2.4G</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73817_49664_pol_c3579f0dfc620c82da73d675c18551a3" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/misky-a-davkovace-krmiva/">Misky a dávkovače krmiva</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Rojeco]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>074237</CODE>
-<EAN>6975116295203</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Chovateľské potreby > Misky a dávkovače krmiva]]></CATEGORY>
-  <CATEGORY><![CDATA[Chovateľské potreby]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Dávkovač Rojeco 3L WiFi verzia Smart Feed (biely)">https://b2b.innpro.sk/hpeciai/f29a07e02365e6e255a42b6605fa884e/49664_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ napájania]]></NAME>
-    <VALUE><![CDATA[Batériové]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kategória]]></NAME>
-    <VALUE><![CDATA[Dávkovače]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Aplikácia na ovládanie]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ potravy]]></NAME>
-    <VALUE><![CDATA[Suchá]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Napájanie]]></NAME>
-    <VALUE><![CDATA[Batériové]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.47</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>37.00</PRICE_VAT>
-<PURCHASE_PRICE>26.18</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Dávkovač Rojeco 3L WiFi verzia Smart Feed (biely) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Dávkovač Rojeco 3L WiFi verzia Smart Feed (biely): moc zasilacza Bateriové, kategória Dávkovače, aplikácia na ovládanie Áno. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Oneisall súprava na strihanie domácich zvierat 4 v 1 FC10]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Súprava na strihanie domácich zvierat Oneisall 4 v 1 FC10 Súprava na strihanie domácich zvierat Oneisall 4 v 1 FC10 je ideálnym riešením pre majiteľov domácich zvierat, ktorí sa chcú sami postarať o…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Súprava na strihanie domácich zvierat Oneisall 4 v 1 FC10</h3>
@@ -184875,95 +184799,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Mikrofón Maono PD200XS (biely) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Mikrofón Maono PD200XS (biely): bezdrôtový Nie, typ mikrofónu Dynamický, smerovosť Kardionalny. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Mikrofón Maono DGM20S (biely)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Mikrofón Maono DGM20S (biely) Maono DGM20S je USB kondenzátorový mikrofón určený pre hráčov, streamerov a tvorcov, ktorí chcú dosiahnuť jasný a čistý zvuk bez zložitého nastavovania. Ponúka aktívne…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Mikrofón Maono DGM20S (biely)</h3>
-<p>Maono DGM20S je USB kondenzátorový mikrofón určený pre hráčov, streamerov a tvorcov, ktorí chcú dosiahnuť jasný a čistý zvuk bez zložitého nastavovania. Ponúka aktívne potlačenie šumu, nastaviteľnú citlivosť mikrofónu, podsvietenie RGB s tromi režimami a rýchle stlmenie jedným tlačidlom. Mikrofón je kompatibilný so systémami Windows, macOS a konzolami PlayStation 4 a 5. Poznámka: výrobok nefunguje s konzolou Xbox. Dodáva sa s robustným, nastaviteľným ramenom, ktoré umožňuje pohodlné umiestnenie zariadenia na stole.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/16032/20220/7.jpg"/>
-</p><h3>Čistý zvuk</h3>
-<p>Mikrofón najlepšie sníma zvuk zo vzdialenosti 15 až 30 cm, čo umožňuje prirodzený a čistý zvuk. Kardioidná smerová charakteristika znižuje hluk v pozadí a zameriava sa na hlas používateľa, vďaka čomu je zvuk profesionálnejší.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/16032/20220/3.jpg"/>
-</p><h3>Redukcia šumu</h3>
-<p>Zabudovaný systém potlačenia šumu možno aktivovať jediným dotykom. Ľahko tak odstránite nežiaduci hluk v pozadí, čím zlepšíte zážitok z príjmu a uľahčíte komunikáciu počas streamov, hovorov alebo nahrávania.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/16032/20220/5.jpg"/>
-</p><h3>Rýchle stlmenie</h3>
-<p>Na puzdre sa nachádza tlačidlo na okamžité stlmenie mikrofónu. To je užitočné, keď potrebujete rýchlo vypnúť zvuk bez hľadania v nastaveniach programu alebo systému.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/16032/20220/2.jpg"/>
-</p><h3>Svetelné efekty</h3>
-<p>Model DGM20S ponúka podsvietenie RGB s tromi režimami: statický, dynamický gradientový a pulzujúci svetelný efekt. Takýto doplnok ovplyvňuje atmosféru na pracovnej stanici a dobre ladí so zvyškom hernej zostavy.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/16032/20220/6.jpg"/>
-</p><h3>Presné ovládanie zvuku</h3>
-<p>V spodnej časti zariadenia sa nachádza gombík, ktorý umožňuje nastaviť úroveň citlivosti mikrofónu. Konektor pre slúchadlá navyše poskytuje monitorovanie zvuku bez oneskorenia, čo uľahčuje kontrolu kvality nahrávok a komunikácie.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/16032/20220/4.jpg"/>
-</p><h3>Stabilné rameno</h3>
-<p>Súčasťou balenia je stabilné rameno s dĺžkou 2 × 33 cm a rozsahom pohybu 180°, ktoré umožňuje pohodlné umiestnenie mikrofónu do ideálnej polohy. Montážny držiak je vhodný pre stolové dosky s hrúbkou do 5 cm.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/16032/20220/1.jpg"/>
-</p>
-<h3>Dodávaný</h3>
-<ul class="list-disc pl-5"><li>Mikrofón</li><li>Pop filter</li><li>Používateľská príručka</li><li>Kábel USB-C na USB-C/USB-A</li><li>Rameno rukoväte</li><li>Držiak na rukoväť</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Maono</td></tr><tr><th>Model</th><td>DGM20S</td></tr><tr><th>Farba</th><td>Biela</td></tr><tr><th>Typ</th><td>Kardioida</td></tr><tr><th>Kompatibilita</th><td>Windows, macOS, PS5/4</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=74127_50676_pol_4a42aec47b9342e698fff608f7000675" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/herne-podlozky/">Herné podložky a mikrofóny</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Maono]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>075427</CODE>
-<EAN>6972237682868</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC > Herné podložky a mikrofóny]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Mikrofón Maono DGM20S (biely) - obrázok 1">https://b2b.innpro.sk/hpeciai/3ab2ab879c0d60fc08f35ca2bef30a40/50676_1.jpg</IMAGE>
-  <IMAGE description="Mikrofón Maono DGM20S (biely) - obrázok 2">https://b2b.innpro.sk/hpeciai/ca6f03587b9af309be0dc94bf506529e/50676_2.jpg</IMAGE>
-  <IMAGE description="Mikrofón Maono DGM20S (biely) - obrázok 3">https://b2b.innpro.sk/hpeciai/7158c3f47eeec9bfcd7ca2fa8689d138/50676_3.jpg</IMAGE>
-  <IMAGE description="Mikrofón Maono DGM20S (biely) - obrázok 4">https://b2b.innpro.sk/hpeciai/33edcf62defa513fe9558f1b5974c301/50676_4.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Bezdrôtový]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ mikrofónu]]></NAME>
-    <VALUE><![CDATA[Kondenzátorový]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Smerovosť]]></NAME>
-    <VALUE><![CDATA[Kardionalny]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.20</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>39.50</PRICE_VAT>
-<PURCHASE_PRICE>27.83</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Mikrofón Maono DGM20S (biely) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Mikrofón Maono DGM20S (biely): bezdrôtový Nie, typ mikrofónu Kondenzátorový, smerovosť Kardionalny. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Mikrofón Maono PD100X (biely)]]></NAME>
@@ -200813,6 +200648,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.01</WEIGHT></LOGISTIC>
@@ -205452,6 +205288,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -205883,85 +205720,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Bebird EarSight Plus otoskop s kamerou na čistenie… | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Bebird EarSight Plus otoskop s kamerou na čistenie uší (modrý): wyrób medyczny nie, producent wyrobu medycznego brak, zawiera baterie tak. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Stolná lampa Yeelight Jasmine (dobíjacia)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Stolná lampa Yeelight Jasmine (dobíjacia) Yeelight Jasmine je kompaktná stolná lampa, ktorá je ideálna na doma aj na cesty. Vďaka nabíjateľnej batérii s kapacitou 1200 mAh vydrží svietiť až 60 hodín…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Stolná lampa Yeelight Jasmine (dobíjacia)</h3>
-<p>Yeelight Jasmine je kompaktná stolná lampa, ktorá je ideálna na doma aj na cesty. Vďaka nabíjateľnej batérii s kapacitou 1200 mAh vydrží svietiť až 60 hodín pri najnižšej úrovni jasu. Pohodlné dotykové ovládanie a plynulé stmievanie vám umožní prispôsobiť osvetlenie akejkoľvek situácii - od práce za stolom až po večerné čítanie rozprávok dieťaťu.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/15659/19679/8.jpg"/>
-</p><h3>Ideálne na doma aj na cesty</h3>
-<p>Vďaka nízkej hmotnosti (280 g) a skladaciemu dizajnu sa lampa Yeelight Jasmine zmestí aj do príručnej batožiny. V zloženom stave má rozmery len 26 × 8,5 cm, takže bude ideálny na cesty. Dobre sa bude vynímať aj na malých písacích stoloch alebo stolíkoch.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/15659/19679/3.jpg"/>
-</p><h3>Plynule nastaviteľný jas</h3>
-<p>Lampa je vybavená dotykovým panelom na pohodlné ovládanie - jediným dotykom svetlo zapnete alebo vypnete a dlhším podržaním môžete presne nastaviť úroveň jasu. Osvetlenie si tak môžete prispôsobiť na prácu, relaxáciu alebo náladový večer!</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/15659/19679/4.jpg"/>
-</p><h3>Premyslený dizajn</h3>
-<p>Hlava otočná o 360° a otočné rameno poskytujú veľkú flexibilitu pri nastavovaní svetla. Vďaka krytu so zaoblenými hranami a povrchovej úprave soft-touch je lampa navyše bezpečná pre deti a príjemná na dotyk. Špeciálny spínač navyše zabraňuje náhodnému zapnutiu svetla a chráni batériu pred príliš rýchlym vybitím.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/15659/19679/6.jpg"/>
-</p><h3>Svetlo bezpečné pre oči</h3>
-<p>Teplota farby 5000 K poskytuje prirodzené svetlo, ktoré podporuje koncentráciu a neunavuje oči. Navyše vďaka absencii blikania a rovnomernému rozloženiu svetla je svetlo Yeelight Jasmine skvelé na čítanie a vhodné pre deti aj dospelých.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/15659/19679/2.jpg"/>
-</p><h3>Výkonná batéria a rýchle nabíjanie</h3>
-<p>Lampa Yeelight Jasmine je vybavená nabíjateľnou batériou s kapacitou 1 200 mAh, ktorá poskytuje až 60 hodín prevádzky pri minimálnom jase alebo až 6 hodín pri maximálnej intenzite svetla. Zariadenie sa nabíja prostredníctvom portu USB-C a nabíjanie trvá len približne 2 hodiny, vďaka čomu je rýchlo pripravené na ďalšie použitie.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/15659/19679/7.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Yeelight</td></tr><tr><th>Názov</th><td>Yeelight Jasmine Dobíjacia stolová lampa</td></tr><tr><th>Model</th><td>YLYTD-0039</td></tr><tr><th>Uhol natočenia hlavy</th><td>360°</td></tr><tr><th>Teplota farieb</th><td>5000 K</td></tr><tr><th>Prevádzkový čas</th><td>Až 60 h</td></tr><tr><th>Čas nabíjania</th><td>Približne 2 h</td></tr><tr><th>Nabíjací port</th><td>USB-C</td></tr><tr><th>Kapacita batérie</th><td>1200 mAh</td></tr><tr><th>Nastavenie jasu</th><td>Plynulý</td></tr><tr><th>Hmotnosť</th><td>280 g</td></tr><tr><th>Rozmery po zložení</th><td>26 x 8,5 cm</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=74733_52453_pol_5c5a702d17c3b7f591c49c617c352613" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/osvetlenie/">Osvetlenie</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[YEELIGHT]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>075542</CODE>
-<EAN>6924922259381</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Osvetlenie]]></CATEGORY>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_CATEGORY_ID>1663</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Stolná lampa Yeelight Jasmine (dobíjacia) - obrázok 1">https://b2b.innpro.sk/hpeciai/e8479ff916167291cb0428c161583953/52453_1.jpg</IMAGE>
-  <IMAGE description="Stolná lampa Yeelight Jasmine (dobíjacia) - obrázok 2">https://b2b.innpro.sk/hpeciai/b3368fcf5a5c5300f71ecdb3dfcbe872/52453_2.jpg</IMAGE>
-  <IMAGE description="Stolná lampa Yeelight Jasmine (dobíjacia) - obrázok 3">https://b2b.innpro.sk/hpeciai/224f7799f29a00b327ef546047bb8629/52453_3.jpg</IMAGE>
-  <IMAGE description="Stolná lampa Yeelight Jasmine (dobíjacia) - obrázok 4">https://b2b.innpro.sk/hpeciai/3900faacd4c25de4890a0d6b3bc62a56/52453_4.jpg</IMAGE>
-  <IMAGE description="Stolná lampa Yeelight Jasmine (dobíjacia) - obrázok 5">https://b2b.innpro.sk/hpeciai/ef83df164f3bcf99b82e6c33de076aa5/52453_5.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Vymeniteľný zdroj svetla]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pripojenie]]></NAME>
-    <VALUE><![CDATA[USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.54</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>15.00</PRICE_VAT>
-<PURCHASE_PRICE>10.75</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Stolná lampa Yeelight Jasmine (dobíjacia) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Stolná lampa Yeelight Jasmine (dobíjacia): vymeniteľný zdroj svetla Nie, pripojenie USB-C. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Nočné svetlo Yeelight Jelly 4 Plus so senzorom súmraku (zásuvka USB C)]]></NAME>
@@ -223975,6 +223733,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.26</WEIGHT></LOGISTIC>
@@ -244546,69 +244305,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Kryt nástenného spínača SONOFF E1GSL (bez N): kategória Rámy spínačov. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Rám pre trojitý prepínač Orb SONOFF EF3G]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Trojitý rámik SONOFF EF3G pre prepínač Orb Sonoff EF3G je trojitý rámik zo série Fusion, vytvorený špeciálne pre nástenné spínače Sonoff Orb. Umožňuje estetickú montáž troch modulov bez medzier vedľa…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Trojitý rámik SONOFF EF3G pre prepínač Orb</h3>
-<p>Sonoff EF3G je trojitý rámik zo série Fusion, vytvorený špeciálne pre nástenné spínače Sonoff Orb. Umožňuje estetickú montáž troch modulov bez medzier vedľa seba - v horizontálnej aj vertikálnej orientácii. Celý systém je navrhnutý pre pohodlné používanie a moderný vzhľad.</p>
-<p>
-<img alt="Biely trojitý rámik pre vypínač na modrom pozadí." border="0" src="https://assets.innpro.pl/18107/24037/6.jpg"/>
-</p><h3>Vhodný pre viacmodulové škatule</h3>
-<p>Rámček EF3G je kompatibilný s 3-kanálovými (200 mm širokými) inštalačnými krabicami, ktoré sa bežne používajú vo viacmodulových inštaláciách. Vďaka tomu je možné rýchlo a presne namontovať tri vypínače vedľa seba bez nesúladu.</p>
-<p>
-<img alt="Biely dvojitý rám pre vypínač monotónne na stene." border="0" src="https://assets.innpro.pl/18107/24037/5.jpg"/>
-</p><h3>Univerzálna montáž - horizontálne alebo vertikálne</h3>
-<p>Rámček možno namontovať v horizontálnej aj vertikálnej orientácii, čo poskytuje veľkú flexibilitu pri navrhovaní rozmiestnenia vypínačov v domácnosti alebo kancelárii. Bude ideálny napríklad nad kuchynskou linkou, vedľa postele alebo v obývacej izbe vedľa regulátora teploty.</p>
-<p>
-<img alt="Trojitý rám pre vypínač na stene. Vedľa neho na drevenom stole zelená rastlina v bielom kvetináči." border="0" src="https://assets.innpro.pl/18107/24037/2.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Sonoff</td></tr><tr><th>Model</th><td>EF3G</td></tr><tr><th>Farba</th><td>biela</td></tr><tr><th>Materiál</th><td>PC</td></tr><tr><th>Rozmery</th><td>228 x 86 mm</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=75739_54987_pol_8169eb51df9f41ff699e2cf951b3549a" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/smart-domacnost/">Smart domácnosť</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Sonoff]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>080587</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
-<EAN>6920075743326</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Smart domácnosť]]></CATEGORY>
-  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<IMAGES>
-  <IMAGE description="Rám pre trojitý prepínač Orb SONOFF EF3G - obrázok 1">https://b2b.innpro.sk/hpeciai/bd6edca3f66c1112fbee2a54a71a8ddc/54987_1.jpg</IMAGE>
-  <IMAGE description="Rám pre trojitý prepínač Orb SONOFF EF3G - obrázok 2">https://b2b.innpro.sk/hpeciai/3dfe0cb6de7654a73962eac1f70a6392/54987_2.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kategória]]></NAME>
-    <VALUE><![CDATA[Rámy spínačov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.05</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>6.20</PRICE_VAT>
-<PURCHASE_PRICE>4.40</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Rám pre trojitý prepínač Orb SONOFF EF3G | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Rám pre trojitý prepínač Orb SONOFF EF3G: kategória Rámy spínačov. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Inteligentný nástenný vypínač SONOFF MINIR4M-E Matter.]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Inteligentný nástenný vypínač SONOFF MINIR4M-E Matter SONOFF Orb-MW1 je 1-kanálový nástenný vypínač zo série Fusion, ktorý kombinuje minimalistický dizajn s plnou kompatibilitou s ekosystémom Matter.…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Inteligentný nástenný vypínač SONOFF MINIR4M-E Matter</h3>
@@ -250864,10 +250560,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>71.90</PRICE_VAT>
 <PURCHASE_PRICE>53.35</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -262052,6 +261750,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
@@ -262128,6 +261827,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -275587,10 +275287,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>1</FREE_SHIPPING>
 <PRICE_VAT>182.00</PRICE_VAT>
 <PURCHASE_PRICE>131.61</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -276371,160 +276073,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Smartring RingConn Air Gen 2 (veľkosť 10, zlatá). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Smartring RingConn Air Gen 2 (veľkosť 11, zlatá)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Smartring Gen 2 Air RingConn RCA-02 (veľkosť 11, zlatá) Air RingConn Gen 2 je osobný asistent, ktorý vás môže diskrétne sprevádzať po celý deň. Pomocou umelej inteligencie analyzuje váš denný rytmus,…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Smartring Gen 2 Air RingConn RCA-02 (veľkosť 11, zlatá)</h3>
-<p>Air RingConn Gen 2 je osobný asistent, ktorý vás môže diskrétne sprevádzať po celý deň. Pomocou umelej inteligencie analyzuje váš denný rytmus, spánok a aktivitu a potom tieto údaje prevádza do praktických tipov, ktoré vám pomôžu zlepšiť pohodu. Váži len 2,5 gramu a má hrúbku len 2 mm, takže zostáva takmer nepostrehnuteľný - aj keď spíte alebo cvičíte. Toto minimalistické zariadenie v sebe ukrýva pokročilé senzory, ktoré sa starajú o vaše zdravie, pomáhajú monitorovať menštruačný cyklus, telesnú teplotu a kvalitu spánku a vďaka kapacitnej batérii vydrží na jedno nabitie až 10 dní. RingConn Gen 2 Air spája eleganciu šperku s výkonom technológie umelej inteligencie - je to riešenie pre tých, ktorí chcú žiť uvedomelo a cítiť sa dobre každý deň.</p>
-<p>
-<img alt="Žena s blond vlasmi sa usmieva do kamery na pozadí modrej oblohy a dotýka sa tváre rukou s prsteňom" border="0" src="https://assets.innpro.pl/18872/25130/Smartring-Gen-2-Air-RingConn-RCA-02-zloty-lifestyle-02.jpg"/>
-</p><h3>Technológia, ktorá vás sleduje, kým spíte</h3>
-<p>Smartring RingConn Gen 2 Air monitoruje každú fázu spánku - od ľahkého až po hlboký - a analyzuje váš tep, telesnú teplotu a aspekty, ktoré ovplyvňujú kvalitu vášho odpočinku. To vám pomôže zistiť, čo skutočne podporuje regeneráciu a čo ju narúša. Pokročilé algoritmy umelej inteligencie premietajú zozbierané údaje do praktických tipov, ktoré vám pomôžu rýchlejšie zaspať, zobudiť sa oddýchnutí a mať viac energie na každý deň.</p>
-<p>
-<img alt="Žena spí na boku v posteli, tvár si opiera o ruku s prsteňom" border="0" src="https://assets.innpro.pl/18872/25130/Smartring-Gen-2-Air-RingConn-RCA-02-zloty-lifestyle-012.jpg"/>
-</p><h3>Pochopte svoj rytmus s presnosťou umelej inteligencie</h3>
-<p>Inteligentnou analýzou vašej telesnej teploty rozpozná Air RingConn Gen 2 jemné zmeny, ktoré naznačujú fázu vášho menštruačného cyklu. Zariadenie sa učí individuálny rytmus používateľa a časom dokáže s vysokou presnosťou predpovedať ďalšie fázy cyklu. Takéto riešenie pomáha lepšie plánovať aktivity, odpočinok alebo tréning.</p>
-<p>
-<img alt="Detailný záber na ruku osoby s dvoma prsteňmi, ktorá spočíva na džínsových nohaviciach" border="0" src="https://assets.innpro.pl/18872/25130/Smartring-Gen-2-Air-RingConn-RCA-02-zloty-lifestyle-04.jpg"/>
-</p><h3>Využite každý pohyb vo svoj prospech</h3>
-<p>Zariadenie Air RingConn Gen 2 zaznamenáva každý krok, tempo, srdcovú frekvenciu a mieru regenerácie, takže môžete sledovať, ako vaše telo reaguje na každodenné aktivity a tréningy. Analýza údajov po cvičení vám pomôže plánovať tréningy ohľaduplnejšie - s rovnováhou medzi rozvojom a odpočinkom.</p>
-<p>
-<img alt="Žena v športovom oblečení drží oboma rukami tenisovú raketu, na prste má prsteň" border="0" src="https://assets.innpro.pl/18872/25130/Smartring-Gen-2-Air-RingConn-RCA-02-zloty-lifestyle-03.jpg"/>
-</p><h3>Pre vašu pohodu</h3>
-<p>Monitorovanie stresu v reálnom čase vám pomôže pochopiť, ako vaše každodenné návyky ovplyvňujú úroveň vášho napätia. Zariadenie Air RingConn Gen 2 analyzuje váš pulz, teplotu a ďalšie parametre, aby určilo vašu úroveň stresu a presne určilo momenty, keď treba spomaliť. Vďaka tomu môžete reagovať skôr, než sa stres podpíše na vašej nálade, spánku alebo koncentrácii. Je to jednoduchý krok k uvedomelejšiemu a vyváženejšiemu dňu.</p>
-<p>
-<img alt="Muž v posilňovni si opiera čelo o rameno, na ktorom je vidieť prsteň" border="0" src="https://assets.innpro.pl/18872/25130/Smartring-Gen-2-Air-RingConn-RCA-02-zloty-lifestyle-06.jpg"/>
-</p><h3>Dôverujte signálom, ktoré vysiela vaše telo</h3>
-<p>Telo vám oznamuje viac informácií, ako si myslíte - len ich musíte vedieť čítať. Zariadenie Air RingConn Gen 2 monitoruje kľúčové životné funkcie, ako je srdcová frekvencia, variabilita srdcovej frekvencie (HRV) a úroveň okysličenia krvi, a zaznamenáva ich nepretržite. Analýza týchto údajov umožňuje odhaliť jemné zmeny, ktoré môžu ovplyvniť vašu náladu, kondíciu a regeneráciu. Získate tak prehľad o tom, čo sa skutočne deje vo vašom tele - denne a bez prerušenia.</p>
-<p>
-<img alt="Muž leží pod dekou s rukou na bruchu, na ktorej má prsteň" border="0" src="https://assets.innpro.pl/18872/25130/Smartring-Gen-2-Air-RingConn-RCA-02-zloty-lifestyle-010.jpg"/>
-</p><h3>Váš inteligentný poradca</h3>
-<p>RingConn Partner je funkcia založená na umelej inteligencii, ktorá je k dispozícii v aplikácii RingConn. Umožňuje interaktívnu analýzu zdravotných údajov a poskytuje odpovede na otázky týkajúce sa spánku, aktivity alebo pohody. Systém si pamätá kľúčové informácie, kombinuje ich s predchádzajúcimi výsledkami a pomáha vyvodzovať závery, ktoré podporujú každodenné zdravotné rozhodnutia. Poznámka: Funkcia RingConn Partner je v súčasnosti dostupná len po predchádzajúcom oznámení prostredníctvom programu RingConn Lab.</p>
-<p>
-<img alt="Žena v teplom svetle sa pozerá na prsteň, ktorý drží vo výške" border="0" src="https://assets.innpro.pl/18872/25130/Smartring-Gen-2-Air-RingConn-RCA-02-zloty-lifestyle-011.jpg"/>
-</p><h3>Technológia ukrytá v titánovom ráme</h3>
-<p>Inteligentný náramok RingConn Air 2. generácie využíva titánovú oceľ s PVD povlakom a epoxidovú živicu lekárskej kvality, ktorá zaručuje odolnosť a bezpečnosť pokožky. Hrúbka prsteňa je len 2 mm, takže pri nosení zostáva takmer nepostrehnuteľný, a vodotesnosť podľa normy IP68 (do hĺbky 100 metrov) vám umožní používať ho v akýchkoľvek podmienkach - od tréningu až po každodenné aktivity. Na dosiahnutie najlepšej presnosti meraní sa odporúča nosiť ho na ukazováku, hoci presnosť si zachováva aj na prostredníku alebo srdiečku.</p>
-<p>
-<img alt="Muž v bordovom svetri si navlieka prsteň na prst" border="0" src="https://assets.innpro.pl/18872/25130/Smartring-Gen-2-Air-RingConn-RCA-02-zloty-lifestyle-08.jpg"/>
-</p><h3>Energia, na ktorú sa môžete spoľahnúť</h3>
-<p>Vďaka výkonnej batérii vydrží smartfón Air RingConn Gen 2 na jedno nabitie až 10 dní. Proces obnovy energie trvá približne 90 minút a vykonáva sa prostredníctvom dokovacej stanice, ktorá je súčasťou súpravy.</p>
-<p>
-<img alt="Žena v pyžame spí v posteli vedľa nočného svetla a zariadenia na nočnom stolíku" border="0" src="https://assets.innpro.pl/18872/25130/Smartring-Gen-2-Air-RingConn-RCA-02-zloty-lifestyle-01.jpg"/>
-</p><h3>Pripojenie, na ktoré sa môžete spoľahnúť</h3>
-<p>Stabilné pripojenie Bluetooth 5.0 s nízkou spotrebou energie umožňuje zariadeniu Air RingConn Gen 2 bezproblémovú synchronizáciu so smartfónom a neustály prístup k údajom v aplikácii, ktorá je kompatibilná so systémami iOS 14.0+, Android 8.0+ a všetkými zariadeniami podporujúcimi Bluetooth 4.0 a novšími. Vďaka tomu môžete sledovať svoje výsledky v reálnom čase bez ohľadu na to, ktorý telefón používate.</p>
-<p>
-<img alt="Muž v zimnej bunde a čiapke sa pozerá zo zdvihnutého goliera, na prste má prsteň" border="0" src="https://assets.innpro.pl/18872/25130/Smartring-Gen-2-Air-RingConn-RCA-02-zloty-lifestyle-05.jpg"/>
-</p>
-<h3>Súčasťou balenia je:</h3>
-<ul class="list-disc pl-5"><li>Smartring</li><li>Dokovacia stanica</li><li>Kábel USB-C</li><li>Používateľská príručka</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3>Všeobecné informácie</h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>RingConn</td></tr><tr><th>Model</th><td>Gen 2 Air</td></tr><tr><th>Veľkosť</th><td>11</td></tr><tr><th>Farba</th><td>Gold</td></tr>
-</tbody>
-</table><p> </p>
-<h3>Smartring</h3>
-<table>
-<tbody>
-<tr><th>Monitorovanie spánku</th><td>Áno</td></tr><tr><th>Monitorovanie životných funkcií</th><td>Tepová frekvencia / HRV / SpO₂ / teplota pokožky (24/7)</td></tr><tr><th>Monitorovanie aktivity</th><td>Kroky / kalórie / tréning</td></tr><tr><th>Monitorovanie stresu</th><td>Áno</td></tr><tr><th>Monitorovanie menštruačného cyklu</th><td>Áno</td></tr><tr><th>Kapacita batérie</th><td>13,5 mAh</td></tr><tr><th>Spôsob nabíjania</th><td>Magnetické nabíjanie</td></tr><tr><th>Čas nabíjania</th><td>Približne 90 minút</td></tr><tr><th>Verzia Bluetooth</th><td>5.0</td></tr><tr><th>Offline pamäť</th><td>Od 5 do 7 dní</td></tr><tr><th>Kompatibilita</th><td>iOS 14.0+ / Android 8.0+ / Bluetooth 4.0 a novšie</td></tr><tr><th>Materiál</th><td>Titánová oceľ</td></tr><tr><th>Hmotnosť</th><td>2,5 g</td></tr><tr><th>Pracovná teplota</th><td>Od 0 °C do 40 °C</td></tr><tr><th>Stupeň ochrany</th><td>IP68</td></tr><tr><th>Vodotesnosť</th><td>Do 100 m</td></tr>
-</tbody>
-</table><p> </p>
-<h3>Dokovacia stanica</h3>
-<table>
-<tbody>
-<tr><th>Výstupný výkon</th><td>5 V - 30 mA</td></tr><tr><th>Hmotnosť</th><td>30 g</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/nositelna-elektronika-2/">Nositeľná elektronika</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[RingConn]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>082731</CODE>
-<EAN>6975377554897</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Smartring RingConn Air Gen 2 (veľkosť 11, zlatá) - obrázok 1">https://b2b.innpro.sk/hpeciai/27bf41d8d039f009aa77be2d608e310e/56314_1.jpg</IMAGE>
-  <IMAGE description="Smartring RingConn Air Gen 2 (veľkosť 11, zlatá) - obrázok 2">https://b2b.innpro.sk/hpeciai/da7eb14c55c4f1fe0c5b6ab13fac8445/56314_2.jpg</IMAGE>
-  <IMAGE description="Smartring RingConn Air Gen 2 (veľkosť 11, zlatá) - obrázok 3">https://b2b.innpro.sk/hpeciai/d38d06f01c244fef3e370870c69a6b7b/56314_3.jpg</IMAGE>
-  <IMAGE description="Smartring RingConn Air Gen 2 (veľkosť 11, zlatá) - obrázok 4">https://b2b.innpro.sk/hpeciai/e6c836f5d0e87ee871f2a076904c1b9b/56314_4.jpg</IMAGE>
-  <IMAGE description="Smartring RingConn Air Gen 2 (veľkosť 11, zlatá) - obrázok 5">https://b2b.innpro.sk/hpeciai/de28ce8ea8084454dffa0a9bc9e34ea7/56314_5.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[RingConn]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Veľkosť]]></NAME>
-    <VALUE><![CDATA[11]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[zlatá]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Monitorovanie životných funkcií]]></NAME>
-    <VALUE><![CDATA[Tepová frekvencia / HRV / SpO₂ / teplota pokožky (24/7)]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Monitorovanie aktivity]]></NAME>
-    <VALUE><![CDATA[Kroky / kalórie / tréning]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita batérie]]></NAME>
-    <VALUE><![CDATA[13,5 mAh]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Spôsob nabíjania]]></NAME>
-    <VALUE><![CDATA[Magnetické nabíjanie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Čas nabíjania]]></NAME>
-    <VALUE><![CDATA[Približne 90 minút]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Verzia Bluetooth]]></NAME>
-    <VALUE><![CDATA[5.0]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Offline pamäť]]></NAME>
-    <VALUE><![CDATA[Od 5 do 7 dní]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[iOS 14.0+ / Android 8.0+ / Bluetooth 4.0 a novšie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[Bluetooth, USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<FREE_SHIPPING>1</FREE_SHIPPING>
-<PRICE_VAT>190.90</PRICE_VAT>
-<PURCHASE_PRICE>134.83</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Smartring RingConn Air Gen 2 (veľkosť 11, zlatá) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Smartring RingConn Air Gen 2 (veľkosť 11, zlatá). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Smartring RingConn Air Gen 2 (veľkosť 13, zlatá)]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Smartring Gen 2 Air RingConn RCA-02 (veľkosť 13, zlatá) Air RingConn Gen 2 je osobný asistent, ktorý vás môže diskrétne sprevádzať po celý deň. Pomocou umelej inteligencie analyzuje váš denný rytmus,…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Smartring Gen 2 Air RingConn RCA-02 (veľkosť 13, zlatá)</h3>
@@ -276838,83 +276386,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ACTION_PRICE>182.90</ACTION_PRICE>
 <STANDARD_PRICE>182.90</STANDARD_PRICE>
 <FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Klávesnica ONIKUMA BT MT706 (biela)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Klávesnica ONIKUMA MT706 (biela) (QWERTY) ONIKUMA MT706 je multifunkčná, kompaktná mechanická klávesnica navrhnutá pre dynamické hranie, maximálny komfort a úplné prispôsobenie. Ponúka tri režimy…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Klávesnica ONIKUMA MT706 (biela) (QWERTY)</h3>
-<p>ONIKUMA MT706 je multifunkčná, kompaktná mechanická klávesnica navrhnutá pre dynamické hranie, maximálny komfort a úplné prispôsobenie. Ponúka tri režimy pripojenia (2,4 GHz, Bluetooth, káblové pripojenie), ultrarýchlu odozvu 1 ms a širokú kompatibilitu s PC, konzolami a mobilnými zariadeniami. Vďaka vymeniteľným lineárnym spínačom, pokročilému systému redukcie hluku a dynamickému RGB podsvieteniu splní očakávania aj tých najnáročnejších používateľov.</p>
-<p>
-<img alt="Dve biele klávesnice Onikuma na modrom pozadí; USB prijímač je vľavo" border="0" src="https://assets.innpro.pl/19322/25753/Klawiatura-ONIKUMA-MT706-biala-lifestyle-1.jpg"/>
-</p><h3>Stabilné a rýchle pripojenie</h3>
-<p>Klávesnica podporuje tri režimy pripojenia: 2,4 GHz, Bluetooth a káblové pripojenie, čím zaručuje flexibilitu a spoľahlivosť. Vďaka odozve 1 ms je ideálna pre súťažné hranie a poskytuje okamžitú odozvu. Kompatibilita s počítačmi, hernými konzolami a smartfónmi robí z modelu MT706 univerzálny nástroj pre akúkoľvek platformu.</p>
-<p>
-<img alt="Bielo-modrá klávesnica na stole vedľa notebooku a tabletu" border="0" src="https://assets.innpro.pl/19322/25753/Klawiatura-ONIKUMA-MT706-biala-lifestyle-4.jpg"/>
-</p><h3>Plynulá a tichá prevádzka</h3>
-<p>Tesniaca konštrukcia s 5-vrstvovým systémom tlmenia hluku zaisťuje mimoriadne tichú prevádzku klávesov. Lineárne spínače sú vymeniteľné za chodu a presne naladené stabilizátory zaisťujú plynulý stisk klávesov. Vďaka priehľadným klávesovým krytom z PBT vyrobeným dvojitým vstrekovaním a zvukovému profilu „Mahjong“ je písanie na tejto klávesnici čistým potešením.</p>
-<p>
-<img alt="Biela klávesnica Onikuma s vyňatými klávesmi a nástrojom na výmenu spínačov na bielo-modrom pozadí" border="0" src="https://assets.innpro.pl/19322/25753/Klawiatura-ONIKUMA-MT706-biala-lifestyle-2.jpg"/>
-</p><h3>Pripravená na dlhé seansy</h3>
-<p>Klávesnica ONIKUMA MT706 ponúka až 30 hodín nepretržitého používania so zapnutým RGB podsvietením a až 600 hodín v pohotovostnom režime bez podsvietenia. Vstavaný, skrytý port USB-C umožňuje rýchle nabíjanie a pohodlné pripojenie. Vďaka kompaktnému rozloženiu s 81 klávesmi si klávesnica zachováva plnú funkčnosť a zároveň šetrí miesto.</p>
-<p>
-<img alt="Biela klávesnica na modrom stole s nápisom „RGB“ nad ňou" border="0" src="https://assets.innpro.pl/19322/25753/Klawiatura-ONIKUMA-MT706-biala-lifestyle-5.jpg"/>
-</p><h3>Ergonomika a prispôsobiteľnosť</h3>
-<p>Klávesnica MT706 je vybavená dvojstupňovými nožičkami, ktoré umožňujú nastavenie sklonu v troch uhloch, a multimediálnym otočným ovládačom, vďaka čomu ponúka úplný komfort pri používaní. Dynamické RGB podsvietenie s paletou 16,8 milióna farieb je možné voľne konfigurovať. Otvorená makro platforma a zásuvky s možnosťou výmeny za chodu vám umožňujú plne si ju prispôsobiť podľa vašich potrieb.</p>
-<p>
-<img alt="Biela klávesnica rozobratá na niekoľko častí na modrom pozadí" border="0" src="https://assets.innpro.pl/19322/25753/Klawiatura-ONIKUMA-MT706-biala-lifestyle-3.jpg"/>
-</p>
-<h3>Súčasťou balenia</h3>
-<ul class="list-disc pl-5"><li>klávesnica</li><li>kábel USB-A na USB-C</li><li>nástroj na vyberanie klávesov</li><li>2 klávesy</li><li>2 lineárne spínače</li><li>Prijímač 2,4 GHz</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Onikuma</td></tr><tr><th>Model</th><td>MT706</td></tr><tr><th>Farba</th><td>biela</td></tr><tr><th>Typ klávesnice</th><td>mechanická</td></tr><tr><th>Počet klávesov</th><td>81</td></tr><tr><th>Kapacita batérie</th><td>4000 mAh</td></tr><tr><th>Doba nabíjania</th><td>približne 5 hodín</td></tr><tr><th>Výdrž batérie</th><td>približne 20 hodín</td></tr><tr><th>Pripojenie</th><td>bezdrôtové/2,4 GHz/káblové</td></tr><tr><th>Podsvietenie</th><td>RGB</td></tr><tr><th>Typ rozhrania</th><td>USB-C</td></tr><tr><th>Prevádzkové napätie</th><td>3,7 V ± 0,5 V</td></tr><tr><th>Rozmery klávesnice</th><td>332 × 144,6 × 44 mm</td></tr><tr><th>Životnosť klávesov</th><td>50 miliónov stlačení</td></tr><tr><th>Prevádzkový prúd</th><td>&lt;200 mA</td></tr><tr><th>Dĺžka kábla</th><td>1,8 m</td></tr><tr><th>Podporované systémy</th><td>Win7/Win8/Win10/Win11/Android/Mac</td></tr><tr><th>Hmotnosť</th><td>479 g ±5</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=76442_56324_pol_a97e0dc4c67f2ef1d12a2c9f3fbb1cfa" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/herne-prislusenstvo-3/">Herné príslušenstvo pre PC</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[ONIKUMA]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>080568</CODE>
-<EAN>6972470564358</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Klávesnica ONIKUMA BT MT706 (biela)">https://b2b.innpro.sk/hpeciai/f64d5a01aea97679e226b8b94a28ad41/56324_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[biela]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[Mechanický]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Nabíjací konektor]]></NAME>
-    <VALUE><![CDATA[USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.12</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>41.00</PRICE_VAT>
-<PURCHASE_PRICE>28.98</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Klávesnica ONIKUMA BT MT706 (biela) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Klávesnica ONIKUMA BT MT706 (biela): druh Mechanický, złącze ładowania USB-C. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Klávesnica ONIKUMA G69 (ružová) (QWERTY)]]></NAME>
@@ -296392,78 +295863,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ACTION_PRICE>64.50</ACTION_PRICE>
 <STANDARD_PRICE>64.50</STANDARD_PRICE>
 <FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Chladiaci ventilátor Darkflash DE8 (čierny)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Chladiaci ventilátor Darkflash DE8 (čierny) Ventilátor Darkflash DE8 podporuje 5V ARGB, čo umožňuje synchronizovať podsvietenie so základnými doskami značiek ako ASUS, MSI, Gigabyte a ASRock. V…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Chladiaci ventilátor Darkflash DE8 (čierny)</h3>
-<p>Ventilátor Darkflash DE8 podporuje 5V ARGB, čo umožňuje synchronizovať podsvietenie so základnými doskami značiek ako ASUS, MSI, Gigabyte a ASRock. V prípade absencie vhodného konektora možno ventilátor pripojiť k dodávanému ovládaču, ktorý umožňuje ovládať svetelné efekty priamo zo skrinky. Systém osvetlenia navyše podporuje 16,8 milióna farieb a rôzne režimy.</p>
-<p>
-<img alt="Ventilátor Darkflash na čiernom pozadí" border="0" src="https://assets.innpro.pl/19349/25782/Wentylator-chlodzacy-Darkflash-DE8-lifestyle-5.jpg"/>
-</p><h3>Premyslený dizajn lopatiek</h3>
-<p>Ventilátor využíva 9 špeciálne tvarovaných lopatiek navrhnutých na optimalizáciu prúdenia vzduchu a tichšiu prevádzku. Tento dizajn zlepšuje účinnosť chladenia a zároveň udržiava nízku úroveň hluku.</p>
-<p>
-<img alt="Ventilátor Darkflash s bielymi lopatkami na čiernom pozadí" border="0" src="https://assets.innpro.pl/19349/25782/Wentylator-chlodzacy-Darkflash-DE8-lifestyle-4.jpg"/>
-</p><h3>Tichá prevádzka a dlhá životnosť</h3>
-<p>V rohoch skrine sú použité gumové podložky, ktoré tlmia vibrácie a znižujú rezonanciu. Okrem toho je Darkflash DE8 založený na hydraulických ložiskách (Hydro Bearing), ktoré zaručujú tichú prevádzku a životnosť až 40 000 hodín. Je to dobré riešenie pre používateľov, ktorí hľadajú bezhlučnú prevádzku, aj pre tých, ktorí očakávajú spoľahlivosť počas dlhšieho obdobia.</p>
-<p>
-<img alt="2 ventilátory s oranžovým osvetlením umiestnené v počítačovej skrini" border="0" src="https://assets.innpro.pl/19349/25782/Wentylator-chlodzacy-Darkflash-DE8-lifestyle-2.jpg"/>
-</p><h3>Výrazný dizajn</h3>
-<p>Predná časť ventilátora je pokrytá povrchom CD Spindle - ide o laserom vyryté kruhy, ktoré počas prevádzky vytvárajú vírivý efekt. Vyzerá to nápadne najmä v kontraste s dynamickým podsvietením ARGB, ktoré dokáže pracovať v plnej synchronizácii so zvyškom systému.</p>
-<p>
-<img alt="Chladiaci ventilátor so žltooranžovým podsvietením na čiernom pozadí" border="0" src="https://assets.innpro.pl/19349/25782/Wentylator-chlodzacy-Darkflash-DE8-lifestyle-3.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Darkflash</td></tr><tr><th>Model</th><td>DE8</td></tr><tr><th>Farba</th><td>čierna</td></tr><tr><th>Typ ventilátora</th><td>120 mm ventilátor s hydraulickým ložiskom (Hydro Bearing)</td></tr><tr><th>Rozmery</th><td>120 × 120 × 25 mm</td></tr><tr><th>Otáčky ventilátora</th><td>800 - 1900 ±10 % OT/MIN</td></tr><tr><th>Úroveň hluku</th><td>35,61 dBA</td></tr><tr><th>Prúdenie vzduchu</th><td>55,22 CFM</td></tr><tr><th>Statický tlak</th><td>2,16 mm H₂O</td></tr><tr><th>Aktuálne</th><td>Ventilátor: ≤ 0,23 A<br/>LED podsvietenie: ≤ 0,27 A</td></tr><tr><th>Životnosť</th><td>40 000 hodín (MTTF)</td></tr><tr><th>Konektory</th><td>3-pinový ARGB 5V<br/>4-pinový PWM</td></tr><tr><th>Podsvietenie</th><td>ARGB</td></tr><tr><th>Kompatibilita systému</th><td>ASUS Aura Sync<br/>MSI Mystic Light Sync<br/>Gigabyte RGB Fusion 2.0<br/>ASRock Polychrome RGB</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=76729_56879_pol_1fa17b409142adfabb1350531f2d6d29" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/chladenie-pocitaca/">Chladenie počítača</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[darkFlash]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>082348</CODE>
-<EAN>4711527006036</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty > Chladenie počítača]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Počítače, notebooky a komponenty]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<IMAGES>
-  <IMAGE description="Chladiaci ventilátor Darkflash DE8 (čierny) - obrázok 1">https://b2b.innpro.sk/hpeciai/36e80f0566e19353edbcdd9d3ed20704/56879_1.jpg</IMAGE>
-  <IMAGE description="Chladiaci ventilátor Darkflash DE8 (čierny) - obrázok 2">https://b2b.innpro.sk/hpeciai/ff236f5b823d3e113a99f2073d692b3d/56879_2.jpg</IMAGE>
-  <IMAGE description="Chladiaci ventilátor Darkflash DE8 (čierny) - obrázok 3">https://b2b.innpro.sk/hpeciai/6825bf1fc27e7c54515397c4c6a9dc3e/56879_3.jpg</IMAGE>
-  <IMAGE description="Chladiaci ventilátor Darkflash DE8 (čierny) - obrázok 4">https://b2b.innpro.sk/hpeciai/d02b65a0fac056aaf940d0f27a4d1030/56879_4.jpg</IMAGE>
-  <IMAGE description="Chladiaci ventilátor Darkflash DE8 (čierny) - obrázok 5">https://b2b.innpro.sk/hpeciai/c3fde401050e8d2701190bab6e0b1bee/56879_5.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[čierna]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Podsvietenie]]></NAME>
-    <VALUE><![CDATA[ARGB]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.19</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>5.00</PRICE_VAT>
-<PURCHASE_PRICE>3.52</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Chladiaci ventilátor Darkflash DE8 (čierny) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Chladiaci ventilátor Darkflash DE8 (čierny): podsvietenie ARGB. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Počítačová skriňa DarkFlash DS900G (čierna)]]></NAME>
@@ -317265,6 +316664,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.76</WEIGHT></LOGISTIC>
@@ -330175,6 +329575,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.30</WEIGHT></LOGISTIC>
@@ -333250,70 +332651,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Filament Sunlu PETG (levanduľovo fialová) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Filament Sunlu PETG (levanduľovo fialová): druh PETG, podporované filamenty PETG. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[PETG vlákno Sunlu (čierne)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Filament Sunlu PETG (čierny) Filament Sunlu PETG v bielej farbe je vynikajúcou voľbou pre tých, ktorí od 3D tlače očakávajú nielen esteticky príťažlivé výsledky, ale aj vysokú odolnosť hotových…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Filament Sunlu PETG (čierny)</h3>
-<p>Filament Sunlu PETG v bielej farbe je vynikajúcou voľbou pre tých, ktorí od 3D tlače očakávajú nielen esteticky príťažlivé výsledky, ale aj vysokú odolnosť hotových modelov. Materiál sa vyznačuje vynikajúcou priľnavosťou medzi vrstvami, čo sa prejavuje hladkými, konzistentnými a pevnými výtlačkami s veľmi dobrou konštrukčnou integritou. Tým sa znižuje riziko deformácie, vďaka čomu je celý proces tlače predvídateľnejší a pohodlnejší. Je to filament, ktorý preukáže svoju hodnotu všade tam, kde záleží na kvalite, odolnosti a dôvere vo výsledok.</p>
-<p>
-<img alt="Farebné vlákna a hotové figúrky robotov a dekoratívne vázy na svetlom pozadí." border="0" src="https://assets.innpro.pl/20632/27443/1.jpg"/>
-</p><h3>Odolnosť, ktorá obstojí v skúške času</h3>
-<p>PETG je známy svojou odolnosťou a v tomto ohľade prekonáva mnoho iných populárnych vlákien. Sunlu PETG vám umožňuje vytvárať odolné, robustné diely, ktoré vydržia každodenné používanie, čo ho robí ideálnym pre tlač komponentov vystavených veľkým zaťaženiam a intenzívnemu používaniu. Vysoká odolnosť proti nárazom znamená, že výtlačky lepšie odolávajú nárazom, otrasom alebo náhodným pádom a zachovávajú si svoj tvar bez prasklín alebo poškodenia. Je to ideálna voľba pre projekty, kde záleží na vzhľade, funkčnosti aj životnosti.</p>
-<p>
-<img alt="Cievky tmavohnedého, fialového a modrého vlákna spolu s modelom pretekárskeho auta na pozadí balónov." border="0" src="https://assets.innpro.pl/20632/27443/2.jpg"/>
-</p><h3>Vždy odolné výtlačky</h3>
-<p>Hotové modely vyrobené z PETG si dlho zachovávajú svoje vlastnosti, vďaka čomu je tento materiál veľmi univerzálny v použití. Filament Sunlu PETG je vhodný na vytváranie funkčných interiérových prvkov aj dielov určených na vonkajšie použitie, kde je odolnosť voči poveternostným vplyvom nevyhnutná. Je to riešenie pre používateľov, ktorí chcú tlačiť odolné, pružné modely pripravené na použitie v náročnejších prostrediach.</p>
-<p>
-<img alt="Biela 3D tlačiareň vedľa veľkého čierneho ozubeného kolesa a cievok materiálu na drevenej pracovnej doske v dielni." border="0" src="https://assets.innpro.pl/20632/27443/3.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Sunlu</td></tr><tr><th>Model</th><td>PETG B</td></tr><tr><th>Farba</th><td>Čierna</td></tr><tr><th>Hustota</th><td>1,27 g/cm³</td></tr><tr><th>Teplota zmäknutia podľa Vicata</th><td>68 °C</td></tr><tr><th>Teplota tepelnej deformácie</th><td>68 °C</td></tr><tr><th>Teplota topenia</th><td>195 °C</td></tr><tr><th>Rýchlosť toku taveniny</th><td>5,3 g/10 min</td></tr><tr><th>Pevnosť v ťahu</th><td>53 MPa</td></tr><tr><th>Predĺženie pri zlome</th><td>17,3 %</td></tr><tr><th>Pevnosť v ohybe</th><td>77 MPa</td></tr><tr><th>Modul ohybu</th><td>2226 MPa</td></tr><tr><th>Rázová pevnosť</th><td>2,7 kJ/m</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/petg-filamenty/">PETG filamenty</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Sunlu]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>085185</CODE>
-<EAN>6933582314224</EAN>
-<CATEGORIES><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač > PETG filamenty]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač]]></CATEGORY></CATEGORIES>
-<HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="PETG vlákno Sunlu (čierne) - obrázok 1">https://b2b.innpro.sk/hpeciai/9c15e660ef1765fcd3717b315359c983/58095_1.jpg</IMAGE>
-  <IMAGE description="PETG vlákno Sunlu (čierne) - obrázok 2">https://b2b.innpro.sk/hpeciai/e41bbf41fc2a12834636668b66a449a8/58095_2.jpg</IMAGE>
-  <IMAGE description="PETG vlákno Sunlu (čierne) - obrázok 3">https://b2b.innpro.sk/hpeciai/2510357401248d7a50d97ed4700fd62e/58095_3.jpg</IMAGE>
-  <IMAGE description="PETG vlákno Sunlu (čierne) - obrázok 4">https://b2b.innpro.sk/hpeciai/929c0181b4035c5eaf3fcea7ec0241b7/58095_4.jpg</IMAGE>
-  <IMAGE description="PETG vlákno Sunlu (čierne) - obrázok 5">https://b2b.innpro.sk/hpeciai/e3c362a342ea3d637d4ab830d313af91/58095_5.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Druh]]></NAME>
-    <VALUE><![CDATA[PETG]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Podporované filamenty]]></NAME>
-    <VALUE><![CDATA[PETG]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.34</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>10.90</PRICE_VAT>
-<PURCHASE_PRICE>7.93</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[PETG vlákno Sunlu (čierne) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[PETG vlákno Sunlu (čierne): druh PETG, podporované filamenty PETG. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[PETG vlákno Sunlu (sivé)]]></NAME>
@@ -339235,6 +338572,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.59</WEIGHT></LOGISTIC>
@@ -339325,6 +338663,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.62</WEIGHT></LOGISTIC>
@@ -340992,136 +340331,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <ACTION_PRICE>36.00</ACTION_PRICE>
 <STANDARD_PRICE>36.00</STANDARD_PRICE>
 <FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Stabilizátor AOCHUAN M3 Pro s RGB osvetlením (čierny)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Gimbal AOCHUAN M3 Pro s RGB osvetlením (čierny) Gimbal Smart M3 Pro je moderný multifunkčný nástroj určený pre každého, kto chce bez námahy zaznamenávať plynulé a pôsobivé zábery. Spája funkcie…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Gimbal AOCHUAN M3 Pro s RGB osvetlením (čierny)</h3>
-<p>Gimbal Smart M3 Pro je moderný multifunkčný nástroj určený pre každého, kto chce bez námahy zaznamenávať plynulé a pôsobivé zábery. Spája funkcie selfie tyče, stabilizátora obrazu, gimbalu s umelou inteligenciou a statívu do jedného kompaktného zariadenia. Vďaka vstavanému sledovaniu tváre, ovládaniu gestami, modulu RGB a diaľkovému ovládaniu môžete vytvárať profesionálne záznamy bez inštalácie akýchkoľvek aplikácií. Je to zariadenie, ktoré funguje ihneď po vybalení – intuitívne a efektívne.</p>
-<p>
-<img alt="Biely gimbal so smartfónom vo vertikálnej polohe na zeleno-žltom pozadí." border="0" src="https://assets.innpro.pl/20774/27594/8.jpg"/>
-</p><h3>Nahrávajte bez aplikácie – inteligencia, ktorá funguje ihneď</h3>
-<p>Zabudnite na zložité nastavenia. Smart M3 Pro využíva vstavanú umelú inteligenciu na automatické sledovanie tvárí a pohybu – inštalácia aplikácie nie je potrebná. Stačí zapnúť zariadenie, umiestniť telefón a... ste pripravení. Navyše môžete nahrávanie ovládať gestami, čo vám poskytuje úplnú slobodu – ideálne riešenie pre vlogerov, tvorcov a samostatných kameramanov.</p>
-<p>
-<img alt="Dve ženy sedia na tráve v parku a robia selfie s gimbalom na vystretom ramene." border="0" src="https://assets.innpro.pl/20774/27594/1.jpg"/>
-</p><h3>Stabilita, ktorá robí rozdiel</h3>
-<p>Vďaka vstavanému motoru a technológii proti chveniu je každý záber plynulý a stabilný. Aj pri pohybe alebo chôdzi zostáva obraz jasný a profesionálny. Mechanické otáčanie o 360° umožňuje úplnú slobodu pri kompozícii záberu, čo vám poskytuje neobmedzené možnosti pre kreatívne zábery.</p>
-<p>
-<img alt="Dve ženy stoja na trávniku a robia selfie s gimbalom zdvihnutým vysoko nad hlavami." border="0" src="https://assets.innpro.pl/20774/27594/5.jpg"/>
-</p><h3>Perfektné osvetlenie za akýchkoľvek podmienok</h3>
-<p>Vstavané nastaviteľné RGB osvetlenie s 7 farbami vám umožňuje prispôsobiť atmosféru vášho záznamu situácii. Či už nahrávate doma, vonku alebo po zotmení – vždy budete vyzerať profesionálne. To je obrovská výhoda oproti štandardným držiakom.</p>
-<p>
-<img alt="Žena v modrej blúzke stojí vedľa betónovej steny, pričom ju z diaľky sníma gimbal na vysokom statíve." border="0" src="https://assets.innpro.pl/20774/27594/3.jpg"/>
-</p><h3>Plné diaľkové ovládanie – neobmedzené pohodlie</h3>
-<p>Súčasťou balenia je Bluetooth diaľkový ovládač, ktorý vám umožňuje ovládať nahrávanie až zo vzdialenosti 10 metrov. Môžete si voľne komponovať záber a začať nahrávať bez toho, aby ste museli behať k telefónu. Navyše batéria diaľkového ovládača vydrží až 30 dní, takže sa nemusíte starať o neustále dobíjanie.</p>
-<p>
-<img alt="Dve ženy pózujú na selfie s gimbalom v parku; jedna z nich robí znamenie mieru." border="0" src="https://assets.innpro.pl/20774/27594/4.jpg"/>
-</p><h3>Ľahký, prenosný a pripravený na použitie</h3>
-<p>Váži len 530 g, takže si ho môžete ľahko vziať kamkoľvek – do práce, na výlet alebo na prechádzku. Vďaka kompaktnému dizajnu sa zmestí do tašky alebo batohu, pritom je dostatočne pevný na to, aby udržal smartfóny s hmotnosťou až 300 g.</p>
-<p>
-<img alt="Žena vkladá zložený gimbal do slameného vaku." border="0" src="https://assets.innpro.pl/20774/27594/6.jpg"/>
-</p><h3>Dlhá výdrž batérie – tvorba bez prerušenia</h3>
-<p>Vstavaná batéria s kapacitou 1000 mAh poskytuje až 7 hodín prevádzky v manuálnom režime a až 4 hodiny s povoleným sledovaním AI. Nabíjanie trvá približne 3 hodiny, takže budete rýchlo späť v akcii. Je to perfektné riešenie pre ľudí, ktorí veľa nahrávajú a nechcú sa starať o napájanie.</p>
-<p>
-<img alt="Usmievajúca sa žena v modrej blúzke pózuje vedľa betónovej steny; v blízkosti je gimbal na vysokom statíve." border="0" src="https://assets.innpro.pl/20774/27594/2.jpg"/>
-</p>
-<h3>Obsah balenia:</h3>
-<ul class="list-disc pl-5"><li>Gimbal Smart M3 Pro x1</li><li>Nabíjací kábel USB-C x1</li><li>Návod na použitie gimbalu x1</li><li>Diaľkové ovládanie x1</li><li>Modul RGB osvetlenia (7 farieb) x1</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>AOCHUAN</td></tr><tr><th>Model</th><td>Smart M3 Pro</td></tr><tr><th>Farba</th><td>Čierna</td></tr><tr><th>Typ zariadenia</th><td>Gimbal 4 v 1 / selfie tyč / statív</td></tr><tr><th>Stabilizácia</th><td>Jednoosá s protivibračným systémom</td></tr><tr><th>Sledovanie</th><td>AI – sledovanie tváre a pohybu, nie je potrebná žiadna aplikácia</td></tr><tr><th>Ovládanie</th><td>Gesty + tlačidlo + diaľkové ovládanie cez Bluetooth</td></tr><tr><th>Dosah sledovania</th><td>Až 5 m</td></tr><tr><th>Dosah diaľkového ovládania</th><td>Až 10 m</td></tr><tr><th>Otáčanie</th><td>360° (plné otočenie držiaka)</td></tr><tr><th>Režimy</th><td>POV, manuálne nahrávanie, statív</td></tr><tr><th>Materiál</th><td>PC + ABS</td></tr><tr><th>Maximálne zaťaženie</th><td>Až 300 g</td></tr><tr><th>Rozsah uchytenia</th><td>55–95 mm</td></tr><tr><th>Maximálna výška</th><td>Približne 180 cm</td></tr><tr><th>Dĺžka v rozloženom stave</th><td>177 cm</td></tr><tr><th>Rozmery</th><td>82 × 86 × 325 mm</td></tr><tr><th>Hmotnosť</th><td>530 g</td></tr><tr><th>Batéria gimbalu</th><td>1000 mAh (3,7 V)</td></tr><tr><th>Doba prevádzky</th><td>Až 7 hodín (ručný režim), až 4 hodiny (AI)</td></tr><tr><th>Doba nabíjania</th><td>Približne 3 hodiny</td></tr><tr><th>Napájanie</th><td>DC 5 V / 400 mA</td></tr><tr><th>Batéria diaľkového ovládania</th><td>3,7 V / 40 mA</td></tr><tr><th>Doba prevádzky diaľkového ovládania</th><td>Až 30 dní</td></tr><tr><th>Doba nabíjania diaľkového ovládania</th><td>Približne 2 hodiny</td></tr><tr><th>Rozhranie nabíjania</th><td>USB-C</td></tr><tr><th>Upevňovací závit</th><td>1/4 palca</td></tr><tr><th>Osvetlenie</th><td>RGB, 7 farieb, nastaviteľné</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/gimbaly-a-stabilizatory-2/">Gimbály a stabilizátory</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[AOCHUAN]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>085552</CODE>
-<EAN>6972467715930</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Gimbály a stabilizátory]]></CATEGORY>
-  <CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY>
-  <CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_CATEGORY_ID>5783</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Stabilizátor AOCHUAN M3 Pro s RGB osvetlením (čierny) - obrázok 1">https://b2b.innpro.sk/hpeciai/e3370f254c6211da02c3c00887ee53b5/58241_1.webp</IMAGE>
-  <IMAGE description="Stabilizátor AOCHUAN M3 Pro s RGB osvetlením (čierny) - obrázok 2">https://b2b.innpro.sk/hpeciai/2be30b8eb0df902c7eb93323b096c1d3/58241_2.webp</IMAGE>
-  <IMAGE description="Stabilizátor AOCHUAN M3 Pro s RGB osvetlením (čierny) - obrázok 3">https://b2b.innpro.sk/hpeciai/c5e0455500537da9815b97f39b9826d2/58241_3.webp</IMAGE>
-  <IMAGE description="Stabilizátor AOCHUAN M3 Pro s RGB osvetlením (čierny) - obrázok 4">https://b2b.innpro.sk/hpeciai/1dbcf39bbb8a695b8fecd96a56a8615d/58241_4.webp</IMAGE>
-  <IMAGE description="Stabilizátor AOCHUAN M3 Pro s RGB osvetlením (čierny) - obrázok 5">https://b2b.innpro.sk/hpeciai/a835ee84289866f4d347e4211431b2c1/58241_5_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[AOCHUAN]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[čierna]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ zariadenia]]></NAME>
-    <VALUE><![CDATA[Gimbal 4 v 1 / selfie tyč / statív]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Stabilizácia]]></NAME>
-    <VALUE><![CDATA[Jednoosá s protivibračným systémom]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Sledovanie]]></NAME>
-    <VALUE><![CDATA[AI – sledovanie tváre a pohybu, nie je potrebná žiadna aplikácia]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Ovládanie]]></NAME>
-    <VALUE><![CDATA[Gesty + tlačidlo + diaľkové ovládanie cez Bluetooth]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Dosah sledovania]]></NAME>
-    <VALUE><![CDATA[Až 5 m]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Dosah diaľkového ovládania]]></NAME>
-    <VALUE><![CDATA[Až 10 m]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Otáčanie]]></NAME>
-    <VALUE><![CDATA[360° (plné otočenie držiaka)]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Režimy]]></NAME>
-    <VALUE><![CDATA[POV, manuálne nahrávanie, statív]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál]]></NAME>
-    <VALUE><![CDATA[PC + ABS]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[Bluetooth, USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.77</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>53.50</PRICE_VAT>
-<PURCHASE_PRICE>37.73</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Stabilizátor AOCHUAN M3 Pro s RGB osvetlením… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Stabilizátor AOCHUAN M3 Pro s RGB osvetlením (čierny). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Stabilizátor AOCHUAN M3 Pro s RGB osvetlením (biely)]]></NAME>
@@ -343978,6 +343187,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.33</WEIGHT></LOGISTIC>
@@ -346695,6 +345905,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>29.72</WEIGHT></LOGISTIC>
@@ -355799,6 +355010,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
@@ -366639,123 +365851,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Herná klávesnica Onikuma MT902 2,4 GHz (čierno-biela): druh Membránový. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Herná klávesnica Onikuma MT902 2,4 GHz (čierno-biely farebný prechod)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Herná klávesnica Onikuma MT902 2,4 GHz (čierno-biely farebný prechod) Onikuma MT902 je moderná herná klávesnica, ktorá spája pohodlie, odolnosť a pokročilé funkcie. Vybavená RGB podsvietením a…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Herná klávesnica Onikuma MT902 2,4 GHz (čierno-biely farebný prechod)</h3>
-<p>Onikuma MT902 je moderná herná klávesnica, ktorá spája pohodlie, odolnosť a pokročilé funkcie. Vybavená RGB podsvietením a tichými membránovými spínačmi zaručuje pohodlný zážitok z používania. Batéria s kapacitou 2000 mAh umožňuje dlhé pracovné a herné relácie a otočné multimediálne tlačidlo umožňuje rýchle ovládanie hlasitosti a podsvietenia. MT902 je zariadenie určené pre hráčov a používateľov počítačov, ktoré spája výkon s praktickými riešeniami.</p>
-<p>
-<img alt="Herná klávesnica a myš na čiernom stole s čiernou podložkou pod myš." border="0" src="https://assets.innpro.pl/20738/27555/4.jpg"/>
-</p><h3>3 režimy pripojenia</h3>
-<p>Klávesnica ponúka tri spôsoby pripojenia, čím zabezpečuje plnú flexibilitu použitia. Bezdrôtový režim poskytuje rýchly prenos, režim 2,4 GHz minimalizuje oneskorenie a je ideálny pre hranie hier, a káblové pripojenie USB-C s odnímateľným káblom zabezpečuje stabilitu a neprerušovanú prevádzku.</p>
-<p>
-<img alt="Čierno-biela klávesnica s farebným podsvietením na čiernej ploche opierajúca sa o čiernu stenu" border="0" src="https://assets.innpro.pl/20738/27555/3.jpg"/>
-</p><h3>Podsvietenie a komfort pri písaní</h3>
-<p>Klávesnica disponuje RGB podsvietením s výberom zo siedmich svetelných efektov. Jas a rýchlosť efektov je možné nastaviť priamo na klávesnici. Trojfarebné klávesy a tichá membrána zabezpečujú pohodlné písanie a minimálny hluk, vďaka čomu je model MT902 ideálny ako pre rýchle hranie hier, tak aj pre prácu v podmienkach so slabým osvetlením. Podsvietenie zároveň zvyšuje vizuálnu atraktívnosť vášho pracovného priestoru.</p>
-<p>
-<img alt="Klávesnica s farebným podsvietením položená na čiernom stole" border="0" src="https://assets.innpro.pl/20738/27555/1.jpg"/>
-</p><h3>Batéria s dlhou výdržou a jednoduchá obsluha</h3>
-<p>Batéria s kapacitou 2000 mAh poskytuje až 20 hodín prevádzky na jedno nabitie a nabíjanie cez USB-C trvá približne 6–8 hodín. Otočný gombík umožňuje pohodlne nastavovať hlasitosť, stlmiť zvuk a ovládať podsvietenie, vďaka čomu je obsluha klávesnice rýchla a intuitívna. Výsledkom je, že model MT902 spája funkčnosť s pohodlím každodenného používania.</p>
-<p>
-<img alt="Záber zblízka na čierny gombík klávesnice Onikuma" border="0" src="https://assets.innpro.pl/20738/27555/6.jpg"/>
-</p><h3>Robustná konštrukcia</h3>
-<p>Onikuma MT902 má 95 klávesov a rozmery 380 x 141 x 40 mm. Je tiež navrhnutá tak, aby vydržala intenzívne používanie, s životnosťou klávesov až 5 miliónov stlačení. Vďaka odolnému a ergonomickému dizajnu je klávesnica ideálna ako na hranie hier, tak aj na prácu v kancelárii.</p>
-<p>
-<img alt="2 podsvietené herné klávesnice na šedo-čiernom pozadí" border="0" src="https://assets.innpro.pl/20738/27555/5.jpg"/>
-</p>
-<h3>Obsah balenia</h3>
-<ul class="list-disc pl-5"><li>klávesnica</li><li>nabíjací kábel USB-A na USB-C</li><li>prijímač USB-A</li><li>užívateľská príručka</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Onikuma</td></tr><tr><th>Model</th><td>MT902</td></tr><tr><th>Farba</th><td>čierno-biely prechod</td></tr><tr><th>Počet klávesov</th><td>95</td></tr><tr><th>Typ</th><td>Membránová</td></tr><tr><th>Životnosť klávesov</th><td>5 miliónov stlačení</td></tr><tr><th>Hĺbka stlačenia klávesov</th><td>2,4 ± 0,2 mm</td></tr><tr><th>Sila stlačenia</th><td>55 ± 7 gf</td></tr><tr><th>Dĺžka kábla</th><td>1,5 m</td></tr><tr><th>Rozmery</th><td>380 x 141 x 40 mm</td></tr><tr><th>Hmotnosť</th><td>650 ± 10 g</td></tr><tr><th>Prevádzkové napätie</th><td>3,7 V ± 0,5 V</td></tr><tr><th>Kapacita batérie</th><td>2000 mAh</td></tr><tr><th>Doba nabíjania</th><td>6–8 hodín</td></tr><tr><th>Výdrž batérie</th><td>cca 20 hodín (v závislosti od skutočného používania)</td></tr><tr><th>Prevádzkový prúd</th><td>&lt;200 mA</td></tr><tr><th>Typ rozhrania</th><td>TYPE-C</td></tr><tr><th>Podporované systémy</th><td>Windows 10, Windows 11, Android, Mac OS atď.</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=86771_59582_pol_84d2ef43fe6af19d468446c90d3ba6a9" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/pc-periferie-2/">PC periférie</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[ONIKUMA]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>087216</CODE>
-<EAN>6972470564686</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie > PC periférie]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Herná klávesnica Onikuma MT902 2,4 GHz (čierno-biely farebný prechod)">https://b2b.innpro.sk/hpeciai/625bad945d20d93c62bfe7903686aca6/59582_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[ONIKUMA]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[čierno-biela prechod]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet klávesov]]></NAME>
-    <VALUE><![CDATA[95]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Membránová]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Životnosť klávesov]]></NAME>
-    <VALUE><![CDATA[5 miliónov stlačení]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hĺbka stlačenia klávesov]]></NAME>
-    <VALUE><![CDATA[2,4 ± 0,2 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Sila stlačenia]]></NAME>
-    <VALUE><![CDATA[55 ± 7 gf]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka kábla]]></NAME>
-    <VALUE><![CDATA[1,5 m]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozmery]]></NAME>
-    <VALUE><![CDATA[380 x 141 x 40 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hmotnosť]]></NAME>
-    <VALUE><![CDATA[650 ± 10 g]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Prevádzkové napätie]]></NAME>
-    <VALUE><![CDATA[3,7 V ± 0,5 V]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.84</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>26.50</PRICE_VAT>
-<PURCHASE_PRICE>18.56</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Herná klávesnica Onikuma MT902 2,4 GHz… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Herná klávesnica Onikuma MT902 2,4 GHz (čierno-biely farebný prechod). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Herná klávesnica Onikuma MT603 (čierna)]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Herná klávesnica Onikuma MT603 (čierna) Onikuma MT603 je moderná herná klávesnica navrhnutá špeciálne pre hráčov. Vďaka lineárnym spínačom, podsvieteniu ARGB a funkcii hot-swap zaručuje vysokú…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Herná klávesnica Onikuma MT603 (čierna)</h3>
@@ -369769,100 +368864,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Prenosný monitor ZEUSLAP Z10T s 10-palcovým… | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Prenosný monitor ZEUSLAP Z10T s 10-palcovým dotykovým displejom: obnovovacia frekvencia (hz) 60, vstavané reproduktory Nie, przekątna ( 10.5.…]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Prenosný monitor ZEUSLAP AT156 s uhlopriečkou 15,6"]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Prenosný monitor ZEUSLAP AT156 s uhlopriečkou 15,6&quot; Prenosný monitor ZEUSLAP AT156 15,6&quot; je kompaktný Full HD IPS displej s rozlíšením 1920 × 1080, ktorý sa výborne hodí ako sekundárny…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Prenosný monitor ZEUSLAP AT156 s uhlopriečkou 15,6&quot;</h3>
-<p>Prenosný monitor ZEUSLAP AT156 15,6&quot; je kompaktný Full HD IPS displej s rozlíšením 1920 × 1080, ktorý sa výborne hodí ako sekundárny displej pre notebooky, smartfóny, herné konzoly a ďalšie kompatibilné zariadenia. Model ponúka obnovovaciu frekvenciu 60 Hz, široký pozorovací uhol 178°, podporu HDR, dotykový displej a pomer strán 16:9 a 4:3. Vďaka portom USB-C, mini HDMI, USB-C PD a 3,5 mm audio, ako aj podpore napájania PD, je možné monitor ľahko pripojiť doma, v kancelárii aj na cestách. Vďaka tenkému dizajnu s hrúbkou 5 až 10 mm, hmotnosti 637 g a priloženému prenosnému puzdru je monitor ľahko prenosný a umožňuje pohodlné umiestnenie obrazovky pri práci, štúdiu alebo zábave.</p>
-<p>
-<img alt="Monitor ZEUSLAP v ružovo-zlatej farbe pripojený k smartfónu a powerbanke zobrazuje pracovnú plochu Androidu" border="0" src="https://assets.innpro.pl/21396/28323/3.jpg"/>
-</p><h3>15,6-palcová obrazovka Full HD pre prácu a multimédiá</h3>
-<p>15,6-palcový IPS panel poskytuje jasný obraz v rozlíšení Full HD, vďaka čomu je monitor vhodný na každodenné úlohy, ako je práca s dokumentmi, prehliadanie webu, sledovanie filmov alebo hranie hier. Pomery strán 16:9 sú vhodné pre väčšinu multimediálnych aplikácií a rozlíšenie 1920 × 1080 zachováva dobré detaily obrazu bez preťaženia pripojeného zariadenia. Je to praktické riešenie, ak je obrazovka vášho notebooku príliš malá alebo potrebujete dodatočný pracovný priestor.</p>
-<p>
-<img alt="Dvaja ľudia analyzujú grafy na dotykovom monitore ZEUSLAP, pričom na údaje ukazujú prstami a stylusom" border="0" src="https://assets.innpro.pl/21396/28323/2.jpg"/>
-</p><h3>IPS panel so širokým pozorovacím uhlom 178°</h3>
-<p>IPS panel ponúka široký pozorovací uhol 178°, čím zabezpečuje, že obraz zostane jasný aj pri pohľade zboku. To je dôležité počas prezentácií, pri spoločnom sledovaní obsahu alebo pri práci v menej typických prostrediach, napríklad na cestách. Obrazovka si zachováva farebnú stabilitu z rôznych uhlov, čo zvyšuje komfort používania monitora nielen pri vašom stole.</p>
-<p>
-<img alt="Tri prenosné monitory ZEUSLAP v ružovo-zlatej, čiernej a striebornej farbe usporiadané vedľa seba" border="0" src="https://assets.innpro.pl/21396/28323/1.jpg"/>
-</p><h3>Funkcia dotykovej obrazovky pre väčšie pohodlie</h3>
-<p>ZEUSLAP AT156 je vybavený dotykovou obrazovkou, ktorá uľahčuje ovládanie kompatibilných zariadení bez nutnosti neustále siahať po myši. Dotyková funkcia môže byť užitočná pri ovládaní aplikácií, prechádzaní stránok, prezentovaní materiálov alebo práci s rozhraním systému. To je obzvlášť výhodné, ak je monitor spárovaný so smartfónom, ktorý podporuje režim pracovnej plochy, alebo s notebookom, ktorý podporuje externú dotykovú obrazovku.</p>
-<p>
-<img alt="Notebook pripojený k prenosnému monitoru ZEUSLAP zobrazuje identickú farebnú grafiku" border="0" src="https://assets.innpro.pl/21396/28323/4.jpg"/>
-</p><h3>Dodatočná obrazovka pre váš notebook</h3>
-<p>Monitor môže fungovať ako druhá obrazovka, čo vám pomôže zorganizovať pracovný priestor. Môžete použiť režim zrkadlenia, rozšírenie pracovnej plochy alebo ho nechať fungovať ako samostatnú pomocnú obrazovku, v závislosti od schopností pripojeného zariadenia. To vám umožňuje mať na jednom displeji dokument, tabuľku alebo messenger a na druhom prehliadač, projekt alebo zdrojové materiály.</p>
-<p>
-<img alt="Monitor ZEUSLAP používaný ako herná obrazovka pripojená ku konzolám PlayStation 5 a Xbox" border="0" src="https://assets.innpro.pl/21396/28323/5.jpg"/>
-</p><h3>Kompatibilita so smartfónmi a režimami pracovnej plochy</h3>
-<p>Model AT156 podporuje pripojenie so smartfónmi, ktoré podporujú prevádzkové režimy, ako sú Samsung DeX, Huawei EMUI Desktop alebo TNT. Po pripojení môže monitor slúžiť ako väčší pracovný priestor, vďaka čomu je pohodlnejšie písať, prehliadať súbory, sledovať multimédiá alebo používať aplikácie. Je to skvelé riešenie, ak chcete používať telefón ako jednoduchý mobilný počítač bez nutnosti nosiť so sebou notebook.</p>
-<p>
-<img alt="Monitor ZEUSLAP v ružovo-zlatej farbe zobrazuje horskú krajinu a jazero na pozadí tej istej fotografie" border="0" src="https://assets.innpro.pl/21396/28323/6.jpg"/>
-</p><h3>USB-C, mini HDMI a napájanie PD</h3>
-<p>Monitor je vybavený portmi USB-C na prenos dát, USB-C PD na napájanie, mini HDMI a 3,5 mm audio výstupom. To vám umožňuje pripojiť ho k mnohým typom zariadení, vrátane notebookov, smartfónov, konzol, počítačov a multimediálnych prehrávačov s kompatibilnými portmi. Podpora nabíjania PD v rozsahu 5–20 V umožňuje pohodlnejšie napájanie monitora a vďaka priloženým káblom môžete začať pracovať ihneď po vybalení.</p>
-<p>
-<img alt="Dva monitory ZEUSLAP zobrazujú obraz nočnej oblohy a odraz svetiel na vode" border="0" src="https://assets.innpro.pl/21396/28323/7.jpg"/>
-</p><h3>Štíhly dizajn a priložené puzdro</h3>
-<p>Telo má rozmery 357 × 225 × 10 mm a vďaka štíhlemu dizajnu sa monitor ľahko zmestí do tašky spolu s notebookom. Samotné zariadenie váži 637 g, zatiaľ čo s puzdrom váži približne 1021 g, takže súprava zostáva ľahko prenosná. Súčasťou balenia je puzdro, ktoré chráni monitor počas prepravy a môže slúžiť ako stojan, čo uľahčuje používanie obrazovky na rôznych miestach.</p>
-<p>
-<img alt="Ruky dotýkajúce sa obrazovky ZEUSLAP s vyznačenými bodmi multi-touch" border="0" src="https://assets.innpro.pl/21396/28323/8.jpg"/>
-</p>
-<h3>Súčasťou sady</h3>
-<ul class="list-disc pl-5"><li>Prenosný monitor ZEUSLAP AT156 15,6&quot;</li><li>Puzdro s funkciou stojana</li><li>Nabíjačka</li><li>Kábel USB-A na USB-C x 2</li><li>Kábel Mini HDMI na HDMI</li><li>Kábel USB-C na USB-C</li><li>Návod na použitie</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>ZEUSLAP</td></tr><tr><th>Model</th><td>AT156</td></tr><tr><th>Uhlopriečka obrazovky</th><td>15,6&quot;</td></tr><tr><th>Typ panelu</th><td>IPS dotykový panel</td></tr><tr><th>Typ podsvietenia</th><td>LED</td></tr><tr><th>Rozlíšenie</th><td>1920 × 1080 px (Full HD)</td></tr><tr><th>Obnovovacia frekvencia</th><td>60 Hz</td></tr><tr><th>Pomer strán</th><td>16:9, 4:3</td></tr><tr><th>Uhol pohľadu</th><td>178°</td></tr><tr><th>Počet farieb</th><td>262 000</td></tr><tr><th>Kontrastný pomer</th><td>800:1</td></tr><tr><th>Jas</th><td>250 cd/m²</td></tr><tr><th>Pokrytie NTSC</th><td>45 %</td></tr><tr><th>Dotykový displej</th><td>Áno, 10-bodová dotyková technológia</td></tr><tr><th>Príkon</th><td>5 V / 2 A</td></tr><tr><th>Výstup napájacieho adaptéra</th><td>DC 5 V / 3 A alebo 9 V / 2 A alebo 12 V / 1,5 A</td></tr><tr><th>Reproduktory</th><td>vstavané, 2 × 1 W</td></tr><tr><th>HDCP</th><td>1.4</td></tr><tr><th>Rozmery</th><td>357 × 225 × 10 mm</td></tr><tr><th>Hmotnosť monitora</th><td>637 g</td></tr><tr><th>Hmotnosť s puzdrom</th><td>1021 g</td></tr><tr><th>Podporované prevádzkové režimy</th><td>zrkadlenie, rozšírená obrazovka, režim hostiteľa</td></tr><tr></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/prenosne-monitory-2/">Prenosné monitory</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Zeuslap]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>087442</CODE>
-<EAN>6974065450022</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie > Monitory > Prenosné monitory]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Monitory a PC periférie > Monitory]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<IMAGES>
-  <IMAGE description="Prenosný monitor ZEUSLAP AT156 s uhlopriečkou 15,6&quot;">https://b2b.innpro.sk/hpeciai/0c11fa5cf985e788cb764b0b5d079c28/59628_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Obnovovacia frekvencia (Hz)]]></NAME>
-    <VALUE><![CDATA[60]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Vstavané reproduktory]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Uhlopriečka (")]]></NAME>
-    <VALUE><![CDATA[15.6]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>2.53</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>91.50</PRICE_VAT>
-<PURCHASE_PRICE>64.66</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Prenosný monitor ZEUSLAP AT156 s uhlopriečkou 15,6" | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Prenosný monitor ZEUSLAP AT156 s uhlopriečkou 15,6": obnovovacia frekvencia (hz) 60, vstavané reproduktory Nie, przekątna ( 15.6. PremiumStore.sk.]]></META_DESCRIPTION>
-<ACTION_PRICE>91.50</ACTION_PRICE>
-<STANDARD_PRICE>91.50</STANDARD_PRICE>
-<FLAGS><FLAG><CODE>action</CODE><ACTIVE>0</ACTIVE></FLAG></FLAGS>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[ZEUSLAP Z16H 16" prenosný monitor]]></NAME>
@@ -380098,6 +379099,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
@@ -385868,122 +384870,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Externý filter SUNSUN HW-702A. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Externý filter SUNSUN HW-702B 9 W UV]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Externý filter SUNSUN HW-702B s UV žiarovkou 9 W Externý filter SUNSUN HW-702B je efektívne riešenie pre sladkovodné a morské akváriá s objemom až 200 litrov. Zariadenie ponúka prietok 1 000 l/h a je…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Externý filter SUNSUN HW-702B s UV žiarovkou 9 W</h3>
-<p>Externý filter SUNSUN HW-702B je efektívne riešenie pre sladkovodné a morské akváriá s objemom až 200 litrov. Zariadenie ponúka prietok 1 000 l/h a je vybavené 3-stupňovým filtračným systémom a integrovanou 9 W UV-C lampou, ktorá pomáha eliminovať riasy, baktérie a iné nežiaduce mikroorganizmy. Jeho kompaktná konštrukcia s rozmermi 232 x 232 x 395 mm umožňuje pohodlné umiestnenie filtra pod akvárium alebo vedľa neho, zatiaľ čo otočné 360° prípojky hadíc uľahčujú prispôsobenie inštalácie dostupnému priestoru.</p>
-<p>
-<img alt="Biely akvarijný filter stojí na podlahe vedľa akvária s rastlinami a psom, čo demonštruje tichú prevádzku zariadenia." border="0" src="https://assets.innpro.pl/22335/29371/1.jpg"/>
-</p><h3>Trojstupňová filtrácia pre čistú a zdravú vodu</h3>
-<p>Model HW-702B využíva trojstupňovú filtráciu, ktorá účinne pomáha udržiavať správne podmienky v akváriu. Mechanická filtrácia zachytáva nečistoty a suspendované častice, biologická filtrácia poskytuje veľkú plochu pre rast prospešných baktérií, zatiaľ čo chemická filtrácia umožňuje použitie doplnkových filtračných médií, ako je aktívne uhlie. Filtračné médiá nie sú súčasťou balenia.</p>
-<p>
-<img alt="Prerez filtrom znázorňujúci tri vrstvy filtračných médií: modrú hubku, čierne bioguličky a bielu keramiku." border="0" src="https://assets.innpro.pl/22335/29371/3.jpg"/>
-</p><h3>Vstavaná UV-C lampa s výkonom 9 W</h3>
-<p>Najdôležitejšou vlastnosťou filtra je integrovaný UV-C sterilizátor, ktorý vystavuje prúdiacu vodu UV žiareniu. To pomáha obmedziť rast rias, baktérií a mikróbov, čím prispieva k udržaniu čistej vody a stabilného prostredia pre obyvateľov akvária. UV lampa má životnosť 7 000 až 10 000 hodín; na zachovanie plnej účinnosti sa odporúča pravidelná výmena lampy a čistenie kremenného puzdra.</p>
-<p>
-<img alt="Záber zblízka na podlhovastú sterilizačnú lampu vo vnútri filtra, ktorá vyžaruje jasné modré svetlo." border="0" src="https://assets.innpro.pl/22335/29371/6.jpg"/>
-</p><h3>Pohodlná obsluha a bezproblémová údržba</h3>
-<p>Veľká nádoba s košíkmi vybavenými praktickými úchytmi umožňuje jednoduché vkladanie a výmenu filtračných médií. Vstavané ručné čerpadlo uľahčuje počiatočné spustenie a odvzdušnenie systému. Okrem toho multifunkčný ventil s rýchlospojkou umožňuje odpojiť hadice bez vypúšťania systému, reguluje prietok a zabraňuje únikom.</p>
-<p>
-<img alt="Vonkajší filter pripojený dvoma zelenými hadicami k veľkému akváriu s rybami a živými rastlinami." border="0" src="https://assets.innpro.pl/22335/29371/4.jpg"/>
-</p><h3>Tichá prevádzka a flexibilná inštalácia</h3>
-<p>Napriek vysokému výkonu filter pracuje relatívne ticho a gumové nožičky účinne tlmia vibrácie. Keramická hriadeľ obežného kolesa zaisťuje plynulú prevádzku a dlhú životnosť. Súčasťou balenia sú 1,8-metrové hadice a možnosť otáčať pripojovacie porty o 360°, čo uľahčuje prispôsobenie filtra rôznym konfiguráciám akvárií a miestam inštalácie.<br/></p>
-<p>
-<img alt="Štyri zábery zblízka na súčasti filtra: ventily hadíc, tlačidlo čerpadla, sklenený držiak a sací košík." border="0" src="https://assets.innpro.pl/22335/29371/5.jpg"/>
-</p>
-<h3>Súčasťou balenia</h3>
-<ul class="list-disc pl-5"><li>Externý filter SUNSUN HW-702B</li><li>Vstavaná UV-C lampa s výkonom 9 W</li><li>Pripojovacie hadice</li><li>Sada vstupných a výstupných armatúr na inštaláciu filtra</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>SUNSUN</td></tr><tr><th>Model</th><td>HW-702B</td></tr><tr><th>Typ výrobku</th><td>Externý akvarijný filter</td></tr><tr><th>Objem akvária</th><td>Až 200 l</td></tr><tr><th>Priepustnosť</th><td>1 000 l/h</td></tr><tr><th>Výkon UV-C lampy</th><td>9 W</td></tr><tr><th>Nastavenie UV lampy</th><td>Áno</td></tr><tr><th>Počet filtračných stupňov</th><td>3</td></tr><tr><th>Typ vody</th><td>Sladká a morská voda</td></tr><tr><th>Maximálna výška zdvihu</th><td>1,4 m</td></tr><tr><th>Hriadeľ obežného kolesa</th><td>Keramický</td></tr><tr><th>Pripojenie hadice</th><td>Ø 16 mm</td></tr><tr><th>Dĺžka hadice</th><td>1,8 m</td></tr><tr><th>Materiál hadice</th><td>PVC</td></tr><tr><th>Rozmery</th><td>232 x 232 x 395 mm</td></tr><tr><th>Napätie napájania</th><td>220–240 V / 50 Hz</td></tr><tr><th>Príkon</th><td>24 W</td></tr><tr><th>Stupeň krytia</th><td>IPX4</td></tr><tr><th>Dĺžka napájacieho kábla</th><td>1,8 m</td></tr><tr><th>Rozsah prevádzkových teplôt</th><td>4 °C – 35 °C</td></tr><tr><th>Hlučnosť</th><td>50–70 dB(A)</td></tr><tr><th>Farba</th><td>Biela</td></tr><tr><th>Trieda ochrany</th><td>I</td></tr><tr><th>Miesto inštalácie</th><td>Vonku</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/akvaristika/">Akvaristika</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Sunsun]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>086499</CODE>
-<EAN>6955974905483</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Chovateľské potreby > Akvaristika]]></CATEGORY>
-  <CATEGORY><![CDATA[Chovateľské potreby]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Externý filter SUNSUN HW-702B 9 W UV">https://b2b.innpro.sk/hpeciai/97be53bb8ca348007b48484e852ebdbc/60007_1_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Sunsun]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ výrobku]]></NAME>
-    <VALUE><![CDATA[Externý akvarijný filter]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Objem akvária]]></NAME>
-    <VALUE><![CDATA[Až 200 l]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Priepustnosť]]></NAME>
-    <VALUE><![CDATA[1 000 l/h]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Výkon UV-C lampy]]></NAME>
-    <VALUE><![CDATA[9 W]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Počet filtračných stupňov]]></NAME>
-    <VALUE><![CDATA[3]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ vody]]></NAME>
-    <VALUE><![CDATA[Sladká a morská voda]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Maximálna výška zdvihu]]></NAME>
-    <VALUE><![CDATA[1,4 m]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hriadeľ obežného kolesa]]></NAME>
-    <VALUE><![CDATA[Keramický]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pripojenie hadice]]></NAME>
-    <VALUE><![CDATA[Ø 16 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Dĺžka hadice]]></NAME>
-    <VALUE><![CDATA[1,8 m]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Výkon]]></NAME>
-    <VALUE><![CDATA[24 W]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>6.26</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>77.50</PRICE_VAT>
-<PURCHASE_PRICE>54.81</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Externý filter SUNSUN HW-702B 9 W UV | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Externý filter SUNSUN HW-702B 9 W UV. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Externý filter SUNSUN HW-703A]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Externý filter SUNSUN HW-703A SUNSUN HW-703A je vysokovýkonný externý filter určený pre akváriá s objemom až 600 litrov, ktorý zabezpečuje prietok vody 1 400 l/h. Vďaka trojstupňovému filtračnému…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Externý filter SUNSUN HW-703A</h3>
@@ -387909,7 +386795,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <UNIT>ks</UNIT>
 <CODE>086522</CODE>
 <EAN>6955974968006</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="UV-C lampa SUNSUN CUV-224">https://b2b.innpro.sk/hpeciai/9fecc4d824e46ae871a5539b64c058f3/60029_1_1.webp</IMAGE>
 </IMAGES>
@@ -393211,14 +392100,18 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=77808_60111_pol_540c4826c7850b2412dcfeb601c3956f" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zvonceky-2/">Domové a video zvončeky</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ip-kamery-3/">Wi-Fi kamery pre domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088131</CODE>
 <EAN>0810150546163</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Domové a video zvončeky]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>1899</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Inteligentný videozvonček SwitchBot - obrázok 1">https://b2b.innpro.sk/hpeciai/b4ed1d459b3cd207b30411aa53005ad8/60111_1.webp</IMAGE>
@@ -417036,6 +415929,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -418979,6 +417873,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.16</WEIGHT></LOGISTIC>
@@ -420011,6 +418906,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -420169,6 +419065,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -440440,10 +439337,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.04</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.40</PRICE_VAT>
 <PURCHASE_PRICE>2.37</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -455656,10 +454555,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>23.50</PRICE_VAT>
 <PURCHASE_PRICE>16.57</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -457373,10 +456274,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>39.90</PRICE_VAT>
 <PURCHASE_PRICE>30.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -513688,78 +512591,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Filament Sun PC-HT 1,75 mm 1 kg (biely) od eSun. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Filament Sun PETG-ESD 1,75 mm, 1 kg (čierny)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Filament eSun PETG-ESD 1,75 mm 1 kg (čierny) eSun PETG-ESD je čierny filament pre 3D tlač, ktorý spája vlastnosti štandardného PETG s ochranou proti elektrostatickému výboju (ESD). Vďaka pridaným…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Filament eSun PETG-ESD 1,75 mm 1 kg (čierny)</h3>
-<p>eSun PETG-ESD je čierny filament pre 3D tlač, ktorý spája vlastnosti štandardného PETG s ochranou proti elektrostatickému výboju (ESD). Vďaka pridaným uhlíkovým nanorúrkam materiál odvádza nahromadené elektrické náboje a jeho povrchový odpor sa pohybuje v rozmedzí od 10⁷ do 10⁹ Ω. Toto vlákno s priemerom 1,75 mm je ideálne na výrobu krytov elektroniky, rukovätí, nádob a ďalších komponentov, ktoré vyžadujú antistatické vlastnosti. Vyznačuje sa tiež dobrou tuhosťou, minimálnym zvlnením okrajov a schopnosťou tlačiť pri rýchlostiach nižších ako 300 mm/s.</p>
-<p>
-<img alt="Čierne vlákno PETG-ESD na priehľadnej cievke a vytlačený kryt pre elektronickú dosku." border="0" src="https://assets.innpro.pl/26100/34459/1-cc526e02-4fba-4190-ac50-88ade03c241c.jpg"/>
-</p><h3>Antistatické vlastnosti a ochrana elektroniky</h3>
-<p>Prídavok uhlíkových nanorúrok znižuje povrchový odpor vlákna, čo umožňuje kontrolované odvádzanie elektrostatických nábojov. Vďaka tomu vytlačené diely pomáhajú minimalizovať riziko poškodenia citlivých elektronických komponentov spôsobené elektrostatickým výbojom. Materiál tiež znižuje usadzovanie prachu na povrchu výtlačkov, čím uľahčuje ich udržiavanie v čistote. Antistatické vlastnosti sú trvalé a nezávislé od vlhkosti vzduchu, takže vlákno je možné používať v rôznych prevádzkových podmienkach.</p>
-<p>
-<img alt="Cievka s čiernym vláknom PETG-ESD na priehľadnej cievke obklopená čiernymi 3D-tlačenými dielmi." border="0" src="https://assets.innpro.pl/26100/34459/2-99fb64ec-ea0f-469e-bfa1-4af8547b5d7e.jpg"/>
-</p><h3>Tuhosť a pevnosť v ohybe</h3>
-<p>eSun PETG-ESD si zachováva tuhosť charakteristickú pre PETG a ponúka pevnosť v ohybe približne 77,7 MPa v osi XY. Materiál je vhodný na výrobu funkčných dielov, kde je nevyhnutné zachovať dostatočnú tuhosť. Výtlačky vykazujú väčšiu pevnosť pozdĺž vrstiev ako v osi Z; preto je pri navrhovaní nosných dielov dôležité zohľadniť ich orientáciu počas tlače. Obmedzená tendencia k zvlneniu okrajov uľahčuje výrobu presných modelov.</p>
-<p>
-<img alt="Digitálny merač povrchového odporu ESD so zapnutým LCD displejom, namontovaný na čiernej základni." border="0" src="https://assets.innpro.pl/26100/34459/3-2d5a2694-9c7e-4333-b57b-f449ff317424.jpg"/>
-</p><h3>Tlač a použitie</h3>
-<p>Filament je určený pre 3D tlačiarne využívajúce technológiu FDM/FFF a je kompatibilný s filamentom s priemerom 1,75 mm. Je možné ho tlačiť s nastaveniami podobnými tým pre štandardný PETG, bez zložitej konfigurácie tlačiarne. Tento materiál sa odporúča aj pre vysokorýchlostné 3D tlačiarne a správne zvolené parametre umožňujú tlač pri rýchlostiach nižších ako 300 mm/s. Toto vlákno je ideálne na výrobu krytov pre elektronické zariadenia, organizérov na malé súčiastky, montážnych držiakov, dielenských nástrojov a príslušenstva používaného v elektronických pracoviskách.</p>
-<p>
-<img alt="Čierne kryty elektroniky vytlačené z vlákna, vedľa dosky s plošnými spojmi Creality a minipočítača." border="0" src="https://assets.innpro.pl/26100/34459/4-00d27994-011c-4b51-b0dc-8b8b20eb7850.jpg"/>
-</p><h3>Odporúčané parametre tlače</h3>
-<p>Odporúčaná teplota trysky je 240–260 °C, pričom teplota tlačovej dosky by mala byť v rozmedzí 70–90 °C. Odporúčaná rýchlosť ventilátora je 40–90 % a rýchlosť tlače by mala byť nižšia ako 300 mm/s. Prispôsobenie nastavení schopnostiam vašej tlačiarne a tvaru modelu pomáha zabezpečiť správnu kvalitu tlače a minimalizuje problémy pri tlači.</p>
-<p>
-<img alt="Čierny organizér do dielne s doskou s plošnými spojmi a pinzetou vytlačenou z vlákna PETG ESD" border="0" src="https://assets.innpro.pl/26100/34459/5-38721ed4-d3de-4bca-b1f9-096ad5effa19.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>eSun</td></tr><tr><th>Model</th><td>PETG-ESD</td></tr><tr><th>Farba</th><td>čierna</td></tr><tr><th>Priemer vlákna</th><td>1,75 mm</td></tr><tr><th>Hmotnosť</th><td>1 kg</td></tr><tr><th>Technológia tlače</th><td>FDM/FFF</td></tr><tr><th>Vlastnosti</th><td>antistatický, odvádza elektrostatické náboje</td></tr><tr><th>Povrchový odpor</th><td>10⁷–10⁹ Ω</td></tr><tr><th>Hustota</th><td>1,22 g/cm³</td></tr><tr><th>Index toku taveniny (MFI)</th><td>18,1 g/10 min (230 °C / 5 kg)</td></tr><tr><th>Teplota tepelnej deformácie</th><td>68 °C (0,45 MPa)</td></tr><tr><th>Pevnosť v ťahu (XY)</th><td>48,11 ± 0,5 MPa</td></tr><tr><th>Pevnosť v ťahu (Z)</th><td>19,34 ± 5,8 MPa</td></tr><tr><th>Pevnosť v ohybe (XY)</th><td>77,7 ± 0,7 MPa</td></tr><tr><th>Pevnosť v ohybe (Z)</th><td>41,2 ± 3 MPa</td></tr><tr><th>Modul pružnosti v ohybe (XY)</th><td>2162,79 ± 61 MPa</td></tr><tr><th>Modul ohybu (Z)</th><td>1 483,12 ± 58 MPa</td></tr><tr><th>Predĺženie pri zlome (XY)</th><td>8,97 ± 1,6 %</td></tr><tr><th>Predĺženie pri zlome (Z)</th><td>2,52 ± 0,75 %</td></tr><tr><th>Rázová pevnosť podľa IZOD (XY)</th><td>4,95 kJ/m²</td></tr><tr><th>Rázová pevnosť podľa IZOD (Z)</th><td>1,93 kJ/m²</td></tr><tr><th>Teplota trysky</th><td>240–260 °C</td></tr><tr><th>Teplota tlačovej dosky</th><td>70–90 °C</td></tr><tr><th>Otáčky ventilátora</th><td>40–90 %</td></tr><tr><th>Rýchlosť tlače</th><td>menej ako 300 mm/s</td></tr><tr></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/petg-filamenty/">PETG filamenty</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[eSun]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>092213</CODE>
-<EAN>6922572209121</EAN>
-<CATEGORIES><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač > PETG filamenty]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY><CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Filamenty pre 3D tlač]]></CATEGORY></CATEGORIES>
-<HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Filament Sun PETG-ESD 1,75 mm, 1 kg (čierny)">https://b2b.innpro.sk/hpeciai/7ced3e5585409fbcf7ae487fa6c74cb6/63490_1_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Podporované filamenty]]></NAME>
-    <VALUE><![CDATA[PETG]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ tlačiarne]]></NAME>
-    <VALUE><![CDATA[FDM]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rýchlosť tlače (mm/h)]]></NAME>
-    <VALUE><![CDATA[300]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>1.34</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>28.50</PRICE_VAT>
-<PURCHASE_PRICE>20.07</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Filament Sun PETG-ESD 1,75 mm, 1 kg (čierny) – eSun | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Filament Sun PETG-ESD 1,75 mm, 1 kg (čierny) od eSun: podporované filamenty PETG, typ tlačiarne FDM, rýchlosť tlače (mm/h) 300. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Vlákno Sun ABS-ESD 1,75 mm, 0,8 kg (čierne)]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Filament eSun ABS-ESD 1,75 mm 0,8 kg (čierny) Filament eSun ABS-ESD 1,75 mm 0,8 kg v čiernej farbe je špecializovaný materiál pre 3D tlač, ktorý kombinuje antistatické vlastnosti s vysokou…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Filament eSun ABS-ESD 1,75 mm 0,8 kg (čierny)</h3>
@@ -544334,6 +543165,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.12</WEIGHT></LOGISTIC>
@@ -558125,14 +556957,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87897_64814_pol_24ad3eefdfd9e4458b86ab5cd5d1eacd" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/detektory/">Detektory a lokátory</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/outdoor/">Turistika a outdoor</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[GARRETT]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>093318</CODE>
 <EAN>0786156007598</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Detektory a lokátory]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 1">https://b2b.innpro.sk/hpeciai/f177506e358e8ba9d52ced99d614d344/64814_1_1.webp</IMAGE>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 2">https://b2b.innpro.sk/hpeciai/ad6c696968907fc4cc7a65260ff6287f/64814_2_1.webp</IMAGE>
@@ -567125,84 +565960,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[Bezdrôtové slúchadlá EDIFIER W830NB (slonovinová farba). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[PETKIT PURA MAX 2 Krmivo pre mačky]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[PetKit PURA MAX 2 Podložka pod toaletu/rohož Táto podložka je určená pre toalety PetKit PURAMAX 2, PUROBOT MAX 3, PUROBOT MAX PRO a PUROBOT MAX PRO 2 a chráni vnútro zariadenia pred nečistotami a…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>PetKit PURA MAX 2 Podložka pod toaletu/rohož</h3>
-<p>Táto podložka je určená pre toalety PetKit PURAMAX 2, PUROBOT MAX 3, PUROBOT MAX PRO a PUROBOT MAX PRO 2 a chráni vnútro zariadenia pred nečistotami a únikmi. Vďaka pružnému, vodotesnému povrchu a bezšvovému dizajnu účinne zabraňuje únikom, a to aj v prípade, že vaša mačka močí blízko okrajov. Materiál je odolný voči poškriabaniu a stelivo ani výkaly sa na ňom nelepia, čo uľahčuje udržiavanie toalety v čistote. Podložka perfektne sedí na toaletu a jej inštalácia je intuitívna a pozostáva z troch krokov – stačí ju stlačiť, zasunúť a rozložiť. Prehľadné bočné označenia (LEFT / RIGHT) pomáhajú zabezpečiť správne umiestnenie a eliminujú riziko chýb pri inštalácii.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/16263/20858/1.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Petkit</td></tr><tr><th>Model produktu</th><td>P99026</td></tr><tr><th>Kompatibilita</th><td>PURAMAX 2, PUROBOT MAX 3, PUROBOT MAX PRO, PUROBOT MAX PRO 2</td></tr><tr><th>Materiál</th><td>Oxfordská tkanina</td></tr><tr><th>Rozmery</th><td>410 × 410 × 10 mm</td></tr><tr><th>Hmotnosť</th><td>približne 110 g</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87754_65065_pol_b05d532633f3d6c0e7ce2829e16f1977" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/macacie-toalety-a-prislusenstvo/">Mačacie toalety a príslušenstvo</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[PETKIT]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>094202</CODE>
-<EAN>6975069308944</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Chovateľské potreby > Mačacie toalety a príslušenstvo]]></CATEGORY>
-  <CATEGORY><![CDATA[Chovateľské potreby]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="PETKIT PURA MAX 2 Krmivo pre mačky - obrázok 1">https://b2b.innpro.sk/hpeciai/6f1ab8bfaa3d424f9b863a99bd717fa3/65065_1_1.webp</IMAGE>
-  <IMAGE description="PETKIT PURA MAX 2 Krmivo pre mačky - obrázok 2">https://b2b.innpro.sk/hpeciai/a4e0b75e2bd3446a59eee5a4ddc9af55/65065_2_1.webp</IMAGE>
-  <IMAGE description="PETKIT PURA MAX 2 Krmivo pre mačky - obrázok 3">https://b2b.innpro.sk/hpeciai/d08f9d612f7ccddb0a557af929f5edcd/65065_3_1.webp</IMAGE>
-  <IMAGE description="PETKIT PURA MAX 2 Krmivo pre mačky - obrázok 4">https://b2b.innpro.sk/hpeciai/24dcbc7e4d14771426f26d2e51ea676b/65065_4_1.webp</IMAGE>
-  <IMAGE description="PETKIT PURA MAX 2 Krmivo pre mačky - obrázok 5">https://b2b.innpro.sk/hpeciai/65273139004cec0a8bd96ce9c621d4a7/65065_5_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[PETKIT]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Model produktu]]></NAME>
-    <VALUE><![CDATA[P99026]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[PURAMAX 2, PUROBOT MAX 3, PUROBOT MAX PRO, PUROBOT MAX PRO 2]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál]]></NAME>
-    <VALUE><![CDATA[Oxfordská tkanina]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozmery]]></NAME>
-    <VALUE><![CDATA[410 × 410 × 10 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hmotnosť]]></NAME>
-    <VALUE><![CDATA[približne 110 g]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.72</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>24.50</PRICE_VAT>
-<PURCHASE_PRICE>17.16</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[PETKIT PURA MAX 2 Krmivo pre mačky | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[PETKIT PURA MAX 2 Krmivo pre mačky. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Robotický vysávač ULTENIC MX50]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Čistiaci robot ULTENIC MX50 ULTENIC MX50 je moderný čistiaci robot, ktorý kombinuje funkcie vysávania, zametania a vytierania a poskytuje tak komplexnú starostlivosť o rôzne typy podláh. Zariadenie…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Čistiaci robot ULTENIC MX50</h3>
@@ -572777,79 +571534,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Computer mouse ATTACK SHARK X11Ultra (red) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Computer mouse ATTACK SHARK X11Ultra (red): pripojenie przewodowa. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Bezdrôtová myš ATTACK SHARK X3MAX Tri-mode (biela)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Bezdrôtová myš ATTACK SHARK X3MAX s tromi režimami pripojenia (biela) Myš ATTACK SHARK X3MAX ponúka voľnosť pohybu a presnosť potrebnú na vykonávanie zložitých manévrov aj počas tých…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Bezdrôtová myš ATTACK SHARK X3MAX s tromi režimami pripojenia (biela)</h3>
-<p>Myš ATTACK SHARK X3MAX ponúka voľnosť pohybu a presnosť potrebnú na vykonávanie zložitých manévrov aj počas tých najdynamickejších herných situácií. Pokročilý senzor PixArt zaisťuje presné sledovanie pohybu a ľahká, odolná konštrukcia je navrhnutá tak, aby vyhovovala rôznym štýlom uchopenia. Tri režimy pripojenia a dlhá výdrž batérie na jedno nabitie zaručujú flexibilitu tak pri intenzívnych herných seansách, ako aj pri každodennom používaní počítača. Odolné spínače Omron, presné rolovacie koliesko a kvalitné klzné podložky zaisťujú pohodlné používanie. Špecializovaný softvér zároveň ponúka rozsiahle možnosti prispôsobenia nastavení výkonu myši.</p>
-<p>
-<img alt="Biela bezdrôtová myš s čiernym rolovacím kolieskom a modrou LED diódou na tmavom pozadí s geometrickým vzorom." border="0" src="https://assets.innpro.pl/26381/34756/1-87a8325e-e619-4919-98bd-ce80f0c8c160.jpg"/>
-</p><h3>Bezkompromisná presnosť</h3>
-<p>Pokročilý optický senzor PixArt PAW3950 vyniká vysokou presnosťou sledovania, čo je obzvlášť dôležité pri súťažení v rýchlych hrách. Programovateľné rozlíšenie až do 42 000 DPI vám umožňuje prispôsobiť citlivosť vašim individuálnym preferenciám a špecifikám hry. Rýchlosť sledovania 750 IPS a podpora zrýchlenia až 50 G zabezpečujú presné sledovanie aj tých najnáhlejších pohybov ruky. Vďaka tomu myš podáva výnimočný výkon tak pri rýchlych otočkách, ako aj pri presnom mierení.</p>
-<p>
-<img alt="Pohľad zhora na bielu bezdrôtovú myš s dvoma bočnými tlačidlami na jednoliatom tmavosivom pozadí." border="0" src="https://assets.innpro.pl/26381/34756/2-e1f2419f-ed91-4492-9d6f-f8c41df8ce60.jpg"/>
-</p><h3>Tri spôsoby pripojenia</h3>
-<p>Bezdrôtová technológia HYPERSPEED zabezpečuje rýchlu komunikáciu v pásme 2,4 GHz, čo je obzvlášť užitočné pri hraní hier, ktoré vyžadujú bleskové reakcie. Myš podporuje aj Bluetooth, čo je ideálne pre každodenné používanie počítača, ako aj tradičné káblové pripojenie. Vďaka tejto univerzálnosti si môžete spôsob pripojenia ľahko prispôsobiť aktuálnym potrebám. Ďalšou výhodou je batéria s vysokou kapacitou, ktorá poskytuje až 200 hodín prevádzky, takže sa nemusíte obávať prerušenia hry.</p>
-<p>
-<img alt="Biela bezdrôtová myš videná zhora na svetlo modrom pozadí s bielymi svetelnými vlnami." border="0" src="https://assets.innpro.pl/26381/34756/3-adc4e52a-351d-4713-bdc9-e4ea86dfe82b.jpg"/>
-</p><h3>Presné kliknutia</h3>
-<p>Myš je vybavená vysokokvalitnými spínačmi Omron s životnosťou viac ako 100 miliónov kliknutí. Vynikajú svojimi charakteristickými prevádzkovými vlastnosťami a poskytujú jasne vnímateľnú odozvu na každé stlačenie. Koliesko na posúvanie je vybavené enkodérom F-Switch, ktorý zaručuje presné, hmatateľné kliknutia. Toto riešenie okrem iného uľahčuje plynulé prepínanie zariadení v hrách a presné posúvanie obsahu.</p>
-<p>
-<img alt="Biela bezdrôtová myš umiestnená zvisle na drevenom stole vedľa laptopu, zošita a kvetináča." border="0" src="https://assets.innpro.pl/26381/34756/4-794c23af-4c55-42f9-80bf-ac49fae8cc96.jpg"/>
-</p><h3>Plynulý pohyb a ergonómia</h3>
-<p>Vysoko kvalitné kĺzavé podložky vyrobené z čistého PTFE bez akýchkoľvek prísad sú vysoko odolné voči opotrebeniu a zabezpečujú plynulý pohyb. Ich vlastnosti boli prispôsobené ultralahkej konštrukcii myši, čím sa zaručuje nielen plynulý pohyb, ale aj dostatočná kontrola pri náhlom zastavení zariadenia. Symetrický tvar puzdra bol navrhnutý s ohľadom na rôzne preferencie hráčov. Myš zaručuje pohodlnú polohu ruky bez ohľadu na to, či uprednostňujete úchop typu „claw“, „fingertip“ alebo „palm“. Starostlivo navrhnuté telo bolo vytvorené pomocou inovatívnej technológie vstrekovania chladeného tekutým dusíkom. Tento proces umožnil znížiť hrúbku stien tela pri zachovaní jeho vysokej odolnosti. To znamená, že X3MAX je o 30 % ľahšia ako G Pro X.</p>
-<p>
-<img alt="Biela bezdrôtová myš umiestnená zvisle na tmavo modrom pozadí so svietiacim oblúkom na ľavej strane." border="0" src="https://assets.innpro.pl/26381/34756/5-f067827c-448f-4744-9178-fbbdd79c2a7b.jpg"/>
-</p><h3>Prispôsobte si ju podľa vlastných preferencií</h3>
-<p>Špecializovaný softvér ATTACK SHARK poskytuje prístup k pokročilým nastaveniam, vďaka čomu si môžete prispôsobiť správanie myši svojmu individuálnemu hernému štýlu. Môžete programovať funkcie tlačidiel, meniť úrovne DPI, nastavovať frekvenciu odčítavania a nastavovať vzdialenosť zdvihnutia senzora (LOD) – výšku, pri ktorej senzor prestane sledovať pohyb, keď je myš zdvihnutá z povrchu. Rozsiahle možnosti konfigurácie uľahčujú vytvorenie nastavení prispôsobených konkrétnym herným žánrom.</p>
-<p>
-<img alt="Pohľad zhora na bielu bezdrôtovú myš na svetlej pracovnej doske vedľa notebooku, šálky na kávu, zápisníka a rastliny." border="0" src="https://assets.innpro.pl/26381/34756/6-b7f41246-c269-466c-8190-e923f315f0c0.jpg"/>
-</p>
-<h3>Súčasť balenia</h3>
-<ul class="list-disc pl-5"><li>Bezdrôtová myš ATTACK SHARK X3MAX Tri-mode</li><li>Prijímač 2,4 GHz</li><li>USB kábel</li><li>Návod na použitie</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Attack Shark</td></tr><tr><th>Model</th><td>X3MAX Tri-mode</td></tr><tr><th>Farba</th><td>Biela</td></tr><tr><th>Senzor</th><td>PAW 3950MAX</td></tr><tr><th>Mikrokontrolér</th><td>BK3633</td></tr><tr><th>Mikrospínač</th><td>Spínač Omron – 100 miliónov kliknutí</td></tr><tr><th>Koleso na posúvanie</th><td>F-Switch – 2 milióny otáčok</td></tr><tr><th>Frekvencia aktualizácie</th><td>1000 Hz</td></tr><tr><th>DPI</th><td>42 000</td></tr><tr><th>Maximálne zrýchlenie</th><td>50 G</td></tr><tr><th>Maximálna rýchlosť sledovania</th><td>750 IPS</td></tr><tr><th>Podporovaný softvér</th><td>Webový konfigurátor a stolný softvér</td></tr><tr><th>Prijímač</th><td>Prijímač NANO</td></tr><tr><th>Spôsob pripojenia</th><td>Bluetooth / bezdrôtové pripojenie 2,4 GHz / káblové pripojenie</td></tr><tr><th>Kapacita batérie</th><td>300 mAh</td></tr><tr><th>Nôžky myši</th><td>Nôžky z PTFE</td></tr><tr><th>Rozmery</th><td>118,5 x 61 x 39,7 mm</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/herne-prislusenstvo-3/">Herné príslušenstvo pre PC</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Attack Shark]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>094393</CODE>
-<EAN>6972792470436</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo > Herné príslušenstvo pre PC]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Herné konzoly a príslušenstvo]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Bezdrôtová myš ATTACK SHARK X3MAX Tri-mode (biela)">https://b2b.innpro.sk/hpeciai/34557cfe7acb28fc781bbdbd4dd0d44e/65200_1_1.webp</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Pripojenie]]></NAME>
-    <VALUE><![CDATA[Bluetooth]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.26</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>43.50</PRICE_VAT>
-<PURCHASE_PRICE>30.65</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Bezdrôtová myš ATTACK SHARK X3MAX Tri-mode (biela) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Bezdrôtová myš ATTACK SHARK X3MAX Tri-mode (biela): pripojenie Bluetooth. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Bezdrôtová myš ATTACK SHARK X5 (biela)]]></NAME>
@@ -614569,10 +613253,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>34.00</PRICE_VAT>
 <PURCHASE_PRICE>24.17</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -618147,6 +616833,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>074237</CODE>
+    <EAN>6975116295203</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>074239</CODE>
     <EAN>6975116294602</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -618413,6 +617106,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>075427</CODE>
+    <EAN>6972237682868</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>075446</CODE>
     <EAN>6974662351067</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -618478,6 +617178,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>075538</CODE>
     <EAN>0608887786668</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>075542</CODE>
+    <EAN>6924922259381</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -620471,6 +619178,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>080568</CODE>
+    <EAN>6972470564358</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>080569</CODE>
     <EAN>6972470564341</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -620515,6 +619229,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>080586</CODE>
     <EAN>6920075743319</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>080587</CODE>
+    <EAN>6920075743326</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -621122,6 +619843,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>082348</CODE>
+    <EAN>4711527006036</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>082349</CODE>
     <EAN>4711527006043</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -621257,6 +619985,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>082728</CODE>
     <EAN>6975377554835</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>082731</CODE>
+    <EAN>6975377554897</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -623089,6 +621824,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>085185</CODE>
+    <EAN>6933582314224</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>085186</CODE>
     <EAN>6933582314217</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -623336,6 +622078,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>085540</CODE>
     <EAN>6972467710300</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>085552</CODE>
+    <EAN>6972467715930</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -623677,6 +622426,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>086499</CODE>
+    <EAN>6955974905483</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>086514</CODE>
     <EAN>6955974903755</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -623943,6 +622699,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>087216</CODE>
+    <EAN>6972470564686</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>087217</CODE>
     <EAN>6972470564839</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -624071,6 +622834,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>087430</CODE>
     <EAN>6975710727841</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>087442</CODE>
+    <EAN>6974065450022</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -624256,7 +623026,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>Meross MRS200MA-EU – Wi-Fi navíjací mechanizmus na rolety</SEO_TITLE><META_DESCRIPTION>Inteligentný navíjací mechanizmus Meross MRS200MA-EU na rolety s Wi-Fi. Overte si kompatibilitu, napájanie a podmienky montáže.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>087765</CODE>
     <EAN>6942349202094</EAN>
@@ -624536,7 +623306,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>MINIS FORUM X1 Pro-370 – mini PC s Ryzen AI 9 HX370</SEO_TITLE><META_DESCRIPTION>MINIS FORUM X1 Pro-370 s Ryzen AI 9 HX370 v základnej zostave. Overte si presnú konfiguráciu, možnosti rozšírenia a dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>088360</CODE>
     <EAN>4897118837217</EAN>
@@ -626337,6 +625107,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>092213</CODE>
+    <EAN>6922572209121</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>092223</CODE>
     <EAN>6928819536708</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -627331,6 +626108,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>094202</CODE>
+    <EAN>6975069308944</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>094261</CODE>
     <EAN>6980051300691</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -627627,6 +626411,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>094392</CODE>
     <EAN>6972792470825</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>094393</CODE>
+    <EAN>6972792470436</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
