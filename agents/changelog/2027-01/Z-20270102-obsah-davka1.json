@@ -1,0 +1,31 @@
+{
+  "datum": "2027-01-02",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270102-obsah-davka1",
+  "zhrnutie": "Preklad českých parametrov: Sonos Sub Mini čierny (SUBM1EU1BLK); krajina pôvodu MY → Malajzia.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "SUBM1EU1BLK",
+      "guid": "0defb262-94c5-11f1-9e24-bc2411afdf74",
+      "model": "Sonos Sub Mini čierny",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "české názvy a hodnoty parametrov",
+          "po": "slovenské názvy a hodnoty"
+        },
+        "metaDescription": {
+          "pred": "odolnosť IP56",
+          "po": "odolnosť IP67"
+        }
+      }
+    }
+  ]
+}
