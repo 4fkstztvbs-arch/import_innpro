@@ -1,8 +1,8 @@
 # Minimálny odber — InnPro
 
-Kontrola z 2027-01-02 10:58 UTC.
+Kontrola z 2027-01-02 20:24 UTC.
 
-InnPro pri **361** produktoch uvádza minimálny odber väčší než 1 kus.
+InnPro pri **359** produktoch uvádza minimálny odber väčší než 1 kus.
 Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
 
 | Kód | Produkt | Maloobchodné | Veľkoobchodné |
@@ -195,7 +195,6 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `078020` | Tvrdené sklo Sunnylife pre RC PRO 2 (2 kusy) | — | 5 |
 | `078077` | Vrecko na prach MOVA pre Z50 Ultra 4L 3 ks | — | 5 |
 | `078081` | Filter MOVA pre Z50 Ultra 2 ks | — | 5 |
-| `078082` | Filter MOVA pre K30/K30Mix/X4/X4Pro/X4Mix | — | 5 |
 | `078088` | Mopovacia podložka MOVA pre Z50 Ultra 2 ks | — | 5 |
 | `078265` | PULUZ silikónové ochranné puzdro s krytom objektívu pre Inst | — | 5 |
 | `078270` | Silikónový stojan PULUZ pre kameru Insta360 X5 | — | 5 |
@@ -210,7 +209,6 @@ Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MIN
 | `080532` | Niimbot T50*70-110 tepelné nálepky (biele) | — | 5 |
 | `080533` | Niimbot T100*100-75 tepelné nálepky (biele) | — | 5 |
 | `080658` | Tvrdené sklo puluz DJI Osmo 360 (číre) | — | 5 |
-| `080663` | Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý) | — | 2 |
 | `080664` | PULUZ silikónový kryt objektívu DJI Osmo 360 (čierny) | — | 5 |
 | `080679` | Telesin DJI Osmo 360 sada ochranných skiel | — | 5 |
 | `080743` | Sunnylife BK03 rýchloupínač pre OP 3 (ružový) | — | 5 |

@@ -9121,6 +9121,7 @@ ABS
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -48080,6 +48081,7 @@ Počet kusov
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.37</WEIGHT></LOGISTIC>
@@ -86485,10 +86487,12 @@ Hmotnosť
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>48.90</PRICE_VAT>
 <PURCHASE_PRICE>34.58</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -90800,379 +90804,6 @@ Mačky a malé psy
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[IMOU Protect Basic Gift Card (Annual Plan) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[IMOU Protect Basic Gift Card (Annual Plan). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Inteligentné hodinky Zeblaze GTR 3 Pro (striebro)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Smartwatch Zeblaze GTR 3 Pro (Srebrny) Zeblaze GTR 3 Pro to połączenie sztuki i zaawansowanej technologii w jednym inteligentnym zegarku. Ręcznie polerowana stal nierdzewna nadaje mu wyrafinowanego…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Smartwatch Zeblaze GTR 3 Pro (Srebrny)</h3>
-<p>Zeblaze GTR 3 Pro to połączenie sztuki i zaawansowanej technologii w jednym inteligentnym zegarku. Ręcznie polerowana stal nierdzewna nadaje mu wyrafinowanego wyglądu, a smukła linia oraz silikonowy pasek zapewniają elegancję i wygodę noszenia na co dzień. Jego wyświetlacz o gęstości 326 PPI i jasności dochodzącej do 1000 nitów, chroniony przez Corning® Gorilla®  Glass z funkcją Always-On Display (AOD), gwarantuje wyrazistość i czytelność w każdych warunkach.</p>
-<img src="https://b2b.innpro.pl/data/include/cms/Zeblaze/GTR-3-Pro-silver/5.jpg" alt="Zeblaze/GTR-3-Pro-silver/5">
-<h3>Monitorowanie zdrowia w zasięgu ręki</h3>
-<p>Zeblaze GTR 3 Pro to Twój osobisty asystent. Z funkcjami monitorującymi wysycenie krwi tlenem i ciągłym pomiarem tętna pozwala na bieżąco śledzić kluczowe wskaźniki Twojego zdrowia. Ćwiczenia oddechowe, ponad 100 trybów sportowych i kompleksowy pomiar aktywności motywują do utrzymania formy fizycznej i zdrowego stylu życia, a wyniki z treningów pomagają śledzić postępy i dostosowywać cele, które planujesz osiągnąć.</p>
-<img src="https://b2b.innpro.pl/data/include/cms/Zeblaze/GTR-3-Pro-silver/3.jpg" alt="Zeblaze/GTR-3-Pro-silver/3">
-<h3>Wygodna komunikacja</h3>
-<p>Dzięki możliwości prowadzenia połączeń z nadgarstka oraz otrzymywania powiadomień push, Zeblaze GTR 3 Pro zapewnia, że nigdy nie przegapisz ważnej wiadomości czy rozmowy. Urządzenie obsługuje też asystenta głosowego offline, co umożliwia łatwe zarządzanie funkcjami zegarka bez potrzeby sięgania po telefon.</p>
-<img src="https://b2b.innpro.pl/data/include/cms/Zeblaze/GTR-3-Pro-silver/2.jpg" alt="Zeblaze/GTR-3-Pro-silver/2">
-<h3>Zacznij się wysypiać</h3>
-<p>Funkcja monitorowania snu pomaga w zarządzaniu cyklem dobowym, zapewniając lepszą jakość odpoczynku. Dzięki niej dowiesz się, ile czasu spędzasz w fazie głębokiego i płytkiego snu oraz skorygujesz ewentualne złe nawyki. GTR 3 obsługuje też funkcję budzika, dzięki czemu nie przegapisz swojego alarmu.</p>
-<img src="https://b2b.innpro.pl/data/include/cms/Zeblaze/GTR-3-Pro-silver/1.jpg" alt="Zeblaze/GTR-3-Pro-silver/1">
-<h3>Dostosowany do Twojego stylu</h3>
-<p>Zegarek oferuje ponad 300 tarcz, które można dostosować do swoich preferencji, dzięki czemu każdego dnia możesz zmienić wygląd zegarka zgodnie ze swoim nastrojem. Został też wyposażony w wydajną baterię, która w trybie oszczędzania energii wytrzymuje nawet do 14 dni. Nie musisz martwić się o ciągłe uzupełnianie energii.</p>
-<img src="https://b2b.innpro.pl/data/include/cms/Zeblaze/GTR-3-Pro-silver/7.jpg" alt="Zeblaze/GTR-3-Pro-silver/7">
-<h3>Niezawodność w każdych warunkach</h3>
-<p>Odporność na wodę i kurz, zgodna z normą IP68, oznacza, że Zeblaze GTR 3 Pro jest stworzony do towarzyszenia Ci w każdej przygodzie. Bez względu na to, czy uprawiasz sport, czy złapał Cię deszcz, ten smartwatch jest gotowy na wyzwania codziennego życia.</p>
-<img src="https://b2b.innpro.pl/data/include/cms/Zeblaze/GTR-3-Pro-silver/6.jpg" alt="Zeblaze/GTR-3-Pro-silver/6">
-
-<h3>W zestawie</h3>
-<ul>
-<li>Smartwatch</li>
-<li>pasek z płynnego silikonu</li>
-<li>magnetyczny kabel do ładowania</li>
-<li>instrukcja obsługi</li>
-</ul>
-
-<div class="table-wrapper">
-<table>
-<tbody>
-<tr>
- <th>Producent</th>
- <td>Zeblaze</td>
-</tr>
-<tr>
- <th>Model</th>
- <td>GTR 3 Pro</td>
-</tr>
-<tr>
- <th>Kolor</th>
- <td>Srebrny</td>
-</tr>
-<tr>
- <th><h3>WYŚWIETLACZ</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Typ</th>
- <td>AMOLED</td>
-</tr>
-<tr>
- <th>Wielkość</th>
- <td>1,43''</td>
-</tr>
-<tr>
- <th>obsługa Always-on Display</th>
- <td>Tak</td>
-</tr>
-<tr>
- <th>Rozdzielczość ekranu</th>
- <td>466 x 466 pikseli, 326 PPI</td>
-</tr>
-<tr>
- <th><h3>CZUJNIKI</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Zdrowie</th>
- <td>Nowy czujnik biometryczny OHR fusion</td>
-</tr>
-<tr>
- <th>Ruch</th>
- <td>3-osiowy akcelerometr i 3-osiowy żyroskop</td>
-</tr>
-<tr>
- <th><h3>BLUETOOTH</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Wersja Bluetooth </th>
- <td>5.2</td>
-</tr>
-<tr>
- <th><h3>AKUMULATOR</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Pojemność akumulatora</th>
- <td>260 mAh</td>
-</tr>
-<tr>
- <th>Typ akumulatora</th>
- <td>litowo-polimerowy  </td>
-</tr>
-<tr>
- <th>Czas pracy</th>
- <td>Tryby oszczędzania energii: do 14 dni;<br /> Codzienne użytkowanie: do 7 dni; <br />Intensywne użytkowanie: do 5 dni; <br />Ciągłe połączenia głosowe: do 365 minut</td>
-</tr>
-<tr>
- <th>Czas ładowania </th>
- <td>Około 1,5 godziny</td>
-</tr>
-<tr>
- <th><h3>APLIKACJA</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Nazwa aplikacji </th>
- <td>FitCloudPro</td>
-</tr>
-<tr>
- <th>Kompatybilność </th>
- <td>Android 5.0 lub iOS 10.0 i nowsze</td>
-</tr>
-<tr>
- <th><h3>JĘZYKI</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Systemowe </th>
- <td>angielski, portugalski, niemiecki, hiszpański, francuski, rosyjski, włoski, polski, turecki, japoński, wietnamski, arabski, perski, chiński uproszczony</td>
-</tr>
-<tr>
- <th>Obsługiwane przez aplikację FitCloudPro</th>
- <td>angielski, portugalski, niemiecki, hiszpański, francuski, rosyjski, włoski, polski, turecki, japoński, koreański, arabski, hebrajski, tajski, chorwacki, czeski, indonezyjski, malajski, grecki, rumuński, chiński uproszczony</td>
-</tr>
-<tr>
- <th>Powiadomienia Push</th>
- <td>angielski, portugalski, niemiecki, hiszpański, francuski, rosyjski, włoski, polski, turecki, japoński, koreański, arabski, hebrajski, tajski, chorwacki, czeski, indonezyjski, malajski, grecki, rumuński, chiński uproszczony</td>
-</tr>
-<tr>
- <th><h3>FUNKCJE</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Zegar</th>
- <td>Czas/data, automatyczne przestawianie czasu letniego, stoper, timer, alarm</td>
-</tr>
-<tr>
- <th>Monitorowanie stanu zdrowia </th>
- <td>Stałe monitorowanie tętna na nadgarstku (co minutę), codzienna wartość spoczynkowego tętna, pomiar poziomu tlenu we krwi SpO2, trening oddechowy, zdrowie kobiet, wyniki i spostrzeżenia dotyczące snu oraz śledzenie spalonych kalorii</td>
-</tr>
-<tr>
- <th>Inteligentne funkcje </th>
- <td>powiadomienia  (połączenia, SMS, Gmail i aplikacji na smartfonie), pogoda, sterowanie odtwarzaczem muzyki i aparatem smartfona, funkcja Find My Phone, funkcja Find My Watch, tryb Nie Przeszkadzać, przypomnienia o ruchu, przypomnienia o piciu wody, kalendarz, kalkulator, wizytówka, pobieranie aplikacji</td>
-</tr>
-<tr>
- <th>Monitorowanie aktywności</th>
- <td>Rejestr aktywności, licznik kroków, stanie, pasek ruchu (wyświetla się na urządzeniu po okresie bezczynności; przejdź się przez kilka minut, aby go zresetować), cel dzienny (na podstawie poziomu aktywności), spalone kalorie, tempo i dystans w czasie rzeczywistym</td>
-</tr>
-<tr>
- <th><h3>TARCZE</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Systemowo</th>
- <td>domyślnie 4</td>
-</tr>
-<tr>
- <th>Funkcja Always On Display</th>
- <td>Tak</td>
-</tr>
-<tr>
- <th>Synchronizacja z aplikacją</th>
- <td>300+ do wyboru</td>
-</tr>
-<tr>
- <th><h3>SPORT</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Tryby sportowe </th>
- <td><b>Tryby sportowe systemowe</b> Chodzenie, bieganie, wspinaczka, jazda na rowerze na świeżym powietrzu, koszykówka, piłka nożna, badminton, joga, skakanka ; <br /><b>Tryby sportowe dostępne w aplikacji FitCloudPro</b> Bieganie w pomieszczeniach, trening siłowy, maszyna eliptyczna, tenis stołowy, maszyna do wiosłowania, tenis, baseball, rugby, krykiet, leniwy samochód, rower treningowy, bieżnia, darmowy trening, aerobik, chodzenie w pomieszczeniach, jazda na rowerze w pomieszczeniach, taniec, przysiady, hula-hop, golf, skok w dal, siatkówka, stepowanie, jazda konna, hokej na trawie, tai chi, boks, spacery na świeżym powietrzu, biegi przełajowe, jazda na nartach, gimnastyka, hokej na lodzie, taekwondo, maksymalny pobór tlenu, chód, wędrówki piesze, bieżnia i boisko, trening talii i brzucha, karate, trening wykańczający i relaksacyjny, trening przekrojowy Pilates, crossfit, trening funkcjonalny, trening fizyczny, łucznictwo, gibkość, aerobik mieszany, taniec latynoski, taniec uliczny, wolny sparing, balet, australijska piłka nożna, sztuki walki, wspinaczka po schodach, piłka ręczna, kręgle, squash, curling, polowanie, snowboard, sporty rekreacyjne, futbol amerykański, kolarstwo ręczne, wędkarstwo, frisbee, taniec ludowy, narciarstwo alpejskie, sporty śnieżne, kojąca medytacja głowy, trening rdzenia, łyżwiarstwo, gry fitness, aerobik, ćwiczenia grupowe, gimnastyka sportowa, lacrosse, oś piankowa na ramię, zapasy, szermierka, softball, single, bary, wrotki, rzutki, pikeball, HIIT, strzelanie, jiu-jitsu, deskorolka, rowerek biegowy, wrotki, parkour, nurkowanie, surfing, snorkeling, podciąganie, pompki, deski, wspinaczka skałkowa, skok wzwyż, skoki na bungee, maraton</td>
-</tr>
-<tr>
- <th><h3>MATERIAŁ</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Materiał ramki</th>
- <td>Ręcznie polerowana ramka ze stali nierdzewnej 316L</td>
-</tr>
-<tr>
- <th>Materiał obudowy</th>
- <td>Węgiel wiercony</td>
-</tr>
-<tr>
- <th>Materiał przycisku </th>
- <td>Stal nierdzewna</td>
-</tr>
-<tr>
- <th>Materiał klamerki</th>
- <td>Stal nierdzewna</td>
-</tr>
-<tr>
- <th><h3>PASEK</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Materiał paska</th>
- <td>Silikon</td>
-</tr>
-<tr>
- <th>Szerokość paska</th>
- <td>22 mm</td>
-</tr>
-<tr>
- <th>Kompatybilny obwód nadgarstka </th>
- <td>130-235 mm </td>
-</tr>
-<tr>
- <th>Wymiary tarczy</th>
- <td>45 x 45 x 10,7 mm </td>
-</tr>
-<tr>
- <th>Waga </th>
- <td>46,5 g z paskiem, 27,5 g bez paska. </td>
-</tr>
-<tr>
- <th><h3>WYTRZYMAŁOŚĆ</h3></th>
- <td></td>
-</tr>
-<tr>
- <th>Wodoodporność</th>
- <td>3 ATM (30M) i IP69K</td>
-</tr>
-<tr>
- <th>Temperatura robocza</th>
- <td>Od -40° do 55°C Temperatury poniżej -40°C mogą wpływać na żywotność akumulatora i wydajność smartwatcha) </td>
-</tr>
-<tr>
- <th></th>
- <td></td>
-</tr>
-<tr>
- <th></th>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=70695_35916_pol_e1fd8f97c50a2a0462d56711eb1ac5bd" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/nositelna-elektronika-2/">Nositeľná elektronika</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[zeblaze]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>058330</CODE>
-<EAN>6946639812826</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika > Nositeľná elektronika]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety]]></CATEGORY>
-  <CATEGORY><![CDATA[Počítače, mobily a tablety > Mobily, tablety a nositeľná elektronika]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Inteligentné hodinky Zeblaze GTR 3 Pro (striebro) - obrázok 1">https://b2b.innpro.sk/hpeciai/106318668d81721c751ff42a3b32b5f4/35916_5.jpg</IMAGE>
-  <IMAGE description="Inteligentné hodinky Zeblaze GTR 3 Pro (striebro) - obrázok 2">https://b2b.innpro.sk/hpeciai/8cfa7fccb239bfb2e2ab507bac3e7f0b/35916_1.jpg</IMAGE>
-  <IMAGE description="Inteligentné hodinky Zeblaze GTR 3 Pro (striebro) - obrázok 3">https://b2b.innpro.sk/hpeciai/755f812a404cfcdd786882f23499cc57/35916_2.jpg</IMAGE>
-  <IMAGE description="Inteligentné hodinky Zeblaze GTR 3 Pro (striebro) - obrázok 4">https://b2b.innpro.sk/hpeciai/3f64e00f066d604efe0a30c3f81998ce/35916_3.jpg</IMAGE>
-  <IMAGE description="Inteligentné hodinky Zeblaze GTR 3 Pro (striebro) - obrázok 5">https://b2b.innpro.sk/hpeciai/cb94f8e7a7636dcbccebf93b016713dd/35916_4.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[iOS]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Model]]></NAME>
-    <VALUE><![CDATA[GTR 3]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hmotnosť]]></NAME>
-    <VALUE><![CDATA[46.5]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Účel]]></NAME>
-    <VALUE><![CDATA[bieganie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[Zeblaze]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[strieborná]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hmotnosť s obalom (kg)]]></NAME>
-    <VALUE><![CDATA[0.15]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Funkcie]]></NAME>
-    <VALUE><![CDATA[Pulzný oxymeter]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Tvar obrazovky]]></NAME>
-    <VALUE><![CDATA[Okrúhle]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Always on display]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[GPS]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[E-sim]]></NAME>
-    <VALUE><![CDATA[Nie]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Tvar puzdra hodiniek]]></NAME>
-    <VALUE><![CDATA[okrúhly]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilný systém]]></NAME>
-    <VALUE><![CDATA[Android]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál remienka]]></NAME>
-    <VALUE><![CDATA[guma]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál puzdra hodiniek]]></NAME>
-    <VALUE><![CDATA[plast]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Šírka puzdra hodiniek (mm)]]></NAME>
-    <VALUE><![CDATA[45]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Výška puzdra hodiniek (mm)]]></NAME>
-    <VALUE><![CDATA[45]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hrúbka puzdra hodiniek (mm)]]></NAME>
-    <VALUE><![CDATA[10]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Šírka remienka (mm)]]></NAME>
-    <VALUE><![CDATA[22]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ batérie]]></NAME>
-    <VALUE><![CDATA[lítium-polymérový akumulátor]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Uhlopriečka (")]]></NAME>
-    <VALUE><![CDATA[1.43]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita batérie (mAh)]]></NAME>
-    <VALUE><![CDATA[260]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba puzdra hodiniek]]></NAME>
-    <VALUE><![CDATA[strieborná]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<FREE_SHIPPING>0</FREE_SHIPPING>
-<PRICE_VAT>29.90</PRICE_VAT>
-<PURCHASE_PRICE>21.03</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Inteligentné hodinky Zeblaze GTR 3 Pro (striebro) | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Inteligentné hodinky Zeblaze GTR 3 Pro (striebro): kompatibilita iOS, waga 46.5, účel bieganie. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Prenosné projekčné plátno BlitzWolf BW-VS6 120"]]></NAME>
@@ -107273,6 +106904,7 @@ Niimbot D110/D11
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -117882,10 +117514,12 @@ Dancing Circle
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.60</PRICE_VAT>
 <PURCHASE_PRICE>2.53</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -123864,6 +123498,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.60</WEIGHT></LOGISTIC>
@@ -123964,6 +123599,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
@@ -128717,6 +128353,7 @@ Najmodernejší rezací panel xTool Slide Extension je zárukou, že vaše výtv
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.19</WEIGHT></LOGISTIC>
@@ -138109,72 +137746,6 @@ Obsah balenia:
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Powerbank OS-Baseus Compact IP 5000mAh 20W (white) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Powerbank OS-Baseus Compact IP 5000mAh 20W (white). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Carlinkit CPC200-Tbox UHD Carplay/Android bezdrôtový adaptér (biely)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Carlinkit CPC200-Tbox UHD Carplay/Android bezdrôtový adaptér (biely) Carlinkit CPC200-Tbox UHD bezdrôtový adaptér je praktické zariadenie, ktoré vám umožní bez problémov používať funkcie CarPlay a…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Carlinkit CPC200-Tbox UHD Carplay/Android bezdrôtový adaptér (biely)</h3>
-<p>Carlinkit CPC200-Tbox UHD bezdrôtový adaptér je praktické zariadenie, ktoré vám umožní bez problémov používať funkcie CarPlay a Android Auto vo vašom aute. Je vybavený pokročilým systémom Android 13 a výkonným procesorom Qualcomm SDM660, ktorý zaisťuje plynulú prevádzku a rýchlu odozvu na príkazy. Umožňuje tiež pohodlne inštalovať vybrané aplikácie a podporuje prenos obrazu a zvuku cez port HDMI (HDMI, High-Definition Multimedia Interface, digitálny audio-video konektor s vysokým rozlíšením).</p>
-<p>
-<img alt="Bezdrôtový adaptér do auta pripojený k HDMI káblu." border="0" src="https://assets.innpro.pl/7578/8804/4.jpg"/>
-</p><h3>Ľahká inštalácia a univerzálne porty</h3>
-<p>Adaptér sa veľmi ľahko inštaluje – vďaka systému Plug&amp;Play stačí ho len zapojiť do vášho auta. Je vybavený rôznymi portmi, ako napríklad USB‑C (USB‑C, Universal Serial Bus type C, univerzálny konektor na prenos dát a napájanie), slotom na SD kartu a HDMI, čo vám umožňuje pripojiť viacero zariadení a príslušenstva. Vďaka tomu si vo vašom aute môžete vychutnávať vysokokvalitný zvuk a obraz.</p>
-<p>
-<img alt="2 bezdrôtové adaptéry do auta. V pozadí interiér auta a displej zobrazujúci videá." border="0" src="https://assets.innpro.pl/7578/8804/10.jpg"/>
-</p><h3>Kompatibilita a bezpečnosť</h3>
-<p>CarLinkit CPC200-Tbox UHD je kompatibilný s širokou škálou smartfónov, od iPhone 6 a novších (iOS 10.0 a vyššie) až po Android 11.0 a novšie. Vďaka podpore Wi-Fi (Wi-Fi, Wireless Fidelity, technológia bezdrôtového prenosu dát; 802.11 a/b/g/n/ac, 2,4 GHz + 5 GHz) a Bluetooth 5.0 (Bluetooth, bezdrôtová technológia pre prenos dát na krátku vzdialenosť) môžete tiež bezdrôtovo prenášať dáta a používať aplikácie. Adaptér je vyrobený z odolného materiálu ABS, ktorý zaisťuje jeho trvanlivosť a odolnosť voči poškodeniu.</p>
-<p>
-<img alt="Bezdrôtový adaptér do auta na pozadí rôznych modelov smartfónov." border="0" src="https://assets.innpro.pl/7578/8804/3.jpg"/>
-</p><h3>Vlastnosti a výhody</h3>
-<p>Adaptér vám umožňuje používať CarPlay a Android Auto bez zmeny vašich vodičských návykov. Vďaka integrovanému systému Android 13.0 môžete stahovať a inštalovať aplikácie priamo z obchodu Google Play a vďaka adaptívnemu rozlíšeniu je obraz vždy optimálne prispôsobený obrazovke. Carlinkit podporuje aj globálne polohovacie systémy (GPS, Global Positioning System), GLONASS (GLONASS, Global Navigation Satellite System – ruský satelitný systém) a BeiDou (BeiDou Navigation Satellite System, čínsky satelitný navigačný systém), čím zabezpečuje presnú navigáciu.</p>
-<p>
-<img alt="Muž sedí s ženou v aute a zapína YouTube." border="0" src="https://assets.innpro.pl/7578/8804/2.jpg"/>
-</p>
-<h3>Obsah balenia</h3>
-<ul class="list-disc pl-5"><li>Adaptér</li><li>Kábel x2</li><li>HD adaptér</li><li>Návod na použitie</li><li>Karta kľúča</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Carlinkit</td></tr><tr><th>Model</th><td>CPC200-Tbox UHD</td></tr><tr><th>Systém</th><td>Android</td></tr><tr><th>Procesor</th><td>Qualcomm SDM660, 4xKry Gold 2,2 GHz + 4xKryo Silver 1,8 GHz</td></tr><tr><th>Grafická karta</th><td>A512 650 MHz</td></tr><tr><th>Pamäť</th><td>8 GB LPDDR4 RAM + 128 GB UFS ROM</td></tr><tr><th>Rozšírenie</th><td>Až 512 GB</td></tr><tr><th>Wi-Fi modul</th><td>WCN3980</td></tr><tr><th>MFI</th><td>MFI 3959</td></tr><tr><th>Vstupný prúd</th><td>5 V ± 0,2 V 2 A</td></tr><tr><th>Spotreba energie</th><td>6 W</td></tr><tr><th>Komunikačný štandard</th><td>LTD-FDD, LTE-TDD, WCDMA, GSM, EDGE</td></tr><tr><th>Globálne polohovanie</th><td>GPS, GLONASS, BeiDou</td></tr><tr><th>Frekvencia Wi-Fi</th><td>802.11 a/b/g/n/ac, 2,4G + 5G</td></tr><tr><th>Verzia Bluetooth</th><td>5.0 BR / EDR / BLE</td></tr><tr><th>Materiál</th><td>ABS</td></tr><tr><th>Kompatibilné smartfóny</th><td>iPhone 6 a novšie (iOS 10.0 a novšie), smartfóny Android s 11.0 a novšie</td></tr><tr><th>Rozlíšenie</th><td>Adaptívne</td></tr><tr><th>Porty</th><td>LED, USB-C, slot na SD kartu, HDMI</td></tr><tr><th>Rozmery</th><td>90 x 84,9 x 17,1 mm</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=72441_44855_pol_7634d49e0640d3da5d7b133d21de3033" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/adaptery-carplay-a-android-auto/">Adaptéry CarPlay a Android Auto</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Carlinkit]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>068294</CODE>
-<EAN>6972185560539</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Auto-moto > Elektronika do auta > Adaptéry CarPlay a Android Auto]]></CATEGORY><CATEGORY><![CDATA[Auto-moto]]></CATEGORY><CATEGORY><![CDATA[Auto-moto > Elektronika do auta]]></CATEGORY></CATEGORIES>
-<IMAGES>
-  <IMAGE description="Carlinkit CPC200-Tbox UHD Carplay/Android bezdrôtový adaptér (biely) - obrázok 1">https://b2b.innpro.sk/hpeciai/234f1ff71f123226d3274ad39c0578c0/44855_1.jpg</IMAGE>
-  <IMAGE description="Carlinkit CPC200-Tbox UHD Carplay/Android bezdrôtový adaptér (biely) - obrázok 2">https://b2b.innpro.sk/hpeciai/859d21757d6f3c299415427341373981/44855_2.jpg</IMAGE>
-  <IMAGE description="Carlinkit CPC200-Tbox UHD Carplay/Android bezdrôtový adaptér (biely) - obrázok 3">https://b2b.innpro.sk/hpeciai/9c3a03ab11fc6d9d5daade2ff96a73c6/44855_3.jpg</IMAGE>
-  <IMAGE description="Carlinkit CPC200-Tbox UHD Carplay/Android bezdrôtový adaptér (biely) - obrázok 4">https://b2b.innpro.sk/hpeciai/887757b8c7ef05edf37dc90a6f7baf76/44855_4.jpg</IMAGE>
-  <IMAGE description="Carlinkit CPC200-Tbox UHD Carplay/Android bezdrôtový adaptér (biely) - obrázok 5">https://b2b.innpro.sk/hpeciai/0a7e16f20c52f041756c7431e8a2ecc8/44855_5.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Vstupy]]></NAME>
-    <VALUE><![CDATA[USB-C]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.25</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<FREE_SHIPPING>0</FREE_SHIPPING>
-<PRICE_VAT>184.50</PRICE_VAT>
-<PURCHASE_PRICE>138.81</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Carlinkit CPC200-Tbox UHD Carplay/Android… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Carlinkit CPC200-Tbox UHD Carplay/Android bezdrôtový adaptér (biely): vstupy USB-C. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Vibrating ring Satisfyer Swordsman (green)]]></NAME>
@@ -152151,14 +151722,14 @@ Obsah balenia:
 </tbody>
 </table>
 </div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace/">Kuchynské roboty a krájače</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/kuchynske-roboty-a-krajace-mixery-a-slahace/">Mixéry a šľahače</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[amzchef]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>069813</CODE>
 <EAN>0798038994353</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače > Mixéry a šľahače]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče]]></CATEGORY><CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Malé kuchynské spotrebiče > Kuchynské roboty a krájače]]></CATEGORY></CATEGORIES>
 <IMAGES>
   <IMAGE description="Šálkový mixér AMZCHEF ZM5003-GA (sivý)">https://b2b.innpro.sk/hpeciai/237d60397f393b52a57322fa10c3cce4/46534_1.jpg</IMAGE>
 </IMAGES>
@@ -161052,6 +160623,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.02</WEIGHT></LOGISTIC>
@@ -166694,89 +166266,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[3D tlačiareň ELEGOO Saturn 4: podporované filamenty PLA, typ tlačiarne MSLA. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Baterka Superfire D6 – 220 lm, dosah 210 m, 4 režimy]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Baterka Superfire D6 Svietidlo Superfire D6 je profesionálne zariadenie, ktoré kombinuje robustnú konštrukciu s pokročilými funkciami. Vďaka odolnosti voči vode, štyrom režimom svietenia a dlhej dobe…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Baterka Superfire D6</h3>
-<p>Svietidlo Superfire D6 je profesionálne zariadenie, ktoré kombinuje robustnú konštrukciu s pokročilými funkciami. Vďaka odolnosti voči vode, štyrom režimom svietenia a dlhej dobe prevádzky je ideálnym nástrojom na špeciálne úlohy v náročných podmienkach. Výborne sa bude hodiť pri záchranných prácach, kontrolách, opravách alebo výjazdoch do terénu.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/11899/14097/6.jpg"/>
-</p><h3>Vysoký jas a rôzne režimy osvetlenia</h3>
-<p>Svietidlo Superfire D6 ponúka jas 220 lúmenov, čo mu umožňuje efektívne osvetliť priestor s dosahom až 210 metrov. Vďaka štyrom režimom svietenia - silné svetlo, pracovné svetlo, stroboskopické svetlo a SOS - máte plnú kontrolu nad intenzitou a spôsobom fungovania svetla. Ak chcete aktivovať funkciu SOS, ktorá sa hodí v núdzových situáciách, stačí dlhšie podržať tlačidlo.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/11899/14097/8.jpg"/>
-</p><h3>Odolná a vodotesná konštrukcia</h3>
-<p>Svietidlo je vyrobené z odolného leteckého hliníka, ktorý zaručuje odolnosť voči mechanickému poškodeniu a nepriaznivým podmienkam prostredia. Vďaka stupňu vodotesnosti IP66 svietidlo Superfire D6 spoľahlivo funguje aj v daždi alebo vo vlhkom prostredí. Je nepostrádateľným nástrojom počas výjazdov do terénu, záchranných akcií alebo priemyselných prác.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/11899/14097/4.jpg"/>
-</p><h3>Dlhý čas prevádzky a indikátor stavu batérie</h3>
-<p>Vďaka kapacitnej 3,7 V batérii s kapacitou 4400 mAh môže baterka Superfire D6 fungovať až 8 hodín v režime silného svetla a až 16 hodín v pracovnom režime. Zabudované svetelné indikátory vás informujú o úrovni nabitia batérie, takže vždy viete, kedy ju treba pripojiť na nabíjanie. Červený indikátor sa počas nabíjania zmení na zelený, keď je batéria plná.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/11899/14097/2.jpg"/>
-</p><h3>Ergonomický dizajn a ďalšie funkcie</h3>
-<p>Ergonomický dizajn poskytuje pohodlné uchopenie a jednoduché ovládanie aj v rukaviciach. Mäkké tlačidlo zapnutia/vypnutia sa používa intuitívne a bezpečnostné kladivo na konci baterky umožňuje v prípade núdze rozbiť okno. Vďaka tomu je Superfire D6 nielen baterka, ale aj záchranársky nástroj.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/11899/14097/5.jpg"/>
-</p><h3>Použitie v mnohých scenároch</h3>
-<p>Svietidlo Superfire D6 je ideálne na profesionálne aj každodenné použitie. Skvele sa hodí pri hasičských operáciách, kontrolách železníc, opravách elektrických zariadení, ako aj v geológii alebo baníctve. Vďaka svojim vlastnostiam je nepostrádateľným vybavením pri práci v náročných podmienkach alebo v núdzových situáciách.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/11899/14097/3.jpg"/>
-</p>
-<h3>Súčasťou balenia je</h3>
-<ul class="list-disc pl-5"><li>Svietidlo x1</li><li>Kábel x1</li><li>Kábel USB-C x1</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Superfire</td></tr><tr><th>Model</th><td>D6</td></tr><tr><th>Rozmery</th><td>⌀42*210 mm</td></tr><tr><th>Hmotnosť</th><td>340g</td></tr><tr><th>Svetelné režimy</th><td>Silné svetlo - Pracovné svetlo - Stroboskop - SOS.</td></tr><tr><th>Napájanie</th><td>5W</td></tr><tr><th>Jas</th><td>220 lúmenov</td></tr><tr><th>Vodotesnosť</th><td>IP66</td></tr><tr><th>Nabíjateľná batéria</th><td>3,7 V/4400 mAh</td></tr><tr><th>Prevádzkový čas</th><td>8 h silné svetlo, 16 h pracovné svetlo</td></tr><tr><th>Čas nabíjania</th><td>8h</td></tr><tr><th>Vzdialenosť</th><td>210m</td></tr><tr><th>Materiál</th><td>Zliatina hliníka</td></tr><tr><th>Teplota okolia</th><td>-20 °C ~ 40 °C</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73315_48314_pol_b678417cf52f791516465ef06b381ec0" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/outdoor/">Turistika a outdoor</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Superfire]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>072337</CODE>
-<EAN>6956362900318</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
-  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<IMAGES>
-  <IMAGE description="Baterka Superfire D6 – 220 lm, dosah 210 m, 4 režimy - obrázok 1">https://b2b.innpro.sk/hpeciai/52c051b0a21fea1eda33187afb4553c6/48314_3.jpg</IMAGE>
-  <IMAGE description="Baterka Superfire D6 – 220 lm, dosah 210 m, 4 režimy - obrázok 2">https://b2b.innpro.sk/hpeciai/997248f864bc81bd54ef227002dff6b2/48314_1.jpg</IMAGE>
-  <IMAGE description="Baterka Superfire D6 – 220 lm, dosah 210 m, 4 režimy - obrázok 3">https://b2b.innpro.sk/hpeciai/403811fe1c7fa702bddca30701daa4ae/48314_2.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Lúmeny (lm)]]></NAME>
-    <VALUE><![CDATA[200]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Ďalšie funkcie]]></NAME>
-    <VALUE><![CDATA[Stroboskop | SOS]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Príkon]]></NAME>
-    <VALUE><![CDATA[usb c]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.49</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>9.90</PRICE_VAT>
-<PURCHASE_PRICE>7.01</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Baterka Superfire D6 – 220 lm, dosah 210 m, 4 režimy | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Baterka Superfire D6 – 220 lm, dosah 210 m, 4 režimy: lúmeny (lm) 200, ďalšie funkcie Stroboskop | SOS, príkon usb c. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[3D tlačiareň ELEGOO Mars 5 Ultra]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[3D tlačiareň ELEGOO Mars 5 Ultra ELEGOO Mars 5 Ultra je 3D tlačiareň, ktorá sa zameriava na rýchlosť, kvalitu a bezproblémovú prevádzku - ideálna, ak chcete pri svojej práci dosiahnuť maximálnu…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>3D tlačiareň ELEGOO Mars 5 Ultra</h3>
@@ -169804,6 +169293,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -170469,14 +169959,14 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73561_48996_pol_6132b894596c1c6844bb93bfeadf6feb" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/tasky-a-kufre-pre-drony/">Tašky a kufre pre drony</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ochranne-skla-a-folie-pre-kamery/">Ochranné sklá a fólie pre kamery</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>073522</CODE>
 <EAN>5907085523224</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
+<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné sklá a fólie pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
 <HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Skladovacie vrecko Sunnylife DJI NEO">https://b2b.innpro.sk/hpeciai/6b6d25ced5585c70114bf3eee2764d0d/48996_1.jpg</IMAGE>
@@ -179126,66 +178616,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Taška Sunnylife OA5-B893-C pre ACTION 5 PRO/OSMO… | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Taška Sunnylife OA5-B893-C pre ACTION 5 PRO/OSMO Action 4/3 (oranžová). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Štandardná taška Sunnylife OA5-B893-C pre ACTION 5 PRO/OSMO Action 4/3 (čierna)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Štandardná taška Sunnylife OA5-B893-D pre ACTION 5 PRO/OSMO Action 4/3 (čierna). Taška Sunnylife OA5-B893-D je funkčné riešenie určené pre fotoaparáty OSMO ACTION 5 Pro, Action 4 a Action 3. Vďaka…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Štandardná taška Sunnylife OA5-B893-D pre ACTION 5 PRO/OSMO Action 4/3 (čierna).</h3>
-<p>Taška Sunnylife OA5-B893-D je funkčné riešenie určené pre fotoaparáty OSMO ACTION 5 Pro, Action 4 a Action 3. Vďaka kompaktným rozmerom a pevnej konštrukcii výrobok zabezpečuje bezpečné uloženie zariadenia a príslušenstva a zároveň uľahčuje prepravu. Vďaka estetickému čiernemu vyhotoveniu taška vynikne a dodá štýlový akcent každej súprave.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12116/14355/1.jpg"/>
-</p><h3>Odolné materiály pre maximálnu ochranu</h3>
-<p>Použitie odolnej PU kože v kombinácii s penou EVA zaručuje odolnosť proti nárazom a poškriabaniu. Pevná konštrukcia chráni fotoaparát a príslušenstvo pred mechanickým poškodením, vďaka čomu je taška ideálna na cestovanie alebo aktívne používanie. Vnútorná podšívka je určená na bezpečné uloženie chúlostivých predmetov, ako sú objektívy a káble.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12116/14355/5.jpg"/>
-</p><h3>Kompaktné rozmery a nízka hmotnosť</h3>
-<p>S čistou hmotnosťou iba 140 gramov a rozmermi 156 x 116 x 67 mm je brašna Sunnylife OA5-B893-C mimoriadne prenosná a ľahko sa prenáša. Ľahká konštrukcia nezaťažuje používateľa, takže je ideálnym spoločníkom na dlhé cesty, výlety do prírody alebo každodenné aktivity.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12116/14355/7.jpg"/>
-</p><h3>Premyslená organizácia</h3>
-<p>Vnútro tašky bolo navrhnuté tak, aby poskytovalo organizovaný úložný priestor pre fotoaparát a jeho príslušenstvo. Vyhradené priehradky zabezpečujú, že všetky predmety zostanú na svojom mieste, čím sa zabráni ich pohybu a prípadnému poškodeniu. Týmto spôsobom brašna pomáha udržať vaše vybavenie v perfektnom stave bez ohľadu na situáciu.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12116/14355/2.jpg"/>
-</p><h3>Estetika a praktickosť</h3>
-<p>Čierna farba brašne jej dodáva moderný a osobitý vzhľad, zatiaľ čo robustný zips zabezpečuje pohodlné používanie. Minimalistický dizajn ide ruka v ruke s praktickými funkciami, vďaka čomu je taška Sunnylife OA5-B893-D ideálnou voľbou pre nadšencov fotoaparátov OSMO ACTION, ktorí ocenia estetiku aj funkčnosť.</p>
-<p>
-<img border="0" src="https://assets.innpro.pl/12116/14355/6.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca:</th><td>Sunnylife</td></tr><tr><th>Model</th><td>OA5-B893-D</td></tr><tr><th>Kompatibilné modely</th><td>OSMO ACTIONS 5 Pro/4/3</td></tr><tr><th>Materiál</th><td>PU koža + EVA</td></tr><tr><th>Čistá hmotnosť</th><td>140g</td></tr><tr><th>Hrubá hmotnosť</th><td>172g</td></tr><tr><th>Rozmery tašky</th><td>156*116*67 mm</td></tr><tr><th>Rozmery balenia</th><td>158*117*71 mm</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=73826_49673_pol_25535055d147e89547eb735846662c97" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/prislusenstvo-pre-fotoaparaty-a-akcne-kamery/">Príslušenstvo pre fotoaparáty a akčné kamery</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>074211</CODE>
-<EAN>5907085523026</EAN>
-<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY></CATEGORIES>
-<HEUREKA_CATEGORY_ID>5081</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Štandardná taška Sunnylife OA5-B893-C pre ACTION 5 PRO/OSMO Action 4/3 (čierna)">https://b2b.innpro.sk/hpeciai/60d5b44762e873579378cfb942025f3d/49673_1.jpg</IMAGE>
-</IMAGES>
-
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<FREE_SHIPPING>0</FREE_SHIPPING>
-<PRICE_VAT>10.50</PRICE_VAT>
-<PURCHASE_PRICE>7.49</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Štandardná taška Sunnylife OA5-B893-C pre ACTION 5… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Štandardná taška Sunnylife OA5-B893-C pre ACTION 5 PRO/OSMO Action 4/3 (čierna). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Torba Adventure Sunnylife OA5-B894-C do ACTION 5 PRO/OSMO Action 4/3 (oranžová)]]></NAME>
@@ -200637,6 +200067,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.01</WEIGHT></LOGISTIC>
@@ -205276,6 +204707,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -208293,62 +207725,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Filter MOVA pre Z50 Ultra 2 ks | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Filter MOVA pre Z50 Ultra 2 ks: typ Filtre. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Filter MOVA pre K30/K30Mix/X4/X4Pro/X4Mix]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Filter pre vysávač MOVA K30/K30 Mix/X4/X4 Pro/X4 Mix Filter je určený pre vysávače MOVA K30/K30 Mix/X4/X4 Pro/X4 Mix. Účinne zachytáva prach a iné častice, čím zabraňuje sekundárnemu znečisteniu…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Filter pre vysávač MOVA K30/K30 Mix/X4/X4 Pro/X4 Mix</h3>
-<p>Filter je určený pre vysávače MOVA K30/K30 Mix/X4/X4 Pro/X4 Mix. Účinne zachytáva prach a iné častice, čím zabraňuje sekundárnemu znečisteniu vzduchu. Na dosiahnutie najlepších výsledkov filter pravidelne vymieňajte.</p>
-<p>
-<img alt="" border="0" src="https://assets.innpro.pl/15962/20109/1.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>MOVA</td></tr><tr><th>Model</th><td>HHP3</td></tr><tr><th>Kompatibilita</th><td>MOVA K30/K30 Mix/X4/X4 Pro/X4 Mix</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=74851_53079_pol_e7e412fc822d6e65ed0e9530ced06131" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/vysavace/">Vysávače</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[MOVA]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>078082</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>5</MINIMAL_AMOUNT>
-</STOCK>
-<EAN>6977728941721</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<IMAGES>
-  <IMAGE description="Filter MOVA pre K30/K30Mix/X4/X4Pro/X4Mix - obrázok 1">https://b2b.innpro.sk/hpeciai/b5d80c87f2ebf8cc6b96e1cc9905d92b/53079_1.webp</IMAGE>
-  <IMAGE description="Filter MOVA pre K30/K30Mix/X4/X4Pro/X4Mix - obrázok 2">https://b2b.innpro.sk/hpeciai/a5f9b5a58be25cdbfe6e8c5e5c5537c2/53079_2.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Filtre]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>9.30</PRICE_VAT>
-<PURCHASE_PRICE>6.54</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Filter MOVA pre K30/K30Mix/X4/X4Pro/X4Mix | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Filter MOVA pre K30/K30Mix/X4/X4Pro/X4Mix: typ Filtre. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Hlavná kefa MOVA pre Z50 Ultra]]></NAME>
@@ -223720,6 +223096,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.26</WEIGHT></LOGISTIC>
@@ -228346,98 +227723,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[RainPoint WiFi 4-zónový ovládač zavlažovania. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Brána riadiacej jednotky zavlažovania RainPoint WiFi]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Brána riadiacej jednotky zavlažovania RainPoint WiFi RainPoint je pokročilá brána na diaľkové ovládanie zavlažovania, ktorá vám umožní starať sa o vašu záhradu odkiaľkoľvek pomocou intuitívnej…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Brána riadiacej jednotky zavlažovania RainPoint WiFi</h3>
-<p>RainPoint je pokročilá brána na diaľkové ovládanie zavlažovania, ktorá vám umožní starať sa o vašu záhradu odkiaľkoľvek pomocou intuitívnej aplikácie. Vďaka kompaktnému, elegantnému puzdru s napájaním cez USB typu C (univerzálna sériová zbernica, štandard rozhrania na prenos dát a napájanie elektronických zariadení) môžete modul umiestniť kamkoľvek a jeho modulárna konštrukcia umožňuje jednoduché pripojenie ďalších podjednotiek, ako sú elektroventily, súprava na kvapkanie so solárnym panelom alebo snímače vlhkosti pôdy a zrážok, ktoré sa postarajú o optimálne zavlažovanie za každých podmienok. Navyše môžete zdieľať prístup k ovládacím prvkom aplikácie s členmi rodiny, aby ste sa spoločne mohli tešiť z krásnych a sviežich rastlín bez starostí. RainPoint je investícia do pohodlia, úspory vody a zdravého rastu vašej záhrady.</p>
-<p>
-<img alt="Bramka RainPoint w białym kolorze na jasnym tle" border="0" src="https://assets.innpro.pl/17714/23487/8.jpg"/>
-</p><h3>Vždy pod kontrolou</h3>
-<p>S WiFi bránou RainPoint nebolo ovládanie vášho zavlažovacieho systému nikdy jednoduchšie. Pripojte sa k aplikácii v smartfóne a ovládajte zavlažovanie odkiaľkoľvek - v práci, na dovolenke alebo počas víkendového výletu mimo mesta. Do aplikácie môžete pridať svojich blízkych a zdieľať tak oprávnenia. Každý člen rodiny môže zapínať a vypínať zavlažovanie, kontrolovať stav senzorov a starať sa o záhradu spolu s vami.</p>
-<p>
-<img alt="Bramka RainPoint podłączona do solarnego modułu/" border="0" src="https://assets.innpro.pl/17714/23487/3.jpg"/>
-</p><h3>Kompletná ekosféra inteligentnej záhrady</h3>
-<p>RainPoint je srdcom vašej inteligentnej domácnosti. K bráne môžete pripojiť rôzne čiastkové jednotky: od ventilov a elektromagnetických ventilov až po snímače vlhkosti pôdy. Namiesto toho, aby ste chodili dole, skontrolujte teplotu vody na diaľku - stačí bránu spárovať s bezdrôtovým bazénovým teplomerom. Chráňte svoje rastliny pred suchom a nadmerným zavlažovaním pomocou inteligentného snímača zrážok. A solárny panel napája modul, ktorý riadi systém kvapkania. Všetky komponenty si môžete kúpiť samostatne a prispôsobiť tak súpravu potrebám svojej záhrady.</p>
-<p>
-<img alt="Termometr basenowy połączony z bramką RainPoint " border="0" src="https://assets.innpro.pl/17714/23487/4.jpg"/>
-</p><h3>Dizajn v spojení s funkčnosťou</h3>
-<p>Kompaktný kryt ukrýva pokročilú elektroniku, ktorá je napájaná moderným portom USB typu C. Kompaktné rozmery sú nenápadné, ale umožňujú jednoduchú inštaláciu aj do tesných technických boxov a skríň. Šetrite elektrickú energiu a vodu a zároveň sa starajte o svoje rastliny ekologickým spôsobom.</p>
-<p>
-<img alt="Bramka RainPoint  stojąca na drewnianym biurku, obok niej znajduje się laptop" border="0" src="https://assets.innpro.pl/17714/23487/1.jpg"/>
-</p>
-<h3>Súčasťou balenia je</h3>
-<ul class="list-disc pl-5"><li>brána pre riadiacu jednotku zavlažovania</li><li>Kábel USB</li><li>užívateľská príručka</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>RainPoint</td></tr><tr><th>Model</th><td>HWG023WBRF</td></tr><tr><th>Bezdrôtový dosah medzi rozbočovačom a smerovačom</th><td>260 m v otvorenom priestore</td></tr><tr><th>Prevádzková teplota</th><td>3 °C - 40 °C</td></tr><tr><th>Frekvencia Wi-Fi</th><td>2,4 GHz</td></tr><tr><th>Vstup</th><td>DC 5V 1A</td></tr><tr><th>Špecializovaná aplikácia</th><td>RainPoint Home</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=75394_54319_pol_63c4df044cb7850388081cd76adb962d" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zahradne-zavlazovacie-systemy/">Záhradné zavlažovacie systémy</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[RainPoint]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>079570</CODE>
-<EAN>5907085528526</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén > Záhradné zavlažovacie systémy]]></CATEGORY>
-  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
-  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Brána riadiacej jednotky zavlažovania RainPoint WiFi - obrázok 1">https://b2b.innpro.sk/hpeciai/d9b8743fcf0778d3f6d36836208a0a8b/54319_1.jpg</IMAGE>
-  <IMAGE description="Brána riadiacej jednotky zavlažovania RainPoint WiFi - obrázok 2">https://b2b.innpro.sk/hpeciai/eaced3bfe4d15de562d47f190d931e36/54319_4.jpg</IMAGE>
-  <IMAGE description="Brána riadiacej jednotky zavlažovania RainPoint WiFi - obrázok 3">https://b2b.innpro.sk/hpeciai/816c715544a97db3fadd915b136e4f94/54319_3.jpg</IMAGE>
-  <IMAGE description="Brána riadiacej jednotky zavlažovania RainPoint WiFi - obrázok 4">https://b2b.innpro.sk/hpeciai/4c40bcb726a6edba218fac19f13be0ce/54319_2.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[RainPoint]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Prevádzková teplota]]></NAME>
-    <VALUE><![CDATA[3 °C - 40 °C]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Frekvencia Wi-Fi]]></NAME>
-    <VALUE><![CDATA[2,4 GHz]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Vstup]]></NAME>
-    <VALUE><![CDATA[DC 5V 1A]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Špecializovaná aplikácia]]></NAME>
-    <VALUE><![CDATA[RainPoint Home]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Konektivita]]></NAME>
-    <VALUE><![CDATA[Wi-Fi]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.67</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>19.50</PRICE_VAT>
-<PURCHASE_PRICE>13.78</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Brána riadiacej jednotky zavlažovania RainPoint WiFi | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Brána riadiacej jednotky zavlažovania RainPoint WiFi. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Ovládač zavlažovania RainPoint pre 1 zónu s aplikáciou]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[1-zónový zavlažovací ovládač RainPoint s aplikáciou RainPoint je inteligentný jednozónový zavlažovací ovládač, ktorý uľahčuje starostlivosť o vašu záhradu. Zariadenie je určené na pripojenie do…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>1-zónový zavlažovací ovládač RainPoint s aplikáciou</h3>
@@ -231029,88 +230314,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[ELEGOO štvornásobná montážna doska tlačovej hlavy… | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[ELEGOO štvornásobná montážna doska tlačovej hlavy pre OrangeStorm Giga. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V (sivá)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V (sivá) Fanttik E1 Max 3,7 V je presný elektrický skrutkovač určený na prácu s jemnými súčiastkami, ako sú telefóny, hodinky, fotoaparáty atď.…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V (sivá)</h3>
-<p>Fanttik E1 Max 3,7 V je presný elektrický skrutkovač určený na prácu s jemnými súčiastkami, ako sú telefóny, hodinky, fotoaparáty atď. Kombinuje kompaktný dizajn s vysokou presnosťou krútiaceho momentu, čím poskytuje bezpečné a kontrolované uťahovanie malých skrutiek. Nie je určený na montáž stolových počítačov.</p>
-<p>
-<img alt="Muž sedí za stolom a opravuje počítačovú myš pomocou presného skrutkovača." border="0" src="https://assets.innpro.pl/17806/23631/6.jpg"/>
-</p><h3>Presné nastavenie krútiaceho momentu</h3>
-<p>Zariadenie ponúka tri prevádzkové režimy: vysoký krútiaci moment 0,2 Nm, nízky krútiaci moment 0,05 Nm a manuálny 3 Nm. Takéto parametre umožňujú nastaviť silu podľa typu vykonávanej práce, čo chráni komponenty pred poškodením a umožňuje presné uťahovanie.</p>
-<p>
-<img alt="Muž opravuje zariadenie pomocou presného skrutkovača." border="0" src="https://assets.innpro.pl/17806/23631/1.jpg"/>
-</p><h3>S2 sada 50 bitov</h3>
-<p>Súprava obsahuje 50 bitov v 9 typoch, ktoré sú vyrobené z kalenej ocele S2, čo zvyšuje ich životnosť a odolnosť voči opotrebovaniu. Bohatý výber bitov umožňuje v jednej súprave vykonať širokú škálu opráv.</p>
-<p>
-<img alt="Súprava bitov, pinzeta a nástroj na zdvihák na čiernom pozadí." border="0" src="https://assets.innpro.pl/17806/23631/4.jpg"/>
-</p><h3>Magnetické puzdro</h3>
-<p>Zabudované magnetické puzdro udržiava poriadok a zabraňuje strate bitov, zatiaľ čo vysúvací mechanizmus puzdra poskytuje rýchly prístup k náradiu. Magnetický držiak a bity poskytujú stabilné držanie pri práci.</p>
-<p>
-<img alt="Ručný elektrický skrutkovač v puzdre Fanttik." border="0" src="https://assets.innpro.pl/17806/23631/3.jpg"/>
-</p><h3>Výkonná batéria a rýchle nabíjanie</h3>
-<p>Batéria s dlhou životnosťou umožňuje na jedno nabitie vŕtať až 400 skrutiek. Port USB-C poskytuje rýchle a pohodlné nabíjanie a motor s rýchlosťou až 200 otáčok za minútu vám umožní efektívne dokončiť úlohy, ktoré si vyžadujú intenzívnejšiu prácu.</p>
-<p>
-<img alt="Elektrický skrutkovač v puzdre Fanttik pripojený k USB káblu." border="0" src="https://assets.innpro.pl/17806/23631/7.jpg"/>
-</p><h3>Osvetlenie LED</h3>
-<p>Štyri zabudované LED diódy osvetľujú pracovnú plochu, čím eliminujú tiene a uľahčujú prácu v zle osvetlených oblastiach. Intuitívne ovládanie - tlačidlo na prednej strane na skrutkovanie a na zadnej strane na odskrutkovanie - umožňuje pohodlné ovládanie jednou rukou.</p>
-<p>
-<img alt="3 elektrické skrutkovače usporiadané v striebornom a sivom puzdre ležia na čiernych plošinách." border="0" src="https://assets.innpro.pl/17806/23631/2.jpg"/>
-</p>
-<h3>Súčasťou balenia je</h3>
-<ul class="list-disc pl-5"><li>Pinzeta</li><li>Kábel USB-A na USB-C</li><li>návod na použitie</li><li>nástroj na podkopávanie</li><li>elektrický presný skrutkovač</li><li>magnetické puzdro na uloženie bitov</li><li>x50 bitov</li><li>puzdro z hliníkovej zliatiny</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Fanttik</td></tr><tr><th>Model</th><td>E1 Max</td></tr><tr><th>Farba</th><td>šedá</td></tr><tr><th>Krútiaci moment</th><td>2 úrovne 0,05 / 0,2 N.m</td></tr><tr><th>Účel</th><td>drobné opravy, napr. fotoaparátu alebo hodiniek</td></tr><tr><th>Magnetické bity S2</th><td>50 kusov</td></tr><tr><th>Rýchlosť otáčania</th><td>200 otáčok za minútu</td></tr><tr><th>Kapacita batérie</th><td>350 mAh</td></tr><tr><th>LED osvetlenie</th><td>Áno</td></tr><tr><th>Hmotnosť</th><td>421 g</td></tr><tr><th>Rozmery skrutkovača</th><td>159 x 16,4 mm</td></tr><tr><th>Čas nabíjania</th><td>160-200 min</td></tr><tr><th>Maximálny krútiaci moment - nízka úroveň (L)</th><td>0,05 Nm</td></tr><tr><th>Maximálny krútiaci moment - vysoká úroveň (H)</th><td>0,2 Nm</td></tr><tr><th>Maximálny krútiaci moment v manuálnom režime</th><td>3 Nm</td></tr><tr><th>Nabíjací výkon</th><td>5 V ⎓ 0,14 A</td></tr><tr><th>Menovité napätie</th><td>3,7 V</td></tr><tr><th>Nabíjateľná batéria</th><td>Lítiová, 350 mAh</td></tr><tr><th>Rýchlosť (bez zaťaženia)</th><td>200 otáčok za minútu</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/skrutkovace-a-bity/">Skrutkovače, bity a imbusy</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Fanttik]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>079783</CODE>
-<EAN>0652726293794</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie > Skrutkovače, bity a imbusy]]></CATEGORY>
-  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
-  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Ručné a elektrické náradie]]></CATEGORY>
-  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Ručné a elektrické náradie > Mechanické náradie]]></CATEGORY>
-</CATEGORIES>
-<IMAGES>
-  <IMAGE description="Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V (sivá)">https://b2b.innpro.sk/hpeciai/b5366b725e119a5ebb29db8dcfec9083/54432_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kapacita batérie (mAh)]]></NAME>
-    <VALUE><![CDATA[350]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Plochý]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Sada]]></NAME>
-    <VALUE><![CDATA[Áno]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.48</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>43.90</PRICE_VAT>
-<PURCHASE_PRICE>31.07</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Sada elektrických skrutkovačov Fanttik E1 Max 3,7 V (sivá): pojemność akumulatora 350, typ Plochý, sada Áno. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Dvojslotová čítačka pamäťových kariet SD/microSD Lexar, USB-C]]></NAME>
@@ -240079,88 +239282,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Magnetický kovový stojan PULUZ DJI Osmo (čierny) | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Magnetický kovový stojan PULUZ DJI Osmo (čierny): kompatibilita DJI Osmo. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[PULUZ DJI Osmo 360 silikónový kryt objektívu (sivý) Silikónový kryt PULUZ je určený na účinnú ochranu kamery DJI Osmo 360 pred poškodením. Vďaka dokonalému prispôsobeniu chráni vaše zariadenie pred…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>PULUZ DJI Osmo 360 silikónový kryt objektívu (sivý)</h3>
-<p>Silikónový kryt PULUZ je určený na účinnú ochranu kamery DJI Osmo 360 pred poškodením. Vďaka dokonalému prispôsobeniu chráni vaše zariadenie pred pádmi, nárazmi a poškriabaním a umožňuje vám sústrediť sa na nahrávanie. V balení nájdete aj špeciálny kryt objektívu.</p>
-<p>
-<img alt="Ruky držiace čiernu 360-stupňovú kameru s obrazom snowboardistu na obrazovke na pozadí hôr." border="0" src="https://assets.innpro.pl/18023/23912/2.jpg"/>
-</p><h3>Pružný a odolný silikón</h3>
-<p>Kryt je vyrobený z vysokokvalitného silikónu, ktorý absorbuje nárazy a zaručuje pevné uchopenie. Použitý materiál je príjemný na dotyk, ekologický a protišmykový, takže používanie kamery je úplne pohodlné.</p>
-<p>
-<img alt="360-stupňová kamera v čiernom ochrannom kryte s obrazom snowboardistu na obrazovke, na popraskanom asfalte" border="0" src="https://assets.innpro.pl/18023/23912/6.jpg"/>
-</p><h3>Veľmi ľahký a pohodlný na používanie</h3>
-<p>Kryt váži len 20 gramov, vďaka čomu je ľahký a ideálny na cestovanie. Fotoaparát s nasadeným príslušenstvom sa vám ľahko zmestí do tašky alebo batohu.</p>
-<p>
-<img alt="Biela a čierna 360-stupňová kamera na pozadí oblohy, čierna s premietaným obrazom plachetnice na obrazovke" border="0" src="https://assets.innpro.pl/18023/23912/1.jpg"/>
-</p><h3>Presné výrezy a plná funkčnosť</h3>
-<p>Príslušenstvo má presné výrezy pre port USB-C (univerzálna sériová zbernica typu C, univerzálny konektor na prenos dát a napájanie), reproduktor, mikrofón, svetelný indikátor a kryt batérie. Vďaka tomu môžete používať všetky funkcie fotoaparátu a dokonca ho aj nabíjať bez toho, aby ste museli odstrániť kryt.</p>
-<p>
-<img alt="360-stupňová kamera s obrazom snowboardistu na obrazovke a predĺženou batériou proti oblohe" border="0" src="https://assets.innpro.pl/18023/23912/4.jpg"/>
-</p><h3>Prídavný kryt objektívu</h3>
-<p>Súčasťou balenia je prídavný silikónový kryt objektívu, ktorý chráni objektív pred poškriabaním, prachom a nečistotami. Je ideálny na prepravu a každodenné skladovanie vášho zariadenia.</p>
-<p>
-<img alt="Silikónové kryty na športovú kameru a objektív ponorené do vody" border="0" src="https://assets.innpro.pl/18023/23912/5.jpg"/>
-</p><h3>Jednoduché čistenie a inštalácia</h3>
-<p>Kryt sa dá umývať pod tečúcou vodou, takže ho môžete ľahko udržiavať v čistote - aj po intenzívnom používaní v teréne. Nasadenie a zloženie je tiež veľmi jednoduché a trvá len chvíľu.</p>
-<p>
-<img alt="Čierna 360-stupňová kamera na bielom a modrom pozadí" border="0" src="https://assets.innpro.pl/18023/23912/3.jpg"/>
-</p>
-<h3>Priložené</h3>
-<ul class="list-disc pl-5"><li>Silikónový kryt pre kameru DJI Osmo 360</li><li>Silikónový kryt objektívu</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Puluz</td></tr><tr><th>Model</th><td>PU783H</td></tr><tr><th>Farba</th><td>Sivá</td></tr><tr><th>Materiál</th><td>Silikón</td></tr><tr><th>Rozmery</th><td>Kryt fotoaparátu: 6,5 x 2,9 x 8,5 cm;<br/>Kryt objektívu: 6,9 x 4,7 x 4,6 cm;</td></tr><tr><th>Hmotnosť</th><td>20 g</td></tr><tr><th>Kompatibilita</th><td>DJI Osmo 360</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=75679_54884_pol_1a1b1b674676911870c055b9f01924c5" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/ochranne-kryty-a-klietky-pre-kamery/">Ochranné kryty a klietky pre kamery</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Puluz]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>080663</CODE>
-<STOCK>
-  <MINIMAL_AMOUNT>2</MINIMAL_AMOUNT>
-</STOCK>
-<EAN>5907085529196</EAN>
-<CATEGORIES><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery > Ochranné kryty a klietky pre kamery]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo]]></CATEGORY><CATEGORY><![CDATA[TV, audio, video a foto technika > Foto a príslušenstvo > Príslušenstvo pre fotoaparáty a akčné kamery]]></CATEGORY></CATEGORIES>
-<HEUREKA_CATEGORY_ID>864</HEUREKA_CATEGORY_ID>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<IMAGES>
-  <IMAGE description="Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý) - obrázok 1">https://b2b.innpro.sk/hpeciai/8faf166326571376359c6e49664b214b/54884_1.jpg</IMAGE>
-  <IMAGE description="Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý) - obrázok 2">https://b2b.innpro.sk/hpeciai/70870b74db9b23f9b2fc21a8a35dd7df/54884_2.jpg</IMAGE>
-  <IMAGE description="Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý) - obrázok 3">https://b2b.innpro.sk/hpeciai/ac1559a1ce847d553ade4263963eba57/54884_4.jpg</IMAGE>
-  <IMAGE description="Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý) - obrázok 4">https://b2b.innpro.sk/hpeciai/ce0acc4c699f7bd1ff46d894001080f4/54884_3.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[DJI Osmo]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[sivá]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<FREE_SHIPPING>0</FREE_SHIPPING>
-<PRICE_VAT>3.80</PRICE_VAT>
-<PURCHASE_PRICE>2.71</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Silikónový kryt s objektívom PULUZ DJI Osmo 360… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Silikónový kryt s objektívom PULUZ DJI Osmo 360 (sivý): kompatibilita DJI Osmo. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[PULUZ silikónový kryt objektívu DJI Osmo 360 (čierny)]]></NAME>
@@ -250546,10 +249667,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.18</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>71.90</PRICE_VAT>
 <PURCHASE_PRICE>53.35</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -253824,58 +252947,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Inteligentný spínač garážových brán Meross MSG100HK… | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Inteligentný spínač garážových brán Meross MSG100HK (HomeKit): pripojenie Wi-Fi, kategória Spínače, aplikácia Google Home. PremiumStore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Filter výstupu vzduchu pre stanicový vysávač Dreame Z20/Z30]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Filter výstupného vzduchu pre vysávače Dreame Z40 Station / Z30 Station / Z20 Station Filter výfukového vzduchu pre vysávače Dreame Z40 Station / Z30 Station / Z20 Station je originálne príslušenstvo…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Filter výstupného vzduchu pre vysávače Dreame Z40 Station / Z30 Station / Z20 Station</h3>
-<p>Filter výfukového vzduchu pre vysávače Dreame Z40 Station / Z30 Station / Z20 Station je originálne príslušenstvo určené na účinné filtrovanie vzduchu vystupujúceho zo zariadenia, čo vedie k čistejšiemu vzduchu v interiéri a pohodlnejšiemu upratovaniu. Vysoko kvalitný filtračný materiál zachytáva jemné častice prachu a alergény, zároveň chráni motor vysávača pred nečistotami a podporuje jeho dlhodobú a efektívnu prevádzku.</p>
-<p>
-<img alt="Filter výfukového vzduchu vysávača na svetlom pozadí" border="0" src="https://assets.innpro.pl/19359/25796/1.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Dreame</td></tr><tr><th>Model</th><td>VFTY</td></tr><tr><th>Kompatibilita</th><td>Dreame Z40 Station, Z30 Station, Z20 Station</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/vysavace/">Vysávače</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[DREAME]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>077880</CODE>
-<EAN>6977328063212</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň > Vysávače]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť]]></CATEGORY>
-  <CATEGORY><![CDATA[Domáce spotrebiče a domácnosť > Upratovanie a starostlivosť o bielizeň]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_HIDDEN>1</HEUREKA_HIDDEN>
-<IMAGES>
-  <IMAGE description="Filter výstupu vzduchu pre stanicový vysávač Dreame Z20/Z30">https://b2b.innpro.sk/hpeciai/1b7e408ee5859f5ba2d4fab887be9455/55302_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Typ]]></NAME>
-    <VALUE><![CDATA[Filtre]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.20</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>9.70</PRICE_VAT>
-<PURCHASE_PRICE>6.86</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Filter výstupu vzduchu pre stanicový vysávač Dreame… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Filter výstupu vzduchu pre stanicový vysávač Dreame Z20/Z30: typ Filtre. PremiumStore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Inteligentné hodinky Zeblaze Vibe 8 Abyss (Czarny)]]></NAME>
@@ -261734,6 +260805,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.06</WEIGHT></LOGISTIC>
@@ -261810,6 +260882,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -275269,10 +274342,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.27</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>1</FREE_SHIPPING>
 <PRICE_VAT>182.00</PRICE_VAT>
 <PURCHASE_PRICE>131.61</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -288096,72 +287171,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
 <SEO_TITLE><![CDATA[Kožené puzdro Sunnylife so sieťovaným vreckom pre… | premiumstore.sk]]></SEO_TITLE>
 <META_DESCRIPTION><![CDATA[Kožené puzdro Sunnylife so sieťovaným vreckom pre Neo 2 (čierne). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
-<NAME><![CDATA[Kožené puzdro Sunnylife so sieťovaným vreckom pre Neo 2 (oranžové)]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Kožené puzdro Sunnylife so sieťovaným vreckom pre Neo 2 (oranžové) Puzdro Sunnylife pre DJI Neo 2 vám umožní bezpečne prepravovať váš dron a základné príslušenstvo. Pevná konštrukcia a vysokokvalitné…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Kožené puzdro Sunnylife so sieťovaným vreckom pre Neo 2 (oranžové)</h3>
-<p>Puzdro Sunnylife pre DJI Neo 2 vám umožní bezpečne prepravovať váš dron a základné príslušenstvo. Pevná konštrukcia a vysokokvalitné materiály poskytujú účinnú ochranu vášho zariadenia, zatiaľ čo premyslené vnútorné usporiadanie ho stabilne drží na mieste a uľahčuje organizáciu počas každodenného používania alebo cestovania.</p>
-<p>
-<img alt="Dve uzavreté puzdrá Sunnylife v čiernej a oranžovej farbe a dron umiestnený vedľa nich" border="0" src="https://assets.innpro.pl/19042/25388/Etui-skorzane-Sunnylife-z-kieszenia-z-siatki-do-Neo-2-pomaranczowe-lifestyle-2.jpg"/>
-</p><h3>Priestor pre dron a tri batérie</h3>
-<p>Puzdro umožňuje uložiť DJI Neo 2 a tri batérie vrátane jednej umiestnenej v drone. Toto riešenie vám umožňuje mať po ruke zásobu energie bez potreby ďalších puzdier. K dispozícii je aj sieťované vrecko na zips, ktoré je ideálne na uloženie menšieho príslušenstva, ako sú náhradné vrtule, káble alebo pamäťové karty.</p>
-<p>
-<img alt="Otvorené puzdro s dvoma batériami vedľa ležiaceho dronu" border="0" src="https://assets.innpro.pl/19042/25388/Etui-skorzane-Sunnylife-z-kieszenia-z-siatki-do-Neo-2-pomaranczowe-lifestyle-3.jpg"/>
-</p><h3>Vyrobené s ohľadom na DJI Neo 2</h3>
-<p>Vnútro puzdra je navrhnuté tak, aby stabilne držalo dron a zabránilo jeho pohybu. Tvarom priliehajúca konštrukcia zvyšuje bezpečnosť zariadenia počas prepravy a skladovania.</p>
-<p>
-<img alt="Otvorené čierne puzdro so sieťovaným vreckom a dronom vo vnútri" border="0" src="https://assets.innpro.pl/19042/25388/Etui-skorzane-Sunnylife-z-kieszenia-z-siatki-do-Neo-2-pomaranczowe-lifestyle-7.jpg"/>
-</p><h3>Odolná konštrukcia odolná voči poškodeniu</h3>
-<p>Puzdro je vyrobené z matnej PU kože v kombinácii s materiálom EVA, ktorý zabezpečuje primeranú tuhosť a odolnosť konštrukcie. Vďaka tomu je tiež odolné voči vode, vlhkosti a prachu, takže účinne ochráni obsah v rôznych podmienkach používania. Táto konštrukcia pomáha lepšie chrániť dron a batérie pred mechanickým poškodením počas prepravy.</p>
-<p>
-<img alt="Osoba vkladá oranžové puzdro značky Sunnylife do batohu" border="0" src="https://assets.innpro.pl/19042/25388/Etui-skorzane-Sunnylife-z-kieszenia-z-siatki-do-Neo-2-pomaranczowe-lifestyle-6.jpg"/>
-</p><h3>Pohodlné prenášanie na každodenné používanie</h3>
-<p>Vďaka kompaktným rozmerom puzdra sa ľahko prenáša a nezaberá veľa miesta v batožine. Jeho súčasťou je aj karabínka, ktorá umožňuje pripnúť príslušenstvo k batohu alebo taške. Môžete tak ušetriť miesto vo vnútri a zároveň mať svoje vybavenie vždy na dosah!</p>
-<p>
-<img alt="Oranžový kufor Sunnylife pripevnený k čiernemu batohu" border="0" src="https://assets.innpro.pl/19042/25388/Etui-skorzane-Sunnylife-z-kieszenia-z-siatki-do-Neo-2-pomaranczowe-lifestyle-4.jpg"/>
-</p>
-<h3>Súčasťou balenia je</h3>
-<ul class="list-disc pl-5"><li>Taška</li><li>Karabína</li></ul>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Sunnylife</td></tr><tr><th>Názov</th><td>Sunnylife Mini puzdro na telo</td></tr><tr><th>Model</th><td>NE2-B122</td></tr><tr><th>Kompatibilita</th><td>DJI Neo 2</td></tr><tr><th>Materiál</th><td>PU koža + EVA</td></tr><tr><th>Hmotnosť</th><td>196 g</td></tr><tr><th>Rozmery</th><td>190 × 173 × 75 mm</td></tr><tr><th>Farba</th><td>Oranžová</td></tr>
-</tbody>
-</table>
-</div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=76634_56713_pol_2488fddea8026add847ce2dbbc16de58" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/tasky-a-kufre-pre-drony/">Tašky a kufre pre drony</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[Sunnylife]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>083373</CODE>
-<EAN>5905156101593</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony > Tašky a kufre pre drony]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY><CATEGORY><![CDATA[Cestovanie, šport a outdoor > Príslušenstvo pre drony]]></CATEGORY></CATEGORIES>
-<HEUREKA_CATEGORY_ID>5081</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Kožené puzdro Sunnylife so sieťovaným vreckom pre Neo 2 (oranžové)">https://b2b.innpro.sk/hpeciai/e3bbd6fd2898ff4df2cc6f14cdbac771/56713_1.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Farba]]></NAME>
-    <VALUE><![CDATA[oranžová]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.48</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>12.50</PRICE_VAT>
-<PURCHASE_PRICE>8.75</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Kožené puzdro Sunnylife so sieťovaným vreckom pre… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Kožené puzdro Sunnylife so sieťovaným vreckom pre Neo 2 (oranžové). Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
 <NAME><![CDATA[Šasi Sunnylife pre Mini 5 Pro (sivé)]]></NAME>
@@ -316644,6 +315653,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.76</WEIGHT></LOGISTIC>
@@ -329554,6 +328564,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>1.30</WEIGHT></LOGISTIC>
@@ -338550,6 +337561,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.59</WEIGHT></LOGISTIC>
@@ -338640,6 +337652,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.62</WEIGHT></LOGISTIC>
@@ -343163,6 +342176,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.33</WEIGHT></LOGISTIC>
@@ -345880,6 +344894,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>29.72</WEIGHT></LOGISTIC>
@@ -354984,6 +353999,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.24</WEIGHT></LOGISTIC>
@@ -370379,85 +369395,6 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <META_DESCRIPTION><![CDATA[8-farebný rozbočovač pre ACE Pro/Kobra 3 Combo/V2 Combo/Max Combo/S1 Combo od ANYCUBIC. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
 </SHOPITEM>
 <SHOPITEM>
-<NAME><![CDATA[Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6 mm pre sériu Kobra S1]]></NAME>
-<SHORT_DESCRIPTION><![CDATA[Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6 mm pre sériu Kobra S1 Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6 mm, kompatibilná s tlačiarňami Kobra S1 a Kobra S1 Combo, je komponent…]]></SHORT_DESCRIPTION>
-<DESCRIPTION><![CDATA[<h3>Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6 mm pre sériu Kobra S1</h3>
-<p>Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6 mm, kompatibilná s tlačiarňami Kobra S1 a Kobra S1 Combo, je komponent zodpovedný za roztavenie filamentu a jeho presné nanášanie na tlačovú podložku, čo vám umožňuje vytvárať 3D modely vrstvu po vrstve. Je vyrobený výlučne z tvrdenej ocele (All Metal Hardened Steel), čo zaručuje vysokú odolnosť a odolnosť proti opotrebeniu aj pri intenzívnom používaní. Jeho kompaktné rozmery 114 × 91 × 26 mm a nízka hmotnosť 45 g uľahčujú inštaláciu bez preťaženia mechanizmu tlačiarne, zatiaľ čo priemer trysky 0,6 mm umožňuje kombinovať presné detaily s rýchlym vyplňovaním väčších prvkov, čím ponúka všestrannosť a pohodlie pre každý tlačový projekt.</p>
-<p>
-<img alt="Rýchlo vymeniteľný hotend Anycubic s medenou tryskou, čiernym ohrievacím blokom a káblom s bielou zástrčkou." border="0" src="https://assets.innpro.pl/20801/27626/1.jpg"/>
-</p>
-<div class="table-wrapper">
-<p> </p>
-<h3></h3>
-<table>
-<tbody>
-<tr><th>Výrobca</th><td>Anycubic</td></tr><tr><th>Kompatibilita</th><td>Kobra S1, Kobra S1 Combo</td></tr><tr><th>Priemer trysky</th><td>0,6 mm</td></tr><tr><th>Materiál trysky</th><td>Kalená oceľ (All Metal Hardened Steel)</td></tr><tr><th>Hmotnosť</th><td>45 g</td></tr><tr><th>Rozmery</th><td>114 × 91 × 26 mm</td></tr>
-</tbody>
-</table>
-</div>
-<p>Ďalšie produkty nájdete v kategórii <a href="/prislusenstvo-pre-3d-tlaciarne/">Príslušenstvo k 3D tlačiarňam</a>.</p>]]></DESCRIPTION>
-<MANUFACTURER><![CDATA[ANYCUBIC]]></MANUFACTURER>
-<WARRANTY>24</WARRANTY>
-<ITEM_TYPE>product</ITEM_TYPE>
-<UNIT>ks</UNIT>
-<CODE>086303</CODE>
-<EAN>5905156103887</EAN>
-<CATEGORIES>
-  <CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály > Príslušenstvo k 3D tlačiarňam]]></CATEGORY>
-  <CATEGORY><![CDATA[3D tlač a digitálna výroba]]></CATEGORY>
-  <CATEGORY><![CDATA[3D tlač a digitálna výroba > 3D tlačiarne a materiály]]></CATEGORY>
-</CATEGORIES>
-<HEUREKA_CATEGORY_ID>6216</HEUREKA_CATEGORY_ID>
-<IMAGES>
-  <IMAGE description="Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6 mm pre sériu Kobra S1 - obrázok 1">https://b2b.innpro.sk/hpeciai/7eb522ddabdfb201d5f9f1e594da7c52/59651_1.jpg</IMAGE>
-  <IMAGE description="Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6 mm pre sériu Kobra S1 - obrázok 2">https://b2b.innpro.sk/hpeciai/2ef8437fdf40b9e2380cd299d0428db9/59651_2.jpg</IMAGE>
-  <IMAGE description="Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6 mm pre sériu Kobra S1 - obrázok 3">https://b2b.innpro.sk/hpeciai/1e1e0fe2b027309d1ccc5bd065cdf77c/59651_3.jpg</IMAGE>
-  <IMAGE description="Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6 mm pre sériu Kobra S1 - obrázok 4">https://b2b.innpro.sk/hpeciai/919973a3c638a3c3bf0937d3aca5bc49/59651_4.jpg</IMAGE>
-</IMAGES>
-<TEXT_PROPERTIES>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Značka]]></NAME>
-    <VALUE><![CDATA[ANYCUBIC]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Kompatibilita]]></NAME>
-    <VALUE><![CDATA[Kobra S1, Kobra S1 Combo]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Priemer trysky]]></NAME>
-    <VALUE><![CDATA[0,6 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Materiál trysky]]></NAME>
-    <VALUE><![CDATA[Kalená oceľ (All Metal Hardened Steel)]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Hmotnosť]]></NAME>
-    <VALUE><![CDATA[45 g]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Rozmery]]></NAME>
-    <VALUE><![CDATA[114 × 91 × 26 mm]]></VALUE>
-  </TEXT_PROPERTY>
-  <TEXT_PROPERTY>
-    <NAME><![CDATA[Záruka]]></NAME>
-    <VALUE><![CDATA[24 mesiacov]]></VALUE>
-  </TEXT_PROPERTY>
-</TEXT_PROPERTIES>
-<AVAILABILITY><![CDATA[Skladom]]></AVAILABILITY>
-<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom]]></AVAILABILITY_OUT_OF_STOCK>
-<VISIBLE>1</VISIBLE>
-<VISIBILITY>visible</VISIBILITY>
-<LOGISTIC><WEIGHT>0.09</WEIGHT></LOGISTIC>
-<CURRENCY>EUR</CURRENCY>
-<PRICE_VAT>12.50</PRICE_VAT>
-<PURCHASE_PRICE>8.88</PURCHASE_PRICE>
-<PURCHASE_VAT>23</PURCHASE_VAT>
-<PURCHASE_PRICE_INCL_VAT>0</PURCHASE_PRICE_INCL_VAT>
-<SEO_TITLE><![CDATA[Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6… | premiumstore.sk]]></SEO_TITLE>
-<META_DESCRIPTION><![CDATA[Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,6 mm pre sériu Kobra S1. Parametre a cenu nájdete na premiumstore.sk.]]></META_DESCRIPTION>
-</SHOPITEM>
-<SHOPITEM>
 <NAME><![CDATA[Rýchlovýmenná hlavica Anycubic s tryskou 0,8 mm pre sériu Kobra S1]]></NAME>
 <SHORT_DESCRIPTION><![CDATA[Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,8 mm pre sériu Kobra S1 Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,8 mm, kompatibilná s tlačiarňami Kobra S1 a Kobra S1 Combo, je komponent…]]></SHORT_DESCRIPTION>
 <DESCRIPTION><![CDATA[<h3>Rýchlo vymeniteľná hlavica Anycubic s tryskou 0,8 mm pre sériu Kobra S1</h3>
@@ -379004,6 +377941,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.10</WEIGHT></LOGISTIC>
@@ -386699,7 +385637,10 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 <UNIT>ks</UNIT>
 <CODE>086522</CODE>
 <EAN>6955974968006</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada > Záhrada a bazén]]></CATEGORY>
+  <CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="UV-C lampa SUNSUN CUV-224">https://b2b.innpro.sk/hpeciai/9fecc4d824e46ae871a5539b64c058f3/60029_1_1.webp</IMAGE>
 </IMAGES>
@@ -392001,14 +390942,18 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=77808_60111_pol_540c4826c7850b2412dcfeb601c3956f" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/zvonceky-2/">Domové a video zvončeky</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/ip-kamery-3/">Wi-Fi kamery pre domácnosť</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[SwitchBot]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>088131</CODE>
 <EAN>0810150546163</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Domové a video zvončeky]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY><CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy > Wi-Fi kamery pre domácnosť]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie]]></CATEGORY>
+  <CATEGORY><![CDATA[Elektro, Smart Home a osvetlenie > Bezpečnosť a kamerové systémy]]></CATEGORY>
+</CATEGORIES>
 <HEUREKA_CATEGORY_ID>1899</HEUREKA_CATEGORY_ID>
 <IMAGES>
   <IMAGE description="Inteligentný videozvonček SwitchBot - obrázok 1">https://b2b.innpro.sk/hpeciai/b4ed1d459b3cd207b30411aa53005ad8/60111_1.webp</IMAGE>
@@ -415826,6 +414771,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.17</WEIGHT></LOGISTIC>
@@ -417766,6 +416712,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.16</WEIGHT></LOGISTIC>
@@ -418798,6 +417745,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.07</WEIGHT></LOGISTIC>
@@ -418956,6 +417904,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.08</WEIGHT></LOGISTIC>
@@ -439227,10 +438176,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.04</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>3.40</PRICE_VAT>
 <PURCHASE_PRICE>2.37</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -454443,10 +453394,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.14</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>23.50</PRICE_VAT>
 <PURCHASE_PRICE>16.57</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -456160,10 +455113,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.15</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>39.90</PRICE_VAT>
 <PURCHASE_PRICE>30.00</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -543052,6 +542007,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.12</WEIGHT></LOGISTIC>
@@ -556843,14 +555799,17 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
 </tbody>
 </table>
 </div><p><a href="https://b2b.innpro.sk/settings.php?getAttachmentp=87897_64814_pol_24ad3eefdfd9e4458b86ab5cd5d1eacd" target="_blank" rel="noopener">Stiahnuť dokument</a></p>
-<p>Ďalšie produkty nájdete v kategórii <a href="/detektory/">Detektory a lokátory</a>.</p>]]></DESCRIPTION>
+<p>Ďalšie produkty nájdete v kategórii <a href="/outdoor/">Turistika a outdoor</a>.</p>]]></DESCRIPTION>
 <MANUFACTURER><![CDATA[GARRETT]]></MANUFACTURER>
 <WARRANTY>24</WARRANTY>
 <ITEM_TYPE>product</ITEM_TYPE>
 <UNIT>ks</UNIT>
 <CODE>093318</CODE>
 <EAN>0786156007598</EAN>
-<CATEGORIES><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika > Detektory a lokátory]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada]]></CATEGORY><CATEGORY><![CDATA[Dielňa, náradie a záhrada > Meracia technika]]></CATEGORY></CATEGORIES>
+<CATEGORIES>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor > Turistika a outdoor]]></CATEGORY>
+  <CATEGORY><![CDATA[Cestovanie, šport a outdoor]]></CATEGORY>
+</CATEGORIES>
 <IMAGES>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 1">https://b2b.innpro.sk/hpeciai/f177506e358e8ba9d52ced99d614d344/64814_1_1.webp</IMAGE>
   <IMAGE description="Pinpointer GARRETT Pro-Pointer AT Blackline - obrázok 2">https://b2b.innpro.sk/hpeciai/ad6c696968907fc4cc7a65260ff6287f/64814_2_1.webp</IMAGE>
@@ -613136,10 +612095,12 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   </TEXT_PROPERTY>
 </TEXT_PROPERTIES>
 <AVAILABILITY><![CDATA[Skladom na predajni]]></AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK><![CDATA[Skladom na predajni]]></AVAILABILITY_OUT_OF_STOCK>
 <VISIBLE>1</VISIBLE>
 <VISIBILITY>visible</VISIBILITY>
 <LOGISTIC><WEIGHT>0.22</WEIGHT></LOGISTIC>
 <CURRENCY>EUR</CURRENCY>
+<FREE_SHIPPING>0</FREE_SHIPPING>
 <PRICE_VAT>34.00</PRICE_VAT>
 <PURCHASE_PRICE>24.17</PURCHASE_PRICE>
 <PURCHASE_VAT>23</PURCHASE_VAT>
@@ -614698,6 +613659,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>058330</CODE>
+    <EAN>6946639812826</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>058464</CODE>
     <EAN>6976037361084</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -615573,6 +614541,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>068294</CODE>
+    <EAN>6972185560539</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>068354</CODE>
     <EAN>4061504000879</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -616427,6 +615402,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>072337</CODE>
+    <EAN>6956362900318</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>072339</CODE>
     <EAN>6937267000457</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -616674,6 +615656,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>074097</CODE>
     <EAN>6977728942285</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>074211</CODE>
+    <EAN>5907085523026</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -617869,6 +616858,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>077880</CODE>
+    <EAN>6977328063212</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>077884</CODE>
     <EAN>6977328063205</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -617969,6 +616965,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>078075</CODE>
     <EAN>6977328062628</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>078082</CODE>
+    <EAN>6977728941721</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -618681,6 +617684,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>079570</CODE>
+    <EAN>5907085528526</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>079595</CODE>
     <EAN>6972436986484</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -618774,6 +617784,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>079658</CODE>
     <EAN>6972470564129</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>079783</CODE>
+    <EAN>0652726293794</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -619124,6 +618141,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>080632</CODE>
     <EAN>6977328064639</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>080663</CODE>
+    <EAN>5907085529196</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -620293,6 +619317,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
   <SHOPITEM>
     <CODE>083366</CODE>
     <EAN>5905156101432</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
+    <CODE>083373</CODE>
+    <EAN>5905156101593</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
@@ -622167,6 +621198,13 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <VISIBILITY>detailOnly</VISIBILITY>
   </SHOPITEM>
   <SHOPITEM>
+    <CODE>086303</CODE>
+    <EAN>5905156103887</EAN>
+    <AVAILABILITY>Vypredané</AVAILABILITY>
+<AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
+    <VISIBILITY>detailOnly</VISIBILITY>
+  </SHOPITEM>
+  <SHOPITEM>
     <CODE>086312</CODE>
     <EAN>5905156103955</EAN>
     <AVAILABILITY>Vypredané</AVAILABILITY>
@@ -622914,7 +621952,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>Meross MRS200MA-EU – Wi-Fi navíjací mechanizmus na rolety</SEO_TITLE><META_DESCRIPTION>Inteligentný navíjací mechanizmus Meross MRS200MA-EU na rolety s Wi-Fi. Overte si kompatibilitu, napájanie a podmienky montáže.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>087765</CODE>
     <EAN>6942349202094</EAN>
@@ -623194,7 +622232,7 @@ Filter HEPA vysávača Deerma DEM-T20W/T30W
     <AVAILABILITY>Vypredané</AVAILABILITY>
 <AVAILABILITY_OUT_OF_STOCK>Vypredané</AVAILABILITY_OUT_OF_STOCK>
     <VISIBILITY>detailOnly</VISIBILITY>
-  <SEO_TITLE>MINIS FORUM X1 Pro-370 – mini PC s Ryzen AI 9 HX370</SEO_TITLE><META_DESCRIPTION>MINIS FORUM X1 Pro-370 s Ryzen AI 9 HX370 v základnej zostave. Overte si presnú konfiguráciu, možnosti rozšírenia a dostupnosť.</META_DESCRIPTION></SHOPITEM>
+  </SHOPITEM>
   <SHOPITEM>
     <CODE>088360</CODE>
     <EAN>4897118837217</EAN>
