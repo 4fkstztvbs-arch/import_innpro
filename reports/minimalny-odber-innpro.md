@@ -1,6 +1,6 @@
 # Minimálny odber — InnPro
 
-Kontrola z 2027-01-02 00:52 UTC.
+Kontrola z 2027-01-02 10:58 UTC.
 
 InnPro pri **361** produktoch uvádza minimálny odber väčší než 1 kus.
 Do XML sa zapisuje väčšie z oboch miním ako `<STOCK><MINIMAL_AMOUNT>…</MINIMAL_AMOUNT></STOCK>`.
