@@ -1,0 +1,35 @@
+{
+  "datum": "2027-01-02",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270102-obsah-davka6",
+  "zhrnutie": "Preklad českých parametrov, krátkeho popisu a xmlFeedName: Rebel Active záťažová deka RBA-6014-9.",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-RBA-6014-9",
+      "guid": "6839bb8e-93dd-11f1-8c79-bc2411833e01",
+      "model": "Záťažová deka Rebel Active RBA-6014-9, 9 kg, 150 × 200 cm",
+      "polia": {
+        "shortDescription": {
+          "pred": "Zátěž 9 kg, pevná 7vrstvá struktura zabraňující přesýpání, velikost 150 × 200 cm, pro dospělé 80–95 kg, vnitřní hypoalergenní výplň (tiché skleněné kuličky), v balení s praktickým transportním obalem.",
+          "po": "Záťažová deka s hmotnosťou 9 kg, pevnou 7-vrstvovou štruktúrou proti presýpaniu výplne, rozmerom 150 × 200 cm, pre dospelých s hmotnosťou 80 – 95 kg. Vnútorná hypoalergénna výplň z tichých sklenených guličiek, v balení praktický prepravný obal."
+        },
+        "xmlFeedName": {
+          "pred": "Rebel Zátěžová deka RBA-6014 9kg 150x200",
+          "po": "Rebel Záťažová deka RBA-6014 9 kg 150 × 200 cm"
+        },
+        "descriptiveParameters": {
+          "pred": "Hmotnosť deky a Počet vrstev a Materiál povrchu s českým textom a vetami z feedu",
+          "po": "Čisté slovenské hodnoty (9 kg; 7; polyester) + doplnené Rozmery, Odporúčaná telesná hmotnosť, Výplň"
+        }
+      }
+    }
+  ]
+}
