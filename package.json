@@ -11,7 +11,6 @@
     "test:innpro-name-overrides": "node --test scripts/test-innpro-name-overrides.js",
     "heureka-price-compare": "node scripts/compare-heureka-prices.js",
     "heureka-price-daily": "node scripts/process-heureka-report.js",
-    "check-inbox": "node scripts/check-support-inbox.js",
     "scan-support-emails": "node scripts/scan-support-emails.js",
     "draft-order-replies": "node scripts/draft-order-replies.js",
     "validate:seo-overrides": "node scripts/validate-seo-overrides.js",

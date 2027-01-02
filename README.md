@@ -18,7 +18,7 @@ GitHub Pages sa servuje z vetvy `main` (koreň). Preto:
 | Solight | `output/solight.xml` | `solight-sync.yml` | `scripts/transform-solight.js` |
 | MONACOR | `output/monacor.xml` | `monacor-sync.yml` | `scripts/transform-monacor.js` |
 | BASYS / Bose | `output/basys.xml` | `basys-sync.yml` | `scripts/transform-basys.js` |
-| Penta | `output/penta.xml` | `penta-sync.yml`, `penta-full-export.yml` (ručne, feed len po 21:00) | `scripts/transform-penta.js` |
+| Penta | `output/penta.xml` | `penta-sync.yml` (feed len po 21:00) | `scripts/transform-penta.js` |
 | WiiM | `output/wiim.xml` | `wiim-sync.yml` | `scripts/transform-wiim.js` |
 
 Presné časy behov sú v `on.schedule` jednotlivých workflowov (zdroj pravdy). Výstupy commitujú workflowy cez spoločnú akciu `.github/actions/commit-output`. Súhrn importov: `reports/prehlad-importov.md`.
