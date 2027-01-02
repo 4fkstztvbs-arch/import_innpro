@@ -1,0 +1,31 @@
+{
+  "datum": "2027-01-02",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270102-obsah-davka8",
+  "zhrnutie": "Preklad českých parametrov a krátkeho popisu: HMS závažia OB06 2 × 3 kg (AT_ABL-17-47-318).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-47-318",
+      "guid": "f5c28490-c385-11f1-87ba-bc2411833e01",
+      "model": "Závažia na členky a zápästia HMS OB06, 2 × 3 kg, čierne",
+      "polia": {
+        "shortDescription": {
+          "pred": "Neoprenové zátěže vyplněné ocelovými zrny a umísťují se na kotníky, nebo zápěstí.",
+          "po": "Neoprénové záťaže vyplnené oceľovými zrnkami, ktoré sa upevňujú na členky alebo zápästia. Súprava 2 × 3 kg."
+        },
+        "descriptiveParameters": {
+          "pred": "Materiál: neopren, ocelová zrna; Zapínání: řemínek se suchým zipem; Hmotnosť: 2 x 3 kilogramy",
+          "po": "Materiál: neoprén, oceľové zrná; Zapínanie: remienok so suchým zipsom; Hmotnosť: 2 × 3 kg"
+        }
+      }
+    }
+  ]
+}
