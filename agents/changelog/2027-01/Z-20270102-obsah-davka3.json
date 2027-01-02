@@ -1,0 +1,31 @@
+{
+  "datum": "2027-01-02",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270102-obsah-davka3",
+  "zhrnutie": "Preklad českých parametrov a krátkeho popisu: HMS step AS007 (AT_ABL-17-44-025).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-44-025",
+      "guid": "069f778e-c1f4-11f1-88d1-bc24110eff41",
+      "model": "Aerobikový step HMS AS007, bielo-mentolový",
+      "polia": {
+        "shortDescription": {
+          "pred": "Step na aerobik HMS AS007 je skvělý pomocník k Vašemu funkčnímu tréninku. Plocha stepu 100 x 37,5 cm. Výška 15 / 20 / 25 cm. Nosnost 300 kg.",
+          "po": "Step na aerobik HMS AS007 je výborný pomocník pri funkčnom tréningu. Plocha stepu je 100 × 37,5 cm, výška sa nastavuje na 15, 20 alebo 25 cm a nosnosť je 300 kg."
+        },
+        "descriptiveParameters": {
+          "pred": "Materiál: Umělá hmota; Protiskluzová plocha: 82,5 x 27 cm; Farba: biela",
+          "po": "Materiál: umelá hmota; Protišmyková plocha: 82,5 × 27 cm; Farba: bielo-mentolová"
+        }
+      }
+    }
+  ]
+}
