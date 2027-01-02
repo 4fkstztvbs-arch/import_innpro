@@ -1,0 +1,31 @@
+{
+  "datum": "2027-01-02",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270102-obsah-davka7",
+  "zhrnutie": "Preklad českých parametrov a krátkeho popisu: HMS záťažová vesta KOR09 (AT_ABL-17-62-215).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-62-215",
+      "guid": "53f0081c-9460-11f1-8e39-bc2411e8af0e",
+      "model": "Záťažová vesta HMS KOR09, 9 kg, 6 vložiek",
+      "polia": {
+        "shortDescription": {
+          "pred": "Zátěžová vesta KOR09 od HMS. 6 vložek o hmotnosti 0,68 kg. Hmotnost prázdné vesty 4,92 kg. Celková hmotnost 9 kg.",
+          "po": "Záťažová vesta HMS KOR09 so šiestimi vložkami s hmotnosťou 0,68 kg. Hmotnosť prázdnej vesty je 4,92 kg, celková hmotnosť 9 kg."
+        },
+        "descriptiveParameters": {
+          "pred": "Materiál: ocel, neopren; Maximálna obvod hrudníku; Hmotnosť zátěže: 6 x 0,68 kg; Hmotnosť prázdné vesty",
+          "po": "Materiál: oceľ, neoprén; Maximálny obvod hrudníka; Hmotnosť záťaže: 6 × 0,68 kg; Hmotnosť prázdnej vesty"
+        }
+      }
+    }
+  ]
+}
