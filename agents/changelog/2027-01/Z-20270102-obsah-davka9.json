@@ -1,0 +1,31 @@
+{
+  "datum": "2027-01-02",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270102-obsah-davka9",
+  "zhrnutie": "Preklad českých parametrov a krátkeho popisu: HMS trenažér LOOP15 (AT_ABL-17-19-130).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-19-130",
+      "guid": "f010f27c-93db-11f1-a8e1-bc2411833e01",
+      "model": "Elektrický trenažér na Nordic walking HMS LOOP15",
+      "polia": {
+        "shortDescription": {
+          "pred": "Skládací trenažér na chůzi a Nordic walking, výška 14 cm, max. rychlost 6 km/h, nosnost 100 kg, displej ukazuje počty kroků, kalorie i vzdálenost.",
+          "po": "Skladací trenažér na chôdzu a Nordic walking s výškou 14 cm po zložení, maximálnou rýchlosťou 6 km/h a nosnosťou 100 kg. Displej ukazuje počet krokov, kalórie aj vzdialenosť."
+        },
+        "descriptiveParameters": {
+          "pred": "Maximálna rýchlosť, Rozmer běžecké plochy, Maximálna zaťaženie: české vety z feedu",
+          "po": "Čisté hodnoty (6 km/h; 120 × 45 cm; 100 kg) + doplnené Výkon motora, Hmotnosť, Rozmery po zložení z popisu"
+        }
+      }
+    }
+  ]
+}
