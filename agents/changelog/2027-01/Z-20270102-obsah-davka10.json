@@ -1,0 +1,31 @@
+{
+  "datum": "2027-01-02",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270102-obsah-davka10",
+  "zhrnutie": "Preklad českých parametrov a krátkeho popisu: HMS hrazda do dverí DD300 (AT_ABL-17-45-056).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-45-056",
+      "guid": "5bafd4bc-b173-11f1-b3db-bc2411833e01",
+      "model": "Hrazda do dverí HMS DD300 s vodováhou na cvičenie",
+      "polia": {
+        "shortDescription": {
+          "pred": "Rozpěrná hrazda do zárubní s unikátním trojitým stabilizačním systémem. Délka 77 - 95 cm. Nosnost 190 kg, hmotnost 2,24 kg.",
+          "po": "Rozperná hrazda do dverných zárubní s trojitým stabilizačným systémom. Nastaviteľná dĺžka 77 – 95 cm, nosnosť 190 kg, hmotnosť 2,24 kg."
+        },
+        "descriptiveParameters": {
+          "pred": "Materiál: ocel, PP, pěna; Priemer vnútorný/vonkajší tyče; Opěrné body: 20 x 14 cm; Trieda: H, není určené ke komerčnímu použitie",
+          "po": "Materiál: oceľ, PP, pena; Priemer vnútornej/vonkajšej tyče; Opierne body: 20 × 14 cm; Trieda: H, nie je určené na komerčné použitie"
+        }
+      }
+    }
+  ]
+}
