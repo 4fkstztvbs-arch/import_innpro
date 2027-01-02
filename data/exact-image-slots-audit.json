@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "mode": "historical-audit-only",
+  "reviewDate": "2027-01-02",
+  "description": "Exactly 12 prior-reviewed image slots. Historical hashes/dimensions are not fresh source verification.",
+  "rules": [
+    {
+      "supplier": "basys",
+      "sku": "BAS_BASYS-X1204USB",
+      "code": "BASYS-X1204USB",
+      "ean": "4033653021166",
+      "slot": 1,
+      "old": "https://www.basys.sk/media/catalog/product/cache/4/small_image/265x/9df78eab33525d08d6e5fb8d27136e95/x/1/x1204usb_p0a0h_right_l.png",
+      "new": "https://www.basys.sk/media/catalog/product/x/1/x1204usb_p0a0h_right_l.png",
+      "oldSHA": "5dbb6abd2181e0d9b71313d8f616ea61c302d11f75a0d7d4bb4b9ca687046c6d",
+      "newSHA": "6c126868d1c04f160e63ddf3da50bfa7bf9441d63e9046e5fa142a63ee39f8ac",
+      "dims": [
+        800,
+        778
+      ],
+      "caption": "Behringer Xenyx X1204USB mixpult s USB - obrázok 1"
+    },
+    {
+      "supplier": "basys",
+      "sku": "BAS_BASYS-TC 996366005",
+      "code": "BASYS-TC 996366005",
+      "ean": "4033653220057",
+      "slot": 1,
+      "old": "https://www.basys.sk/media/catalog/product/cache/4/small_image/265x/9df78eab33525d08d6e5fb8d27136e95/t/c/tc_996366005_1.jpg",
+      "new": "https://www.basys.sk/media/catalog/product/t/c/tc_996366005_1.jpg",
+      "oldSHA": "06c95ca24ef75b5a62f799de225352aeb3848a0a68a786523bd695383bb03ca8",
+      "newSHA": "7e46ed28388fac110217b88f3886aa37961e305b66796ae7f5b398722aebfa77",
+      "dims": [
+        1200,
+        675
+      ],
+      "caption": "TC Helicon Perform-V effect processor - obrázok 1"
+    },
+    {
+      "supplier": "monacor",
+      "sku": "MON_NTA-175M",
+      "code": "NTA-175M",
+      "ean": "4007754117998",
+      "slot": 1,
+      "old": "https://pulsepro.audio/uploads/resizedImages/normal_5a5e48e66580f_D064720A.jpg",
+      "new": "https://pulsepro.audio/cache/d/d/d/8/9/ddd892e53986e19bdb418ddf0e48f65e18797ca0.jpeg",
+      "oldSHA": "468579760c5209e48390c9700098cb636c9e88391a8118786f1d62532eb06a35",
+      "newSHA": "7bfdb3748050674177d771006c003487cc569146ffbc0b516ced9b4e7a40638c",
+      "dims": [
+        580,
+        1024
+      ],
+      "caption": "Monacor NTA-175M 6.3 mm mono samec na RCA samicu"
+    },
+    {
+      "supplier": "monacor",
+      "sku": "MON_NTA-335A",
+      "code": "NTA-335A",
+      "ean": "4007754228427",
+      "slot": 1,
+      "old": "https://pulsepro.audio/uploads/resizedImages/normal_5a5e48e8e818b_D068110A.jpg",
+      "new": "https://pulsepro.audio/cache/4/7/3/a/e/473ae6905150ede63439619834d4f88bb968f94d.jpeg",
+      "oldSHA": "848d4e3b475e601aa2b3b5f4233162701ba60e6c0a558dc0671106f355d5d48b",
+      "newSHA": "3d61fafe26ecfbe1c3eb040211bff9dc2c45d2b86692d205e70a26a7a37c36ca",
+      "dims": [
+        1024,
+        815
+      ],
+      "caption": "Monacor NTA-335A Adaptér, pravouhlý"
+    },
+    {
+      "supplier": "monacor",
+      "sku": "MON_NTA-35A",
+      "code": "NTA-35A",
+      "ean": "4007754182293",
+      "slot": 1,
+      "old": "https://pulsepro.audio/uploads/resizedImages/normal_5a5e48e8e8bcb_D066590A.jpg",
+      "new": "https://pulsepro.audio/cache/b/e/d/f/f/bedff9b70f5f4589edb58942fbc0786d981e9654.jpeg",
+      "oldSHA": "28513542dec4fff7d77e5247000cb4e23077fe2bedb10fcc981343e8e13b096e",
+      "newSHA": "ae3d8d0f48060813f098bdb7f33382dfcdd22bad177dbee3270a23d0cae61fee",
+      "dims": [
+        1024,
+        1006
+      ],
+      "caption": "Monacor NTA-35A Adaptér, pravouhlý"
+    },
+    {
+      "supplier": "monacor",
+      "sku": "MON_NTA-63A",
+      "code": "NTA-63A",
+      "ean": "4007754182309",
+      "slot": 1,
+      "old": "https://pulsepro.audio/uploads/resizedImages/normal_5a5e48e8eeab0_D066600A.jpg",
+      "new": "https://pulsepro.audio/cache/a/8/1/7/6/a8176140e915dfde8fd3c8620267deab622ecc49.jpeg",
+      "oldSHA": "96a6ee8ee28e4d48e011b2b3a1ef10d9ed4661a8609255bb366b10faf6789596",
+      "newSHA": "03887fa8077b2e75bae86b9b2340682305c94b69b4c127962387d07c761e1123",
+      "dims": [
+        1024,
+        799
+      ],
+      "caption": "Monacor NTA-63A Adaptér, pravouhlý"
+    },
+    {
+      "supplier": "monacor",
+      "sku": "MON_P-124DJP",
+      "code": "P-124DJP",
+      "ean": "4007754188387",
+      "slot": 1,
+      "old": "https://pulsepro.audio/uploads/resizedImages/normal_5a5e48ebe48f8_H212110A.jpg",
+      "new": "https://pulsepro.audio/cache/8/2/a/c/c/82accde2b0b8e08651a7d3f6ee09b943b595138f.jpeg",
+      "oldSHA": "43bc14121c35a3e7e154bcde69c4cbd1946e34199d8f014be41f36de36f98428",
+      "newSHA": "10f5dde349a56680909ed0e5e6d2ebb593b50e4c250dd01fb293a80590615718",
+      "dims": [
+        1024,
+        691
+      ],
+      "caption": "Monacor P-124DJP Náhradný hnací remeň"
+    },
+    {
+      "supplier": "monacor",
+      "sku": "MON_PAK-412",
+      "code": "PAK-412",
+      "ean": "4007754244830",
+      "slot": 2,
+      "old": "https://pulsepro.audio/uploads/resizedImages/normal_5a5e48f7c8eb8_H256040R.jpg",
+      "new": "https://pulsepro.audio/cache/e/7/7/7/5/e7775ee750ccefd05746019a04075edcf7495017.jpeg",
+      "oldSHA": "f9ebc9ef93aecde77ce2b5dc19ee1cfd060028ca11f673732bb754df9de64469",
+      "newSHA": "b19bbdaf84260f1537a8c99adb0e5aa7e01f93754099bf8f965a14e13951addb",
+      "dims": [
+        579,
+        1024
+      ],
+      "caption": "IMG Stage Line PAK-412 Aktívny výkonový PA reproduktorový systém s 2-kanálovým zosilňovačom, 700 W - obrázok 2"
+    },
+    {
+      "supplier": "monacor",
+      "sku": "MON_PAST-515/SW",
+      "code": "PAST-515/SW",
+      "ean": "4007754204377",
+      "slot": 2,
+      "old": "https://pulsepro.audio/uploads/resizedImages/normal_5a5e48fddfad3_H111140Z.jpg",
+      "new": "https://pulsepro.audio/cache/d/5/a/8/b/d5a8b808fae56cf54346dcd5c677c67614dd1764.jpeg",
+      "oldSHA": "a5586af057350692afc65110ee7b57a10a02b85275ca32dc1d2554c17781df0f",
+      "newSHA": "dcd22cc5f108b79da65c8780c1868cb9e584e2e0932e8257835f67bb6d42074d",
+      "dims": [
+        1024,
+        792
+      ],
+      "caption": "Monacor PAST-515/SW Nástenná konzola pre kompaktné PA reproduktorové systémy - obrázok 2"
+    },
+    {
+      "supplier": "monacor",
+      "sku": "MON_PEB-2618S",
+      "code": "PEB-2618S",
+      "ean": "4007754211108",
+      "slot": 1,
+      "old": "https://pulsepro.audio/uploads/resizedImages/normal_5a5e490089607_B043260A.jpg",
+      "new": "https://pulsepro.audio/cache/3/1/d/f/a/31dfa86dac329cce715543b28a62db3bcfb9d265.jpeg",
+      "oldSHA": "7c5ef253b3910fc7e548ae779c02184d09d83fe305df0473af574f057af52cac",
+      "newSHA": "10c0365cb1605d459a565ce7932d1f5382f7c39ed7735d551b8066ae66e67dff",
+      "dims": [
+        1024,
+        754
+      ],
+      "caption": "Monacor PEB-2618S Výstražný piezoelektrický bzučiak"
+    },
+    {
+      "supplier": "monacor",
+      "sku": "MON_SP-7/4SQ",
+      "code": "SP-7/4SQ",
+      "ean": "4007754137729",
+      "slot": 2,
+      "old": "https://pulsepro.audio/uploads/resizedImages/normal_5a5e4924b4b48_G103580Z.jpg",
+      "new": "https://pulsepro.audio/cache/4/0/5/8/4/4058438742c96f5224fa48cc9467b97620dfaf71.jpeg",
+      "oldSHA": "23cb8be66e1bab31da01cc86e4fa02dd275a35f51827c10d75f452dcf9220ae2",
+      "newSHA": "509d0f83c4b910c5023275151d47af5ae0d8eab741331545455efbdf8cd939ca",
+      "dims": [
+        1024,
+        745
+      ],
+      "caption": "Monacor SP-7/4SQ Univerzálny reproduktor, 8 WMAX, 4 WRMS, 4 Ω - obrázok 2"
+    },
+    {
+      "supplier": "monacor",
+      "sku": "MON_SP-7/4SQS",
+      "code": "SP-7/4SQS",
+      "ean": "4007754137736",
+      "slot": 2,
+      "old": "https://pulsepro.audio/uploads/resizedImages/normal_5a5e4924b55e5_G103590Z.jpg",
+      "new": "https://pulsepro.audio/cache/7/8/4/1/b/7841bb3f97b3dd5fa0e727abf2c6c97bf9d59beb.jpeg",
+      "oldSHA": "03801536d41bdcfe81fb3084e48cee68552083709b44f6626777fea1f396ae67",
+      "newSHA": "e1b6b7656c824aad0626964ea08e80871930928eec501276ce7050e4ed46af02",
+      "dims": [
+        1024,
+        676
+      ],
+      "caption": "Monacor SP-7/4SQS Univerzálny reproduktor, 8 WMAX, 4 WRMS, 4 Ω - obrázok 2"
+    }
+  ]
+}
