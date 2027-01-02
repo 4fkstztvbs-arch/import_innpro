@@ -1,0 +1,31 @@
+{
+  "datum": "2027-01-02",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270102-obsah-davka5",
+  "zhrnutie": "Preklad českých parametrov a krátkeho popisu: HMS vibračná plošina SVP03 zlatá (AT_ABL-17-22-446).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_ABL-17-22-446",
+      "guid": "867ad3de-9b72-11f1-81e5-bc2411833e01",
+      "model": "Vibračná plošina HMS SVP03, zlatá",
+      "polia": {
+        "shortDescription": {
+          "pred": "Vibrační plošina HMS SVP03. Pracovní plocha 66 x 30 cm, magnety pro podporu prokrvování, 99 rychlostí, 4+1 tréninkový program, dálkové ovládání, gumová lana. Hmotnost 11,5 kg, nosnost 150 kg.",
+          "po": "Vibračná plošina HMS SVP03 s pracovnou plochou 66 × 30 cm, magnetmi na podporu prekrvenia, 99 rýchlosťami, 4 tréningovými programami a manuálnym režimom. V balení je diaľkové ovládanie a gumové laná. Hmotnosť 11,5 kg, nosnosť 150 kg."
+        },
+        "descriptiveParameters": {
+          "pred": "Materiál: ABS, plast, ocel; Pracovní plocha: 66 x 30 cm; Amplituda vibrací: 1 - 2,8 cm (od středu po okraj)",
+          "po": "Materiál: ABS, plast, oceľ; Pracovná plocha: 66 × 30 cm; Amplitúda vibrácií: 1 – 2,8 cm (od stredu po okraj)"
+        }
+      }
+    }
+  ]
+}
