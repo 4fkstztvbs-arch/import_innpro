@@ -1,0 +1,27 @@
+{
+  "datum": "2027-01-02",
+  "rola": "obsah",
+  "uloha": "T-20261227-obsah-ceske-parametre-zvysok",
+  "experiment": "",
+  "system": "shoptet",
+  "schvalenie": "audit eshopu od Martina 26. 12. (relay koordinátora); URL, cena, sklad, viditeľnosť nezmenené",
+  "overenie": "product_update vrátil updatedFields",
+  "trvanlivost": "overiť po nočnom importe INNPRO (popis je vypnutý, názov nie je prepisovaný)",
+  "navrat": "história Shoptetu",
+  "id": "Z-20270102-obsah-davka4",
+  "zhrnutie": "Preklad českých parametrov: Kruger&Matz Simple 923 (AT_LEC-KM0923-2G).",
+  "polozky": [
+    {
+      "typ": "produkt",
+      "kod": "AT_LEC-KM0923-2G",
+      "guid": "10f18668-93dd-11f1-8e38-bc2411833e01",
+      "model": "Mobilný telefón Kruger&Matz Simple 923 pre seniorov",
+      "polia": {
+        "descriptiveParameters": {
+          "pred": "Česky: názvy a hodnoty 11 parametrov (Velká a hmatatelná tlačítka, Záchranné SOS tlačítko, Zcela v češtině, České menu a i.)",
+          "po": "Všetky parametre po slovensky; „Zcela v češtině“ a „České menu“ zlúčené do „Jazyk menu“ (čeština a ďalšie jazyky, slovenčina nie je podporovaná)"
+        }
+      }
+    }
+  ]
+}
